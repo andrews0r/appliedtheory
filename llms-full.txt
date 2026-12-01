@@ -21,39 +21,29 @@ Frontier Concepts (https://frontierconcepts.org) is a restricted view of YouTube
 ## Start here: how to learn each field
 
 - [How do I learn AI and machine learning?](https://frontierconcepts.org/learn/ai/): where to start, the best lectures, courses and programs, and the questions people ask
-- [Artificial intelligence courses](https://frontierconcepts.org/courses/ai/): 163 entries, ranked
-- [Artificial intelligence programs](https://frontierconcepts.org/programs/ai/): 174 entries, ranked
+- [Artificial intelligence courses and programs](https://frontierconcepts.org/programs/ai/): 337 entries, ranked
 - [How do I get into robotics?](https://frontierconcepts.org/learn/robotics/): where to start, the best lectures, courses and programs, and the questions people ask
-- [Robotics courses](https://frontierconcepts.org/courses/robotics/): 118 entries, ranked
-- [Robotics programs](https://frontierconcepts.org/programs/robotics/): 156 entries, ranked
+- [Robotics courses and programs](https://frontierconcepts.org/programs/robotics/): 270 entries, ranked
 - [How do I learn quantum computing?](https://frontierconcepts.org/learn/quantum/): where to start, the best lectures, courses and programs, and the questions people ask
-- [Quantum computing courses](https://frontierconcepts.org/courses/quantum/): 98 entries, ranked
-- [Quantum computing programs](https://frontierconcepts.org/programs/quantum/): 157 entries, ranked
+- [Quantum computing courses and programs](https://frontierconcepts.org/programs/quantum/): 255 entries, ranked
 - [How do I get into space exploration and aerospace?](https://frontierconcepts.org/learn/space/): where to start, the best lectures, courses and programs, and the questions people ask
-- [Space exploration courses](https://frontierconcepts.org/courses/space/): 107 entries, ranked
-- [Space exploration programs](https://frontierconcepts.org/programs/space/): 161 entries, ranked
+- [Space exploration courses and programs](https://frontierconcepts.org/programs/space/): 265 entries, ranked
 - [How do I learn biotechnology and synthetic biology?](https://frontierconcepts.org/learn/biotech/): where to start, the best lectures, courses and programs, and the questions people ask
-- [Biotechnology courses](https://frontierconcepts.org/courses/biotech/): 109 entries, ranked
-- [Biotechnology programs](https://frontierconcepts.org/programs/biotech/): 161 entries, ranked
+- [Biotechnology courses and programs](https://frontierconcepts.org/programs/biotech/): 270 entries, ranked
 - [How do I get into neurotechnology and brain-computer interfaces?](https://frontierconcepts.org/learn/neurotech/): where to start, the best lectures, courses and programs, and the questions people ask
-- [Neurotechnology courses](https://frontierconcepts.org/courses/neurotech/): 90 entries, ranked
-- [Neurotechnology programs](https://frontierconcepts.org/programs/neurotech/): 133 entries, ranked
+- [Neurotechnology courses and programs](https://frontierconcepts.org/programs/neurotech/): 223 entries, ranked
 - [How do I learn chip design and semiconductors?](https://frontierconcepts.org/learn/semiconductors/): where to start, the best lectures, courses and programs, and the questions people ask
-- [Semiconductors courses](https://frontierconcepts.org/courses/semiconductors/): 127 entries, ranked
-- [Semiconductors programs](https://frontierconcepts.org/programs/semiconductors/): 149 entries, ranked
+- [Semiconductors courses and programs](https://frontierconcepts.org/programs/semiconductors/): 275 entries, ranked
 - [How do I get into advanced energy and fusion?](https://frontierconcepts.org/learn/energy/): where to start, the best lectures, courses and programs, and the questions people ask
-- [Advanced energy courses](https://frontierconcepts.org/courses/energy/): 107 entries, ranked
-- [Advanced energy programs](https://frontierconcepts.org/programs/energy/): 183 entries, ranked
+- [Advanced energy courses and programs](https://frontierconcepts.org/programs/energy/): 286 entries, ranked
 - [How do I learn nanotechnology and nanofabrication?](https://frontierconcepts.org/learn/nanotech/): where to start, the best lectures, courses and programs, and the questions people ask
-- [Nanotechnology courses](https://frontierconcepts.org/courses/nanotech/): 96 entries, ranked
-- [Nanotechnology programs](https://frontierconcepts.org/programs/nanotech/): 128 entries, ranked
+- [Nanotechnology courses and programs](https://frontierconcepts.org/programs/nanotech/): 223 entries, ranked
 - [About](https://frontierconcepts.org/about/): what the site is in numbers, how it is built, and how it compares to YouTube search, Coursera, Class Central and awesome lists
 
 ## Sections
 
 - [Videos](https://frontierconcepts.org/videos/): the open section, 1960 videos
-- [Courses](https://frontierconcepts.org/courses/): open online courses, self-study texts, bootcamps, cohort courses, workshops and certifications per field
-- [Programs](https://frontierconcepts.org/programs/): fellowships, degrees, research training, internships, accelerators, labs and residencies, plus programs ranked by founder outcomes
+- [Programs](https://frontierconcepts.org/programs/): courses and self-study texts, live courses and bootcamps, degrees, fellowships, internships, research training, accelerators, competitions and communities per field, plus programs ranked by founder outcomes
 - [Research](https://frontierconcepts.org/research/): 227 papers, textbooks, lecture notes and essays each field is built on, each with why it matters
 - [People](https://frontierconcepts.org/people/): 120 researchers, builders, educators and writers to follow, with where to find their work
 - Opportunities: jobs, paid gigs and model evals from the labs and companies at the frontier; in the works, waitlist open

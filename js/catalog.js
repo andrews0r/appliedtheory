@@ -1,23 +1,23 @@
-/* Courses, Programs, People and Research pages: one dense, sortable table per page, section
-   chosen by <body data-section>. Data: data/programs.js (window.FC_PROGRAMS) for the first two,
-   data/library.js (window.FC_LIBRARY) for the other two.
+/* Programs, People and Research pages: one dense, sortable table per page, section chosen by
+   <body data-section>. Data: data/programs.js (window.FC_PROGRAMS) for Programs (courses and
+   programs in one list, filtered by format group), data/library.js (window.FC_LIBRARY) for the
+   other two. The tab rows hold a way home, the fields, and the section's own sub-tabs.
    State lives in the hash: #f=ai&fmt=MOOC&cost=free&q=rl&sort=provider&dir=asc&view=ranked */
 (function () {
   'use strict';
-  const SECTION = ['courses', 'programs', 'people', 'research'].includes(document.body.dataset.section) ? document.body.dataset.section : 'programs';
+  const SECTION = ['programs', 'people', 'research'].includes(document.body.dataset.section) ? document.body.dataset.section : 'programs';
   const LIB = SECTION === 'people' || SECTION === 'research';
   const D = (LIB ? window.FC_LIBRARY : window.FC_PROGRAMS) || { fields: [], formats: { courses: [], programs: [], short: {} }, kinds: {}, courses: [], programs: [], people: [], research: [], ranked: [], rankedCategories: [] };
-  const ITEMS = D[SECTION] || [];
-  const KINDS = LIB ? (D.kinds[SECTION] || []) : D.formats[SECTION];
-  const FILTER_LABEL = { courses: 'Format', programs: 'Format', people: 'Kind', research: 'Type' }[SECTION];
+  const ITEMS = LIB ? (D[SECTION] || []) : [...(D.courses || []), ...(D.programs || [])];
+  const KINDS = LIB ? (D.kinds[SECTION] || []) : D.formats.programs;
+  const FILTER_LABEL = { programs: 'Format', people: 'Kind', research: 'Type' }[SECTION];
   const $ = (s, el = document) => el.querySelector(s);
   const main = $('#main');
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const store = { get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
-  const TITLE = { courses: 'Courses', programs: 'Programs', people: 'People', research: 'Research' };
+  const TITLE = { programs: 'Programs', people: 'People', research: 'Research' };
   const BLURB = {
-    courses: 'Things you take to learn a field: open online courses, self-study texts, bootcamps, cohort courses, workshops and certifications.',
-    programs: 'Things you join to enter a field: fellowships, degrees, research training, internships, accelerators, labs and residencies.',
+    programs: 'Everything you take or join to learn a field: courses and self-study texts, live courses and bootcamps, degrees, fellowships and residencies, internships, research training and labs, accelerators, competitions and communities.',
     people: 'Who to follow and learn from: the researchers, builders, educators and writers whose work is the primary source. In editorial order within each field, with where to find them.',
     research: 'What each field is built on: the papers, textbooks, lecture notes and essays to read before the summaries of them: editorial picks first, then the papers Hacker News readers upvoted most, with the discussion a click away.',
   };
@@ -60,12 +60,16 @@
 
   // ------------------------------------------------------------------- tabs
   function renderTabs(s) {
-    const tab = (href, label, active) => `<a class="chip ${active ? 'active' : ''}" href="${href}">${esc(label)}</a>`;
-    let html = '<div class="tabs-row">' + tab(link({ f: 'all', n: 0 }), 'All', s.f === 'all');
+    const tab = (href, label, active, n) => `<a class="chip ${active ? 'active' : ''}" href="${href}">${esc(label)}${n != null ? ` <span>${n}</span>` : ''}</a>`;
+    let html = `<div class="tabs-row"><a class="chip back" href="/" title="Frontier Concepts home">‹ Home</a>` + tab(link({ f: 'all', n: 0 }), 'All', s.f === 'all');
     for (const f of D.fields) html += tab(link({ f: f.slug }), f.label, s.f === f.slug);
     html += '</div><div class="tabs-row secondary">';
-    for (const [key, label] of [['videos', 'Videos'], ['courses', 'Courses'], ['programs', 'Programs'], ['research', 'Research'], ['people', 'People']]) html += `<a class="chip ${SECTION === key ? 'active' : ''}" href="/${key}/">${label}</a>`;
-    html += '<a class="chip" href="/about/">About</a>';
+    const ranked = SECTION === 'programs' && s.view === 'ranked';
+    const base = ITEMS.filter((i) => s.f === 'all' || (i.fields || [i.field]).includes(s.f));
+    const count = {}; for (const i of base) for (const x of (LIB ? i.kinds : (i.fmts || [i.fmt]))) count[x] = (count[x] || 0) + 1;
+    html += `<span class="tabs-label">${FILTER_LABEL}</span>`;
+    for (const x of KINDS) if (count[x]) html += tab(link({ fmt: s.fmt === x && !ranked ? '' : x, view: '', cat: '', n: 0 }), x, s.fmt === x && !ranked, count[x]);
+    if (SECTION === 'programs') html += `<span class="tabs-gap"></span>` + tab(link({ view: ranked ? '' : 'ranked', fmt: '', cost: '', n: 0 }), 'Ranked by founder outcomes', ranked, D.ranked.length);
     html += '</div>';
     $('#tabs').innerHTML = html;
   }
@@ -90,13 +94,12 @@
     if (s.dir === 'desc') items.reverse();
 
     const base = ITEMS.filter((i) => s.f === 'all' || (i.fields || [i.field]).includes(s.f));
-    const fmtCount = {}; for (const i of base) for (const x of (i.fmts || [i.fmt])) fmtCount[x] = (fmtCount[x] || 0) + 1;
     const costCount = {}; for (const i of base) if (i.cost) costCount[i.cost] = (costCount[i.cost] || 0) + 1;
     const filtered = !!(s.fmt || s.cost || s.q || s.f !== 'all');
 
     const rows = items.slice(0, s.n).map((i) => `<tr>
         <td class="name" title="${esc(i.provider)}">${logo(i, i.provider || i.name)}${i.url ? ext(i.url, i.name) : esc(i.name)}</td>
-        <td>${(i.fmts || [i.fmt]).map((x) => tag(x, link({ fmt: x, n: 0 }))).join('')}</td>
+        <td>${(i.fmts || [i.fmt]).map((x) => tag(x, link({ fmt: x, n: 0 }))).join('')}${(i.kinds || []).filter((k) => !(i.fmts || [i.fmt]).includes(k)).length ? `<span class="kind">${esc((i.kinds || []).filter((k) => !(i.fmts || [i.fmt]).includes(k)).join(', '))}</span>` : ''}</td>
         <td>${(i.fields || [i.field]).length >= 7 ? tag('All fields', link({ f: 'all', n: 0 })) : (i.fields || [i.field]).map((x) => tag(fieldLabel(x), link({ f: x, n: 0 }))).join('')}</td>
         <td class="note wide" title="${esc(i.note)}">${esc(i.note)}</td>
         <td class="mono-cell">${i.url ? ext(i.url, i.domain || 'link') : ''}</td>
@@ -104,13 +107,12 @@
 
     return `
       <div class="filters">
-        <div class="filter-row"><span class="filter-label">Format</span>${D.formats[SECTION].filter((x) => fmtCount[x]).map((x) => chip(x, link({ fmt: s.fmt === x ? '' : x, n: 0 }), s.fmt === x, fmtCount[x])).join('')}</div>
-        <div class="filter-row">
+        <div class="filter-row"><span class="filter-label">Cost</span>${['free', 'funded', 'paid'].filter((x) => costCount[x]).map((x) => chip(x, link({ cost: s.cost === x ? '' : x, n: 0 }), s.cost === x, costCount[x])).join('')}
           <span class="filter-meta">${filtered ? `<a href="${link({ f: 'all', fmt: '', cost: '', q: '', n: 0 })}">Clear all</a> · ` : ''}${s.sort ? `<a href="${link({ sort: '', dir: '', n: 0 })}">Reset sort</a> · ` : ''}${Math.min(items.length, s.n)} of ${items.length} shown</span>
         </div>
       </div>
       <div class="table-wrap"><table class="table">
-        <thead><tr>${th(SECTION === 'courses' ? 'Course' : 'Program', 'name', s, 'name')}${th('Format', 'format', s)}${th('Field', 'field', s)}<th>About</th><th>Link</th></tr></thead>
+        <thead><tr>${th('Name', 'name', s, 'name')}${th('Format', 'format', s)}${th('Field', 'field', s)}<th>About</th><th>Link</th></tr></thead>
         <tbody>${rows || '<tr><td colspan="5" class="empty-row">Nothing matches. Clear a filter or try another word.</td></tr>'}</tbody>
       </table></div>
       ${items.length > s.n ? `<div class="more"><a class="pill-btn" href="${link({ n: s.n + 100 })}">Show more</a></div>` : ''}`;
@@ -137,7 +139,6 @@
     items.sort(cmp);
     if (s.dir === 'desc') items.reverse();
     const base = ITEMS.filter((i) => s.f === 'all' || i.fields.includes(s.f));
-    const kindCount = {}; for (const i of base) for (const x of i.kinds) kindCount[x] = (kindCount[x] || 0) + 1;
     const filtered = !!(s.fmt || s.src || s.q || s.f !== 'all');
     const srcCount = {}; for (const i of base) if (i.source) srcCount[i.source] = (srcCount[i.source] || 0) + 1;
     const fieldTags = (i) => i.fields.map((x) => tag(fieldLabel(x), link({ f: x, n: 0 }))).join('');
@@ -170,7 +171,6 @@
     const cols = SECTION === 'people' ? 6 : 8;
     return `
       <div class="filters">
-        <div class="filter-row"><span class="filter-label">${FILTER_LABEL}</span>${KINDS.filter((x) => kindCount[x]).map((x) => chip(x, link({ fmt: s.fmt === x ? '' : x, n: 0 }), s.fmt === x, kindCount[x])).join('')}</div>
         ${D.sources && Object.keys(srcCount).length > 1 ? `<div class="filter-row"><span class="filter-label">Source</span>${Object.keys(D.sources).filter((x) => srcCount[x]).map((x) => chip(D.sources[x], link({ src: s.src === x ? '' : x, n: 0 }), s.src === x, srcCount[x])).join('')}</div>` : ''}
         <div class="filter-row">
           <span class="filter-meta">${filtered ? `<a href="${link({ f: 'all', fmt: '', src: '', q: '', n: 0 })}">Clear all</a> · ` : ''}${s.sort ? `<a href="${link({ sort: '', dir: '', n: 0 })}">Reset sort</a> · ` : ''}${Math.min(items.length, s.n)} of ${items.length} shown</span>
@@ -228,7 +228,6 @@
     let html = `<header class="page-head">
       <h1>${TITLE[SECTION]}${f ? ' <span class="muted">·</span> ' + esc(f.name) : ''}</h1>
       <p class="blurb">${BLURB[SECTION]}${f ? ` · <a href="/learn/${f.slug}/">How to learn ${esc(f.label.toLowerCase())} →</a>` : ' · <a href="/learn/">How to learn each field →</a>'}</p>
-      ${SECTION === 'programs' ? `<div class="subtabs"><a class="chip small ${!ranked ? 'active' : ''}" href="${link({ view: '', cat: '', n: 0 })}">All programs <span>${D.programs.length}</span></a><a class="chip small ${ranked ? 'active' : ''}" href="${link({ view: 'ranked', fmt: '', cost: '', n: 0 })}">Ranked by founder outcomes <span>${D.ranked.length}</span></a></div>` : ''}
     </header>`;
     html += ranked ? rankedTable(s) : LIB ? libraryTable(s) : mainTable(s);
     main.innerHTML = html;

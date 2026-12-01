@@ -179,7 +179,7 @@ def main():
     dirs = data["directions"]
     videos = data["videos"]
     today = dt.date.today().isoformat()
-    urls = [(BASE + "/", "weekly", "1.0"), (BASE + "/videos/", "daily", "0.9"), (BASE + "/courses/", "weekly", "0.9"), (BASE + "/programs/", "weekly", "0.9"), (BASE + "/research/", "weekly", "0.9"), (BASE + "/people/", "weekly", "0.9")]
+    urls = [(BASE + "/", "weekly", "1.0"), (BASE + "/videos/", "daily", "0.9"), (BASE + "/programs/", "weekly", "0.9"), (BASE + "/research/", "weekly", "0.9"), (BASE + "/people/", "weekly", "0.9")]
 
     for d in dirs:
         vids = sorted([v for v in videos if d["slug"] in v["directions"]], key=lambda v: -v["views"])
@@ -201,9 +201,9 @@ def main():
             "fields": [{"slug": d["slug"], "label": d["label"], "name": d["name"],
                         "videos": sum(1 for v in videos if d["slug"] in v["directions"]),
                         "courses": sum(1 for c in progs["courses"] if d["slug"] in c.get("fields", [c["field"]])),
-                        "programs": sum(1 for c in progs["programs"] if d["slug"] in c.get("fields", [c["field"]]))}
+                        "programs": sum(1 for c in progs["courses"] + progs["programs"] if d["slug"] in c.get("fields", [c["field"]]))}
                        for d in dirs if d["slug"] not in ("startup", "theory")],
-            "totals": {"videos": len(videos), "courses": len(progs["courses"]), "programs": len(progs["programs"]), "ranked": len(progs["ranked"]), **lib_n,
+            "totals": {"videos": len(videos), "courses": len(progs["courses"]), "programs": len(progs["courses"]) + len(progs["programs"]), "ranked": len(progs["ranked"]), **lib_n,
                        "hn": sum(1 for v in videos if v.get("hn")), "builders": sum(1 for v in videos if v.get("leader")),
                        "startup": sum(1 for v in videos if "startup" in v["directions"]), "theory": sum(1 for v in videos if "theory" in v["directions"])},
         }
@@ -243,7 +243,7 @@ def main():
     for d in dirs:
         n = sum(1 for v in videos if d["slug"] in v["directions"])
         lines.append(f"- [{d['name']}]({BASE}/p/{d['slug']}/): {PLAYLIST_BLURB.get(d['slug'], '')} ({n} videos)")
-    lines += ["", "## Start here: how to learn each field", ""] + guide_lines + ["", "## Sections", "", f"- [Videos]({BASE}/videos/): the open section, {len(videos)} videos", f"- [Courses]({BASE}/courses/): open online courses, self-study texts, bootcamps, cohort courses, workshops and certifications per field", f"- [Programs]({BASE}/programs/): fellowships, degrees, research training, internships, accelerators, labs and residencies, plus programs ranked by founder outcomes", f"- [Research]({BASE}/research/): {lib_n['research']} papers, textbooks, lecture notes and essays each field is built on, each with why it matters", f"- [People]({BASE}/people/): {lib_n['people']} researchers, builders, educators and writers to follow, with where to find their work", "- Opportunities: jobs, paid gigs and model evals from the labs and companies at the frontier; in the works, waitlist open", "", "## Features", "",
+    lines += ["", "## Start here: how to learn each field", ""] + guide_lines + ["", "## Sections", "", f"- [Videos]({BASE}/videos/): the open section, {len(videos)} videos", f"- [Programs]({BASE}/programs/): courses and self-study texts, live courses and bootcamps, degrees, fellowships, internships, research training, accelerators, competitions and communities per field, plus programs ranked by founder outcomes", f"- [Research]({BASE}/research/): {lib_n['research']} papers, textbooks, lecture notes and essays each field is built on, each with why it matters", f"- [People]({BASE}/people/): {lib_n['people']} researchers, builders, educators and writers to follow, with where to find their work", "- Opportunities: jobs, paid gigs and model evals from the labs and companies at the frontier; in the works, waitlist open", "", "## Features", "",
               f"- [TV mode]({BASE}/videos/#/tv): lean-back playback of any playlist with keyboard controls",
               f"- [Builders]({BASE}/videos/#/builders): explainers from the companies building each field",
               f"- [Hacker News favorites]({BASE}/videos/#/hn): videos linked repeatedly on Hacker News",

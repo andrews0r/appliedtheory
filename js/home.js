@@ -12,15 +12,13 @@
   const SECTIONS = [
     { num: '01', key: 'videos', label: 'Videos', sub: 'Lectures + talks + founders', href: '/videos/', open: true,
       line: 'Lectures, talks and founder interviews, with a TV mode.' },
-    { num: '02', key: 'courses', label: 'Courses', sub: 'Structured paths per field', href: '/courses/', open: true,
-      line: 'From canonical textbooks to bootcamps, ranked by signal.' },
-    { num: '03', key: 'programs', label: 'Programs', sub: 'Fellowships + labs + schools', href: '/programs/', open: true,
-      line: 'Fellowships, degrees, labs and accelerators, ranked by founder outcomes.' },
-    { num: '04', key: 'research', label: 'Research', sub: 'Papers + textbooks + essays', href: '/research/', open: true,
+    { num: '02', key: 'programs', label: 'Programs', sub: 'Courses + fellowships + degrees', href: '/programs/', open: true,
+      line: 'Courses, bootcamps, degrees, fellowships, labs and accelerators, ranked by signal and by founder outcomes.' },
+    { num: '03', key: 'research', label: 'Research', sub: 'Papers + textbooks + essays', href: '/research/', open: true,
       line: 'What each field is built on, with why each one matters.' },
-    { num: '05', key: 'people', label: 'People', sub: 'Who to follow + learn from', href: '/people/', open: true,
+    { num: '04', key: 'people', label: 'People', sub: 'Who to follow + learn from', href: '/people/', open: true,
       line: 'Researchers, builders, educators and writers, with where to find their work.' },
-    { num: '06', key: 'opportunities', label: 'Opportunities', sub: 'Jobs + gigs + evals', open: false, cta: true,
+    { num: '05', key: 'opportunities', label: 'Opportunities', sub: 'Jobs + gigs + evals', open: false, cta: true,
       href: 'https://x.com/andrewsor_', ctaLabel: 'Join the waitlist →',
       line: 'Jobs, paid gigs and model evals from the labs and companies at the frontier.' },
   ];
@@ -87,7 +85,7 @@
       return `<g class="node home" transform="translate(${nd.x},${nd.y})"><a href="/"><circle r="13" fill="var(--ink)"/><circle r="6" fill="none" stroke="var(--bg)" stroke-width="1.2"/><circle r="2" fill="var(--bg)"/><text y="32" text-anchor="middle" class="lbl strong">frontier concepts.</text></a></g>`;
     }
     if (nd.kind === 'field') {
-      return `<g class="node field" data-id="${nd.id}" transform="translate(${nd.x},${nd.y})"><a href="${nd.href}"><circle r="7" fill="var(--card)" stroke="var(--ink)" stroke-width="1.4"/><circle r="2" fill="var(--ink)"/><text y="24" text-anchor="middle" class="lbl">${esc(nd.label)}</text><title>${esc(nd.title)}: ${n(nd.f.videos)} videos, ${n(nd.f.courses)} courses, ${n(nd.f.programs)} programs. How to learn it →</title></a></g>`;
+      return `<g class="node field" data-id="${nd.id}" transform="translate(${nd.x},${nd.y})"><a href="${nd.href}"><circle r="7" fill="var(--card)" stroke="var(--ink)" stroke-width="1.4"/><circle r="2" fill="var(--ink)"/><text y="24" text-anchor="middle" class="lbl">${esc(nd.label)}</text><title>${esc(nd.title)}: ${n(nd.f.videos)} videos, ${n(nd.f.programs)} courses and programs. How to learn it →</title></a></g>`;
     }
     const hex = 'M0,-13 L11.3,-6.5 L11.3,6.5 L0,13 L-11.3,6.5 L-11.3,-6.5 Z';
     const inner = `<path d="${hex}" fill="var(--card)" stroke="${nd.open ? 'var(--ink)' : 'var(--ink-3)'}" stroke-width="1.4"/><text y="3.5" text-anchor="middle" class="num">${nd.num.replace(/^0/, '')}</text><text y="30" text-anchor="middle" class="lbl ${nd.open ? '' : 'muted'}">${esc(nd.label)}</text>`;

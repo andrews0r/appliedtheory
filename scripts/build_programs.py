@@ -65,11 +65,20 @@ FORMAT_SHORT = {
     "Competition / challenge": "Competition", "Learning retreat / immersion": "Retreat",
     "Professional development program": "Professional development", "Field school / expedition": "Field school",
 }
-# Order of the format chips on each page (display names, deduplicated after merging).
+# Order of the specific kinds (display names, deduplicated after merging).
 FORMAT_ORDER = {
     "courses": ["Online course", "Self-study", "Live course", "Bootcamp", "Workshop", "Certification", "Project-based", "Corporate", "Coaching"],
     "programs": ["Fellowship", "Degree", "Research training", "Internship", "Accelerator", "Lab", "Residency", "Apprenticeship", "Mentorship", "Community", "Competition", "Retreat", "Professional development", "Field school"],
 }
+# The one Programs page filters by nine format groups; the specific kind stays on each row.
+FORMAT_GROUP = {
+    "Online course": "Course", "Self-study": "Course",
+    "Live course": "Live course", "Bootcamp": "Live course", "Workshop": "Live course", "Certification": "Live course", "Project-based": "Live course", "Corporate": "Live course", "Coaching": "Live course",
+    "Degree": "Degree", "Fellowship": "Fellowship", "Residency": "Fellowship", "Internship": "Internship", "Apprenticeship": "Internship",
+    "Research training": "Research", "Lab": "Research", "Accelerator": "Accelerator", "Competition": "Competition",
+    "Community": "Community", "Mentorship": "Community", "Retreat": "Community", "Field school": "Community", "Professional development": "Community",
+}
+GROUP_ORDER = ["Course", "Live course", "Degree", "Fellowship", "Internship", "Research", "Accelerator", "Competition", "Community"]
 
 
 # ------------------------------------------------------------ signal score
@@ -274,22 +283,25 @@ def load_top20():
         })
         it = items[-1]
         it["score"] = signal_score(it["fmt"], it["rank"], it["sources"], it["provider"], it["cost"], it["name"])
+        it["kind"] = it["fmt"]
+        it["fmt"] = FORMAT_GROUP.get(it["kind"], it["kind"])
     return merge_duplicates(items)
 
 
 def merge_duplicates(items: list[dict]) -> list[dict]:
     """One row per program: the same name+provider listed under several fields or
-    formats becomes a single entry carrying all of them (fields, fmts), keeping the
+    formats becomes a single entry carrying all of them (fields, fmts, kinds), keeping the
     best-scoring row's rank, note and link."""
     groups: dict[tuple, list[dict]] = {}
     for it in items:
-        groups.setdefault((it["section"], norm(it["name"]), norm(it["provider"])), []).append(it)
+        groups.setdefault((norm(it["name"]), norm(it["provider"])), []).append(it)
     merged = []
     for rows in groups.values():
         rows.sort(key=lambda r: (-r["score"], r["rank"]))
         best = dict(rows[0])
         best["fields"] = list(dict.fromkeys(r["field"] for r in rows))
         best["fmts"] = list(dict.fromkeys(r["fmt"] for r in rows))
+        best["kinds"] = list(dict.fromkeys(r["kind"] for r in rows))
         best["score"] = round(max(r["score"] for r in rows) + 1.5 * (len(best["fields"]) - 1), 2)  # cross-field presence is a mild plus
         best["url"] = best["url"] or next((r["url"] for r in rows if r["url"]), "")
         best["domain"] = best["domain"] or next((r["domain"] for r in rows if r["domain"]), "")
@@ -396,6 +408,13 @@ PAGE = """<!doctype html>
 """
 
 
+REDIRECT = """<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Programs · Frontier Concepts</title>
+<meta name="robots" content="noindex"><link rel="canonical" href="{base}{to}"><meta http-equiv="refresh" content="0; url={to}{default}">
+<script>location.replace('{to}' + (location.hash || '{default}'));</script></head>
+<body style="font-family:sans-serif;padding:40px">Courses now live under <a href="{to}">Programs</a>.</body></html>
+"""
+
+
 def main():
     items = load_top20()
     ranked = load_ranked()
@@ -403,7 +422,7 @@ def main():
     programs = [i for i in items if i["section"] == "programs"]
     out = {
         "fields": [{"slug": s, "name": n, "label": l} for n, s, l in FIELDS],
-        "formats": {"courses": FORMAT_ORDER["courses"], "programs": FORMAT_ORDER["programs"], "short": FORMAT_SHORT},
+        "formats": {"programs": GROUP_ORDER, "courses": GROUP_ORDER, "kinds": FORMAT_ORDER["courses"] + FORMAT_ORDER["programs"], "group": FORMAT_GROUP, "short": FORMAT_SHORT},
         "courses": courses,
         "programs": programs,
         "ranked": ranked,
@@ -414,18 +433,19 @@ def main():
     (DATA / "programs.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
 
     pages = {
-        "courses": {"title": "Courses", "placeholder": "Search courses, providers",
-                    "description": f"{len(courses)} courses to learn the frontier technologies: MOOCs, self-study texts, bootcamps, cohort courses, workshops and certifications across AI, robotics, quantum, space, biotech, neurotech, semiconductors, energy and nanotech."},
-        "programs": {"title": "Programs", "placeholder": "Search programs, providers",
-                     "description": f"{len(programs)} programs that take you into a frontier field: fellowships, degrees, research training, internships, accelerators, labs and residencies, plus the programs ranked by founder outcomes."},
+        "programs": {"title": "Programs", "placeholder": "Search programs, courses, providers",
+                     "description": f"{len(items)} ways to learn a frontier field: courses and self-study texts, live courses and bootcamps, degrees, fellowships, internships, research training, accelerators, competitions and communities across AI, robotics, quantum, space, biotech, neurotech, semiconductors, energy and nanotech, plus the programs ranked by founder outcomes."},
     }
     for section, meta in pages.items():
         d = SITE / section
         d.mkdir(exist_ok=True)
         (d / "index.html").write_text(PAGE.format(section=section, base=BASE, **meta))
+    # /courses/ merged into /programs/: keep the address as a redirect that carries the filter hash.
+    (SITE / "courses").mkdir(exist_ok=True)
+    (SITE / "courses" / "index.html").write_text(REDIRECT.format(base=BASE, to="/programs/", default="#fmt=Course"))
     with_logo = sum(1 for i in items if i["logo"]) + sum(1 for r in ranked if r["logo"])
     print(f"logos matched for {with_logo} of {len(items) + len(ranked)} entries")
-    print(f"courses {len(courses)}, programs {len(programs)}, ranked {len(ranked)}; wrote data/programs.js, courses/index.html, programs/index.html")
+    print(f"courses {len(courses)}, programs {len(programs)}, ranked {len(ranked)}; wrote data/programs.js, programs/index.html (and a redirect at courses/)")
 
 
 if __name__ == "__main__":

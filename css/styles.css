@@ -121,6 +121,12 @@ img { display: block; max-width: 100%; }
 .tabs-row::-webkit-scrollbar { display: none; }
 .tabs-row.secondary .chip { height: 28px; font-size: 11px; color: var(--ink-2); }
 .tabs-row.secondary .chip.active { color: var(--ink); }
+.chip.back { color: var(--ink-2); padding-left: 6px; }
+.chip.back::before, .chip.back::after { content: none; }
+.chip.back:hover { color: var(--ink); }
+.tabs-label { flex: 0 0 auto; align-self: center; font-family: var(--mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); margin: 0 6px 0 4px; }
+.tabs-gap { flex: 0 0 14px; }
+.table td .kind { display: block; font-family: var(--mono); font-size: 10px; letter-spacing: .02em; color: var(--ink-3); margin-top: 1px; }
 .chips { display: flex; gap: 4px; overflow-x: auto; padding: 10px 0 14px; scrollbar-width: none; }
 .chips::-webkit-scrollbar { display: none; }
 .chip {
@@ -332,6 +338,7 @@ body.tv-on .footer, body.tv-on .tabs { display: none; }
 .grid.view-large { grid-template-columns: repeat(auto-fill, minmax(560px, 1fr)); gap: 40px 24px; }
 .grid.view-large .card-title { font-size: 18px; }
 @media (max-width: 700px) {
+  .tabs-label { display: none; }
   .grid.view-list .card { grid-template-columns: 140px 1fr; gap: 10px; }
   .grid.view-list .kv { grid-template-columns: 56px 1fr; }
   .grid.view-large { grid-template-columns: 1fr; }

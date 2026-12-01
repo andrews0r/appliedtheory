@@ -133,7 +133,7 @@ def shell(title, description, canonical, body, jsonld, crumbs):
 
 def brand_nav(active=""):
     from build_pages import brand
-    links = [("Videos", "/videos/"), ("Courses", "/courses/"), ("Programs", "/programs/"), ("Research", "/research/"), ("People", "/people/"), ("About", "/about/")]
+    links = [("Videos", "/videos/"), ("Programs", "/programs/"), ("Research", "/research/"), ("People", "/people/"), ("About", "/about/")]
     return brand() + '<nav class="chips" style="position:static">' + "".join(
         f'<a class="chip small {"active" if l == active else ""}" href="{u}">{l}</a>' for l, u in links) + "</nav>"
 
@@ -180,10 +180,10 @@ def main():
           <p><a href="/p/{slug}/">All {sum(1 for v in videos['videos'] if slug in v['directions'])} {esc(d['name'].lower())} videos</a> · <a href="/videos/#/tv?p={slug}">watch in TV mode</a></p>
           <h2>Courses worth your time</h2>
           {table([course_row(i) for i in courses[:10]], ["Course", "Provider", "Format", "About"])}
-          <p><a href="/courses/{slug}/">All {len(courses)} {esc(d['label'].lower())} courses</a></p>
+          <p><a href="/programs/#f={slug}&fmt=Course">All {len(courses)} {esc(d['label'].lower())} courses</a></p>
           <h2>Programs that take you into the field</h2>
           {table([course_row(i) for i in programs[:10]], ["Program", "Provider", "Format", "About"])}
-          <p><a href="/programs/{slug}/">All {len(programs)} {esc(d['label'].lower())} programs</a> · <a href="/programs/#view=ranked">programs ranked by founder outcomes</a></p>
+          <p><a href="/programs/{slug}/">All {len(programs)} {esc(d['label'].lower())} programs</a> · <a href="/programs/#f={slug}">filter them in the app</a> · <a href="/programs/#view=ranked">programs ranked by founder outcomes</a></p>
           <h2>Questions people ask before starting</h2>
           {"".join(f"<h3 style='font-size:15px;margin:14px 0 4px'>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in g['faq'])}
           <h2>How this list is made</h2>
@@ -198,23 +198,26 @@ def main():
         urls.append((url, "weekly", "0.9"))
         llms.append(f"- [{g['q']}]({url}): where to start, the best lectures, courses and programs, and the questions people ask")
 
-        # ---- courses/<field>/ and programs/<field>/ : static tables
-        for section, items, label in (("courses", courses, "Courses"), ("programs", programs, "Programs")):
+        # ---- programs/<field>/ : one static table of courses and programs; courses/<field>/ redirects to it
+        for section, items, label in (("programs", by_score(courses + programs), "Programs"),):
             url2 = f"{BASE}/{section}/{slug}/"
-            title2 = f"{d['name']} {label.lower()} · {NAME}"
-            desc2 = f"{len(items)} {d['name'].lower()} {label.lower()}, ranked: " + ", ".join(i["name"] for i in items[:4]) + "."
+            title2 = f"{d['name']} courses and programs · {NAME}"
+            desc2 = f"{len(items)} {d['name'].lower()} courses and programs, ranked: " + ", ".join(i["name"] for i in items[:4]) + "."
             body2 = brand_nav(label) + f"""
-              <h1>{esc(d['name'])} {label.lower()}</h1>
-              <p class="lede">{len(items)} {label.lower()} from the {NAME} list, ordered by signal: agreement between research passes, format, and the standing of the provider. <a href="/{section}/#f={slug}">Filter and sort them in the app</a> · <a href="/learn/{slug}/">{esc(g['q'])}</a></p>
-              {table([course_row(i) for i in items[:80]], [label[:-1], "Provider", "Format", "About"])}
+              <h1>{esc(d['name'])} courses and programs</h1>
+              <p class="lede">{len(items)} entries from the {NAME} list, ordered by signal: agreement between research passes, format, and the standing of the provider. <a href="/{section}/#f={slug}">Filter and sort them in the app</a> · <a href="/learn/{slug}/">{esc(g['q'])}</a></p>
+              {table([course_row(i) for i in items[:80]], ["Name", "Provider", "Format", "About"])}
               {f'<p class="lede">Showing the top 80 of {len(items)}; <a href="/{section}/#f={slug}">the app lists all of them</a>.</p>' if len(items) > 80 else ''}
               <p class="lede"><a href="/">{NAME} home</a> · <a href="/learn/{slug}/">How to learn {esc(d['label'].lower())}</a></p>
             """
             out2 = SITE / section / slug / "index.html"
             out2.parent.mkdir(parents=True, exist_ok=True)
-            out2.write_text(shell(title2, desc2, url2, body2, list_ld(title2, url2, items[:80], "Course" if section == "courses" else "EducationalOccupationalProgram"), [(NAME, BASE + "/"), (label, f"{BASE}/{section}/"), (d["name"], url2)]))
+            out2.write_text(shell(title2, desc2, url2, body2, list_ld(title2, url2, items[:80], "EducationalOccupationalProgram"), [(NAME, BASE + "/"), (label, f"{BASE}/{section}/"), (d["name"], url2)]))
             urls.append((url2, "weekly", "0.8"))
-            llms.append(f"- [{d['name']} {label.lower()}]({url2}): {len(items)} entries, ranked")
+            llms.append(f"- [{d['name']} courses and programs]({url2}): {len(items)} entries, ranked")
+            red = SITE / "courses" / slug / "index.html"
+            red.parent.mkdir(parents=True, exist_ok=True)
+            red.write_text(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{esc(title2)}</title><meta name="robots" content="noindex"><link rel="canonical" href="{url2}"><meta http-equiv="refresh" content="0; url=/programs/{slug}/"></head><body><a href="/programs/{slug}/">{esc(d["name"])} courses and programs</a></body></html>')
 
     # ---- learn/ index
     url = f"{BASE}/learn/"

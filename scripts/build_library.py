@@ -104,20 +104,20 @@ def research() -> list[dict]:
     return out
 
 
-SHELL_SRC = SITE / "courses" / "index.html"
+SHELL_SRC = SITE / "programs" / "index.html"
 
 
 def page(section: str, items: list[dict], description: str) -> str:
     m = META[section]
     shell = SHELL_SRC.read_text()
     title = f"{m['title']} · Frontier Concepts"
-    shell = shell.replace("<title>Courses · Frontier Concepts</title>", f"<title>{title}</title>")
+    shell = shell.replace("<title>Programs · Frontier Concepts</title>", f"<title>{title}</title>")
     shell = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{esc(description)}">', shell)
     shell = re.sub(r'<meta property="og:description" content="[^"]*">', f'<meta property="og:description" content="{esc(description)}">', shell)
-    shell = shell.replace('content="Courses · Frontier Concepts"', f'content="{title}"')
-    shell = shell.replace("https://frontierconcepts.org/courses/", f"{BASE}/{section}/")
-    shell = shell.replace('<body data-section="courses">', f'<body data-section="{section}">')
-    shell = shell.replace('placeholder="Search courses, providers"', f'placeholder="{m["placeholder"]}"')
+    shell = shell.replace('content="Programs · Frontier Concepts"', f'content="{title}"')
+    shell = shell.replace("https://frontierconcepts.org/programs/", f"{BASE}/{section}/")
+    shell = shell.replace('<body data-section="programs">', f'<body data-section="{section}">')
+    shell = shell.replace('placeholder="Search programs, courses, providers"', f'placeholder="{m["placeholder"]}"')
     shell = shell.replace('<script src="/data/programs.js"></script>', '<script src="/data/library.js"></script>')
     # Pre-rendered list for crawlers; catalog.js replaces it.
     if section == "people":

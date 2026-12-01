@@ -101,15 +101,14 @@
   // ----------------------------------------------------------------- sidebar
   function renderSidebar(active) {
     const tab = (href, label, key, extra = '') => `<a class="chip ${active === key ? 'active' : ''}" href="${href}">${esc(label)}${extra}</a>`;
-    let html = '<div class="tabs-row">' + tab('#/', 'All', 'home');
+    let html = '<div class="tabs-row"><a class="chip back" href="/" title="Frontier Concepts home">‹ Home</a>' + tab('#/', 'All', 'home');
     for (const d of DATA.directions) {
       if (SPECIAL.has(d.slug)) continue;
       html += tab(`#/p/${d.slug}`, d.label, d.slug);
     }
-    html += '</div><div class="tabs-row secondary">';
-    html += '<a class="chip active" href="/videos/">Videos</a><a class="chip" href="/courses/">Courses</a><a class="chip" href="/programs/">Programs</a><a class="chip" href="/research/">Research</a><a class="chip" href="/people/">People</a><span style="width:10px;flex:0 0 auto"></span>';
+    html += '</div><div class="tabs-row secondary"><span class="tabs-label">Playlists</span>';
     for (const d of DATA.directions) if (SPECIAL.has(d.slug)) html += tab(`#/p/${d.slug}`, d.label, d.slug);
-    html += tab('#/builders', BUILDERS.nav, 'leaders') + tab('#/hn', 'HN favorites', 'hn') + tab('#/history', 'History', 'history') + tab('/about/', 'About', 'about');
+    html += tab('#/builders', BUILDERS.nav, 'leaders') + tab('#/hn', 'HN favorites', 'hn') + tab('#/history', 'History', 'history');
     html += '</div>';
     tabsEl.innerHTML = html;
   }

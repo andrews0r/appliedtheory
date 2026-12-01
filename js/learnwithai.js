@@ -746,8 +746,8 @@
   }
 
   // ------------------------------------------------------------- discover
-  const OPP_FMTS = ['Fellowship', 'Internship', 'Residency', 'Accelerator', 'Competition', 'Lab', 'Research training', 'Apprenticeship', 'Mentorship'];
-  const COURSE_FMTS = ['Bootcamp', 'Live course', 'Certification', 'Workshop'];
+  const OPP_FMTS = ['Fellowship', 'Internship', 'Research', 'Accelerator', 'Competition', 'Community'];
+  const COURSE_FMTS = ['Live course'];
   const SAMPLES = [
     { name: 'Compare two assistants on graduate-level questions', provider: 'Frontier lab · via Opportunities', fmt: 'Eval', pay: '$35–60/h', note: 'Judge which answer is better and why. Needs real expertise in the field; your pursuit log is the credential.' },
     { name: 'Write and verify hard problems in your field', provider: 'Model evaluation partner', fmt: 'Gig', pay: 'per item', note: 'Author questions with worked answers that current models get wrong. Short, paid, remote.' },
@@ -762,7 +762,7 @@
     const all = [...PR.programs.filter((x) => OPP_FMTS.includes(x.fmt)), ...PR.courses.filter((x) => COURSE_FMTS.includes(x.fmt))].filter(inF).sort(byScore);
     const kinds = ['all', ...OPP_FMTS, 'Course'];
     const list = all.filter((x) => pf.dkind === 'all' || (pf.dkind === 'Course' ? x.section === 'courses' : x.fmt === pf.dkind));
-    const invited = all.filter((x) => ['Fellowship', 'Residency', 'Internship'].includes(x.fmt) && !S.applied[x.id]).slice(0, 3);
+    const invited = all.filter((x) => ['Fellowship', 'Internship'].includes(x.fmt) && !S.applied[x.id]).slice(0, 3);
     const applied = (x) => !!S.applied[x.id];
     const cardOf = (x, cta = 'Apply') => `<div class="disc-card ${applied(x) ? 'applied' : ''}" data-id="${x.id}">
       <div class="dc-head">${logoOf(x)}<div class="dc-t"><b>${esc(x.name)}</b><small>${esc(x.provider)}</small></div></div>
