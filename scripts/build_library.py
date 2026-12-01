@@ -79,13 +79,35 @@ def people() -> list[dict]:
     return out
 
 
+def norm_url(u: str) -> str:
+    return re.sub(r"^https?://(www\.)?", "", u.strip()).rstrip("/").lower()
+
+
+def explainer_logos() -> tuple[dict, dict]:
+    """Site icons supplied in data/explainers_logos.csv + logos/explainers/ (a favicon pack keyed by URL).
+    Returns (by_url, by_domain) -> '/logos/explainers/<file>'."""
+    by_url, by_dom = {}, {}
+    path = DATA / "explainers_logos.csv"
+    if not path.exists():
+        return by_url, by_dom
+    for r in csv.DictReader(path.open(encoding="utf-8")):
+        f = (r.get("file") or "").strip()
+        if not f or not (SITE / "logos" / "explainers" / f).exists():
+            continue
+        by_url.setdefault(norm_url(r["url"]), "/logos/explainers/" + f)
+        by_dom.setdefault(domain(r["url"]), "/logos/explainers/" + f)
+    return by_url, by_dom
+
+
 def explainers() -> list[dict]:
     out, rank = [], {}
+    by_url, by_dom = explainer_logos()
     for r in read("explainers.csv"):
         fields = [x for x in r["field"].split("|") if x]
         rank[fields[0]] = rank.get(fields[0], 0) + 1
+        logo = by_url.get(norm_url(r["url"])) or by_dom.get(domain(r["url"]), "")
         out.append({"id": f"{fields[0]}-{slug(r['name'])[:60]}", "name": r["name"], "by": r["by"], "kind": r["kind"], "kinds": [r["kind"]],
-                    "field": fields[0], "fields": fields, "url": r["url"], "domain": domain(r["url"]), "note": r["note"], "rank": rank[fields[0]]})
+                    "field": fields[0], "fields": fields, "url": r["url"], "domain": domain(r["url"]), "logo": logo, "note": r["note"], "rank": rank[fields[0]]})
     return out
 
 
@@ -144,7 +166,7 @@ def page(section: str, items: list[dict], description: str) -> str:
         head = "<tr><th>Person</th><th>Role</th><th>Field</th><th>Why</th></tr>"
         ld_items = [{"@type": "ListItem", "position": n, "item": {"@type": "Person", "name": i["name"], "url": i["url"], "jobTitle": i["role"], **({"affiliation": i["org"]} if i["org"] else {})}} for n, i in enumerate(items, 1)]
     elif section == "explainers":
-        rows = "".join(f'<tr><td><a href="{esc(i["url"])}" rel="noopener">{esc(i["name"])}</a></td><td>{esc(i["by"])}</td><td>{esc(i["kind"])}</td><td>{esc(LABEL.get(i["field"], i["field"].title()))}</td><td>{esc(i["note"])}</td></tr>' for i in items)
+        rows = "".join(f'<tr><td>{"<img src=" + chr(34) + esc(i["logo"]) + chr(34) + " alt=" + chr(34) + chr(34) + " width=20 height=20> " if i.get("logo") else ""}<a href="{esc(i["url"])}" rel="noopener">{esc(i["name"])}</a></td><td>{esc(i["by"])}</td><td>{esc(i["kind"])}</td><td>{esc(LABEL.get(i["field"], i["field"].title()))}</td><td>{esc(i["note"])}</td></tr>' for i in items)
         head = "<tr><th>Name</th><th>By</th><th>Kind</th><th>Field</th><th>Why</th></tr>"
         ld_items = [{"@type": "ListItem", "position": n, "item": {"@type": "SoftwareApplication" if i["kind"] in ("Tool", "Simulation", "Visualizer") else "CreativeWork", "name": i["name"], "url": i["url"], "author": {"@type": "Organization", "name": i["by"]}, "description": i["note"]}} for n, i in enumerate(items, 1)]
     else:

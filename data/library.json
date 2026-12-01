@@ -8091,6 +8091,7 @@
 ],
 "url": "https://algebrica.org/",
 "domain": "algebrica.org",
+"logo": "/logos/explainers/algebrica.org.png",
 "note": "A visual knowledge base: concepts across mathematics and science drawn as linked interactive pages rather than articles",
 "rank": 1
 },
@@ -8108,6 +8109,7 @@
 ],
 "url": "https://ciechanow.ski/",
 "domain": "ciechanow.ski",
+"logo": "/logos/explainers/ciechanow.ski.png",
 "note": "Long-form interactive essays on how things work (GPS; mechanical watches; cameras; bicycles) with every figure a model you can drag",
 "rank": 2
 },
@@ -8125,6 +8127,7 @@
 ],
 "url": "https://distill.pub/",
 "domain": "distill.pub",
+"logo": "/logos/explainers/distill.pub.png",
 "note": "The journal that set the standard for interactive machine learning articles; archived since 2021 but every piece still runs",
 "rank": 1
 },
@@ -8142,6 +8145,7 @@
 ],
 "url": "https://www.3blue1brown.com/",
 "domain": "3blue1brown.com",
+"logo": "/logos/explainers/www.3blue1brown.com.svg",
 "note": "The lessons behind the videos as text with interactive figures; the essence of linear algebra and neural networks series are the entry points",
 "rank": 3
 },
@@ -8159,6 +8163,7 @@
 ],
 "url": "https://ncase.me/",
 "domain": "ncase.me",
+"logo": "/logos/explainers/ncase.me.png",
 "note": "Explorable explanations on trust; segregation; networks and anxiety; the clearest examples of a simulation that argues",
 "rank": 4
 },
@@ -8176,6 +8181,7 @@
 ],
 "url": "https://worrydream.com/ExplorableExplanations/",
 "domain": "worrydream.com",
+"logo": "/logos/explainers/worrydream.com__ExplorableExplanations.png",
 "note": "The 2011 essay that named the genre: reactive documents; explorable examples; contextual information",
 "rank": 5
 },
@@ -8193,6 +8199,7 @@
 ],
 "url": "https://setosa.io/ev/",
 "domain": "setosa.io",
+"logo": "",
 "note": "Short interactive pages on eigenvectors; Markov chains; PCA and conditional probability",
 "rank": 6
 },
@@ -8210,6 +8217,7 @@
 ],
 "url": "https://phet.colorado.edu/",
 "domain": "phet.colorado.edu",
+"logo": "/logos/explainers/phet.colorado.edu.png",
 "note": "Over 150 research-based simulations in physics; chemistry; maths; biology and earth science; free and open",
 "rank": 7
 },
@@ -8227,6 +8235,7 @@
 ],
 "url": "https://exploresims.com/",
 "domain": "exploresims.com",
+"logo": "/logos/explainers/exploresims.com.svg",
 "note": "A library of browser simulations across the sciences",
 "rank": 8
 },
@@ -8244,6 +8253,7 @@
 ],
 "url": "https://sims.so/",
 "domain": "sims.so",
+"logo": "/logos/explainers/sims.so.png",
 "note": "Interactive simulations across mathematics; physics; biology; chemistry and astronomy",
 "rank": 9
 },
@@ -8261,6 +8271,7 @@
 ],
 "url": "https://guillem.github.io/how-things-work/",
 "domain": "guillem.github.io",
+"logo": "/logos/explainers/guillem.github.io__how-things-work.svg",
 "note": "Animated explanations of technology from the principle down to the mechanism",
 "rank": 10
 },
@@ -8278,6 +8289,7 @@
 ],
 "url": "https://demonstrations.wolfram.com/",
 "domain": "demonstrations.wolfram.com",
+"logo": "/logos/explainers/demonstrations.wolfram.com.svg",
 "note": "Thousands of interactive demonstrations across science; maths and engineering; runs in the browser",
 "rank": 11
 },
@@ -8295,6 +8307,7 @@
 ],
 "url": "https://academo.org/",
 "domain": "academo.org",
+"logo": "/logos/explainers/academo.org.png",
 "note": "Small interactive demos in physics; maths; engineering and astronomy; each one a single idea",
 "rank": 12
 },
@@ -8312,6 +8325,7 @@
 ],
 "url": "https://javalab.org/en/",
 "domain": "javalab.org",
+"logo": "/logos/explainers/javalab.org__en.png",
 "note": "Hundreds of science simulations for school and first-year level; physics; chemistry; biology; earth science",
 "rank": 13
 },
@@ -8329,6 +8343,7 @@
 ],
 "url": "https://labs.minutelabs.io/",
 "domain": "labs.minutelabs.io",
+"logo": "/logos/explainers/labs.minutelabs.io.png",
 "note": "Interactive labs from the MinutePhysics team: relativity; chaos; sound; evolution",
 "rank": 14
 },
@@ -8346,6 +8361,7 @@
 ],
 "url": "https://bbycroft.net/llm",
 "domain": "bbycroft.net",
+"logo": "/logos/explainers/bbycroft.net__llm.png",
 "note": "A 3D walk through a running GPT: every weight; activation and attention head laid out and animated",
 "rank": 2
 },
@@ -8363,6 +8379,7 @@
 ],
 "url": "https://poloclub.github.io/transformer-explainer/",
 "domain": "poloclub.github.io",
+"logo": "/logos/explainers/poloclub.github.io__transformer-explainer.png",
 "note": "A live GPT-2 in the browser with the attention and MLP internals exposed as you type",
 "rank": 3
 },
@@ -8380,6 +8397,7 @@
 ],
 "url": "https://www.neuronpedia.org/",
 "domain": "neuronpedia.org",
+"logo": "/logos/explainers/www.neuronpedia.org.png",
 "note": "Browse sparse autoencoder features of open models; the public face of interpretability research",
 "rank": 4
 },
@@ -8397,6 +8415,7 @@
 ],
 "url": "https://pair.withgoogle.com/explorables/",
 "domain": "pair.withgoogle.com",
+"logo": "/logos/explainers/pair.withgoogle.com__explorables.png",
 "note": "Interactive essays on fairness; privacy; uncertainty and how models fail; from Google's People + AI Research group",
 "rank": 5
 },
@@ -8414,6 +8433,7 @@
 ],
 "url": "https://mlu-explain.github.io/",
 "domain": "mlu-explain.github.io",
+"logo": "/logos/explainers/mlu-explain.github.io.png",
 "note": "Visual explanations of core ML ideas: bias and variance; decision trees; cross-validation; neural networks",
 "rank": 6
 },
@@ -8431,6 +8451,7 @@
 ],
 "url": "https://playground.tensorflow.org/",
 "domain": "playground.tensorflow.org",
+"logo": "/logos/explainers/playground.tensorflow.org.png",
 "note": "Train a small neural network in the browser and watch the decision boundary form",
 "rank": 7
 },
@@ -8448,6 +8469,7 @@
 ],
 "url": "https://poloclub.github.io/diffusion-explainer/",
 "domain": "poloclub.github.io",
+"logo": "/logos/explainers/poloclub.github.io__diffusion-explainer.png",
 "note": "How Stable Diffusion turns a prompt into an image; step by step; in the browser",
 "rank": 8
 },
@@ -8465,6 +8487,7 @@
 ],
 "url": "https://poloclub.github.io/cnn-explainer/",
 "domain": "poloclub.github.io",
+"logo": "/logos/explainers/poloclub.github.io__cnn-explainer.png",
 "note": "A convolutional network you can inspect layer by layer; with the arithmetic shown",
 "rank": 9
 },
@@ -8482,6 +8505,7 @@
 ],
 "url": "https://poloclub.github.io/ganlab/",
 "domain": "poloclub.github.io",
+"logo": "/logos/explainers/poloclub.github.io__ganlab.png",
 "note": "Train a GAN in the browser and watch the generator and discriminator chase each other",
 "rank": 10
 },
@@ -8499,6 +8523,7 @@
 ],
 "url": "https://jalammar.github.io/",
 "domain": "jalammar.github.io",
+"logo": "",
 "note": "The Illustrated Transformer and its siblings; the diagrams most people learned attention from",
 "rank": 11
 },
@@ -8516,6 +8541,7 @@
 ],
 "url": "https://github.com/jessevig/bertviz",
 "domain": "github.com",
+"logo": "/logos/explainers/github.com__jessevig__bertviz.jpg",
 "note": "Attention-head visualisation for transformer models; runs in a notebook",
 "rank": 12
 },
@@ -8533,6 +8559,7 @@
 ],
 "url": "https://transformer-circuits.pub/",
 "domain": "transformer-circuits.pub",
+"logo": "/logos/explainers/transformer-circuits.pub.png",
 "note": "Interpretability research published as interactive articles; the mathematical framework and the scaling monosemanticity work",
 "rank": 13
 },
@@ -8550,6 +8577,7 @@
 ],
 "url": "https://projector.tensorflow.org/",
 "domain": "projector.tensorflow.org",
+"logo": "/logos/explainers/projector.tensorflow.org.png",
 "note": "Explore high-dimensional embeddings with PCA; t-SNE and UMAP in the browser",
 "rank": 14
 },
@@ -8567,6 +8595,7 @@
 ],
 "url": "https://apple.github.io/embedding-atlas/",
 "domain": "apple.github.io",
+"logo": "/logos/explainers/apple.github.io__embedding-atlas.png",
 "note": "Interactive maps of millions of embeddings with automatic labelling; open source",
 "rank": 15
 },
@@ -8584,6 +8613,7 @@
 ],
 "url": "https://netron.app/",
 "domain": "netron.app",
+"logo": "/logos/explainers/netron.app.png",
 "note": "Open any model file and see its graph; the first thing to do with a new architecture",
 "rank": 16
 },
@@ -8601,6 +8631,7 @@
 ],
 "url": "https://www.r2d3.us/visual-intro-to-machine-learning-part-1/",
 "domain": "r2d3.us",
+"logo": "/logos/explainers/www.r2d3.us__visual-intro-to-machine-learning-part-1.png",
 "note": "Decision trees explained by scrolling; the piece that showed what a scrollytelling explainer could be",
 "rank": 17
 },
@@ -8618,6 +8649,7 @@
 ],
 "url": "https://www.abhik.xyz/",
 "domain": "abhik.xyz",
+"logo": "/logos/explainers/www.abhik.xyz.png",
 "note": "Interactive notes on machine learning ideas",
 "rank": 18
 },
@@ -8635,6 +8667,7 @@
 ],
 "url": "https://quantumflytrap.com/",
 "domain": "quantumflytrap.com",
+"logo": "/logos/explainers/quantumflytrap.com.png",
 "note": "A drag-and-drop optics table where photons behave quantum mechanically; the Virtual Lab is the entry point",
 "rank": 1
 },
@@ -8652,6 +8685,7 @@
 ],
 "url": "https://quantumatlas.umd.edu/",
 "domain": "quantumatlas.umd.edu",
+"logo": "/logos/explainers/quantumatlas.umd.edu.png",
 "note": "Illustrated entries on the ideas of quantum physics; written for people without the maths",
 "rank": 2
 },
@@ -8669,6 +8703,7 @@
 ],
 "url": "https://algassert.com/quirk",
 "domain": "algassert.com",
+"logo": "/logos/explainers/algassert.com__quirk.png",
 "note": "A drag-and-drop quantum circuit simulator that shows state as you build; the fastest way to see what a gate does",
 "rank": 3
 },
@@ -8686,6 +8721,7 @@
 ],
 "url": "https://www.st-andrews.ac.uk/physics/quvis/",
 "domain": "st-andrews.ac.uk",
+"logo": "/logos/explainers/www.st-andrews.ac.uk__physics__quvis.png",
 "note": "Research-based simulations for teaching quantum mechanics; from spin to entanglement",
 "rank": 4
 },
@@ -8703,6 +8739,7 @@
 ],
 "url": "https://quantum.country/",
 "domain": "quantum.country",
+"logo": "/logos/explainers/quantum.country.png",
 "note": "An essay on quantum computing with spaced-repetition questions built in; the mnemonic medium",
 "rank": 5
 },
@@ -8720,6 +8757,7 @@
 ],
 "url": "https://quantumgame.io/",
 "domain": "quantumgame.io",
+"logo": "/logos/explainers/quantumgame.io.png",
 "note": "Puzzle levels that teach interference and entanglement with photons and mirrors",
 "rank": 6
 },
@@ -8737,6 +8775,7 @@
 ],
 "url": "https://github.com/CD-LC/quantum-lab",
 "domain": "github.com",
+"logo": "/logos/explainers/github.com__CD-LC__quantum-lab.png",
 "note": "An open-source browser lab for quantum circuits",
 "rank": 7
 },
@@ -8754,6 +8793,7 @@
 ],
 "url": "https://quantum.dii.unipi.it/playground/",
 "domain": "quantum.dii.unipi.it",
+"logo": "/logos/explainers/quantum.dii.unipi.it__playground.svg",
 "note": "A browser playground for quantum circuits from the Pisa quantum computing group",
 "rank": 8
 },
@@ -8771,6 +8811,7 @@
 ],
 "url": "https://quantumvibecoding.org/gallery",
 "domain": "quantumvibecoding.org",
+"logo": "/logos/explainers/quantumvibecoding.org__gallery.svg",
 "note": "A gallery of small quantum demos and visualisations",
 "rank": 9
 },
@@ -8788,6 +8829,7 @@
 ],
 "url": "https://quantum.ibm.com/composer",
 "domain": "quantum.ibm.com",
+"logo": "/logos/explainers/quantum.ibm.com__composer.png",
 "note": "Build circuits visually and run them on simulators or real hardware",
 "rank": 10
 },
@@ -8805,6 +8847,7 @@
 ],
 "url": "https://pennylane.ai/qml/demonstrations/",
 "domain": "pennylane.ai",
+"logo": "/logos/explainers/pennylane.ai__qml__demonstrations.png",
 "note": "Runnable notebooks on quantum machine learning and variational algorithms",
 "rank": 11
 },
@@ -8823,6 +8866,7 @@
 ],
 "url": "https://www.falstad.com/mathphysics.html",
 "domain": "falstad.com",
+"logo": "/logos/explainers/www.falstad.com__mathphysics.html.png",
 "note": "Decades of small applets: quantum states; waves; fields; Fourier; still the quickest way to see a wavefunction evolve",
 "rank": 15
 },
@@ -8840,6 +8884,7 @@
 ],
 "url": "https://github.com/IQC-Scientific-Outreach/quantum-circuit-visualizer",
 "domain": "github.com",
+"logo": "/logos/explainers/github.com__IQC-Scientific-Outreach__quantum-circuit-visualizer.png",
 "note": "Open-source circuit visualiser from the Institute for Quantum Computing's outreach team",
 "rank": 12
 },
@@ -8857,6 +8902,7 @@
 ],
 "url": "https://ferrolho.github.io/projects/robot-explorer/",
 "domain": "ferrolho.github.io",
+"logo": "/logos/explainers/ferrolho.github.io__projects__robot-explorer.png",
 "note": "Load a robot model in the browser and move its joints; forward kinematics made tangible",
 "rank": 1
 },
@@ -8874,6 +8920,7 @@
 ],
 "url": "https://github.com/JoJoFence/KinematicsLab",
 "domain": "github.com",
+"logo": "/logos/explainers/github.com__JoJoFence__KinematicsLab.png",
 "note": "An open-source interactive kinematics lab",
 "rank": 2
 },
@@ -8891,6 +8938,7 @@
 ],
 "url": "https://www.robotforge.org/",
 "domain": "robotforge.org",
+"logo": "/logos/explainers/www.robotforge.org.png",
 "note": "Build and simulate robots in the browser",
 "rank": 3
 },
@@ -8908,6 +8956,7 @@
 ],
 "url": "https://modernrobotics.northwestern.edu/",
 "domain": "modernrobotics.northwestern.edu",
+"logo": "/logos/explainers/modernrobotics.northwestern.edu.png",
 "note": "The textbook with videos; software and simulations; the reference for mechanics; planning and control",
 "rank": 4
 },
@@ -8925,6 +8974,7 @@
 ],
 "url": "https://underactuated.mit.edu/",
 "domain": "underactuated.mit.edu",
+"logo": "",
 "note": "Online textbook with runnable examples; the course on dynamics and control of legged and underactuated systems",
 "rank": 5
 },
@@ -8942,6 +8992,7 @@
 ],
 "url": "https://manipulation.mit.edu/",
 "domain": "manipulation.mit.edu",
+"logo": "",
 "note": "Online textbook with notebooks that run in the browser; perception; planning and control for manipulation",
 "rank": 6
 },
@@ -8959,6 +9010,7 @@
 ],
 "url": "https://petercorke.com/toolboxes/robotics-toolbox/",
 "domain": "petercorke.com",
+"logo": "/logos/explainers/petercorke.com.png",
 "note": "The Python and MATLAB toolboxes behind the Robotics; Vision and Control textbook",
 "rank": 7
 },
@@ -8976,6 +9028,7 @@
 ],
 "url": "https://github.com/jhavl/swift",
 "domain": "github.com",
+"logo": "/logos/explainers/github.com__jhavl__swift.jpg",
 "note": "A browser-based robot simulator and visualiser for the Robotics Toolbox for Python",
 "rank": 8
 },
@@ -8993,6 +9046,7 @@
 ],
 "url": "https://whiteplusms.github.io/IndustrialRobot-Lab/",
 "domain": "whiteplusms.github.io",
+"logo": "",
 "note": "An industrial arm you can jog and program in the browser",
 "rank": 9
 },
@@ -9010,6 +9064,7 @@
 ],
 "url": "https://ctms.engin.umich.edu/CTMS/",
 "domain": "ctms.engin.umich.edu",
+"logo": "/logos/explainers/ctms.engin.umich.edu__CTMS.png",
 "note": "The classic control tutorials: modelling; PID; root locus; state space; with worked systems",
 "rank": 10
 },
@@ -9027,6 +9082,7 @@
 ],
 "url": "https://mujoco.org/",
 "domain": "mujoco.org",
+"logo": "/logos/explainers/mujoco.org.png",
 "note": "The physics engine behind most robot learning research; free and open source; with a browser demo",
 "rank": 11
 },
@@ -9044,6 +9100,7 @@
 ],
 "url": "https://cyberbotics.com/",
 "domain": "cyberbotics.com",
+"logo": "/logos/explainers/cyberbotics.com.png",
 "note": "Open-source robot simulator with a large library of robots and sensors",
 "rank": 12
 },
@@ -9061,6 +9118,7 @@
 ],
 "url": "https://drake.mit.edu/",
 "domain": "drake.mit.edu",
+"logo": "/logos/explainers/drake.mit.edu.png",
 "note": "Model-based design and verification for robotics; the engine under Tedrake's textbooks",
 "rank": 13
 },
@@ -9078,6 +9136,7 @@
 ],
 "url": "https://developer.nvidia.com/isaac/sim",
 "domain": "developer.nvidia.com",
+"logo": "/logos/explainers/developer.nvidia.com__isaac__sim.png",
 "note": "Photoreal robot simulation for synthetic data and reinforcement learning",
 "rank": 14
 },
@@ -9096,6 +9155,7 @@
 ],
 "url": "https://spark-to-wheels.vercel.app/",
 "domain": "spark-to-wheels.vercel.app",
+"logo": "/logos/explainers/spark-to-wheels.vercel.app.svg",
 "note": "Automotive engineering as interactive lessons; from combustion to electric drive",
 "rank": 15
 },
@@ -9113,6 +9173,7 @@
 ],
 "url": "https://semiconlearn.com/",
 "domain": "semiconlearn.com",
+"logo": "/logos/explainers/semiconlearn.com.svg",
 "note": "Interactive explanations of how chips are designed and made",
 "rank": 1
 },
@@ -9130,6 +9191,7 @@
 ],
 "url": "https://isd.engineering/",
 "domain": "isd.engineering",
+"logo": "",
 "note": "Band diagrams; junctions and transistors as live demos",
 "rank": 2
 },
@@ -9147,6 +9209,7 @@
 ],
 "url": "https://gds-explorer.tinytapeout.com/",
 "domain": "gds-explorer.tinytapeout.com",
+"logo": "/logos/explainers/gds-explorer.tinytapeout.com.jpg",
 "note": "Look inside real chips made through Tiny Tapeout; layer by layer; down to the transistors",
 "rank": 3
 },
@@ -9164,6 +9227,7 @@
 ],
 "url": "https://github.com/AhmadSaeed4345/inside-the-microchip",
 "domain": "github.com",
+"logo": "/logos/explainers/github.com__AhmadSaeed4345__inside-the-microchip.jpg",
 "note": "An interactive tour of what is inside a microchip",
 "rank": 4
 },
@@ -9182,6 +9246,7 @@
 ],
 "url": "https://www.falstad.com/circuit/",
 "domain": "falstad.com",
+"logo": "/logos/explainers/www.falstad.com__circuit.png",
 "note": "The browser circuit simulator everyone learns on; current drawn as moving dots",
 "rank": 5
 },
@@ -9199,6 +9264,7 @@
 ],
 "url": "http://visual6502.org/",
 "domain": "visual6502.org",
+"logo": "/logos/explainers/visual6502.org.png",
 "note": "A transistor-level simulation of the 6502 running in the browser; watch a real CPU think",
 "rank": 6
 },
@@ -9216,6 +9282,7 @@
 ],
 "url": "https://www.nand2tetris.org/",
 "domain": "nand2tetris.org",
+"logo": "/logos/explainers/www.nand2tetris.org.png",
 "note": "Build a computer from NAND gates up to an operating system; with a hardware simulator",
 "rank": 7
 },
@@ -9233,6 +9300,7 @@
 ],
 "url": "https://cpulator.01xz.net/",
 "domain": "cpulator.01xz.net",
+"logo": "",
 "note": "A browser simulator for ARM; RISC-V and Nios II with memory and device views",
 "rank": 8
 },
@@ -9250,6 +9318,7 @@
 ],
 "url": "https://circuitverse.org/",
 "domain": "circuitverse.org",
+"logo": "/logos/explainers/circuitverse.org.png",
 "note": "Design and simulate digital logic circuits online; free and open source",
 "rank": 9
 },
@@ -9268,6 +9337,7 @@
 ],
 "url": "https://github.com/srush/GPU-Puzzles",
 "domain": "github.com",
+"logo": "/logos/explainers/github.com__srush__GPU-Puzzles.jpg",
 "note": "Learn GPU programming by solving puzzles in a notebook; each one a kernel",
 "rank": 19
 },
@@ -9286,6 +9356,7 @@
 ],
 "url": "https://learn-arduino-red.vercel.app/",
 "domain": "learn-arduino-red.vercel.app",
+"logo": "/logos/explainers/learn-arduino-red.vercel.app.svg",
 "note": "An interactive 3D curriculum on microcontrollers; circuits; sensors and motors",
 "rank": 10
 },
@@ -9303,6 +9374,7 @@
 ],
 "url": "https://immersivemath.com/ila/index.html",
 "domain": "immersivemath.com",
+"logo": "",
 "note": "The first linear algebra textbook with fully interactive figures",
 "rank": 16
 },
@@ -9320,6 +9392,7 @@
 ],
 "url": "https://seeing-theory.brown.edu/",
 "domain": "seeing-theory.brown.edu",
+"logo": "/logos/explainers/seeing-theory.brown.edu.png",
 "note": "A visual introduction to probability and statistics; every chapter a simulation",
 "rank": 17
 },
@@ -9337,6 +9410,7 @@
 ],
 "url": "https://mathigon.org/",
 "domain": "mathigon.org",
+"logo": "/logos/explainers/mathigon.org.webp",
 "note": "Interactive textbooks with a step-by-step tutor; Polypad is the manipulatives playground",
 "rank": 18
 },
@@ -9354,6 +9428,7 @@
 ],
 "url": "https://www.math3ma.com/",
 "domain": "math3ma.com",
+"logo": "/logos/explainers/www.math3ma.com.png",
 "note": "Essays that make category theory and abstract algebra approachable; with diagrams",
 "rank": 19
 },
@@ -9371,6 +9446,7 @@
 ],
 "url": "https://mathinsight.org/",
 "domain": "mathinsight.org",
+"logo": "/logos/explainers/mathinsight.org.png",
 "note": "Interactive applets on multivariable calculus and the maths of networks",
 "rank": 20
 },
@@ -9388,6 +9464,7 @@
 ],
 "url": "https://secantlabs.org/",
 "domain": "secantlabs.org",
+"logo": "/logos/explainers/secantlabs.org.svg",
 "note": "Interactive mathematics explainers",
 "rank": 21
 },
@@ -9405,6 +9482,7 @@
 ],
 "url": "https://betterexplained.com/",
 "domain": "betterexplained.com",
+"logo": "/logos/explainers/betterexplained.com.png",
 "note": "Intuition-first explanations of calculus; exponentials; Fourier and imaginary numbers",
 "rank": 22
 },
@@ -9422,6 +9500,7 @@
 ],
 "url": "https://www.desmos.com/",
 "domain": "desmos.com",
+"logo": "/logos/explainers/www.desmos.com.png",
 "note": "The graphing calculator; the fastest way to make a maths idea interactive",
 "rank": 23
 },
@@ -9439,6 +9518,7 @@
 ],
 "url": "https://www.geogebra.org/",
 "domain": "geogebra.org",
+"logo": "/logos/explainers/www.geogebra.org.png",
 "note": "Dynamic geometry; algebra and calculus; with a huge library of shared applets",
 "rank": 24
 },
@@ -9456,6 +9536,7 @@
 ],
 "url": "https://pomax.github.io/bezierinfo/",
 "domain": "pomax.github.io",
+"logo": "/logos/explainers/pomax.github.io__bezierinfo.png",
 "note": "Everything about Bézier curves; every figure live; the model for a single-topic interactive book",
 "rank": 25
 },
@@ -9473,6 +9554,7 @@
 ],
 "url": "https://www.redblobgames.com/",
 "domain": "redblobgames.com",
+"logo": "/logos/explainers/www.redblobgames.com.png",
 "note": "Interactive explanations of pathfinding; hexagonal grids; noise and procedural maps; a masterclass in explorable design",
 "rank": 26
 },
@@ -9490,6 +9572,7 @@
 ],
 "url": "https://visualgo.net/en/",
 "domain": "visualgo.net",
+"logo": "/logos/explainers/visualgo.net__en.png",
 "note": "Animated data structures and algorithms with step-by-step playback",
 "rank": 27
 },
@@ -9507,6 +9590,7 @@
 ],
 "url": "https://samwho.dev/",
 "domain": "samwho.dev",
+"logo": "/logos/explainers/samwho.dev.png",
 "note": "Interactive essays on load balancing; queues; memory allocation and hashing",
 "rank": 28
 },
@@ -9524,6 +9608,7 @@
 ],
 "url": "https://thebookofshaders.com/",
 "domain": "thebookofshaders.com",
+"logo": "/logos/explainers/thebookofshaders.com.gif",
 "note": "Fragment shaders taught with live editable examples on every page",
 "rank": 29
 },
@@ -9541,6 +9626,7 @@
 ],
 "url": "https://natureofcode.com/",
 "domain": "natureofcode.com",
+"logo": "/logos/explainers/natureofcode.com.png",
 "note": "Simulating natural systems in p5.js: vectors; forces; particles; genetic algorithms; neural networks",
 "rank": 30
 },
@@ -9558,6 +9644,7 @@
 ],
 "url": "https://entcs.org/",
 "domain": "entcs.org",
+"logo": "/logos/explainers/entcs.org.svg",
 "note": "Interactive notes on computer science",
 "rank": 31
 },
@@ -9575,6 +9662,7 @@
 ],
 "url": "https://alg0.dev/",
 "domain": "alg0.dev",
+"logo": "/logos/explainers/alg0.dev.svg",
 "note": "Algorithm visualisations",
 "rank": 32
 },
@@ -9592,6 +9680,7 @@
 ],
 "url": "https://www.myphysicslab.com/",
 "domain": "myphysicslab.com",
+"logo": "/logos/explainers/www.myphysicslab.com.png",
 "note": "Physics simulations with the equations shown and editable; pendulums; springs; collisions; roller coasters",
 "rank": 33
 },
@@ -9609,6 +9698,7 @@
 ],
 "url": "https://interactphysics.com/",
 "domain": "interactphysics.com",
+"logo": "/logos/explainers/interactphysics.com.svg",
 "note": "The classroom physics simulator; build a mechanism and run it",
 "rank": 34
 },
@@ -9626,6 +9716,7 @@
 ],
 "url": "https://www.walter-fendt.de/html5/phen/",
 "domain": "walter-fendt.de",
+"logo": "/logos/explainers/www.walter-fendt.de__html5__phen.gif",
 "note": "Classic HTML5 physics applets: mechanics; oscillations; optics; electricity; atomic physics",
 "rank": 35
 },
@@ -9643,6 +9734,7 @@
 ],
 "url": "https://ophysics.com/",
 "domain": "ophysics.com",
+"logo": "/logos/explainers/ophysics.com.png",
 "note": "Interactive physics simulations built in GeoGebra; kinematics to modern physics",
 "rank": 36
 },
@@ -9660,6 +9752,7 @@
 ],
 "url": "https://eyes.nasa.gov/",
 "domain": "eyes.nasa.gov",
+"logo": "/logos/explainers/eyes.nasa.gov.png",
 "note": "Fly through the solar system and ride along with every active mission; in real time",
 "rank": 1
 },
@@ -9677,6 +9770,7 @@
 ],
 "url": "https://orbital-mechanics.space/",
 "domain": "orbital-mechanics.space",
+"logo": "/logos/explainers/orbital-mechanics.space.png",
 "note": "An interactive textbook on orbital mechanics with runnable examples",
 "rank": 2
 },
@@ -9694,6 +9788,7 @@
 ],
 "url": "https://stellarium-web.org/",
 "domain": "stellarium-web.org",
+"logo": "/logos/explainers/stellarium-web.org.png",
 "note": "The planetarium in the browser; the sky from anywhere at any time",
 "rank": 3
 },
@@ -9711,6 +9806,7 @@
 ],
 "url": "https://worldwidetelescope.org/",
 "domain": "worldwidetelescope.org",
+"logo": "/logos/explainers/worldwidetelescope.org.png",
 "note": "Sky surveys and 3D universe views stitched into one explorer; from Microsoft Research",
 "rank": 4
 },
@@ -9728,6 +9824,7 @@
 ],
 "url": "https://spaceengine.org/",
 "domain": "spaceengine.org",
+"logo": "/logos/explainers/spaceengine.org.webp",
 "note": "A procedural universe you can fly through at any scale; real catalogues where they exist",
 "rank": 5
 },
@@ -9745,6 +9842,7 @@
 ],
 "url": "https://universesandbox.com/",
 "domain": "universesandbox.com",
+"logo": "/logos/explainers/universesandbox.com.png",
 "note": "Gravity; collisions and climate as a sandbox; throw a moon at the Earth and see what happens",
 "rank": 6
 },
@@ -9762,6 +9860,7 @@
 ],
 "url": "https://pdb101.rcsb.org/",
 "domain": "pdb101.rcsb.org",
+"logo": "/logos/explainers/pdb101.rcsb.org.png",
 "note": "Molecule of the Month and interactive structures; the gentlest entry to structural biology",
 "rank": 1
 },
@@ -9779,6 +9878,7 @@
 ],
 "url": "https://molstar.org/",
 "domain": "molstar.org",
+"logo": "/logos/explainers/molstar.org.png",
 "note": "The molecular viewer behind the Protein Data Bank; open source; runs in the browser",
 "rank": 2
 },
@@ -9796,6 +9896,7 @@
 ],
 "url": "https://fold.it/",
 "domain": "fold.it",
+"logo": "/logos/explainers/fold.it.svg",
 "note": "The protein-folding game whose players have published; folding as play",
 "rank": 3
 },
@@ -9813,6 +9914,7 @@
 ],
 "url": "https://www.biointeractive.org/",
 "domain": "biointeractive.org",
+"logo": "/logos/explainers/www.biointeractive.org.png",
 "note": "Interactives; animations and virtual labs for biology teaching; free",
 "rank": 4
 },
@@ -9830,6 +9932,7 @@
 ],
 "url": "https://alphafold.ebi.ac.uk/",
 "domain": "alphafold.ebi.ac.uk",
+"logo": "/logos/explainers/alphafold.ebi.ac.uk.png",
 "note": "Predicted structures for over 200 million proteins; each one viewable in 3D",
 "rank": 5
 },
@@ -9847,6 +9950,7 @@
 ],
 "url": "https://learn.genetics.utah.edu/",
 "domain": "learn.genetics.utah.edu",
+"logo": "/logos/explainers/learn.genetics.utah.edu.png",
 "note": "Interactive genetics; from cells to epigenetics; the cell size and scale page is the famous one",
 "rank": 6
 },
@@ -9864,6 +9968,7 @@
 ],
 "url": "https://www.labxchange.org/",
 "domain": "labxchange.org",
+"logo": "/logos/explainers/www.labxchange.org.jpg",
 "note": "Free interactive lab simulations and pathways in biology and chemistry",
 "rank": 7
 },
@@ -9881,6 +9986,7 @@
 ],
 "url": "https://ccsb.scripps.edu/cellpaint/",
 "domain": "ccsb.scripps.edu",
+"logo": "/logos/explainers/ccsb.scripps.edu.png",
 "note": "Paint a cell with real molecular structures at true scale",
 "rank": 8
 },
@@ -9898,6 +10004,7 @@
 ],
 "url": "https://eternagame.org/",
 "domain": "eternagame.org",
+"logo": "/logos/explainers/eternagame.org.png",
 "note": "Design RNA in a game; the best designs get synthesised in a lab",
 "rank": 9
 },
@@ -9915,6 +10022,7 @@
 ],
 "url": "https://openworm.org/",
 "domain": "openworm.org",
+"logo": "/logos/explainers/openworm.org.png",
 "note": "An open simulation of C. elegans; nervous system and body; in the browser",
 "rank": 1
 },
@@ -9932,6 +10040,7 @@
 ],
 "url": "https://portal.brain-map.org/",
 "domain": "portal.brain-map.org",
+"logo": "/logos/explainers/portal.brain-map.org.png",
 "note": "Atlases; cell types and connectivity data for mouse and human brain; with viewers",
 "rank": 2
 },
@@ -9949,6 +10058,7 @@
 ],
 "url": "https://github.com/google/neuroglancer",
 "domain": "github.com",
+"logo": "/logos/explainers/github.com__google__neuroglancer.png",
 "note": "The browser viewer for volumetric brain data; used for connectomics at petabyte scale",
 "rank": 3
 },
@@ -9966,6 +10076,7 @@
 ],
 "url": "https://nelurad.github.io/neurosims/",
 "domain": "nelurad.github.io",
+"logo": "/logos/explainers/nelurad.github.io__neurosims.png",
 "note": "Interactive neuron and network simulations",
 "rank": 4
 },
@@ -9983,6 +10094,7 @@
 ],
 "url": "https://neurosimulator.ai/brain/",
 "domain": "neurosimulator.ai",
+"logo": "/logos/explainers/neurosimulator.ai__brain.svg",
 "note": "A brain simulation you can explore in the browser",
 "rank": 5
 },
@@ -10000,6 +10112,7 @@
 ],
 "url": "https://github.com/CINPLA/neuronify",
 "domain": "github.com",
+"logo": "/logos/explainers/github.com__CINPLA__neuronify.png",
 "note": "Build networks of neurons and watch them spike; an educational simulator",
 "rank": 6
 },
@@ -10017,6 +10130,7 @@
 ],
 "url": "https://fusionsimulator.io/",
 "domain": "fusionsimulator.io",
+"logo": "/logos/explainers/fusionsimulator.io.png",
 "note": "Confine a plasma and reach ignition; the physics of a tokamak as a game",
 "rank": 1
 },
@@ -10034,6 +10148,7 @@
 ],
 "url": "https://github.com/d-burg/fusion-sim",
 "domain": "github.com",
+"logo": "/logos/explainers/github.com__d-burg__fusion-sim.jpg",
 "note": "An open-source fusion reactor simulation",
 "rank": 2
 },
@@ -10051,6 +10166,7 @@
 ],
 "url": "https://fusenergy.tech/",
 "domain": "fusenergy.tech",
+"logo": "",
 "note": "Explainers on fusion energy",
 "rank": 3
 },
@@ -10068,6 +10184,7 @@
 ],
 "url": "https://ippex.pppl.gov/",
 "domain": "ippex.pppl.gov",
+"logo": "",
 "note": "The Internet Plasma Physics Experience: interactive lessons on matter; electricity; fusion and the tokamak",
 "rank": 4
 },
@@ -10085,6 +10202,7 @@
 ],
 "url": "https://www.climateinteractive.org/en-roads/",
 "domain": "climateinteractive.org",
+"logo": "/logos/explainers/www.climateinteractive.org__en-roads.png",
 "note": "A climate and energy policy simulator: move the levers and watch the temperature curve",
 "rank": 5
 },
@@ -10102,6 +10220,7 @@
 ],
 "url": "https://commons.kronosfusionenergy.com/",
 "domain": "commons.kronosfusionenergy.com",
+"logo": "",
 "note": "Fusion concepts explained by a fusion company",
 "rank": 6
 },
@@ -10119,6 +10238,7 @@
 ],
 "url": "https://www.doitpoms.ac.uk/tlplib/index.php",
 "domain": "doitpoms.ac.uk",
+"logo": "/logos/explainers/www.doitpoms.ac.uk__tlplib__index.php.png",
 "note": "Teaching and learning packages on materials science with interactive figures; crystallography to superconductivity",
 "rank": 1
 },
@@ -10137,6 +10257,7 @@
 ],
 "url": "https://nanohub.org/",
 "domain": "nanohub.org",
+"logo": "/logos/explainers/nanohub.org.png",
 "note": "Hundreds of simulation tools for nanotechnology and devices that run in the browser; used in courses worldwide",
 "rank": 2
 },
@@ -10154,6 +10275,7 @@
 ],
 "url": "https://materialsproject.org/",
 "domain": "materialsproject.org",
+"logo": "/logos/explainers/materialsproject.org.png",
 "note": "Computed properties for 150k+ materials with structure viewers; the database behind modern materials discovery",
 "rank": 3
 },
@@ -10171,6 +10293,7 @@
 ],
 "url": "https://matterviz.janosh.dev/",
 "domain": "matterviz.janosh.dev",
+"logo": "/logos/explainers/matterviz.janosh.dev.svg",
 "note": "Interactive visualisation of crystal structures and materials data",
 "rank": 4
 },
@@ -10188,6 +10311,7 @@
 ],
 "url": "https://nanocrystallography.research.pdx.edu/",
 "domain": "nanocrystallography.research.pdx.edu",
+"logo": "/logos/explainers/nanocrystallography.research.pdx.edu.png",
 "note": "Interactive crystallography teaching resources",
 "rank": 5
 },
@@ -10205,6 +10329,7 @@
 ],
 "url": "https://withmarble.com/curriculum/",
 "domain": "withmarble.com",
+"logo": "/logos/explainers/withmarble.com__curriculum.svg",
 "note": "An open knowledge graph of what children learn; concepts linked by prerequisites; a model for mapping any field",
 "rank": 37
 },
@@ -10222,6 +10347,7 @@
 ],
 "url": "https://github.com/petergyang/video-explainer",
 "domain": "github.com",
+"logo": "/logos/explainers/github.com__petergyang__video-explainer.jpg",
 "note": "Generate short explainer videos from a topic; document or codebase; motion graphics; illustrated or 3D",
 "rank": 1
 },
@@ -10239,6 +10365,7 @@
 ],
 "url": "https://www.manim.community/",
 "domain": "manim.community",
+"logo": "/logos/explainers/www.manim.community.png",
 "note": "The animation engine behind 3Blue1Brown; maintained as a community edition",
 "rank": 2
 },
@@ -10256,6 +10383,7 @@
 ],
 "url": "https://github.com/unconed/mathbox",
 "domain": "github.com",
+"logo": "/logos/explainers/github.com__unconed__mathbox.jpg",
 "note": "Presentation-quality mathematical visualisation on WebGL",
 "rank": 3
 },
@@ -10273,6 +10401,7 @@
 ],
 "url": "https://jsxgraph.org/",
 "domain": "jsxgraph.org",
+"logo": "/logos/explainers/jsxgraph.org.png",
 "note": "Interactive geometry; plotting and visualisation in the browser; built for teaching",
 "rank": 4
 },
@@ -10290,6 +10419,7 @@
 ],
 "url": "https://motioncanvas.io/",
 "domain": "motioncanvas.io",
+"logo": "/logos/explainers/motioncanvas.io.svg",
 "note": "Programmatic 2D motion graphics in TypeScript with a live editor",
 "rank": 5
 },
@@ -10307,6 +10437,7 @@
 ],
 "url": "https://p5js.org/",
 "domain": "p5js.org",
+"logo": "/logos/explainers/p5js.org.png",
 "note": "Creative coding for the browser; the easiest place to start making an interactive figure",
 "rank": 6
 },
@@ -10324,6 +10455,7 @@
 ],
 "url": "https://threejs.org/",
 "domain": "threejs.org",
+"logo": "/logos/explainers/threejs.org.png",
 "note": "The 3D library most browser visualisations are built on",
 "rank": 7
 },
@@ -10341,6 +10473,7 @@
 ],
 "url": "https://r3f.docs.pmnd.rs/",
 "domain": "r3f.docs.pmnd.rs",
+"logo": "/logos/explainers/r3f.docs.pmnd.rs.svg",
 "note": "Three.js as React components; the standard for 3D in modern web apps",
 "rank": 8
 },
@@ -10358,6 +10491,7 @@
 ],
 "url": "https://pyvista.org/",
 "domain": "pyvista.org",
+"logo": "/logos/explainers/pyvista.org.svg",
 "note": "3D plotting and mesh analysis in Python on VTK",
 "rank": 9
 },
@@ -10375,6 +10509,7 @@
 ],
 "url": "https://kitware.github.io/vtk-js/",
 "domain": "kitware.github.io",
+"logo": "/logos/explainers/kitware.github.io__vtk-js.svg",
 "note": "Scientific visualisation in the browser from the VTK team",
 "rank": 10
 },
@@ -10392,6 +10527,7 @@
 ],
 "url": "https://d3js.org/",
 "domain": "d3js.org",
+"logo": "/logos/explainers/d3js.org.png",
 "note": "The library behind most data visualisation on the web",
 "rank": 11
 },
@@ -10409,6 +10545,7 @@
 ],
 "url": "https://plotly.com/",
 "domain": "plotly.com",
+"logo": "/logos/explainers/plotly.com.png",
 "note": "Interactive charts in Python; R and JavaScript",
 "rank": 12
 },
@@ -10426,6 +10563,7 @@
 ],
 "url": "https://observablehq.com/",
 "domain": "observablehq.com",
+"logo": "/logos/explainers/observablehq.com.png",
 "note": "Notebooks for visualisation and exploration; where many explainers are prototyped",
 "rank": 13
 },
@@ -10443,6 +10581,7 @@
 ],
 "url": "https://rapier.rs/",
 "domain": "rapier.rs",
+"logo": "/logos/explainers/rapier.rs.png",
 "note": "A fast physics engine in Rust with JavaScript bindings",
 "rank": 14
 },
@@ -10460,6 +10599,7 @@
 ],
 "url": "https://www.taichi-lang.org/",
 "domain": "taichi-lang.org",
+"logo": "/logos/explainers/www.taichi-lang.org.svg",
 "note": "Python-embedded language for high-performance physics simulation",
 "rank": 15
 },
@@ -10477,6 +10617,7 @@
 ],
 "url": "https://github.com/NVIDIA/warp",
 "domain": "github.com",
+"logo": "/logos/explainers/github.com__NVIDIA__warp.png",
 "note": "Differentiable simulation and graphics kernels in Python",
 "rank": 16
 },
@@ -10494,6 +10635,7 @@
 ],
 "url": "https://ccl.northwestern.edu/netlogo/",
 "domain": "ccl.northwestern.edu",
+"logo": "/logos/explainers/ccl.northwestern.edu__netlogo.svg",
 "note": "Agent-based modelling with a library of models that run in the browser",
 "rank": 17
 },
@@ -10511,6 +10653,7 @@
 ],
 "url": "https://modelica.org/",
 "domain": "modelica.org",
+"logo": "/logos/explainers/modelica.org.svg",
 "note": "The language for modelling physical systems across domains",
 "rank": 18
 },
@@ -10528,6 +10671,7 @@
 ],
 "url": "https://jupyterlite.readthedocs.io/",
 "domain": "jupyterlite.readthedocs.io",
+"logo": "/logos/explainers/jupyterlite.readthedocs.io.png",
 "note": "Jupyter running entirely in the browser; notebooks with no server",
 "rank": 19
 },
@@ -10545,6 +10689,7 @@
 ],
 "url": "https://marimo.io/",
 "domain": "marimo.io",
+"logo": "/logos/explainers/marimo.io.png",
 "note": "Reactive Python notebooks that can be shared as apps",
 "rank": 20
 },
@@ -10562,6 +10707,7 @@
 ],
 "url": "https://quarto.org/",
 "domain": "quarto.org",
+"logo": "/logos/explainers/quarto.org.png",
 "note": "Publish interactive documents; books and sites from notebooks",
 "rank": 21
 },
@@ -10579,6 +10725,7 @@
 ],
 "url": "https://mystmd.org/",
 "domain": "mystmd.org",
+"logo": "/logos/explainers/mystmd.org.svg",
 "note": "Scientific publishing from Markdown with executable content",
 "rank": 22
 },
@@ -10596,6 +10743,7 @@
 ],
 "url": "https://pyodide.org/",
 "domain": "pyodide.org",
+"logo": "/logos/explainers/pyodide.org.svg",
 "note": "CPython compiled to WebAssembly; Python in the browser",
 "rank": 23
 },
@@ -10613,6 +10761,7 @@
 ],
 "url": "https://explorabl.es/",
 "domain": "explorabl.es",
+"logo": "/logos/explainers/explorabl.es.png",
 "note": "The community index of explorable explanations; by subject",
 "rank": 38
 },
@@ -10630,6 +10779,7 @@
 ],
 "url": "https://github.com/blob42/awesome-explorables",
 "domain": "github.com",
+"logo": "/logos/explainers/github.com__blob42__awesome-explorables.jpg",
 "note": "A curated list of explorable explanations",
 "rank": 39
 },
@@ -10647,6 +10797,7 @@
 ],
 "url": "https://github.com/BHSPitMonkey/awesome-explanations",
 "domain": "github.com",
+"logo": "/logos/explainers/github.com__BHSPitMonkey__awesome-explanations.jpg",
 "note": "A curated list of visual and interactive explanations",
 "rank": 40
 },
@@ -10664,6 +10815,7 @@
 ],
 "url": "https://3blue1brown.substack.com/p/some3-results",
 "domain": "3blue1brown.substack.com",
+"logo": "/logos/explainers/3blue1brown.substack.com__p__some3-results.png",
 "note": "Winners of the Summer of Math Exposition; the best new explainers each year",
 "rank": 41
 },
@@ -10681,6 +10833,7 @@
 ],
 "url": "https://observablehq.com/explore",
 "domain": "observablehq.com",
+"logo": "/logos/explainers/observablehq.com__explore.png",
 "note": "Notebooks and visualisations shared by the Observable community",
 "rank": 42
 },
@@ -10698,6 +10851,7 @@
 ],
 "url": "https://huggingface.co/spaces",
 "domain": "huggingface.co",
+"logo": "/logos/explainers/huggingface.co__spaces.svg",
 "note": "Thousands of model demos that run in the browser; the quickest way to try a new model",
 "rank": 20
 },
@@ -10715,6 +10869,7 @@
 ],
 "url": "https://www.compadre.org/",
 "domain": "compadre.org",
+"logo": "/logos/explainers/www.compadre.org.png",
 "note": "Digital library of physics and astronomy teaching resources; simulations included",
 "rank": 43
 },
@@ -10732,6 +10887,7 @@
 ],
 "url": "https://zalo.github.io/blog/inverse-kinematics",
 "domain": "zalo.github.io",
+"logo": "",
 "note": "CCD and FABRIK inverse kinematics explained with live arms you drag",
 "rank": 16
 },
@@ -10749,6 +10905,7 @@
 ],
 "url": "https://janismac.github.io/ControlChallenges",
 "domain": "janismac.github.io",
+"logo": "",
 "note": "Write a controller in the browser and watch it balance, dock and land; each level one control problem",
 "rank": 17
 },
@@ -10766,6 +10923,7 @@
 ],
 "url": "https://www.bzarg.com/p/how-a-kalman-filter-works-in-pictures",
 "domain": "bzarg.com",
+"logo": "/logos/explainers/bzarg.com.png",
 "note": "The Kalman filter as Gaussians multiplying; the explanation most people finally understood it from",
 "rank": 18
 },
@@ -10784,6 +10942,7 @@
 ],
 "url": "https://www.redblobgames.com/pathfinding/a-star/introduction.html",
 "domain": "redblobgames.com",
+"logo": "/logos/explainers/www.redblobgames.com.png",
 "note": "Breadth-first search to A* with interactive grids; the path-planning explainer",
 "rank": 19
 },
@@ -10801,6 +10960,7 @@
 ],
 "url": "https://qiao.github.io/PathFinding.js/visual",
 "domain": "qiao.github.io",
+"logo": "",
 "note": "Draw walls, pick an algorithm, watch the search expand",
 "rank": 20
 },
@@ -10818,6 +10978,7 @@
 ],
 "url": "https://zalo.github.io/mujoco_wasm",
 "domain": "zalo.github.io",
+"logo": "",
 "note": "The MuJoCo physics engine compiled to WebAssembly; poke the humanoid and watch the contacts",
 "rank": 21
 },
@@ -10835,6 +10996,7 @@
 ],
 "url": "https://live.mujoco.org/?model=github:google-deepmind/mujoco_menagerie/main/unitree_g1/scene.xml",
 "domain": "live.mujoco.org",
+"logo": "/logos/explainers/live.mujoco.org.png",
 "note": "Load any Menagerie robot model in the browser; a Unitree G1 by default",
 "rank": 22
 },
@@ -10852,6 +11014,7 @@
 ],
 "url": "https://colab.research.google.com/github/google-deepmind/mujoco/blob/main/python/tutorial.ipynb",
 "domain": "colab.research.google.com",
+"logo": "/logos/explainers/colab.research.google.com.png",
 "note": "How a physics engine models joints, contacts and actuators, as a runnable Colab",
 "rank": 23
 },
@@ -10869,6 +11032,7 @@
 ],
 "url": "https://huggingface.co/spaces/lerobot/visualize_dataset",
 "domain": "huggingface.co",
+"logo": "/logos/explainers/huggingface.co__spaces.svg",
 "note": "Real robot episodes frame by frame: cameras, joint angles and the task; what training data looks like",
 "rank": 24
 },
@@ -10886,6 +11050,7 @@
 ],
 "url": "https://cs.stanford.edu/people/karpathy/convnetjs/demo/rldemo.html",
 "domain": "cs.stanford.edu",
+"logo": "/logos/explainers/cs.stanford.edu.png",
 "note": "An agent learning to eat apples by DQN in the browser; the classic RL intuition builder",
 "rank": 21
 },
@@ -10903,6 +11068,7 @@
 ],
 "url": "https://cs.stanford.edu/people/karpathy/reinforcejs",
 "domain": "cs.stanford.edu",
+"logo": "/logos/explainers/cs.stanford.edu.png",
 "note": "Dynamic programming, TD learning and DQN in a gridworld you can edit",
 "rank": 22
 },
@@ -10920,6 +11086,7 @@
 ],
 "url": "https://distill.pub/2017/feature-visualization",
 "domain": "distill.pub",
+"logo": "/logos/explainers/distill.pub.png",
 "note": "What individual neurons in a vision model respond to, made visible",
 "rank": 23
 },
@@ -10937,6 +11104,7 @@
 ],
 "url": "https://distill.pub/2019/activation-atlas",
 "domain": "distill.pub",
+"logo": "/logos/explainers/distill.pub.png",
 "note": "A map of everything a network has learned to see, layer by layer",
 "rank": 24
 },
@@ -10954,6 +11122,7 @@
 ],
 "url": "https://distill.pub/2017/momentum",
 "domain": "distill.pub",
+"logo": "/logos/explainers/distill.pub.png",
 "note": "Optimization dynamics with the knobs exposed; the model for an interactive math article",
 "rank": 25
 },
@@ -10972,6 +11141,7 @@
 ],
 "url": "https://worldmodels.github.io",
 "domain": "worldmodels.github.io",
+"logo": "/logos/explainers/worldmodels.github.io.png",
 "note": "An agent that learns inside its own dream of the environment; interactive paper, directly relevant to physical AI",
 "rank": 26
 },
@@ -10989,6 +11159,7 @@
 ],
 "url": "https://ezyang.github.io/convolution-visualizer",
 "domain": "ezyang.github.io",
+"logo": "",
 "note": "Padding, stride and dilation shown on the input and output grids as you change them",
 "rank": 27
 },
@@ -11006,6 +11177,7 @@
 ],
 "url": "https://adamharley.com/nn_vis",
 "domain": "adamharley.com",
+"logo": "/logos/explainers/adamharley.com.png",
 "note": "Draw a digit and watch it flow through a convolutional network in 2D and 3D",
 "rank": 28
 },
@@ -11024,6 +11196,7 @@
 ],
 "url": "https://eater.net/quaternions",
 "domain": "eater.net",
+"logo": "/logos/explainers/eater.net.png",
 "note": "3D rotation explained with stereographic projection you can rotate yourself",
 "rank": 44
 },
@@ -11041,6 +11214,7 @@
 ],
 "url": "https://www.jezzamon.com/fourier",
 "domain": "jezzamon.com",
+"logo": "/logos/explainers/jezzamon.com.png",
 "note": "Epicycles drawing shapes; the Fourier transform from the signal side",
 "rank": 45
 },
@@ -11058,6 +11232,7 @@
 ],
 "url": "https://jackschaedler.github.io/circles-sines-signals",
 "domain": "jackschaedler.github.io",
+"logo": "/logos/explainers/jackschaedler.github.io.png",
 "note": "A primer on digital signal processing with every figure live",
 "rank": 46
 },
@@ -11076,6 +11251,7 @@
 ],
 "url": "https://ciechanow.ski/gears",
 "domain": "ciechanow.ski",
+"logo": "/logos/explainers/ciechanow.ski.png",
 "note": "Gear teeth, ratios and involutes, derived in interactive figures; the actuation essay",
 "rank": 47
 },
@@ -11094,6 +11270,7 @@
 ],
 "url": "https://ciechanow.ski/cameras-and-lenses",
 "domain": "ciechanow.ski",
+"logo": "/logos/explainers/ciechanow.ski.png",
 "note": "Aperture, focal length and sensors as a model you adjust; the vision essay",
 "rank": 48
 },
@@ -11112,6 +11289,7 @@
 ],
 "url": "https://ciechanow.ski/gps",
 "domain": "ciechanow.ski",
+"logo": "/logos/explainers/ciechanow.ski.png",
 "note": "Trilateration, clocks and orbits; how a receiver knows where it is",
 "rank": 49
 },
@@ -11129,6 +11307,7 @@
 ],
 "url": "https://ciechanow.ski/mechanical-watch",
 "domain": "ciechanow.ski",
+"logo": "/logos/explainers/ciechanow.ski.png",
 "note": "Every part of a movement, animated and explained",
 "rank": 50
 },
@@ -11147,6 +11326,7 @@
 ],
 "url": "https://ciechanow.ski/airfoil",
 "domain": "ciechanow.ski",
+"logo": "/logos/explainers/ciechanow.ski.png",
 "note": "Lift from pressure and flow, with a wind tunnel you control",
 "rank": 51
 },
@@ -11165,6 +11345,7 @@
 ],
 "url": "https://ciechanow.ski/bicycle",
 "domain": "ciechanow.ski",
+"logo": "/logos/explainers/ciechanow.ski.png",
 "note": "Balance, steering and gearing on a bicycle you can ride in the page",
 "rank": 52
 },
@@ -11183,6 +11364,7 @@
 ],
 "url": "https://motiongen.io",
 "domain": "motiongen.io",
+"logo": "/logos/explainers/motiongen.io.png",
 "note": "Design planar linkages and see the motion they trace",
 "rank": 53
 },
@@ -11201,6 +11383,7 @@
 ],
 "url": "https://507movements.com",
 "domain": "507movements.com",
+"logo": "/logos/explainers/507movements.com.png",
 "note": "Henry Brown's 1868 catalogue of mechanisms, animated one by one",
 "rank": 54
 },
@@ -11218,6 +11401,7 @@
 ],
 "url": "https://origamisimulator.org",
 "domain": "origamisimulator.org",
+"logo": "/logos/explainers/origamisimulator.org.png",
 "note": "Fold any crease pattern in the browser and watch the sheet deform",
 "rank": 55
 },
@@ -11235,6 +11419,7 @@
 ],
 "url": "https://paveldogreat.github.io/WebGL-Fluid-Simulation",
 "domain": "paveldogreat.github.io",
+"logo": "",
 "note": "Navier-Stokes on the GPU; drag to stir",
 "rank": 56
 },
@@ -11252,6 +11437,7 @@
 ],
 "url": "https://geargenerator.com",
 "domain": "geargenerator.com",
+"logo": "",
 "note": "Build gear trains and animate them; export the shapes",
 "rank": 57
 },
@@ -11269,6 +11455,7 @@
 ],
 "url": "https://eater.net/8bit",
 "domain": "eater.net",
+"logo": "/logos/explainers/eater.net.png",
 "note": "A breadboard CPU built wire by wire over 44 videos; the course that explains a computer from the clock up",
 "rank": 11
 },
@@ -11286,6 +11473,7 @@
 ],
 "url": "https://nandgame.com",
 "domain": "nandgame.com",
+"logo": "/logos/explainers/nandgame.com.png",
 "note": "Build a computer from a NAND gate up, as a puzzle game",
 "rank": 12
 },
@@ -11304,6 +11492,7 @@
 ],
 "url": "https://wokwi.com",
 "domain": "wokwi.com",
+"logo": "/logos/explainers/wokwi.com.png",
 "note": "Arduino, ESP32 and Raspberry Pi Pico simulated in the browser with real code",
 "rank": 13
 },
@@ -11322,6 +11511,7 @@
 ],
 "url": "https://www.tinkercad.com/circuits",
 "domain": "tinkercad.com",
+"logo": "/logos/explainers/tinkercad.com.png",
 "note": "Breadboard circuits and Arduino sketches simulated with a live oscilloscope",
 "rank": 14
 }
