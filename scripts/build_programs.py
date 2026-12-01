@@ -148,6 +148,20 @@ HYBRID_WORDS = ("hybrid format", "hybrid program", "hybrid course", "hybrid deli
 SELF_PACED_FORMATS = {"Open online course / MOOC", "Self-study", "Guided independent study"}
 
 
+def load_page_modes() -> dict:
+    """scripts/tag_modes.py reads each untagged entry's own page; its verdicts, keyed by name|provider."""
+    path = DATA / "programs_mode.csv"
+    if not path.exists():
+        return {}
+    return {norm(r["name"]) + "|" + norm(r["provider"]): r["mode"] for r in csv.DictReader(path.open(encoding="utf-8")) if r.get("mode")}
+
+
+PAGE_MODES: dict | None = None  # loaded on first use (norm is defined further down)
+# Last resort for pages that say nothing: the majority among entries of the same format whose page did say.
+# Filled in by main() once the page verdicts are known; shown greyed, like the format prior.
+GUESS_BY_FORMAT: dict[str, str] = {}
+
+
 def mode_of(r: dict, fmt_full: str, domain: str) -> tuple[str, str]:
     t = " ".join((r.get(k) or "") for k in ("notes", "access_chatgpt", "program")).lower()
     if any(w in t for w in HYBRID_WORDS):
@@ -163,8 +177,17 @@ def mode_of(r: dict, fmt_full: str, domain: str) -> tuple[str, str]:
         return "in person", "text"
     if domain and (domain in ONLINE_DOMAINS or any(domain.endswith("." + d) for d in ONLINE_DOMAINS)):
         return "online", "domain"
+    global PAGE_MODES
+    if PAGE_MODES is None:
+        PAGE_MODES = load_page_modes()
+    page = PAGE_MODES.get(norm(r["program"]) + "|" + norm(r["provider"]))
+    if page:
+        return page, "page"
     prior = MODE_PRIOR.get(fmt_full, "")
-    return (prior, "format") if prior else ("", "")
+    if prior:
+        return prior, "format"
+    guess = GUESS_BY_FORMAT.get(fmt_full, "")
+    return (guess, "guess") if guess else ("", "")
 
 
 def host(url: str) -> str:
@@ -344,7 +367,7 @@ def merge_duplicates(items: list[dict]) -> list[dict]:
         best["fields"] = list(dict.fromkeys(r["field"] for r in rows))
         best["fmts"] = list(dict.fromkeys(r["fmt"] for r in rows))
         best["kinds"] = list(dict.fromkeys(r["kind"] for r in rows))
-        strength = {"text": 3, "domain": 2, "format": 1, "": 0}
+        strength = {"text": 4, "page": 3, "domain": 2, "format": 1, "guess": 0.5, "": 0}
         m = max(rows, key=lambda r: strength[r["mode_src"]])
         best["mode"], best["mode_src"] = m["mode"], m["mode_src"]
         best["score"] = round(max(r["score"] for r in rows) + 1.5 * (len(best["fields"]) - 1), 2)  # cross-field presence is a mild plus
@@ -462,6 +485,19 @@ REDIRECT = """<!doctype html><html lang="en"><head><meta charset="utf-8"><title>
 
 def main():
     items = load_top20()
+    # Majority mode per format among entries whose own page or notes settled it; then re-tag the rest as a guess.
+    votes: dict[str, Counter] = {}
+    for i in items:
+        if i["mode_src"] in ("text", "page"):
+            votes.setdefault(i["format"], Counter())[i["mode"]] += 1
+    for fmt_full, c in votes.items():
+        # Hybrid never wins a guess: the plurality of online against in person decides, so every entry gets a side.
+        side = Counter({m: v for m, v in c.items() if m in ("online", "in person")})
+        if side and sum(side.values()) >= 5:
+            GUESS_BY_FORMAT[fmt_full] = side.most_common(1)[0][0]
+    for i in items:
+        if not i["mode"] and GUESS_BY_FORMAT.get(i["format"]):
+            i["mode"], i["mode_src"] = GUESS_BY_FORMAT[i["format"]], "guess"
     ranked = load_ranked()
     courses = [i for i in items if i["section"] == "courses"]
     programs = [i for i in items if i["section"] == "programs"]

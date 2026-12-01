@@ -2601,8 +2601,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Top venue",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "ai"
@@ -2633,8 +2633,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Top venues",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "ai"
@@ -2857,8 +2857,8 @@
    "access": "",
    "selectivity": "application",
    "note": "Pan-African ML gathering",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "ai"
@@ -2921,8 +2921,8 @@
    "access": "",
    "selectivity": "",
    "note": "Elite theory-of-ML programs",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "ai"
@@ -2953,8 +2953,8 @@
    "access": "",
    "selectivity": "",
    "note": "Practitioner masterclasses from frontier labs",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "ai"
@@ -2985,8 +2985,8 @@
    "access": "",
    "selectivity": "",
    "note": "Hands-on workshops at GTC",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "ai"
@@ -3017,8 +3017,8 @@
    "access": "",
    "selectivity": "",
    "note": "Premier computer vision venue",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "ai"
@@ -3049,8 +3049,8 @@
    "access": "Paid and free offerings",
    "selectivity": "",
    "note": "GPU-accelerated guided coding",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "ai"
@@ -3082,8 +3082,8 @@
    "access": "Free archived workshop",
    "selectivity": "",
    "note": "Applied product-building labs",
-   "mode": "",
-   "mode_src": "",
+   "mode": "hybrid",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "ai"
@@ -3114,8 +3114,8 @@
    "access": "Paid certificate courses",
    "selectivity": "open",
    "note": "University research translated to practitioner courses",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "ai"
@@ -3146,8 +3146,8 @@
    "access": "",
    "selectivity": "open",
    "note": "World-leading theory institute; lectures also streamed free.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "ai"
@@ -3178,8 +3178,8 @@
    "access": "",
    "selectivity": "application",
    "note": "NSF math institute with frequent ML/AI workshops.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "ai"
@@ -3210,8 +3210,8 @@
    "access": "",
    "selectivity": "",
    "note": "Intensive, selective, job-linked AI engineering program",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Bootcamp",
    "fields": [
     "ai"
@@ -3242,8 +3242,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Recorded 2023 bootcamp, materials free",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Bootcamp",
    "fields": [
     "ai"
@@ -3274,8 +3274,8 @@
    "access": "Paid cohort",
    "selectivity": "",
    "note": "Live build-and-ship LLM application bootcamp",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Bootcamp",
    "fields": [
     "ai"
@@ -3306,8 +3306,8 @@
    "access": "",
    "selectivity": "",
    "note": "Sponsored eight-week program on company challenges",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Bootcamp",
    "fields": [
     "ai"
@@ -3370,8 +3370,8 @@
    "access": "",
    "selectivity": "application",
    "note": "Largest global bootcamp network",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Bootcamp",
    "fields": [
     "ai"
@@ -3402,8 +3402,8 @@
    "access": "",
    "selectivity": "",
    "note": "Mentor-led career track",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Bootcamp",
    "fields": [
     "ai"
@@ -3434,8 +3434,8 @@
    "access": "",
    "selectivity": "",
    "note": "Free; employer-sponsored",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Bootcamp",
    "fields": [
     "ai"
@@ -3964,8 +3964,8 @@
    "access": "",
    "selectivity": "",
    "note": "Research through making",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "ai"
@@ -3996,8 +3996,8 @@
    "access": "",
    "selectivity": "",
    "note": "Studio program in creative technology",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "ai"
@@ -4028,8 +4028,8 @@
    "access": "",
    "selectivity": "",
    "note": "Artist-run studio school",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Project-based",
    "fields": [
     "ai"
@@ -4060,8 +4060,8 @@
    "access": "",
    "selectivity": "",
    "note": "Product studio curriculum with company challenges",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Project-based",
    "fields": [
     "ai"
@@ -4092,8 +4092,8 @@
    "access": "",
    "selectivity": "",
    "note": "Degree built around a team capstone",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Project-based",
    "fields": [
     "ai"
@@ -4124,8 +4124,8 @@
    "access": "",
    "selectivity": "",
    "note": "Team research projects over several months",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Project-based",
    "fields": [
     "ai"
@@ -4156,8 +4156,8 @@
    "access": "",
    "selectivity": "",
    "note": "Mentored open-source projects (TensorFlow, OpenCV, OpenAstronomy, INCF, Open Bioinformatics)",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "neurotech",
@@ -4192,8 +4192,8 @@
    "access": "",
    "selectivity": "",
    "note": "Iconic interdisciplinary studio",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "ai"
@@ -4224,8 +4224,8 @@
    "access": "",
    "selectivity": "",
    "note": "Creative AI studio programs",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "ai"
@@ -4256,8 +4256,8 @@
    "access": "",
    "selectivity": "",
    "note": "Industry-sponsored project studio",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "ai"
@@ -4288,8 +4288,8 @@
    "access": "",
    "selectivity": "",
    "note": "Creative tech studio",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "ai"
@@ -4320,8 +4320,8 @@
    "access": "Open; rules vary",
    "selectivity": "",
    "note": "Real-world structured evaluation",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Project-based",
    "fields": [
     "ai"
@@ -4352,8 +4352,8 @@
    "access": "Public benchmark code",
    "selectivity": "",
    "note": "Reproducible systems performance evaluation",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "ai"
@@ -4384,8 +4384,8 @@
    "access": "Competitive venture selection",
    "selectivity": "",
    "note": "AI startup founder coaching and shipping",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Project-based",
    "fields": [
     "ai"
@@ -4416,8 +4416,8 @@
    "access": "",
    "selectivity": "application",
    "note": "Andrew Ng's project-centric DL course; public project gallery.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Project-based",
    "fields": [
     "ai"
@@ -4448,8 +4448,8 @@
    "access": "Paid exam",
    "selectivity": "open",
    "note": "Hands-on GPU training and instructor-led workshops",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Corporate",
    "fields": [
     "ai"
@@ -4480,8 +4480,8 @@
    "access": "",
    "selectivity": "",
    "note": "Enterprise learning paths",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "ai"
@@ -4512,8 +4512,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Enterprise ML training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "ai"
@@ -4544,8 +4544,8 @@
    "access": "",
    "selectivity": "",
    "note": "Enterprise AI learning paths",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "ai"
@@ -4576,8 +4576,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Courses on Claude, the API and AI fluency",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "ai"
@@ -4608,8 +4608,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Workforce AI training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Corporate",
    "fields": [
     "ai"
@@ -4640,8 +4640,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Data and AI platform training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "ai"
@@ -4672,8 +4672,8 @@
    "access": "",
    "selectivity": "",
    "note": "Agent engineering courses",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "ai"
@@ -4704,8 +4704,8 @@
    "access": "",
    "selectivity": "",
    "note": "Free workforce AI credentials",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Corporate",
    "fields": [
     "ai"
@@ -4736,8 +4736,8 @@
    "access": "",
    "selectivity": "",
    "note": "Enterprise AI upskilling",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Corporate",
    "fields": [
     "ai"
@@ -4768,8 +4768,8 @@
    "access": "",
    "selectivity": "",
    "note": "Industry standard for GPU/AI teams",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "ai"
@@ -4800,8 +4800,8 @@
    "access": "",
    "selectivity": "",
    "note": "Amazon's internal ML curriculum, made public",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "ai"
@@ -4832,8 +4832,8 @@
    "access": "",
    "selectivity": "",
    "note": "Large-scale enterprise AI upskilling",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "ai"
@@ -4864,8 +4864,8 @@
    "access": "",
    "selectivity": "",
    "note": "Ng curriculum for enterprises",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "ai"
@@ -4896,8 +4896,8 @@
    "access": "",
    "selectivity": "",
    "note": "AI upskilling for business teams",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "ai"
@@ -4928,8 +4928,8 @@
    "access": "",
    "selectivity": "",
    "note": "Corporate AI training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "ai"
@@ -4960,8 +4960,8 @@
    "access": "Free materials",
    "selectivity": "",
    "note": "Scenario-based enterprise AI instruction",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "ai"
@@ -4992,8 +4992,8 @@
    "access": "Free and paid tiers",
    "selectivity": "",
    "note": "Role-based enterprise AI labs",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Corporate",
    "fields": [
     "ai"
@@ -5024,8 +5024,8 @@
    "access": "Free and paid tiers",
    "selectivity": "",
    "note": "Cloud ML learning and simulation",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "ai"
@@ -7332,8 +7332,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Largest robotics conference",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "robotics"
@@ -7364,8 +7364,8 @@
    "access": "",
    "selectivity": "",
    "note": "Selective single-track conference",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "robotics"
@@ -7396,8 +7396,8 @@
    "access": "",
    "selectivity": "",
    "note": "Robot learning venue",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "robotics"
@@ -7428,8 +7428,8 @@
    "access": "",
    "selectivity": "",
    "note": "Selective student workshop",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "robotics"
@@ -7524,8 +7524,8 @@
    "access": "",
    "selectivity": "",
    "note": "ROS developer conference and workshops",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "robotics"
@@ -7556,8 +7556,8 @@
    "access": "",
    "selectivity": "",
    "note": "Open weekly seminar",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "robotics"
@@ -7588,8 +7588,8 @@
    "access": "",
    "selectivity": "",
    "note": "Premier robot learning venue",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "robotics"
@@ -7620,8 +7620,8 @@
    "access": "",
    "selectivity": "",
    "note": "Major robotics venue",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "robotics"
@@ -7652,8 +7652,8 @@
    "access": "Paid and free options",
    "selectivity": "",
    "note": "Physical AI simulations and workflows",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "robotics"
@@ -7684,8 +7684,8 @@
    "access": "Open lessons; live schedules vary",
    "selectivity": "",
    "note": "Robot manipulation software workshop",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "robotics"
@@ -7716,8 +7716,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Top selective robotics conference with workshops.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "robotics"
@@ -7748,8 +7748,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Premier robot-learning venue.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "robotics"
@@ -7780,8 +7780,8 @@
    "access": "",
    "selectivity": "open",
    "note": "MIT faculty short course on robot learning and safety.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "robotics"
@@ -7812,8 +7812,8 @@
    "access": "",
    "selectivity": "",
    "note": "Multi-day hands-on class for industrial ROS",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Bootcamp",
    "fields": [
     "robotics"
@@ -7844,8 +7844,8 @@
    "access": "",
    "selectivity": "",
    "note": "Technician training with micro-certifications",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Bootcamp",
    "fields": [
     "robotics"
@@ -7876,8 +7876,8 @@
    "access": "",
    "selectivity": "",
    "note": "Vetted robotics workforce programs",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Bootcamp",
    "fields": [
     "robotics"
@@ -7908,8 +7908,8 @@
    "access": "",
    "selectivity": "",
    "note": "Intensive ROS skills",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Bootcamp",
    "fields": [
     "robotics"
@@ -7972,8 +7972,8 @@
    "access": "",
    "selectivity": "open",
    "note": "How to Make (Almost) Anything, distributed across fab labs",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "robotics"
@@ -8004,8 +8004,8 @@
    "access": "",
    "selectivity": "",
    "note": "Build-your-own autonomy platform",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "robotics"
@@ -8036,8 +8036,8 @@
    "access": "",
    "selectivity": "",
    "note": "Degree built around a sponsored systems project",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Project-based",
    "fields": [
     "robotics"
@@ -8068,8 +8068,8 @@
    "access": "",
    "selectivity": "",
    "note": "Fully project-based engineering degree",
-   "mode": "",
-   "mode_src": "",
+   "mode": "hybrid",
+   "mode_src": "page",
    "kind": "Project-based",
    "fields": [
     "robotics"
@@ -8100,8 +8100,8 @@
    "access": "",
    "selectivity": "",
    "note": "Year-long student team builds",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "robotics"
@@ -8132,8 +8132,8 @@
    "access": "",
    "selectivity": "",
    "note": "Studio course, open materials",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Project-based",
    "fields": [
     "robotics"
@@ -8164,8 +8164,8 @@
    "access": "",
    "selectivity": "",
    "note": "Legendary robot-building course",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "robotics"
@@ -8196,8 +8196,8 @@
    "access": "",
    "selectivity": "",
    "note": "Classic project course",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "robotics"
@@ -8228,8 +8228,8 @@
    "access": "",
    "selectivity": "",
    "note": "Project-driven",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "robotics"
@@ -8260,8 +8260,8 @@
    "access": "Free open software",
    "selectivity": "",
    "note": "Simulation-first robot learning",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "robotics"
@@ -8292,8 +8292,8 @@
    "access": "Team and geography rules",
    "selectivity": "",
    "note": "Integrated vision and autonomous robotics",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "robotics"
@@ -8356,8 +8356,8 @@
    "access": "",
    "selectivity": "open",
    "note": "1:10-scale autonomous racing build-and-race curriculum.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "robotics"
@@ -8422,8 +8422,8 @@
    "access": "",
    "selectivity": "",
    "note": "Isaac and OpenUSD courses",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Corporate",
    "fields": [
     "robotics"
@@ -8454,8 +8454,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Free cobot training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Corporate",
    "fields": [
     "robotics"
@@ -8486,8 +8486,8 @@
    "access": "",
    "selectivity": "",
    "note": "Industrial robot training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "robotics"
@@ -8518,8 +8518,8 @@
    "access": "",
    "selectivity": "",
    "note": "Industrial robot training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "robotics"
@@ -8550,8 +8550,8 @@
    "access": "",
    "selectivity": "",
    "note": "Industrial robot training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Corporate",
    "fields": [
     "robotics"
@@ -8582,8 +8582,8 @@
    "access": "",
    "selectivity": "",
    "note": "Industrial robot training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "hybrid",
+   "mode_src": "page",
    "kind": "Corporate",
    "fields": [
     "robotics"
@@ -8614,8 +8614,8 @@
    "access": "",
    "selectivity": "",
    "note": "Automation training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Corporate",
    "fields": [
     "robotics"
@@ -8646,8 +8646,8 @@
    "access": "",
    "selectivity": "",
    "note": "Technician training with community colleges",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "energy",
@@ -8679,8 +8679,8 @@
    "access": "",
    "selectivity": "open",
    "note": "OEM training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "robotics"
@@ -8711,8 +8711,8 @@
    "access": "",
    "selectivity": "",
    "note": "OEM training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "robotics"
@@ -8743,8 +8743,8 @@
    "access": "Paid assessment/certificate paths",
    "selectivity": "",
    "note": "ROS and industrial robotics competencies",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Corporate",
    "fields": [
     "robotics"
@@ -8775,8 +8775,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Isaac/Jetson robotics training.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Corporate",
    "fields": [
     "robotics"
@@ -11047,8 +11047,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Tutorials and workshops",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "quantum"
@@ -11079,8 +11079,8 @@
    "access": "",
    "selectivity": "",
    "note": "Main physics venue for quantum hardware",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "quantum"
@@ -11111,8 +11111,8 @@
    "access": "",
    "selectivity": "",
    "note": "Premier quantum information conference",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "quantum"
@@ -11143,8 +11143,8 @@
    "access": "",
    "selectivity": "",
    "note": "Elite theory programs",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "quantum"
@@ -11175,8 +11175,8 @@
    "access": "Public examples; live events vary",
    "selectivity": "",
    "note": "Quantum ML implementation",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "quantum"
@@ -11207,8 +11207,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Leading venue for quantum computing theory.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "quantum"
@@ -11239,8 +11239,8 @@
    "access": "",
    "selectivity": "",
    "note": "Selective program for high-school students",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Bootcamp",
    "fields": [
     "quantum"
@@ -11271,8 +11271,8 @@
    "access": "Application / registration",
    "selectivity": "",
    "note": "Researcher-led technical quantum lectures",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Bootcamp",
    "fields": [
     "quantum"
@@ -11303,8 +11303,8 @@
    "access": "",
    "selectivity": "",
    "note": "Project-based summer internships",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "quantum"
@@ -11335,8 +11335,8 @@
    "access": "",
    "selectivity": "",
    "note": "Enablement for member organizations",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "quantum"
@@ -11367,8 +11367,8 @@
    "access": "",
    "selectivity": "",
    "note": "Azure Quantum training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "quantum"
@@ -11399,8 +11399,8 @@
    "access": "",
    "selectivity": "",
    "note": "Vendor training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "quantum"
@@ -11431,8 +11431,8 @@
    "access": "",
    "selectivity": "",
    "note": "Annealing and hybrid training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "quantum"
@@ -11463,8 +11463,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Workforce training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Corporate",
    "fields": [
     "quantum"
@@ -11495,8 +11495,8 @@
    "access": "",
    "selectivity": "",
    "note": "Cloud quantum training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "quantum"
@@ -11527,8 +11527,8 @@
    "access": "",
    "selectivity": "",
    "note": "Industry consortium",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "quantum"
@@ -11559,8 +11559,8 @@
    "access": "Free modules; enterprise options",
    "selectivity": "",
    "note": "Industry learning and cloud experiments",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "quantum"
@@ -11591,8 +11591,8 @@
    "access": "Free",
    "selectivity": "",
    "note": "Quantum language and developer stack",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "quantum"
@@ -11623,8 +11623,8 @@
    "access": "Event registration",
    "selectivity": "",
    "note": "Direct hardware practitioner training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Corporate",
    "fields": [
     "quantum"
@@ -11655,8 +11655,8 @@
    "access": "Free docs; hardware quotas vary",
    "selectivity": "",
    "note": "Quantum optimization and annealing workflow",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "quantum"
@@ -11687,8 +11687,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Official Microsoft quantum learning paths.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "quantum"
@@ -13583,8 +13583,8 @@
    "access": "",
    "selectivity": "",
    "note": "Five-day mission design workshop, selective",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "space"
@@ -13647,8 +13647,8 @@
    "access": "",
    "selectivity": "application",
    "note": "Short courses for university students",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "space"
@@ -13711,8 +13711,8 @@
    "access": "",
    "selectivity": "",
    "note": "Week-long workshop",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "space"
@@ -13775,8 +13775,8 @@
    "access": "",
    "selectivity": "",
    "note": "Main smallsat gathering",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "space"
@@ -13807,8 +13807,8 @@
    "access": "",
    "selectivity": "",
    "note": "Annual developer workshop",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "space"
@@ -13839,8 +13839,8 @@
    "access": "",
    "selectivity": "",
    "note": "Largest space congress",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "space"
@@ -13871,8 +13871,8 @@
    "access": "",
    "selectivity": "",
    "note": "Professional venue",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "space"
@@ -13903,8 +13903,8 @@
    "access": "",
    "selectivity": "",
    "note": "Agency-led",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "space"
@@ -13935,8 +13935,8 @@
    "access": "Selective; ESA eligible states",
    "selectivity": "",
    "note": "Space mission communication practicals",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "space"
@@ -13967,8 +13967,8 @@
    "access": "Selective; ESA eligible states",
    "selectivity": "",
    "note": "Satellite navigation engineering",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "space"
@@ -13999,8 +13999,8 @@
    "access": "Selective; ESA eligible states",
    "selectivity": "",
    "note": "Space environment risk and forecasting",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "space"
@@ -14031,8 +14031,8 @@
    "access": "Selective; ESA eligible states",
    "selectivity": "",
    "note": "Assembly; verification; mission simulation",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "space"
@@ -14063,8 +14063,8 @@
    "access": "Selective; ESA eligible states",
    "selectivity": "",
    "note": "Flight hardware testing methods",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "space"
@@ -14095,8 +14095,8 @@
    "access": "Selective; ESA eligible states",
    "selectivity": "",
    "note": "Launch systems; group launch study",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "space"
@@ -14127,8 +14127,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Invitation-based study programs that seed new NASA mission concepts.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "space"
@@ -14159,8 +14159,8 @@
    "access": "",
    "selectivity": "application",
    "note": "Expert-led ESA training workshops for students.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "space"
@@ -14191,8 +14191,8 @@
    "access": "",
    "selectivity": "",
    "note": "CubeSat development training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Bootcamp",
    "fields": [
     "space"
@@ -14223,8 +14223,8 @@
    "access": "",
    "selectivity": "",
    "note": "Iconic immersive program",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Bootcamp",
    "fields": [
     "space"
@@ -14255,8 +14255,8 @@
    "access": "Selective; ESA eligible states",
    "selectivity": "",
    "note": "End-to-end space mission design exercises",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Bootcamp",
    "fields": [
     "space"
@@ -14319,8 +14319,8 @@
    "access": "",
    "selectivity": "application",
    "note": "Free launches for university-built CubeSats",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Project-based",
    "fields": [
     "space"
@@ -14351,8 +14351,8 @@
    "access": "Competitive university team",
    "selectivity": "",
    "note": "Student CubeSat program with ESA review and launch",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Project-based",
    "fields": [
     "space"
@@ -14383,8 +14383,8 @@
    "access": "Competitive student teams",
    "selectivity": "",
    "note": "Student experiments on rockets and balloons",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "space"
@@ -14415,8 +14415,8 @@
    "access": "",
    "selectivity": "",
    "note": "Build and fly sounding rocket payloads",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "space"
@@ -14447,8 +14447,8 @@
    "access": "Competitive project selection",
    "selectivity": "",
    "note": "Student experiments in drop towers, centrifuge and parabolic flights",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Project-based",
    "fields": [
     "space"
@@ -14479,8 +14479,8 @@
    "access": "",
    "selectivity": "",
    "note": "Prototyping with flight opportunities",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Project-based",
    "fields": [
     "space"
@@ -14511,8 +14511,8 @@
    "access": "",
    "selectivity": "",
    "note": "Student spacecraft",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "space"
@@ -14543,8 +14543,8 @@
    "access": "",
    "selectivity": "",
    "note": "Build real satellites",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "space"
@@ -14575,8 +14575,8 @@
    "access": "",
    "selectivity": "",
    "note": "Student rocketry",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "space"
@@ -14607,8 +14607,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Student teams build CubeSats with ESA support through launch.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "space"
@@ -14639,8 +14639,8 @@
    "access": "",
    "selectivity": "application",
    "note": "First student team to launch a rocket past the Kármán line (2019).",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "space"
@@ -14671,8 +14671,8 @@
    "access": "",
    "selectivity": "application",
    "note": "NASA's internal academy with public material",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Corporate",
    "fields": [
     "space"
@@ -14703,8 +14703,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Space systems engineering training for agencies and primes",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Corporate",
    "fields": [
     "space"
@@ -14735,8 +14735,8 @@
    "access": "",
    "selectivity": "",
    "note": "Space workforce training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "space"
@@ -14767,8 +14767,8 @@
    "access": "",
    "selectivity": "",
    "note": "Professional military space education",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "space"
@@ -14799,8 +14799,8 @@
    "access": "",
    "selectivity": "",
    "note": "Agency training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "space"
@@ -14831,8 +14831,8 @@
    "access": "Paid training",
    "selectivity": "",
    "note": "Business and space industry learning",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "space"
@@ -14863,8 +14863,8 @@
    "access": "Eligible students/early career",
    "selectivity": "",
    "note": "ESA specialist masterclasses and simulations",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Corporate",
    "fields": [
     "space"
@@ -16719,8 +16719,8 @@
    "access": "",
    "selectivity": "",
    "note": "Field-defining small meetings",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "biotech"
@@ -16751,8 +16751,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Focused research conferences",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "biotech"
@@ -16783,8 +16783,8 @@
    "access": "",
    "selectivity": "application",
    "note": "European research workshops",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "biotech"
@@ -16847,8 +16847,8 @@
    "access": "",
    "selectivity": "",
    "note": "GATK and computational workshops",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "biotech"
@@ -16879,8 +16879,8 @@
    "access": "",
    "selectivity": "",
    "note": "Running since 1960",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "biotech"
@@ -16911,8 +16911,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Main synthetic biology industry conference",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "biotech"
@@ -16943,8 +16943,8 @@
    "access": "Competitive training enrollment",
    "selectivity": "highly selective",
    "note": "Most prestigious short courses",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "biotech"
@@ -16975,8 +16975,8 @@
    "access": "",
    "selectivity": "application",
    "note": "Elite research meetings",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "biotech"
@@ -17007,8 +17007,8 @@
    "access": "Application and course fee",
    "selectivity": "",
    "note": "Researcher-led genomic pipelines",
-   "mode": "",
-   "mode_src": "",
+   "mode": "hybrid",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "biotech"
@@ -17039,8 +17039,8 @@
    "access": "Team/event registration",
    "selectivity": "",
    "note": "Project presentation and feedback",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "biotech"
@@ -17071,8 +17071,8 @@
    "access": "",
    "selectivity": "application",
    "note": "Hands-on courses at Europe's flagship life sciences lab.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "biotech"
@@ -17103,8 +17103,8 @@
    "access": "",
    "selectivity": "",
    "note": "Eight-week lab operations training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Bootcamp",
    "fields": [
     "biotech"
@@ -17135,8 +17135,8 @@
    "access": "",
    "selectivity": "",
    "note": "Process technician certificate course",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Bootcamp",
    "fields": [
     "biotech"
@@ -17167,8 +17167,8 @@
    "access": "",
    "selectivity": "",
    "note": "Nine-month lab technician training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Bootcamp",
    "fields": [
     "biotech"
@@ -17199,8 +17199,8 @@
    "access": "",
    "selectivity": "",
    "note": "Community lab intensive",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Bootcamp",
    "fields": [
     "biotech"
@@ -17231,8 +17231,8 @@
    "access": "Competitive course admission; tuition",
    "selectivity": "",
    "note": "Wet/dry lab workshops and analysis critique",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Bootcamp",
    "fields": [
     "biotech"
@@ -17263,8 +17263,8 @@
    "access": "Competitive; tuition",
    "selectivity": "",
    "note": "Research-grade genome data analysis",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Bootcamp",
    "fields": [
     "biotech"
@@ -17295,8 +17295,8 @@
    "access": "Competitive; tuition",
    "selectivity": "",
    "note": "Hands-on molecular engineering",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Bootcamp",
    "fields": [
     "biotech"
@@ -17327,8 +17327,8 @@
    "access": "Competitive; tuition",
    "selectivity": "",
    "note": "Real single-cell and spatial datasets",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Bootcamp",
    "fields": [
     "biotech"
@@ -17359,8 +17359,8 @@
    "access": "Competitive; tuition",
    "selectivity": "",
    "note": "Mass-spec analysis and experimental design",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Bootcamp",
    "fields": [
     "biotech"
@@ -17391,8 +17391,8 @@
    "access": "Competitive; tuition",
    "selectivity": "",
    "note": "Genetics laboratory projects",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Bootcamp",
    "fields": [
     "biotech"
@@ -17423,8 +17423,8 @@
    "access": "Competitive; tuition",
    "selectivity": "",
    "note": "Experimental epigenetics methods",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Bootcamp",
    "fields": [
     "biotech"
@@ -17455,8 +17455,8 @@
    "access": "",
    "selectivity": "open",
    "note": "cGMP pilot-scale facility training used by biomanufacturers.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "hybrid",
+   "mode_src": "page",
    "kind": "Bootcamp",
    "fields": [
     "biotech"
@@ -17487,8 +17487,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Intensive coding/data bootcamps widely used in life sciences.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Bootcamp",
    "fields": [
     "biotech"
@@ -17519,8 +17519,8 @@
    "access": "",
    "selectivity": "",
    "note": "Distributed hands-on synthetic biology course",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "biotech"
@@ -17551,8 +17551,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Ten-month need-finding and invention program",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Project-based",
    "fields": [
     "biotech",
@@ -17584,8 +17584,8 @@
    "access": "",
    "selectivity": "open",
    "note": "First community biolab",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "biotech"
@@ -17616,8 +17616,8 @@
    "access": "",
    "selectivity": "",
    "note": "Community biolab",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Project-based",
    "fields": [
     "biotech"
@@ -17680,8 +17680,8 @@
    "access": "",
    "selectivity": "application",
    "note": "Art and design student projects with biotech",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "biotech"
@@ -17712,8 +17712,8 @@
    "access": "Selective course registration",
    "selectivity": "",
    "note": "Use modern research instruments",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Project-based",
    "fields": [
     "biotech"
@@ -17744,8 +17744,8 @@
    "access": "School club and sponsor",
    "selectivity": "",
    "note": "Project-based supervised bioengineering",
-   "mode": "",
-   "mode_src": "",
+   "mode": "hybrid",
+   "mode_src": "page",
    "kind": "Project-based",
    "fields": [
     "biotech"
@@ -17776,8 +17776,8 @@
    "access": "Open parts registry; lab needs access",
    "selectivity": "",
    "note": "Design reusable biological systems",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "biotech"
@@ -17808,8 +17808,8 @@
    "access": "",
    "selectivity": "",
    "note": "Reference bioprocess training facility",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Corporate",
    "fields": [
     "biotech"
@@ -17840,8 +17840,8 @@
    "access": "",
    "selectivity": "",
    "note": "NIBRT-licensed US training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "hybrid",
+   "mode_src": "page",
    "kind": "Corporate",
    "fields": [
     "biotech"
@@ -17872,8 +17872,8 @@
    "access": "",
    "selectivity": "",
    "note": "Vendor bioprocess training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "biotech"
@@ -17904,8 +17904,8 @@
    "access": "",
    "selectivity": "",
    "note": "Biomanufacturing institute training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "biotech"
@@ -17936,8 +17936,8 @@
    "access": "",
    "selectivity": "",
    "note": "Tissue manufacturing training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "biotech"
@@ -17968,8 +17968,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Regulatory and development training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "biotech"
@@ -18000,8 +18000,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Pharmaceutical engineering training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Corporate",
    "fields": [
     "biotech"
@@ -18032,8 +18032,8 @@
    "access": "",
    "selectivity": "",
    "note": "Corporate biotech literacy",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "biotech"
@@ -18064,8 +18064,8 @@
    "access": "",
    "selectivity": "",
    "note": "GMP training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "biotech"
@@ -18096,8 +18096,8 @@
    "access": "Competitive employment",
    "selectivity": "",
    "note": "Applied sequencing technologies",
-   "mode": "",
-   "mode_src": "",
+   "mode": "hybrid",
+   "mode_src": "page",
    "kind": "Corporate",
    "fields": [
     "biotech"
@@ -18128,8 +18128,8 @@
    "access": "Customers and open resources",
    "selectivity": "",
    "note": "Industry sequencing workflow practice",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Corporate",
    "fields": [
     "biotech"
@@ -19825,8 +19825,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Two-week project workshop on Friday Harbor",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "neurotech"
@@ -19857,8 +19857,8 @@
    "access": "",
    "selectivity": "",
    "note": "Hands-on training on Neuropixels probes",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "neurotech"
@@ -19889,8 +19889,8 @@
    "access": "",
    "selectivity": "",
    "note": "Main systems neuroscience meeting",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "neurotech"
@@ -19921,8 +19921,8 @@
    "access": "",
    "selectivity": "",
    "note": "Largest neuroscience meeting",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "neurotech"
@@ -19953,8 +19953,8 @@
    "access": "Conference registration",
    "selectivity": "",
    "note": "Main BCI research meeting",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "neurotech"
@@ -19985,8 +19985,8 @@
    "access": "",
    "selectivity": "",
    "note": "Neural engineering venue",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "neurotech"
@@ -20017,8 +20017,8 @@
    "access": "",
    "selectivity": "",
    "note": "Month-long school in Cape Town",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "neurotech"
@@ -20049,8 +20049,8 @@
    "access": "",
    "selectivity": "",
    "note": "Largest neuroscience venue",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "neurotech"
@@ -20081,8 +20081,8 @@
    "access": "",
    "selectivity": "",
    "note": "Elite short courses",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "neurotech"
@@ -20113,8 +20113,8 @@
    "access": "Open workshop registration",
    "selectivity": "",
    "note": "Peer-to-peer open neuro research sprints",
-   "mode": "",
-   "mode_src": "",
+   "mode": "hybrid",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "neurotech"
@@ -20145,8 +20145,8 @@
    "access": "Event registration",
    "selectivity": "",
    "note": "Advanced reproducible EEG methods",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "neurotech"
@@ -20177,8 +20177,8 @@
    "access": "",
    "selectivity": "application",
    "note": "European counterpart to Telluride.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "neurotech"
@@ -20209,8 +20209,8 @@
    "access": "",
    "selectivity": "application",
    "note": "Two-week neuroimaging and data science institute",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Bootcamp",
    "fields": [
     "neurotech"
@@ -20241,8 +20241,8 @@
    "access": "Competitive course admission; tuition",
    "selectivity": "",
    "note": "Advanced experimental neuroscience",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Bootcamp",
    "fields": [
     "neurotech"
@@ -20273,8 +20273,8 @@
    "access": "Competitive course admission; tuition",
    "selectivity": "",
    "note": "Electrophysiology laboratory experiments",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Bootcamp",
    "fields": [
     "neurotech"
@@ -20337,8 +20337,8 @@
    "access": "Competitive course admission; tuition",
    "selectivity": "",
    "note": "Neural imaging experimental methods",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Bootcamp",
    "fields": [
     "neurotech"
@@ -20369,8 +20369,8 @@
    "access": "Open events",
    "selectivity": "",
    "note": "Four-week project-based school",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "neurotech"
@@ -20401,8 +20401,8 @@
    "access": "",
    "selectivity": "",
    "note": "Student teams building BCI projects",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "neurotech"
@@ -20433,8 +20433,8 @@
    "access": "Open-source community",
    "selectivity": "",
    "note": "Open hardware projects",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "neurotech"
@@ -20465,8 +20465,8 @@
    "access": "",
    "selectivity": "",
    "note": "Low-cost electrophysiology kits",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "neurotech"
@@ -20497,8 +20497,8 @@
    "access": "Free",
    "selectivity": "",
    "note": "Reproducible biosignal pipelines",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "neurotech"
@@ -20529,8 +20529,8 @@
    "access": "Hardware purchase",
    "selectivity": "",
    "note": "Measure spikes; hands-on physiology",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "neurotech"
@@ -20561,8 +20561,8 @@
    "access": "Hardware purchase",
    "selectivity": "",
    "note": "Record biosignals; reproducible experiments",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "neurotech"
@@ -20593,8 +20593,8 @@
    "access": "Open materials; cohort supervised",
    "selectivity": "",
    "note": "Team neural modeling and presentation",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "neurotech"
@@ -20625,8 +20625,8 @@
    "access": "",
    "selectivity": "",
    "note": "Clinician and engineer training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "neurotech"
@@ -20657,8 +20657,8 @@
    "access": "",
    "selectivity": "",
    "note": "Neuromodulation training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "neurotech"
@@ -20689,8 +20689,8 @@
    "access": "",
    "selectivity": "",
    "note": "EEG methods training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "neurotech"
@@ -20721,8 +20721,8 @@
    "access": "Free guides; hardware purchased",
    "selectivity": "",
    "note": "Neurotech lab technician practical training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "neurotech"
@@ -20753,8 +20753,8 @@
    "access": "Training / event registration",
    "selectivity": "",
    "note": "Neural signal hardware and BCI workflows",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "neurotech"
@@ -22996,8 +22996,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Top circuits conference",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "semiconductors"
@@ -23028,8 +23028,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Top devices conference",
-   "mode": "",
-   "mode_src": "",
+   "mode": "hybrid",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "semiconductors"
@@ -23060,8 +23060,8 @@
    "access": "",
    "selectivity": "",
    "note": "Technology and circuits",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "semiconductors"
@@ -23092,8 +23092,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Processor architecture",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "semiconductors"
@@ -23124,8 +23124,8 @@
    "access": "",
    "selectivity": "",
    "note": "Main EDA conference",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "semiconductors"
@@ -23156,8 +23156,8 @@
    "access": "",
    "selectivity": "",
    "note": "Main equipment and materials show",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "semiconductors"
@@ -23188,8 +23188,8 @@
    "access": "",
    "selectivity": "",
    "note": "Student research conference with industry",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "semiconductors"
@@ -23220,8 +23220,8 @@
    "access": "",
    "selectivity": "",
    "note": "Roadmap briefings",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "semiconductors"
@@ -23252,8 +23252,8 @@
    "access": "",
    "selectivity": "",
    "note": "Leading semiconductor R&D",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "semiconductors"
@@ -23284,8 +23284,8 @@
    "access": "Paid enterprise / individual",
    "selectivity": "",
    "note": "Industry association",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "semiconductors"
@@ -23316,8 +23316,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Top-tier joint technology+circuits symposium.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "semiconductors"
@@ -23348,8 +23348,8 @@
    "access": "",
    "selectivity": "open",
    "note": "The lithography industry's flagship meeting (ASML, imec, TSMC EUV work).",
-   "mode": "",
-   "mode_src": "",
+   "mode": "hybrid",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "semiconductors"
@@ -23380,8 +23380,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Premier EDA/chip-design conference.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "semiconductors"
@@ -23412,8 +23412,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "26 selected early-career designers; 1:1 mentoring and sponsored ISSCC registration.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "semiconductors"
@@ -23477,8 +23477,8 @@
    "access": "",
    "selectivity": "",
    "note": "Two-week technician training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Bootcamp",
    "fields": [
     "semiconductors"
@@ -23541,8 +23541,8 @@
    "access": "",
    "selectivity": "",
    "note": "NSF-funded experiential training starting 2026",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Bootcamp",
    "fields": [
     "semiconductors"
@@ -23573,8 +23573,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Two-week technician bootcamp",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Bootcamp",
    "fields": [
     "semiconductors"
@@ -23605,8 +23605,8 @@
    "access": "",
    "selectivity": "",
    "note": "Eight-week summer training in chip design and fabrication",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Bootcamp",
    "fields": [
     "semiconductors"
@@ -23669,8 +23669,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Cheapest route to real silicon for learners",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "semiconductors"
@@ -23701,8 +23701,8 @@
    "access": "",
    "selectivity": "",
    "note": "Class that ends in a real tapeout",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "semiconductors"
@@ -23733,8 +23733,8 @@
    "access": "",
    "selectivity": "",
    "note": "Class that ends in a real tapeout",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "semiconductors"
@@ -23765,8 +23765,8 @@
    "access": "",
    "selectivity": "",
    "note": "Free fabrication for open-source designs",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "semiconductors"
@@ -23829,8 +23829,8 @@
    "access": "Free",
    "selectivity": "",
    "note": "Digital circuit physical implementation",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "semiconductors"
@@ -23861,8 +23861,8 @@
    "access": "",
    "selectivity": "application",
    "note": "EU-funded service giving universities low-cost tapeouts at TSMC, GF, IHP etc.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "semiconductors"
@@ -23925,8 +23925,8 @@
    "access": "",
    "selectivity": "",
    "note": "EDA training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "semiconductors"
@@ -23957,8 +23957,8 @@
    "access": "",
    "selectivity": "open",
    "note": "EDA training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Corporate",
    "fields": [
     "semiconductors"
@@ -23989,8 +23989,8 @@
    "access": "",
    "selectivity": "",
    "note": "EDA training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "semiconductors"
@@ -24053,8 +24053,8 @@
    "access": "",
    "selectivity": "",
    "note": "Onboarding center for new engineers",
-   "mode": "",
-   "mode_src": "",
+   "mode": "hybrid",
+   "mode_src": "page",
    "kind": "Corporate",
    "fields": [
     "semiconductors"
@@ -24085,8 +24085,8 @@
    "access": "",
    "selectivity": "",
    "note": "Lithography system training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "semiconductors"
@@ -24117,8 +24117,8 @@
    "access": "",
    "selectivity": "",
    "note": "Teaching kits and courses",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Corporate",
    "fields": [
     "semiconductors"
@@ -24181,8 +24181,8 @@
    "access": "",
    "selectivity": "",
    "note": "Equipment training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "semiconductors"
@@ -24213,8 +24213,8 @@
    "access": "",
    "selectivity": "",
    "note": "Equipment training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "semiconductors"
@@ -24245,8 +24245,8 @@
    "access": "Paid enterprise / individual",
    "selectivity": "",
    "note": "Industry semiconductor training catalogue",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "semiconductors"
@@ -24309,8 +24309,8 @@
    "access": "Customer/academic access",
    "selectivity": "",
    "note": "Professional EDA tool training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "semiconductors"
@@ -24341,8 +24341,8 @@
    "access": "Customers; Cadence support account",
    "selectivity": "",
    "note": "Physical layout professional verification",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Corporate",
    "fields": [
     "semiconductors"
@@ -24373,8 +24373,8 @@
    "access": "Paid industry training",
    "selectivity": "",
    "note": "Role-specific semiconductor workforce competence",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "semiconductors"
@@ -24405,8 +24405,8 @@
    "access": "Customer access",
    "selectivity": "",
    "note": "Design software workflow mastery",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "semiconductors"
@@ -24437,8 +24437,8 @@
    "access": "Free public materials",
    "selectivity": "",
    "note": "Understanding scanner and lithography process",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "semiconductors"
@@ -24469,8 +24469,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Official training for the #1 EDA vendor's tools.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Corporate",
    "fields": [
     "semiconductors"
@@ -26806,8 +26806,8 @@
    "access": "",
    "selectivity": "",
    "note": "Main gathering for early-stage energy technology",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "energy"
@@ -26838,8 +26838,8 @@
    "access": "",
    "selectivity": "",
    "note": "Open lecture series tied to SULI",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "energy"
@@ -26870,8 +26870,8 @@
    "access": "",
    "selectivity": "application",
    "note": "Annual fusion school",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "energy"
@@ -26934,8 +26934,8 @@
    "access": "",
    "selectivity": "",
    "note": "International schools",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "energy"
@@ -26966,8 +26966,8 @@
    "access": "",
    "selectivity": "",
    "note": "Largest student-run energy conference",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "energy"
@@ -26998,8 +26998,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Battery and electrochemistry courses",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "energy"
@@ -27030,8 +27030,8 @@
    "access": "",
    "selectivity": "",
    "note": "Main plasma physics meeting",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "energy"
@@ -27094,8 +27094,8 @@
    "access": "Event registration",
    "selectivity": "",
    "note": "Current research interpreted by experts",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "energy"
@@ -27126,8 +27126,8 @@
    "access": "Stanford/visiting student enrollment",
    "selectivity": "",
    "note": "Lectures; problem sets; field trips",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "energy"
@@ -27158,8 +27158,8 @@
    "access": "",
    "selectivity": "application",
    "note": "Entrepreneurship and innovation training for students",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Bootcamp",
    "fields": [
     "energy"
@@ -27190,8 +27190,8 @@
    "access": "",
    "selectivity": "",
    "note": "Two-week design and entrepreneurship program",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Bootcamp",
    "fields": [
     "energy"
@@ -27222,8 +27222,8 @@
    "access": "",
    "selectivity": "",
    "note": "Lab-yard PV training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Bootcamp",
    "fields": [
     "energy"
@@ -27254,8 +27254,8 @@
    "access": "",
    "selectivity": "",
    "note": "Entry solar workforce training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Bootcamp",
    "fields": [
     "energy"
@@ -27286,8 +27286,8 @@
    "access": "Program tuition and enrollment",
    "selectivity": "",
    "note": "Energy sector strategy and technology",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Bootcamp",
    "fields": [
     "energy"
@@ -27318,8 +27318,8 @@
    "access": "",
    "selectivity": "",
    "note": "Grants for student teams to prototype energy technology",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "energy"
@@ -27418,8 +27418,8 @@
    "access": "",
    "selectivity": "",
    "note": "Utility industry training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "energy"
@@ -27450,8 +27450,8 @@
    "access": "",
    "selectivity": "application",
    "note": "US nuclear plant training standards body",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "energy"
@@ -27482,8 +27482,8 @@
    "access": "",
    "selectivity": "",
    "note": "Main US pipeline of reactor operators",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "energy"
@@ -27514,8 +27514,8 @@
    "access": "",
    "selectivity": "",
    "note": "Power systems training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "energy"
@@ -27546,8 +27546,8 @@
    "access": "",
    "selectivity": "",
    "note": "Free energy management courses",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "energy"
@@ -27610,8 +27610,8 @@
    "access": "Paid professional program",
    "selectivity": "",
    "note": "Sector specialist skill pathways",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "energy"
@@ -27642,8 +27642,8 @@
    "access": "",
    "selectivity": "application",
    "note": "Utility-funded R&D institute whose training is used across the power and nuclear industry.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "energy"
@@ -27674,8 +27674,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Benchmark training in grid protection from the leading relay maker.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "energy"
@@ -29467,8 +29467,8 @@
    "access": "",
    "selectivity": "",
    "note": "Main materials meeting",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "nanotech"
@@ -29499,8 +29499,8 @@
    "access": "",
    "selectivity": "",
    "note": "Nanotechnology conference",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "nanotech"
@@ -29531,8 +29531,8 @@
    "access": "",
    "selectivity": "",
    "note": "Small technical workshops",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "nanotech"
@@ -29563,8 +29563,8 @@
    "access": "",
    "selectivity": "",
    "note": "Self-assembly and DNA nanotechnology meeting",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "nanotech"
@@ -29595,8 +29595,8 @@
    "access": "",
    "selectivity": "",
    "note": "Nanofabrication conference",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "nanotech"
@@ -29691,8 +29691,8 @@
    "access": "",
    "selectivity": "",
    "note": "Microfabrication short courses",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "nanotech"
@@ -29723,8 +29723,8 @@
    "access": "",
    "selectivity": "",
    "note": "Elite",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "nanotech"
@@ -29755,8 +29755,8 @@
    "access": "",
    "selectivity": "",
    "note": "Leading venue",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "nanotech"
@@ -29787,8 +29787,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Largest materials/nano meeting worldwide; tutorials by leading researchers.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Workshop",
    "fields": [
     "nanotech"
@@ -29883,8 +29883,8 @@
    "access": "",
    "selectivity": "",
    "note": "Technician education network",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Bootcamp",
    "fields": [
     "nanotech"
@@ -29947,8 +29947,8 @@
    "access": "Event registration",
    "selectivity": "",
    "note": "Hands-on devices, microscopy and fabrication",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "nanotech"
@@ -29979,8 +29979,8 @@
    "access": "Enrolled engineering students",
    "selectivity": "",
    "note": "Team design and test of nanoscale technologies",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Project-based",
    "fields": [
     "nanotech"
@@ -30011,8 +30011,8 @@
    "access": "Open or free account",
    "selectivity": "",
    "note": "Simulation artifacts and nanoscale modeling",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Project-based",
    "fields": [
     "nanotech"
@@ -30043,8 +30043,8 @@
    "access": "Authorized research participants",
    "selectivity": "",
    "note": "Physical nanofabrication and measurement",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "nanotech"
@@ -30075,8 +30075,8 @@
    "access": "Enrolled students",
    "selectivity": "",
    "note": "Research and design of nanoscale systems",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "nanotech"
@@ -30107,8 +30107,8 @@
    "access": "Enrolled research students or users",
    "selectivity": "",
    "note": "Research-grade prototype development",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Project-based",
    "fields": [
     "nanotech"
@@ -30173,8 +30173,8 @@
    "access": "",
    "selectivity": "",
    "note": "Instrument training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Corporate",
    "fields": [
     "nanotech"
@@ -30205,8 +30205,8 @@
    "access": "",
    "selectivity": "",
    "note": "Instrument training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "nanotech"
@@ -30237,8 +30237,8 @@
    "access": "",
    "selectivity": "",
    "note": "Instrument training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "nanotech"
@@ -30269,8 +30269,8 @@
    "access": "",
    "selectivity": "",
    "note": "AFM training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "nanotech"
@@ -30301,8 +30301,8 @@
    "access": "",
    "selectivity": "",
    "note": "Instrument training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "nanotech"
@@ -30333,8 +30333,8 @@
    "access": "Paid and open events",
    "selectivity": "",
    "note": "Tool and measurement workforce learning",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "nanotech"
@@ -30365,8 +30365,8 @@
    "access": "Registration and fee",
    "selectivity": "",
    "note": "Industry-focused nano process demonstrations",
-   "mode": "",
-   "mode_src": "",
+   "mode": "hybrid",
+   "mode_src": "page",
    "kind": "Corporate",
    "fields": [
     "nanotech"
@@ -30397,8 +30397,8 @@
    "access": "Fee / SEMI membership benefits",
    "selectivity": "",
    "note": "Manufacturing safety and production process training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "nanotech"
@@ -30429,8 +30429,8 @@
    "access": "User eligibility and fees",
    "selectivity": "",
    "note": "Operational nanofab expertise",
-   "mode": "",
-   "mode_src": "",
+   "mode": "hybrid",
+   "mode_src": "page",
    "kind": "Corporate",
    "fields": [
     "nanotech"
@@ -31199,8 +31199,8 @@
    "access": "Competitive application",
    "selectivity": "highly selective",
    "note": "Full-time AI safety research fellowship",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "ai"
@@ -31231,8 +31231,8 @@
    "access": "Competitive nominations",
    "selectivity": "highly selective",
    "note": "PhD funding with a Google research mentor",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "ai",
@@ -31264,8 +31264,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "PhD fellowship with Apple mentor",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "ai"
@@ -31296,8 +31296,8 @@
    "access": "Competitive application",
    "selectivity": "highly selective",
    "note": "PhD fellowship",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Fellowship",
    "fields": [
     "ai",
@@ -31330,8 +31330,8 @@
    "access": "",
    "selectivity": "",
    "note": "PhD funding for safety research",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Fellowship",
    "fields": [
     "ai"
@@ -31362,8 +31362,8 @@
    "access": "",
    "selectivity": "",
    "note": "Early-career research funding",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "ai"
@@ -31394,8 +31394,8 @@
    "access": "",
    "selectivity": "",
    "note": "Independent postdoc at the AI and neuroscience interface",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "ai"
@@ -31426,8 +31426,8 @@
    "access": "",
    "selectivity": "",
    "note": "Full-time research apprenticeship for non-traditional backgrounds",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "ai"
@@ -31458,8 +31458,8 @@
    "access": "",
    "selectivity": "",
    "note": "Places technologists in US AI policy roles",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Fellowship",
    "fields": [
     "ai"
@@ -31490,8 +31490,8 @@
    "access": "",
    "selectivity": "",
    "note": "AI policy research fellowship",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "ai"
@@ -31522,8 +31522,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Selective PhD fellowship",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Fellowship",
    "fields": [
     "ai"
@@ -31554,8 +31554,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "AI applied to science, top universities",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "ai"
@@ -31586,8 +31586,8 @@
    "access": "",
    "selectivity": "",
    "note": "Top STEM PhD fellowship",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "quantum",
@@ -31619,8 +31619,8 @@
    "access": "",
    "selectivity": "",
    "note": "Fast grants for exceptional young talent",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "ai"
@@ -31651,8 +31651,8 @@
    "access": "Competitive application",
    "selectivity": "",
    "note": "Interdisciplinary AI research funding",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "ai"
@@ -32515,8 +32515,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Most selective general accelerator; majority of recent batches are AI",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "ai",
@@ -32555,8 +32555,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Twelve-week program with investment",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "ai"
@@ -32587,8 +32587,8 @@
    "access": "",
    "selectivity": "",
    "note": "Twelve-week live-in program for repeat founders",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "ai"
@@ -32619,8 +32619,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Pre-idea community with funding",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "ai"
@@ -32651,8 +32651,8 @@
    "access": "",
    "selectivity": "",
    "note": "AI-native founder program",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "ai"
@@ -32683,8 +32683,8 @@
    "access": "Competitive venture selection",
    "selectivity": "highly selective",
    "note": "Batch program for AI-native products; confirm current batch",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "ai"
@@ -32715,8 +32715,8 @@
    "access": "",
    "selectivity": "",
    "note": "Small selective cohort",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "ai"
@@ -32747,8 +32747,8 @@
    "access": "",
    "selectivity": "application",
    "note": "Free startup program with compute and go-to-market support",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "ai"
@@ -32779,8 +32779,8 @@
    "access": "",
    "selectivity": "application",
    "note": "Equity-free program",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "ai"
@@ -32811,8 +32811,8 @@
    "access": "",
    "selectivity": "",
    "note": "Equity-free program with credits",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "ai"
@@ -32843,8 +32843,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Talent-first co-founder matching",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "ai"
@@ -32875,8 +32875,8 @@
    "access": "",
    "selectivity": "",
    "note": "Selective accelerator for exceptional engineers",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "ai"
@@ -32907,8 +32907,8 @@
    "access": "",
    "selectivity": "",
    "note": "Sequoia-run founder program",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "ai"
@@ -32939,8 +32939,8 @@
    "access": "Competitive founders",
    "selectivity": "",
    "note": "High-intensity applied AI startup creation",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "ai"
@@ -32971,8 +32971,8 @@
    "access": "Competitive founders",
    "selectivity": "",
    "note": "Build-focused founder residency",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "ai"
@@ -33003,8 +33003,8 @@
    "access": "",
    "selectivity": "application",
    "note": "University-based program known for early AI companies.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "ai"
@@ -34350,8 +34350,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Benchmark for abstraction and reasoning",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "ai"
@@ -34382,8 +34382,8 @@
    "access": "Competitive challenge rules",
    "selectivity": "open",
    "note": "Research competitions",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Competition",
    "fields": [
     "ai"
@@ -34414,8 +34414,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Prize for AI solving olympiad math",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "ai"
@@ -34446,8 +34446,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "High-school olympiad",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "ai"
@@ -34478,8 +34478,8 @@
    "access": "",
    "selectivity": "open",
    "note": "ML to read carbonized scrolls",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Competition",
    "fields": [
     "ai"
@@ -34510,8 +34510,8 @@
    "access": "Public benchmark code",
    "selectivity": "",
    "note": "Systems benchmark competition",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "ai"
@@ -34542,8 +34542,8 @@
    "access": "",
    "selectivity": "",
    "note": "Social-impact data science competitions",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Competition",
    "fields": [
     "ai"
@@ -34574,8 +34574,8 @@
    "access": "",
    "selectivity": "",
    "note": "Weekend AI safety research hackathons",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Competition",
    "fields": [
     "ai"
@@ -34606,8 +34606,8 @@
    "access": "",
    "selectivity": "",
    "note": "Red-teaming competitions",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "ai"
@@ -34638,8 +34638,8 @@
    "access": "",
    "selectivity": "",
    "note": "Long-running AI programming competition",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "ai"
@@ -34670,8 +34670,8 @@
    "access": "Open; rules vary",
    "selectivity": "open",
    "note": "Research and industry challenges",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Competition",
    "fields": [
     "ai"
@@ -34702,8 +34702,8 @@
    "access": "",
    "selectivity": "",
    "note": "Social-impact ML competitions",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "ai"
@@ -34734,8 +34734,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Large-prize challenge for open-source AI coding agents.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "ai"
@@ -34766,8 +34766,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Social-impact ML competitions incl. federal agency challenges.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Competition",
    "fields": [
     "ai"
@@ -35803,8 +35803,8 @@
    "access": "",
    "selectivity": "",
    "note": "Credit-bearing graduate courses",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Professional development",
    "fields": [
     "ai"
@@ -35835,8 +35835,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Short-program certificate",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Professional development",
    "fields": [
     "ai"
@@ -35867,8 +35867,8 @@
    "access": "",
    "selectivity": "",
    "note": "Executive course",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Professional development",
    "fields": [
     "ai"
@@ -35899,8 +35899,8 @@
    "access": "",
    "selectivity": "",
    "note": "Executive courses",
-   "mode": "",
-   "mode_src": "",
+   "mode": "hybrid",
+   "mode_src": "page",
    "kind": "Professional development",
    "fields": [
     "ai"
@@ -35931,8 +35931,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Executive course",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Professional development",
    "fields": [
     "ai"
@@ -35963,8 +35963,8 @@
    "access": "",
    "selectivity": "",
    "note": "Policy and executive AI education",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Professional development",
    "fields": [
     "ai"
@@ -35995,8 +35995,8 @@
    "access": "",
    "selectivity": "",
    "note": "Executive courses",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Professional development",
    "fields": [
     "ai"
@@ -36059,8 +36059,8 @@
    "access": "",
    "selectivity": "",
    "note": "Wharton executive education",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Professional development",
    "fields": [
     "ai"
@@ -36091,8 +36091,8 @@
    "access": "",
    "selectivity": "",
    "note": "Kellogg executive education",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Professional development",
    "fields": [
     "ai"
@@ -36831,8 +36831,8 @@
    "access": "",
    "selectivity": "",
    "note": "Master's fellowship with internship and mentoring",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Fellowship",
    "fields": [
     "robotics"
@@ -36863,8 +36863,8 @@
    "access": "",
    "selectivity": "",
    "note": "PhD fellowship",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "robotics"
@@ -36895,8 +36895,8 @@
    "access": "",
    "selectivity": "",
    "note": "Five-year PhD funding in applied sciences; among the most selective",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "robotics",
@@ -36932,8 +36932,8 @@
    "access": "Competitive award; citizenship criteria",
    "selectivity": "",
    "note": "Flagship US graduate research fellowship",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "robotics",
@@ -36966,8 +36966,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "DoD-funded PhD fellowship",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "semiconductors",
@@ -37000,8 +37000,8 @@
    "access": "",
    "selectivity": "",
    "note": "Postdoc year pivoting into a new discipline",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "robotics",
@@ -37034,8 +37034,8 @@
    "access": "",
    "selectivity": "",
    "note": "Grant to build instead of attending college",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "robotics",
@@ -37067,8 +37067,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Two-year funded fellowship for scientist-founders",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "robotics",
@@ -37101,8 +37101,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Selective PhD award",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "semiconductors",
@@ -37134,8 +37134,8 @@
    "access": "",
    "selectivity": "",
    "note": "Selective",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "robotics"
@@ -37166,8 +37166,8 @@
    "access": "Competitive summer research selection",
    "selectivity": "",
    "note": "Mentored robotics research and presentation",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "robotics"
@@ -37198,8 +37198,8 @@
    "access": "Competitive society grants",
    "selectivity": "",
    "note": "Exposure to research and expert community",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Fellowship",
    "fields": [
     "robotics"
@@ -38161,8 +38161,8 @@
    "access": "",
    "selectivity": "",
    "note": "Three-month equity-free program for European startups",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "robotics"
@@ -38193,8 +38193,8 @@
    "access": "",
    "selectivity": "",
    "note": "Four-week technical and business program",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "robotics"
@@ -38225,8 +38225,8 @@
    "access": "",
    "selectivity": "",
    "note": "Support program for healthcare robotics startups",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "robotics"
@@ -38257,8 +38257,8 @@
    "access": "",
    "selectivity": "",
    "note": "Non-dilutive program; ran 2024 and 2025 cohorts, confirm next cohort",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "robotics"
@@ -38289,8 +38289,8 @@
    "access": "",
    "selectivity": "",
    "note": "Pittsburgh robotics accelerator",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "robotics"
@@ -38321,8 +38321,8 @@
    "access": "",
    "selectivity": "",
    "note": "Incubator in the Danish robotics cluster",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "robotics"
@@ -38353,8 +38353,8 @@
    "access": "",
    "selectivity": "",
    "note": "Objectives-based mentoring in science-venture streams; no fees or equity",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "nanotech",
@@ -38387,8 +38387,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Tough-tech venture building with lab infrastructure",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "robotics",
@@ -38422,8 +38422,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Leading hard-tech accelerator",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "robotics",
@@ -38457,8 +38457,8 @@
    "access": "",
    "selectivity": "",
    "note": "Robotics hardware accelerator",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "robotics"
@@ -38489,8 +38489,8 @@
    "access": "",
    "selectivity": "",
    "note": "Robotics startup support",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "robotics"
@@ -38521,8 +38521,8 @@
    "access": "",
    "selectivity": "application",
    "note": "World's largest independent robotics innovation hub.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "robotics"
@@ -39388,8 +39388,8 @@
    "access": "",
    "selectivity": "application",
    "note": "Largest robotics competition",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "robotics"
@@ -39420,8 +39420,8 @@
    "access": "",
    "selectivity": "",
    "note": "Grand, Robotics and SubT challenges; periodic",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "robotics"
@@ -39452,8 +39452,8 @@
    "access": "Age and team eligibility",
    "selectivity": "open",
    "note": "Main pipeline into robotics engineering",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "robotics"
@@ -39484,8 +39484,8 @@
    "access": "",
    "selectivity": "application",
    "note": "Collegiate rover competition",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "robotics"
@@ -39516,8 +39516,8 @@
    "access": "",
    "selectivity": "",
    "note": "Collegiate rover competition",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Competition",
    "fields": [
     "robotics"
@@ -39548,8 +39548,8 @@
    "access": "",
    "selectivity": "",
    "note": "Autonomous maritime competitions",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "robotics"
@@ -39580,8 +39580,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "University autonomous racing",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "robotics"
@@ -39612,8 +39612,8 @@
    "access": "",
    "selectivity": "",
    "note": "Small-scale autonomous racing",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "robotics"
@@ -39644,8 +39644,8 @@
    "access": "",
    "selectivity": "",
    "note": "High-prize international robotics challenge",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "robotics"
@@ -39676,8 +39676,8 @@
    "access": "",
    "selectivity": "",
    "note": "Manipulation and navigation challenges",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Competition",
    "fields": [
     "robotics"
@@ -39708,8 +39708,8 @@
    "access": "",
    "selectivity": "",
    "note": "Guinness-record largest robotics competition",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "robotics"
@@ -39740,8 +39740,8 @@
    "access": "",
    "selectivity": "application",
    "note": "Inheritor of DARPA's grand challenges",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "robotics"
@@ -39772,8 +39772,8 @@
    "access": "",
    "selectivity": "application",
    "note": "Lunar construction robotics",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Competition",
    "fields": [
     "robotics"
@@ -39804,8 +39804,8 @@
    "access": "Team and geography rules",
    "selectivity": "application",
    "note": "Large university robotics league",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "robotics"
@@ -39836,8 +39836,8 @@
    "access": "",
    "selectivity": "",
    "note": "Long-running Asian championship",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "robotics"
@@ -39868,8 +39868,8 @@
    "access": "",
    "selectivity": "",
    "note": "European student robotics",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "robotics"
@@ -39900,8 +39900,8 @@
    "access": "Open learning; competition entry",
    "selectivity": "",
    "note": "Planning and control under racing constraints",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "robotics"
@@ -39932,8 +39932,8 @@
    "access": "Age and team eligibility",
    "selectivity": "open",
    "note": "Hardware engineering and iteration",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "robotics"
@@ -39964,8 +39964,8 @@
    "access": "Challenge-specific rules",
    "selectivity": "",
    "note": "Robot research benchmarks",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "robotics"
@@ -39996,8 +39996,8 @@
    "access": "Competitive robotics teams",
    "selectivity": "",
    "note": "Real-world autonomous systems challenge",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "robotics"
@@ -40668,8 +40668,8 @@
    "access": "",
    "selectivity": "",
    "note": "Credit-bearing graduate courses",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Professional development",
    "fields": [
     "robotics"
@@ -40700,8 +40700,8 @@
    "access": "",
    "selectivity": "",
    "note": "Part-time master's for working engineers",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Professional development",
    "fields": [
     "robotics"
@@ -40732,8 +40732,8 @@
    "access": "",
    "selectivity": "",
    "note": "Short programs",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Professional development",
    "fields": [
     "robotics"
@@ -40764,8 +40764,8 @@
    "access": "",
    "selectivity": "",
    "note": "Largest North American automation show",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Professional development",
    "fields": [
     "robotics"
@@ -40796,8 +40796,8 @@
    "access": "",
    "selectivity": "",
    "note": "Commercial robotics development conference",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Professional development",
    "fields": [
     "robotics"
@@ -40828,8 +40828,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Industry continuing education",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Professional development",
    "fields": [
     "robotics"
@@ -40860,8 +40860,8 @@
    "access": "",
    "selectivity": "",
    "note": "Manufacturing workforce",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Professional development",
    "fields": [
     "robotics"
@@ -40892,8 +40892,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Automation professional courses.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Professional development",
    "fields": [
     "robotics"
@@ -41564,8 +41564,8 @@
    "access": "",
    "selectivity": "",
    "note": "PhD fellowship with a quantum track",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "quantum"
@@ -41596,8 +41596,8 @@
    "access": "",
    "selectivity": "",
    "note": "Triplet awards pairing students with industry and lab mentors",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "quantum"
@@ -41628,8 +41628,8 @@
    "access": "",
    "selectivity": "",
    "note": "Funded summer research fellowship",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "quantum"
@@ -41660,8 +41660,8 @@
    "access": "",
    "selectivity": "",
    "note": "High-school through postdoc fellowships",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "quantum"
@@ -41692,8 +41692,8 @@
    "access": "",
    "selectivity": "",
    "note": "Theory postdoc",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "quantum"
@@ -41724,8 +41724,8 @@
    "access": "",
    "selectivity": "",
    "note": "Independent postdoc",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "quantum"
@@ -41756,8 +41756,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Independent postdoc",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "quantum"
@@ -41788,8 +41788,8 @@
    "access": "",
    "selectivity": "",
    "note": "Independent postdoc",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Fellowship",
    "fields": [
     "quantum"
@@ -41820,8 +41820,8 @@
    "access": "",
    "selectivity": "",
    "note": "Small grants for open-source quantum projects",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "quantum"
@@ -41852,8 +41852,8 @@
    "access": "",
    "selectivity": "",
    "note": "Elite postdoc",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "quantum"
@@ -41884,8 +41884,8 @@
    "access": "",
    "selectivity": "",
    "note": "Prestigious physics postdoc",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "quantum"
@@ -41916,8 +41916,8 @@
    "access": "Competitive; citizenship restrictions",
    "selectivity": "",
    "note": "Graduate HPC and quantum science research",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Fellowship",
    "fields": [
     "quantum"
@@ -41948,8 +41948,8 @@
    "access": "Competitive postdoctoral programs",
    "selectivity": "",
    "note": "Research at federal laboratories",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "quantum"
@@ -41980,8 +41980,8 @@
    "access": "Competitive application",
    "selectivity": "",
    "note": "Independent quantum research support",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "quantum"
@@ -42012,8 +42012,8 @@
    "access": "Competitive applications",
    "selectivity": "",
    "note": "Research mentoring across institutions",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "quantum"
@@ -42044,8 +42044,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Prestigious IBM postdoc with focus on quantum algorithms.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "quantum"
@@ -42076,8 +42076,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Bavarian flagship quantum initiative (TUM, LMU, MPQ); ~5 fellowships/yr.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "hybrid",
+   "mode_src": "page",
    "kind": "Fellowship",
    "fields": [
     "quantum"
@@ -43175,8 +43175,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "First US quantum accelerator; twelve months",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "quantum"
@@ -43207,8 +43207,8 @@
    "access": "Competitive founders",
    "selectivity": "application",
    "note": "Quantum venture stream",
-   "mode": "",
-   "mode_src": "",
+   "mode": "hybrid",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "quantum"
@@ -43239,8 +43239,8 @@
    "access": "",
    "selectivity": "",
    "note": "Accelerator and facilities",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "quantum"
@@ -43271,8 +43271,8 @@
    "access": "",
    "selectivity": "",
    "note": "Funded fellowship year for quantum founders",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "quantum"
@@ -43303,8 +43303,8 @@
    "access": "",
    "selectivity": "",
    "note": "Quantum startup accelerator",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "quantum"
@@ -43335,8 +43335,8 @@
    "access": "",
    "selectivity": "",
    "note": "Applications discovery program",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "quantum"
@@ -43367,8 +43367,8 @@
    "access": "",
    "selectivity": "",
    "note": "Hardware access and support",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "quantum"
@@ -43399,8 +43399,8 @@
    "access": "",
    "selectivity": "",
    "note": "Two-year founder fellowships embedded at national labs",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "nanotech",
@@ -43432,8 +43432,8 @@
    "access": "",
    "selectivity": "",
    "note": "Dutch national quantum program",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "quantum"
@@ -43464,8 +43464,8 @@
    "access": "Competitive frontier tech founders",
    "selectivity": "",
    "note": "Quantum technology commercialization mentorship",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "quantum"
@@ -43496,8 +43496,8 @@
    "access": "Competitive founders",
    "selectivity": "",
    "note": "Deep-tech venture-building guidance",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "quantum"
@@ -43528,8 +43528,8 @@
    "access": "Competitive founders",
    "selectivity": "",
    "note": "Quantum startup commercialization coaching",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "quantum"
@@ -43560,8 +43560,8 @@
    "access": "",
    "selectivity": "application",
    "note": "US EDA Tech Hub for quantum.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "quantum"
@@ -44488,8 +44488,8 @@
    "access": "Free account; event-based",
    "selectivity": "open",
    "note": "Global coding challenge",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "quantum"
@@ -44520,8 +44520,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Largest quantum ML hackathon",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "quantum"
@@ -44584,8 +44584,8 @@
    "access": "",
    "selectivity": "",
    "note": "Open-source bounty hackathon",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "quantum"
@@ -44616,8 +44616,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Three-year applications prize",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "quantum"
@@ -44648,8 +44648,8 @@
    "access": "",
    "selectivity": "",
    "note": "Challenge program for quantum in biology",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "quantum"
@@ -44680,8 +44680,8 @@
    "access": "",
    "selectivity": "",
    "note": "Quantum for social good",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Competition",
    "fields": [
     "quantum"
@@ -44712,8 +44712,8 @@
    "access": "",
    "selectivity": "",
    "note": "University hackathon",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "quantum"
@@ -44744,8 +44744,8 @@
    "access": "",
    "selectivity": "",
    "note": "Global events",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "quantum"
@@ -44776,8 +44776,8 @@
    "access": "Event registration",
    "selectivity": "",
    "note": "Collaborative algorithm challenges",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Competition",
    "fields": [
     "quantum"
@@ -44808,8 +44808,8 @@
    "access": "Registered teams",
    "selectivity": "",
    "note": "Industry hardware challenges",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "quantum"
@@ -44840,8 +44840,8 @@
    "access": "Registered teams",
    "selectivity": "",
    "note": "Applied quantum ML challenges",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "quantum"
@@ -44872,8 +44872,8 @@
    "access": "Open community",
    "selectivity": "",
    "note": "Open-source quantum engineering challenges",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "quantum"
@@ -45558,8 +45558,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Professional certificate",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Professional development",
    "fields": [
     "quantum"
@@ -45590,8 +45590,8 @@
    "access": "",
    "selectivity": "",
    "note": "Professional courses",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Professional development",
    "fields": [
     "quantum"
@@ -45622,8 +45622,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Main industry conference",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Professional development",
    "fields": [
     "quantum"
@@ -46262,8 +46262,8 @@
    "access": "Competitive; student eligibility",
    "selectivity": "highly selective",
    "note": "Internship plus executive mentor for undergraduate women and gender minorities",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Fellowship",
    "fields": [
     "space"
@@ -46294,8 +46294,8 @@
    "access": "Competitive student eligibility",
    "selectivity": "",
    "note": "Commercial space internship plus mentor",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "space"
@@ -46326,8 +46326,8 @@
    "access": "",
    "selectivity": "",
    "note": "Aerospace internships for underrepresented students",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "space"
@@ -46358,8 +46358,8 @@
    "access": "",
    "selectivity": "",
    "note": "Internship plus mentor for Black undergraduates",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "space"
@@ -46390,8 +46390,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Top astrophysics postdoc",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "space"
@@ -46422,8 +46422,8 @@
    "access": "",
    "selectivity": "",
    "note": "Planetary astronomy postdoc",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Fellowship",
    "fields": [
     "space"
@@ -46454,8 +46454,8 @@
    "access": "",
    "selectivity": "",
    "note": "Graduate research funding",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Fellowship",
    "fields": [
     "space"
@@ -46486,8 +46486,8 @@
    "access": "Competitive award; citizenship requirements",
    "selectivity": "highly selective",
    "note": "Graduate fellowship with center visits",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Fellowship",
    "fields": [
     "space"
@@ -46518,8 +46518,8 @@
    "access": "",
    "selectivity": "",
    "note": "Global space leaders fellowship",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "space"
@@ -46550,8 +46550,8 @@
    "access": "",
    "selectivity": "",
    "note": "Commercial spaceflight",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "space"
@@ -46582,8 +46582,8 @@
    "access": "",
    "selectivity": "",
    "note": "Space technology PhD funding",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "space"
@@ -46614,8 +46614,8 @@
    "access": "",
    "selectivity": "",
    "note": "Long-standing aerospace PhD fellowship",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "space"
@@ -46646,8 +46646,8 @@
    "access": "Competitive young professional selection",
    "selectivity": "",
    "note": "International space community leadership",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "space"
@@ -46678,8 +46678,8 @@
    "access": "Competitive graduate award",
    "selectivity": "",
    "note": "Student-directed aerospace research",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "space"
@@ -46710,8 +46710,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Commercial spaceflight internship + mentorship, alumni at SpaceX, Blue Origin etc.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "space"
@@ -46742,8 +46742,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Founded by Mercury 7 astronauts; includes astronaut mentoring.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "space"
@@ -47518,8 +47518,8 @@
    "access": "",
    "selectivity": "",
    "note": "Thirteen weeks with U.S. Space Force and NASA JPL partners",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "space"
@@ -47550,8 +47550,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Aerospace and defense accelerator",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "space"
@@ -47582,8 +47582,8 @@
    "access": "",
    "selectivity": "",
    "note": "Run by the largest dedicated space investor",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "space"
@@ -47614,8 +47614,8 @@
    "access": "",
    "selectivity": "application",
    "note": "Largest space incubator network",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "space"
@@ -47646,8 +47646,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Space venture stream",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "space"
@@ -47678,8 +47678,8 @@
    "access": "",
    "selectivity": "",
    "note": "Government-backed program",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "space"
@@ -47710,8 +47710,8 @@
    "access": "",
    "selectivity": "",
    "note": "Scaling space-based R&D",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "space"
@@ -47742,8 +47742,8 @@
    "access": "",
    "selectivity": "",
    "note": "Dual-use program with U.S. Space Force",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "space"
@@ -47774,8 +47774,8 @@
    "access": "",
    "selectivity": "",
    "note": "UK-based accelerator",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "space"
@@ -47806,8 +47806,8 @@
    "access": "",
    "selectivity": "",
    "note": "Franco-German accelerator",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "space"
@@ -47838,8 +47838,8 @@
    "access": "",
    "selectivity": "",
    "note": "Largest space incubation network",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "space"
@@ -47870,8 +47870,8 @@
    "access": "Competitive founders",
    "selectivity": "",
    "note": "Deep tech space venture mentorship",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "space"
@@ -47902,8 +47902,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Run by the most active dedicated space-tech investor; succeeded its 15-cohort accelerator.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "hybrid",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "space"
@@ -48926,8 +48926,8 @@
    "access": "University team registration",
    "selectivity": "application",
    "note": "Lunar excavation robotics",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Competition",
    "fields": [
     "space"
@@ -48958,8 +48958,8 @@
    "access": "",
    "selectivity": "",
    "note": "High-power rocketry with payloads",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Competition",
    "fields": [
     "space"
@@ -48990,8 +48990,8 @@
    "access": "",
    "selectivity": "application",
    "note": "Mission architecture design",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "space"
@@ -49022,8 +49022,8 @@
    "access": "University team application",
    "selectivity": "",
    "note": "Technology development with funding",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "space"
@@ -49054,8 +49054,8 @@
    "access": "",
    "selectivity": "",
    "note": "Open prize competitions",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Competition",
    "fields": [
     "space"
@@ -49086,8 +49086,8 @@
    "access": "",
    "selectivity": "",
    "note": "Student rover engineering",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Competition",
    "fields": [
     "space"
@@ -49118,8 +49118,8 @@
    "access": "University rocketry teams",
    "selectivity": "",
    "note": "Largest collegiate rocketry competition",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "space"
@@ -49150,8 +49150,8 @@
    "access": "",
    "selectivity": "",
    "note": "European collegiate rocketry",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "space"
@@ -49182,8 +49182,8 @@
    "access": "Student team eligibility",
    "selectivity": "",
    "note": "Satellite design-build-fly",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "space"
@@ -49214,8 +49214,8 @@
    "access": "Open challenge team registration",
    "selectivity": "open",
    "note": "Largest global space hackathon",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "space"
@@ -49246,8 +49246,8 @@
    "access": "University team entry",
    "selectivity": "application",
    "note": "Mars rover design",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "space"
@@ -49278,8 +49278,8 @@
    "access": "",
    "selectivity": "",
    "note": "Satellite design",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "space"
@@ -49310,8 +49310,8 @@
    "access": "",
    "selectivity": "",
    "note": "Programs robots on the ISS",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "space"
@@ -49342,8 +49342,8 @@
    "access": "",
    "selectivity": "",
    "note": "Largest youth rocketry contest",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "space"
@@ -49374,8 +49374,8 @@
    "access": "Free; school-age eligibility",
    "selectivity": "",
    "note": "Code autonomous robots operating in space",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "space"
@@ -49406,8 +49406,8 @@
    "access": "Student team registration",
    "selectivity": "",
    "note": "Mission and aerospace conceptual design",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "space"
@@ -49438,8 +49438,8 @@
    "access": "University team entry",
    "selectivity": "",
    "note": "Engineering design tradeoff validation",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Competition",
    "fields": [
     "space"
@@ -49470,8 +49470,8 @@
    "access": "Youth eligibility",
    "selectivity": "",
    "note": "Space habitat design and teamwork",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Competition",
    "fields": [
     "space"
@@ -49502,8 +49502,8 @@
    "access": "",
    "selectivity": "application",
    "note": "World's largest intercollegiate rocket competition: 144 teams in June 2026.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Competition",
    "fields": [
     "space"
@@ -49534,8 +49534,8 @@
    "access": "",
    "selectivity": "open",
    "note": "ESA's Advanced Concepts Team data/AI competitions.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "space"
@@ -50302,8 +50302,8 @@
    "access": "Paid",
    "selectivity": "",
    "note": "Space industry business and operations",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Professional development",
    "fields": [
     "space"
@@ -50336,8 +50336,8 @@
    "access": "",
    "selectivity": "",
    "note": "One-week overview for professionals",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Professional development",
    "fields": [
     "space"
@@ -50368,8 +50368,8 @@
    "access": "",
    "selectivity": "",
    "note": "Part-time master's for working engineers",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Professional development",
    "fields": [
     "space"
@@ -50400,8 +50400,8 @@
    "access": "",
    "selectivity": "application",
    "note": "Part-time master's",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Professional development",
    "fields": [
     "space"
@@ -50432,8 +50432,8 @@
    "access": "",
    "selectivity": "",
    "note": "Short professional programs",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Professional development",
    "fields": [
     "space"
@@ -50464,8 +50464,8 @@
    "access": "",
    "selectivity": "",
    "note": "Main industry gathering",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Professional development",
    "fields": [
     "space"
@@ -50496,8 +50496,8 @@
    "access": "",
    "selectivity": "",
    "note": "Space economy conference",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Professional development",
    "fields": [
     "space"
@@ -50528,8 +50528,8 @@
    "access": "",
    "selectivity": "",
    "note": "Space systems engineering",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Professional development",
    "fields": [
     "space"
@@ -50560,8 +50560,8 @@
    "access": "",
    "selectivity": "",
    "note": "Professional society",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Professional development",
    "fields": [
     "space"
@@ -50592,8 +50592,8 @@
    "access": "",
    "selectivity": "application",
    "note": "Stanford graduate credit in orbital mechanics, navigation and control.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Professional development",
    "fields": [
     "space"
@@ -51264,8 +51264,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Postdoc-to-faculty support",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Fellowship",
    "fields": [
     "biotech"
@@ -51296,8 +51296,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Elite biomedical postdoc",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "biotech"
@@ -51328,8 +51328,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Elite biomedical postdoc",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "biotech"
@@ -51360,8 +51360,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Elite postdoc",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "biotech"
@@ -51392,8 +51392,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Three-year postdoc",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "biotech"
@@ -51424,8 +51424,8 @@
    "access": "",
    "selectivity": "",
    "note": "Independent lab straight from PhD",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Fellowship",
    "fields": [
     "biotech"
@@ -51456,8 +51456,8 @@
    "access": "",
    "selectivity": "",
    "note": "Independent early-career positions",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "biotech"
@@ -51488,8 +51488,8 @@
    "access": "",
    "selectivity": "",
    "note": "Independent lab straight from PhD",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Fellowship",
    "fields": [
     "biotech"
@@ -51520,8 +51520,8 @@
    "access": "",
    "selectivity": "",
    "note": "Independent lab straight from PhD",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "biotech"
@@ -51552,8 +51552,8 @@
    "access": "",
    "selectivity": "",
    "note": "PhD fellowship for student and adviser",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "biotech"
@@ -51584,8 +51584,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Top STEM PhD fellowship",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "biotech"
@@ -51616,8 +51616,8 @@
    "access": "Competitive nomination",
    "selectivity": "highly selective",
    "note": "Interdisciplinary postdoc",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "biotech",
@@ -51649,8 +51649,8 @@
    "access": "",
    "selectivity": "",
    "note": "Medtech/biotech innovation",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "biotech"
@@ -51681,8 +51681,8 @@
    "access": "",
    "selectivity": "",
    "note": "Elite",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "biotech"
@@ -51713,8 +51713,8 @@
    "access": "Competitive application",
    "selectivity": "",
    "note": "Life sciences research across labs",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Fellowship",
    "fields": [
     "biotech"
@@ -51745,8 +51745,8 @@
    "access": "Competitive nomination",
    "selectivity": "",
    "note": "Biomedical PhD training and mentorship",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "biotech"
@@ -51777,8 +51777,8 @@
    "access": "Competitive application",
    "selectivity": "",
    "note": "PhD-level independent biological research",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "biotech"
@@ -52546,8 +52546,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Lab-equipped accelerator; reported folded into SOSV NY and SF in 2026",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "biotech",
@@ -52579,8 +52579,8 @@
    "access": "Competitive founder team selection",
    "selectivity": "highly selective",
    "note": "Equity-free trainee-led accelerator",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "biotech"
@@ -52611,8 +52611,8 @@
    "access": "",
    "selectivity": "application",
    "note": "No-strings incubator network",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "biotech"
@@ -52643,8 +52643,8 @@
    "access": "",
    "selectivity": "",
    "note": "Shared wet-lab incubators",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "biotech"
@@ -52675,8 +52675,8 @@
    "access": "",
    "selectivity": "",
    "note": "Boston accelerator for biology and engineering",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "biotech"
@@ -52707,8 +52707,8 @@
    "access": "",
    "selectivity": "application",
    "note": "Kendall Square shared lab",
-   "mode": "",
-   "mode_src": "",
+   "mode": "hybrid",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "biotech"
@@ -52739,8 +52739,8 @@
    "access": "",
    "selectivity": "",
    "note": "Funded acceleration",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "biotech"
@@ -52771,8 +52771,8 @@
    "access": "",
    "selectivity": "",
    "note": "University incubator",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "biotech"
@@ -52803,8 +52803,8 @@
    "access": "",
    "selectivity": "",
    "note": "Life science accelerator",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "biotech"
@@ -52835,8 +52835,8 @@
    "access": "",
    "selectivity": "",
    "note": "Data-driven health accelerator",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "biotech"
@@ -52867,8 +52867,8 @@
    "access": "",
    "selectivity": "",
    "note": "Boston lab incubator",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "biotech"
@@ -52899,8 +52899,8 @@
    "access": "Competitive deep tech founders",
    "selectivity": "highly selective",
    "note": "Premier hard-tech fellowship",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Fellowship",
    "fields": [
     "energy",
@@ -52934,8 +52934,8 @@
    "access": "Competitive founder application",
    "selectivity": "",
    "note": "Lab-to-market biotechnology founders",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "biotech"
@@ -52966,8 +52966,8 @@
    "access": "Startup selection",
    "selectivity": "",
    "note": "Genomics startup development mentoring",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "biotech"
@@ -52998,8 +52998,8 @@
    "access": "Competitive residency/membership",
    "selectivity": "",
    "note": "Access to labs and industry mentors",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "biotech"
@@ -53030,8 +53030,8 @@
    "access": "Competitive lab residency",
    "selectivity": "",
    "note": "Shared labs and bio startup mentoring",
-   "mode": "",
-   "mode_src": "",
+   "mode": "hybrid",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "biotech"
@@ -53062,8 +53062,8 @@
    "access": "Competitive startup admission",
    "selectivity": "",
    "note": "Lab-backed biotech venture creation",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "biotech"
@@ -54153,8 +54153,8 @@
    "access": "",
    "selectivity": "",
    "note": "Synthetic biology competition; produced many founders",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "biotech"
@@ -54185,8 +54185,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Benchmark that AlphaFold won",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "biotech"
@@ -54249,8 +54249,8 @@
    "access": "",
    "selectivity": "",
    "note": "Community benchmark with wet-lab validation",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Competition",
    "fields": [
     "biotech"
@@ -54281,8 +54281,8 @@
    "access": "",
    "selectivity": "",
    "note": "Open designs tested in the lab",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "biotech"
@@ -54313,8 +54313,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Crowdsourced computational biology",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "biotech"
@@ -54345,8 +54345,8 @@
    "access": "",
    "selectivity": "",
    "note": "Genome interpretation assessment",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "biotech"
@@ -54377,8 +54377,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Biomolecular design competition",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "nanotech",
@@ -54410,8 +54410,8 @@
    "access": "",
    "selectivity": "",
    "note": "Seven-year aging prize",
-   "mode": "",
-   "mode_src": "",
+   "mode": "hybrid",
+   "mode_src": "page",
    "kind": "Competition",
    "fields": [
     "biotech"
@@ -54442,8 +54442,8 @@
    "access": "",
    "selectivity": "",
    "note": "Top pre-university biology olympiad",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "biotech"
@@ -54474,8 +54474,8 @@
    "access": "School team participation",
    "selectivity": "",
    "note": "Supervised biology project presentation",
-   "mode": "",
-   "mode_src": "",
+   "mode": "hybrid",
+   "mode_src": "page",
    "kind": "Competition",
    "fields": [
     "biotech"
@@ -54506,8 +54506,8 @@
    "access": "Team registration; eligibility",
    "selectivity": "",
    "note": "Months-long synthetic biology build project",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "biotech"
@@ -54538,8 +54538,8 @@
    "access": "Challenge-specific eligibility",
    "selectivity": "",
    "note": "Milestone-tested biotechnology solutions",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "biotech"
@@ -54570,8 +54570,8 @@
    "access": "Student research teams",
    "selectivity": "",
    "note": "Build/test molecular-scale nanosystems",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "nanotech",
@@ -54603,8 +54603,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Flagship synthetic biology competition (MIT origin).",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "biotech"
@@ -55405,8 +55405,8 @@
    "access": "",
    "selectivity": "",
    "note": "Professional course",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Professional development",
    "fields": [
     "biotech"
@@ -55437,8 +55437,8 @@
    "access": "",
    "selectivity": "",
    "note": "Professional certificate",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Professional development",
    "fields": [
     "biotech"
@@ -55469,8 +55469,8 @@
    "access": "",
    "selectivity": "",
    "note": "Main partnering event",
-   "mode": "",
-   "mode_src": "",
+   "mode": "hybrid",
+   "mode_src": "page",
    "kind": "Professional development",
    "fields": [
     "biotech"
@@ -55501,8 +55501,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Regulatory and development training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Professional development",
    "fields": [
     "biotech"
@@ -55533,8 +55533,8 @@
    "access": "",
    "selectivity": "",
    "note": "Main gene and cell therapy meeting",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Professional development",
    "fields": [
     "biotech"
@@ -55565,8 +55565,8 @@
    "access": "",
    "selectivity": "",
    "note": "Continuing education",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Professional development",
    "fields": [
     "biotech"
@@ -55597,8 +55597,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Stanford Medicine genetics professional certificate.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Professional development",
    "fields": [
     "biotech"
@@ -56269,8 +56269,8 @@
    "access": "",
    "selectivity": "",
    "note": "Twelve-month Blue Sky and Frontier neurotechnology fellowships",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "neurotech"
@@ -56301,8 +56301,8 @@
    "access": "",
    "selectivity": "",
    "note": "Fourteen-week independent summer research at Woods Hole",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "neurotech"
@@ -56333,8 +56333,8 @@
    "access": "",
    "selectivity": "",
    "note": "Theory postdoc",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "neurotech"
@@ -56365,8 +56365,8 @@
    "access": "",
    "selectivity": "",
    "note": "Early-career neuroscience awards",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "neurotech"
@@ -56397,8 +56397,8 @@
    "access": "",
    "selectivity": "",
    "note": "Early-career awards",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "neurotech"
@@ -56429,8 +56429,8 @@
    "access": "",
    "selectivity": "",
    "note": "Cross-disciplinary postdoc",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "neurotech"
@@ -56461,8 +56461,8 @@
    "access": "",
    "selectivity": "",
    "note": "Postdoc and transition awards",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Fellowship",
    "fields": [
     "neurotech"
@@ -56493,8 +56493,8 @@
    "access": "",
    "selectivity": "",
    "note": "International postdoc requiring a field change",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "neurotech"
@@ -56525,8 +56525,8 @@
    "access": "",
    "selectivity": "",
    "note": "For physical scientists moving into biology",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "neurotech"
@@ -56557,8 +56557,8 @@
    "access": "",
    "selectivity": "",
    "note": "Elite postdoc",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "neurotech"
@@ -56589,8 +56589,8 @@
    "access": "Competitive NIH applicant eligibility",
    "selectivity": "",
    "note": "Mentored doctoral neuroscience research",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "neurotech"
@@ -56621,8 +56621,8 @@
    "access": "Competitive grants; eligibility",
    "selectivity": "highly selective",
    "note": "New neurotechnology research method training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "neurotech"
@@ -56653,8 +56653,8 @@
    "access": "Competitive international application",
    "selectivity": "",
    "note": "Interdisciplinary neuroscience research",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Fellowship",
    "fields": [
     "neurotech"
@@ -56685,8 +56685,8 @@
    "access": "Competitive graduate award",
    "selectivity": "",
    "note": "Independent neuroengineering science",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "neurotech"
@@ -56717,8 +56717,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Elite interdisciplinary neuroscience postdocs.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "neurotech"
@@ -57197,8 +57197,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Nine-month neuroscience venture stream, no fees or equity",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "neurotech"
@@ -57229,8 +57229,8 @@
    "access": "",
    "selectivity": "",
    "note": "Largest medtech accelerator; added a neurotech track in 2026",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "neurotech"
@@ -57261,8 +57261,8 @@
    "access": "",
    "selectivity": "",
    "note": "Ten-week brain health program with investment",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "neurotech"
@@ -57293,8 +57293,8 @@
    "access": "",
    "selectivity": "",
    "note": "Early-stage neurotech funding and training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "neurotech"
@@ -57325,8 +57325,8 @@
    "access": "",
    "selectivity": "",
    "note": "Medtech mentoring program",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "neurotech"
@@ -57357,8 +57357,8 @@
    "access": "",
    "selectivity": "",
    "note": "Medtech incubator",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "neurotech"
@@ -57389,8 +57389,8 @@
    "access": "",
    "selectivity": "",
    "note": "Medtech and health accelerators",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "neurotech"
@@ -57421,8 +57421,8 @@
    "access": "Selective startup program",
    "selectivity": "",
    "note": "Neurobiology venture founding potential",
-   "mode": "",
-   "mode_src": "",
+   "mode": "hybrid",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "neurotech"
@@ -58253,8 +58253,8 @@
    "access": "",
    "selectivity": "",
    "note": "BCI designers hackathon series",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "neurotech"
@@ -58285,8 +58285,8 @@
    "access": "",
    "selectivity": "application",
    "note": "Annual prize for best BCI project",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Competition",
    "fields": [
     "neurotech"
@@ -58317,8 +58317,8 @@
    "access": "",
    "selectivity": "application",
    "note": "Assistive technology races including BCI",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "neurotech"
@@ -58349,8 +58349,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Predicting brain responses with models",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "neurotech"
@@ -58381,8 +58381,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Benchmark of models against neural data",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "neurotech"
@@ -58413,8 +58413,8 @@
    "access": "",
    "selectivity": "",
    "note": "Latent variable modeling benchmark",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Competition",
    "fields": [
     "neurotech"
@@ -58445,8 +58445,8 @@
    "access": "",
    "selectivity": "",
    "note": "Speech BCI decoding challenge",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "neurotech"
@@ -58477,8 +58477,8 @@
    "access": "",
    "selectivity": "",
    "note": "Predicting mouse visual cortex activity",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "neurotech"
@@ -58509,8 +58509,8 @@
    "access": "Open events",
    "selectivity": "",
    "note": "Distributed open neuroscience hackathons",
-   "mode": "",
-   "mode_src": "",
+   "mode": "hybrid",
+   "mode_src": "page",
    "kind": "Competition",
    "fields": [
     "neurotech"
@@ -58541,8 +58541,8 @@
    "access": "",
    "selectivity": "",
    "note": "Community hackathons",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "neurotech"
@@ -58573,8 +58573,8 @@
    "access": "Challenge registration",
    "selectivity": "",
    "note": "Objective biosignal model evaluation",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "neurotech"
@@ -58605,8 +58605,8 @@
    "access": "Free tools",
    "selectivity": "",
    "note": "Transparent comparisons across EEG methods",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "neurotech"
@@ -58637,8 +58637,8 @@
    "access": "Team registration",
    "selectivity": "",
    "note": "Real BCI prototyping and peer review",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "neurotech"
@@ -58669,8 +58669,8 @@
    "access": "Event entry",
    "selectivity": "",
    "note": "BCI user experience prototypes",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "neurotech"
@@ -59309,8 +59309,8 @@
    "access": "",
    "selectivity": "",
    "note": "Clinical neuromodulation education",
-   "mode": "",
-   "mode_src": "",
+   "mode": "hybrid",
+   "mode_src": "page",
    "kind": "Professional development",
    "fields": [
     "neurotech"
@@ -59341,8 +59341,8 @@
    "access": "",
    "selectivity": "",
    "note": "Global society education",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Professional development",
    "fields": [
     "neurotech"
@@ -60045,8 +60045,8 @@
    "access": "",
    "selectivity": "",
    "note": "Industry-funded PhD fellowship",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "semiconductors"
@@ -60077,8 +60077,8 @@
    "access": "",
    "selectivity": "",
    "note": "MS and PhD cohorts from 2026",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "semiconductors"
@@ -60109,8 +60109,8 @@
    "access": "",
    "selectivity": "",
    "note": "Top circuits PhD recognition",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Fellowship",
    "fields": [
     "semiconductors"
@@ -60141,8 +60141,8 @@
    "access": "",
    "selectivity": "",
    "note": "Device PhD fellowship",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "semiconductors"
@@ -60173,8 +60173,8 @@
    "access": "",
    "selectivity": "",
    "note": "Chip design PhD fellowship",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "semiconductors"
@@ -60205,8 +60205,8 @@
    "access": "",
    "selectivity": "",
    "note": "Selective",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "semiconductors"
@@ -60237,8 +60237,8 @@
    "access": "Competitive founders",
    "selectivity": "",
    "note": "Semiconductor tech commercialization",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Fellowship",
    "fields": [
     "semiconductors"
@@ -60269,8 +60269,8 @@
    "access": "Competitive doctoral scholarship",
    "selectivity": "",
    "note": "Semiconductor industry-mentored research",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "semiconductors"
@@ -60301,8 +60301,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Top hard-tech science-founder fellowship (stipend, lab access, mentors); alumni raised billions.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "semiconductors"
@@ -61298,8 +61298,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Only incubator dedicated to semiconductor startups",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "semiconductors"
@@ -61330,8 +61330,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Accelerator with imec technology access",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "semiconductors"
@@ -61362,8 +61362,8 @@
    "access": "",
    "selectivity": "",
    "note": "National chip startup incubator",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "semiconductors"
@@ -61394,8 +61394,8 @@
    "access": "",
    "selectivity": "",
    "note": "Accelerator track with tapeout support",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "semiconductors"
@@ -61426,8 +61426,8 @@
    "access": "",
    "selectivity": "",
    "note": "Free IP access for early startups",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "semiconductors"
@@ -61458,8 +61458,8 @@
    "access": "",
    "selectivity": "",
    "note": "Deep-tech accelerator; confirm it is still running",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "semiconductors"
@@ -61490,8 +61490,8 @@
    "access": "Competitive founders",
    "selectivity": "",
    "note": "Lab-to-market chip technology ventures",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "semiconductors"
@@ -61522,8 +61522,8 @@
    "access": "Competitive semiconductor startups",
    "selectivity": "",
    "note": "Design tools; industry mentors; market access",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "semiconductors"
@@ -61554,8 +61554,8 @@
    "access": "Competitive startup selection",
    "selectivity": "",
    "note": "Technical mentorship and founder coaching",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "semiconductors"
@@ -62746,8 +62746,8 @@
    "access": "",
    "selectivity": "",
    "note": "Open-source IC design contest",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Competition",
    "fields": [
     "semiconductors"
@@ -62778,8 +62778,8 @@
    "access": "",
    "selectivity": "open",
    "note": "EDA algorithm contest",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "semiconductors"
@@ -62810,8 +62810,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Physical design contest",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Competition",
    "fields": [
     "semiconductors"
@@ -62842,8 +62842,8 @@
    "access": "",
    "selectivity": "",
    "note": "Embedded ML hardware contest",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Competition",
    "fields": [
     "semiconductors"
@@ -62874,8 +62874,8 @@
    "access": "",
    "selectivity": "",
    "note": "Creative designs on real silicon",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "semiconductors"
@@ -62906,8 +62906,8 @@
    "access": "",
    "selectivity": "",
    "note": "Open-source chip design contest",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "semiconductors"
@@ -62938,8 +62938,8 @@
    "access": "Event-specific registration",
    "selectivity": "",
    "note": "Open hardware engineering tasks",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "semiconductors"
@@ -62970,8 +62970,8 @@
    "access": "Student membership/team",
    "selectivity": "",
    "note": "Circuit design solution practice",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "semiconductors"
@@ -63002,8 +63002,8 @@
    "access": "Challenge-specific",
    "selectivity": "",
    "note": "Automatic design-flow optimization",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "semiconductors"
@@ -63034,8 +63034,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Selective student showcase at the top circuits conference.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "semiconductors"
@@ -63610,8 +63610,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Professional courses",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Professional development",
    "fields": [
     "semiconductors",
@@ -63677,8 +63677,8 @@
    "access": "",
    "selectivity": "",
    "note": "Professional certificate",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Professional development",
    "fields": [
     "semiconductors"
@@ -63741,8 +63741,8 @@
    "access": "Event registration",
    "selectivity": "",
    "note": "Open hardware design workshops",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Professional development",
    "fields": [
     "semiconductors"
@@ -64415,8 +64415,8 @@
    "access": "Competitive founder selection",
    "selectivity": "highly selective",
    "note": "Funded innovator and business fellows",
-   "mode": "",
-   "mode_src": "",
+   "mode": "hybrid",
+   "mode_src": "page",
    "kind": "Fellowship",
    "fields": [
     "energy"
@@ -64447,8 +64447,8 @@
    "access": "Selective opportunities",
    "selectivity": "",
    "note": "Two-year technology analysis posts for recent PhDs",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "energy"
@@ -64479,8 +64479,8 @@
    "access": "",
    "selectivity": "",
    "note": "Two-year fusion fellowships with international exchange",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Fellowship",
    "fields": [
     "energy"
@@ -64511,8 +64511,8 @@
    "access": "",
    "selectivity": "",
    "note": "Postdoc placements in DOE fusion programs",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Fellowship",
    "fields": [
     "energy"
@@ -64543,8 +64543,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Thesis research at national labs",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Fellowship",
    "fields": [
     "energy"
@@ -64575,8 +64575,8 @@
    "access": "",
    "selectivity": "",
    "note": "PhD fellowship in high energy density physics",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Fellowship",
    "fields": [
     "energy"
@@ -64607,8 +64607,8 @@
    "access": "",
    "selectivity": "",
    "note": "Nuclear engineering graduate fellowships",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "energy"
@@ -64639,8 +64639,8 @@
    "access": "",
    "selectivity": "",
    "note": "Independent three-year postdoc",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "energy"
@@ -64671,8 +64671,8 @@
    "access": "",
    "selectivity": "",
    "note": "Two-year postdocs at ITER",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Fellowship",
    "fields": [
     "energy"
@@ -64703,8 +64703,8 @@
    "access": "",
    "selectivity": "application",
    "note": "Part-time leadership fellowship",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Fellowship",
    "fields": [
     "energy"
@@ -64735,8 +64735,8 @@
    "access": "Competitive; citizenship requirements",
    "selectivity": "highly selective",
    "note": "Prestigious",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Fellowship",
    "fields": [
     "energy"
@@ -64767,8 +64767,8 @@
    "access": "",
    "selectivity": "",
    "note": "Fusion PhD",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "energy"
@@ -64799,8 +64799,8 @@
    "access": "Competitive deep tech founders",
    "selectivity": "",
    "note": "Science venture building and R&D",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Fellowship",
    "fields": [
     "energy"
@@ -64831,8 +64831,8 @@
    "access": "Competitive; eligibility",
    "selectivity": "",
    "note": "Applied energy R&D mentorship",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "energy"
@@ -64863,8 +64863,8 @@
    "access": "Competitive technology founders",
    "selectivity": "",
    "note": "One-year lab-to-market R&D mentoring",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "energy"
@@ -64895,8 +64895,8 @@
    "access": "Competitive experienced operators",
    "selectivity": "",
    "note": "Commercialization support for energy innovators",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "energy"
@@ -64927,8 +64927,8 @@
    "access": "Competitive graduate award",
    "selectivity": "",
    "note": "Independent energy science research",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "energy"
@@ -64959,8 +64959,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Flagship federal fellowship for nuclear engineering grad students.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "energy"
@@ -65983,8 +65983,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Funds first commercial deployments",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "energy"
@@ -66015,8 +66015,8 @@
    "access": "",
    "selectivity": "application",
    "note": "Largest climate-tech incubator",
-   "mode": "",
-   "mode_src": "",
+   "mode": "hybrid",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "energy"
@@ -66047,8 +66047,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Global climate-tech accelerator",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "energy"
@@ -66079,8 +66079,8 @@
    "access": "",
    "selectivity": "application",
    "note": "Oldest cleantech accelerator",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "energy"
@@ -66111,8 +66111,8 @@
    "access": "",
    "selectivity": "",
    "note": "Lab-validation programs for startups",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "energy"
@@ -66143,8 +66143,8 @@
    "access": "",
    "selectivity": "",
    "note": "City-backed incubator",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "energy"
@@ -66175,8 +66175,8 @@
    "access": "",
    "selectivity": "",
    "note": "Midwest seed investor and accelerator",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "energy"
@@ -66207,8 +66207,8 @@
    "access": "",
    "selectivity": "",
    "note": "Industrial scale-up accelerator",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "energy"
@@ -66239,8 +66239,8 @@
    "access": "",
    "selectivity": "",
    "note": "Commercialization training for lab researchers",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "energy"
@@ -66271,8 +66271,8 @@
    "access": "",
    "selectivity": "",
    "note": "Leading hard-tech program",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "energy"
@@ -66303,8 +66303,8 @@
    "access": "Competitive startups",
    "selectivity": "",
    "note": "Mentor-led science venture development",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "energy"
@@ -66335,8 +66335,8 @@
    "access": "Competitive startups",
    "selectivity": "",
    "note": "Clean tech industry pilot programs",
-   "mode": "",
-   "mode_src": "",
+   "mode": "hybrid",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "energy"
@@ -66367,8 +66367,8 @@
    "access": "Competitive startups",
    "selectivity": "",
    "note": "Technology commercialization and industry pilots",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "energy"
@@ -66399,8 +66399,8 @@
    "access": "Regional startup selection",
    "selectivity": "",
    "note": "Clean energy venture-building and market links",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "energy"
@@ -66431,8 +66431,8 @@
    "access": "Competitive startup selection",
    "selectivity": "",
    "note": "Climate deployment and impact-oriented mentorship",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "energy"
@@ -67551,8 +67551,8 @@
    "access": "",
    "selectivity": "",
    "note": "Collegiate building design competition",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "energy"
@@ -67583,8 +67583,8 @@
    "access": "",
    "selectivity": "",
    "note": "Wind design and business competition",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "energy"
@@ -67615,8 +67615,8 @@
    "access": "",
    "selectivity": "",
    "note": "Prize competitions including EnergyTech University Prize",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "energy"
@@ -67647,8 +67647,8 @@
    "access": "",
    "selectivity": "",
    "note": "Student startup competition",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Competition",
    "fields": [
     "energy"
@@ -67679,8 +67679,8 @@
    "access": "",
    "selectivity": "",
    "note": "Solar car race across Australia",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "energy"
@@ -67711,8 +67711,8 @@
    "access": "",
    "selectivity": "",
    "note": "Collegiate electric racing",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "energy"
@@ -67743,8 +67743,8 @@
    "access": "Student team registration",
    "selectivity": "application",
    "note": "Efficiency vehicle competition",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "energy"
@@ -67775,8 +67775,8 @@
    "access": "",
    "selectivity": "",
    "note": "Largest incentive prize; awarded 2025",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Competition",
    "fields": [
     "energy"
@@ -67807,8 +67807,8 @@
    "access": "",
    "selectivity": "",
    "note": "Global cleantech idea competition",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "energy"
@@ -67839,8 +67839,8 @@
    "access": "",
    "selectivity": "",
    "note": "Reactor design competition",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "energy"
@@ -67871,8 +67871,8 @@
    "access": "Student team and competition rules",
    "selectivity": "application",
    "note": "Iconic student competition",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "energy"
@@ -67903,8 +67903,8 @@
    "access": "Challenge rules and selection",
    "selectivity": "",
    "note": "Startup prize",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "energy"
@@ -67935,8 +67935,8 @@
    "access": "Student teams",
    "selectivity": "application",
    "note": "Student wind",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "energy"
@@ -67967,8 +67967,8 @@
    "access": "Specific challenge rules",
    "selectivity": "",
    "note": "Outcome-oriented clean-tech competitions",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "energy"
@@ -67999,8 +67999,8 @@
    "access": "Student team eligibility",
    "selectivity": "",
    "note": "Hydropower engineering and economics",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "energy"
@@ -68031,8 +68031,8 @@
    "access": "Challenge-specific rules",
    "selectivity": "open",
    "note": "Technical energy deployment challenges",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "energy"
@@ -68063,8 +68063,8 @@
    "access": "",
    "selectivity": "application",
    "note": "DOE student competition for district-scale energy system design (2026-27 class open).",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "energy"
@@ -68863,8 +68863,8 @@
    "access": "Paid training",
    "selectivity": "",
    "note": "Engineering energy management standards",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Professional development",
    "fields": [
     "energy"
@@ -68897,8 +68897,8 @@
    "access": "",
    "selectivity": "",
    "note": "Three-week executive program",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Professional development",
    "fields": [
     "energy"
@@ -68961,8 +68961,8 @@
    "access": "",
    "selectivity": "",
    "note": "Main executive energy conference",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Professional development",
    "fields": [
     "energy"
@@ -68993,8 +68993,8 @@
    "access": "",
    "selectivity": "",
    "note": "Professional tutorials",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Professional development",
    "fields": [
     "energy"
@@ -69025,8 +69025,8 @@
    "access": "",
    "selectivity": "",
    "note": "Policy and journalism programs",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Professional development",
    "fields": [
     "energy"
@@ -69057,8 +69057,8 @@
    "access": "Experience and exam requirements",
    "selectivity": "",
    "note": "Solar PV professional verification",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Professional development",
    "fields": [
     "energy"
@@ -69121,8 +69121,8 @@
    "access": "",
    "selectivity": "open",
    "note": "Long-running nonprofit solar training school; NABCEP-recognized courses.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Professional development",
    "fields": [
     "energy"
@@ -69793,8 +69793,8 @@
    "access": "",
    "selectivity": "",
    "note": "Independent postdoc",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "nanotech"
@@ -69825,8 +69825,8 @@
    "access": "",
    "selectivity": "",
    "note": "Graduate and postdoc fellowships",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "nanotech"
@@ -69857,8 +69857,8 @@
    "access": "Competitive graduate application",
    "selectivity": "",
    "note": "Graduate and postdoc fellowships",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "nanotech"
@@ -69889,8 +69889,8 @@
    "access": "",
    "selectivity": "",
    "note": "Graduate fellowships",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Fellowship",
    "fields": [
     "nanotech"
@@ -69921,8 +69921,8 @@
    "access": "Selective fellowship",
    "selectivity": "highly selective",
    "note": "Molecular nanotech",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "nanotech"
@@ -69953,8 +69953,8 @@
    "access": "Competitive doctoral students",
    "selectivity": "",
    "note": "National lab nanomaterials research",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Fellowship",
    "fields": [
     "nanotech"
@@ -69985,8 +69985,8 @@
    "access": "Competitive research appointment",
    "selectivity": "",
    "note": "Mentored nanoscience and materials measurement",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Fellowship",
    "fields": [
     "nanotech"
@@ -70017,8 +70017,8 @@
    "access": "Selective frontier-tech founders",
    "selectivity": "",
    "note": "Deep-science research and venture mentoring",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Fellowship",
    "fields": [
     "nanotech"
@@ -70049,8 +70049,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Foundation of Intel co-founder Gordon Moore backs early-career scientist-inventors.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Fellowship",
    "fields": [
     "nanotech"
@@ -70593,8 +70593,8 @@
    "access": "",
    "selectivity": "",
    "note": "Trains scientists to design and lead coordinated research programs",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "nanotech"
@@ -70625,8 +70625,8 @@
    "access": "",
    "selectivity": "",
    "note": "Customer-discovery training for research spinouts",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "nanotech"
@@ -70657,8 +70657,8 @@
    "access": "",
    "selectivity": "",
    "note": "Venture creation from first-principles outcome maps",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "nanotech"
@@ -70689,8 +70689,8 @@
    "access": "",
    "selectivity": "",
    "note": "PhD students turn their research into ventures",
-   "mode": "",
-   "mode_src": "",
+   "mode": "hybrid",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "nanotech"
@@ -70721,8 +70721,8 @@
    "access": "Competitive early-stage life science ventures",
    "selectivity": "",
    "note": "Scientific entrepreneur mentorship",
-   "mode": "",
-   "mode_src": "",
+   "mode": "hybrid",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "nanotech"
@@ -70753,8 +70753,8 @@
    "access": "Competitive startup founders",
    "selectivity": "",
    "note": "Lab-to-market science startup training",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "nanotech"
@@ -70785,8 +70785,8 @@
    "access": "Selective deep tech founders",
    "selectivity": "",
    "note": "Materials startup ecosystem, labs and coaching",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Accelerator",
    "fields": [
     "nanotech"
@@ -70817,8 +70817,8 @@
    "access": "Competitive startups",
    "selectivity": "",
    "note": "Prototyping, hardware pilots and manufacturing mentorship",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "nanotech"
@@ -70849,8 +70849,8 @@
    "access": "Competitive science startups",
    "selectivity": "",
    "note": "Expert-led nanomaterials commercial validation",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "guess",
    "kind": "Accelerator",
    "fields": [
     "nanotech"
@@ -71489,8 +71489,8 @@
    "access": "",
    "selectivity": "highly selective",
    "note": "Molecule-machine race under the STM",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Competition",
    "fields": [
     "nanotech"
@@ -71521,8 +71521,8 @@
    "access": "Contest-specific rules",
    "selectivity": "",
    "note": "Communicating and visualizing nanoscale science",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "nanotech"
@@ -71553,8 +71553,8 @@
    "access": "Student and abstract eligibility",
    "selectivity": "",
    "note": "Research poster competition and expert critique",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Competition",
    "fields": [
     "nanotech"
@@ -71585,8 +71585,8 @@
    "access": "",
    "selectivity": "application",
    "note": "Best-known prize for advances toward atomically precise manufacturing.",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "guess",
    "kind": "Competition",
    "fields": [
     "nanotech"
@@ -72033,8 +72033,8 @@
    "access": "",
    "selectivity": "",
    "note": "Vacuum, thin film and surface analysis courses",
-   "mode": "",
-   "mode_src": "",
+   "mode": "online",
+   "mode_src": "page",
    "kind": "Professional development",
    "fields": [
     "nanotech"
@@ -72065,8 +72065,8 @@
    "access": "",
    "selectivity": "",
    "note": "Professional master's",
-   "mode": "",
-   "mode_src": "",
+   "mode": "in person",
+   "mode_src": "page",
    "kind": "Professional development",
    "fields": [
     "nanotech"

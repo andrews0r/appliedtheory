@@ -1,0 +1,638 @@
+name,provider,mode,source,online_hits,inperson_hits,status
+NeurIPS workshops and tutorials,NeurIPS,in person,page,0,5,ok
+ICML and ICLR workshops and tutorials,"ICML, ICLR",in person,page,1,3,ok
+Deep Learning Indaba,Deep Learning Indaba,,,0,0,ok
+Hands-on AI and Deep Learning Workshops,NVIDIA Deep Learning Institute,online,page,25,1,ok
+LLM Bootcamp,Full Stack Deep Learning,hybrid,page,3,2,ok
+AI Professional Education Courses,Stanford Center for Professional Development,,,0,0,http 403
+Simons Institute Workshops (ML/AI theory),"Simons Institute for the Theory of Computing, UC Berkeley",,,0,1,ok
+IPAM Workshops,"Institute for Pure and Applied Mathematics, UCLA",in person,page,0,2,ok
+Gauntlet AI,Gauntlet AI,,,0,0,ok
+Full Stack Deep Learning LLM Bootcamp,Full Stack Deep Learning,online,page,2,0,ok
+AI Engineering Bootcamp,AI Makerspace,,,1,0,ok
+Pi School of AI,"Pi School, Rome",,,1,0,ok
+Le Wagon Data Science and AI,Le Wagon,online,page,3,1,ok
+Springboard Machine Learning Engineering,Springboard,online,page,18,0,ok
+MIT Media Lab (MAS),MIT,,,0,0,ok
+NYU ITP,NYU Tisch,,,0,0,ok
+School for Poetic Computation,SFPC,online,page,29,0,ok
+Cornell Tech Studio,Cornell Tech,in person,page,0,12,ok
+CMU MS in AI and Innovation,Carnegie Mellon University,online,page,3,1,ok
+AI Safety Camp,AI Safety Camp,online,page,22,1,ok
+Google Summer of Code,Google,,,1,0,ok
+Social Impact Machine Learning Challenges,DrivenData,in person,page,0,2,ok
+MLPerf Benchmarks,MLCommons,,,0,0,ok
+AI Grant Accelerator,AI Grant,online,page,3,0,ok
+CS230: Deep Learning (project course),Stanford University,in person,page,5,15,ok
+NVIDIA Deep Learning Institute,NVIDIA,online,page,25,1,ok
+Google Cloud generative AI and ML training,Google Cloud,,,0,0,ok
+AWS Skill Builder,Amazon Web Services,,,0,0,ok
+Microsoft Learn AI skills,Microsoft,,,0,0,ok
+Anthropic Academy,Anthropic,,,0,0,ok
+OpenAI Academy,OpenAI,online,page,56,11,ok
+Databricks Academy,Databricks,,,0,0,ok
+LangChain Academy,LangChain,,,0,0,ok
+IBM SkillsBuild,IBM,online,page,5,0,ok
+Section,Section,online,page,2,1,ok
+AI Learning Paths,Microsoft Learn,,,0,0,ok
+Generative AI Learning Paths,Google Cloud Skills Boost,online,page,2,0,ok
+AI and Machine Learning Learning Plans,AWS Skill Builder,,,0,0,ok
+ICRA workshops and tutorials,IEEE Robotics and Automation Society,in person,page,0,2,ok
+RSS workshops,Robotics: Science and Systems,in person,page,0,6,ok
+CoRL workshops,Conference on Robot Learning,in person,page,0,5,ok
+HRI Pioneers,ACM/IEEE HRI,in person,page,0,2,ok
+ROSCon,Open Robotics,in person,page,1,6,ok
+CMU RI Seminar,CMU Robotics Institute,in person,page,0,100,ok
+Robotics and Isaac Instructor-Led Workshops,NVIDIA DLI,online,page,25,1,ok
+MoveIt Workshop Tutorials,MoveIt,,,0,0,ok
+Robotics: Science and Systems (RSS) Workshops,RSS Foundation,in person,page,0,6,ok
+Conference on Robot Learning (CoRL) Workshops,CoRL,in person,page,0,5,ok
+"AI in Robotics: Learning Algorithms, Design and Safety",MIT Professional Education,in person,page,0,2,ok
+ROS-Industrial Developer Training,"ROS-Industrial Consortium, SwRI",,,0,0,ok
+Carnegie Mellon Robotics Academy SMART training,Carnegie Mellon Robotics Academy,online,page,34,9,ok
+ARM Institute endorsed programs,ARM Institute,,,0,0,ok
+Fab Academy,"Fab Foundation, MIT Center for Bits and Atoms",,,0,0,ok
+Duckietown,Duckietown Foundation,,,1,0,ok
+CMU MRSD project course,Carnegie Mellon University,in person,page,0,2,ok
+Olin College of Engineering,Olin College,hybrid,page,5,9,ok
+ETH Focus Projects,ETH Zurich,,,0,1,ok
+NYU ITP physical computing,NYU Tisch,online,page,2,0,ok
+Isaac Lab Tutorials and Workshops,NVIDIA Isaac,,,0,0,ok
+RoboMaster Competitions,DJI,,,0,0,ok
+RoboRacer (formerly F1TENTH),RoboRacer Foundation (origin: UPenn),,,0,0,ok
+NVIDIA Deep Learning Institute robotics path,NVIDIA,online,page,25,1,ok
+Universal Robots Academy,Universal Robots,online,page,15,2,ok
+FANUC Academy,FANUC America,,,0,0,ok
+ABB University,ABB Robotics,,,0,0,error TimeoutError
+KUKA College,KUKA,in person,page,1,3,ok
+Yaskawa Academy,Yaskawa Motoman,hybrid,page,2,2,ok
+Siemens SITRAIN,Siemens,online,page,17,1,ok
+Tesla START,Tesla,,,0,0,http 403
+Training,FANUC,,,0,0,ok
+Robotics Developer Certification Pathways,The Construct,online,page,6,3,ok
+NVIDIA DLI Robotics courses,NVIDIA Deep Learning Institute,online,page,25,1,ok
+IEEE Quantum Week,IEEE,in person,page,4,9,ok
+APS March Meeting tutorials,American Physical Society,,,0,0,http 403
+Quantum Software Workshops,PennyLane / Xanadu,,,0,0,ok
+Simons Institute quantum workshops,"Simons Institute, UC Berkeley",,,0,1,ok
+Quantum Computing Summer Program,Womanium,,,0,0,ok
+QIntern,QWorld,,,0,0,ok
+IBM Quantum Network training,IBM,,,0,0,ok
+Microsoft Learn quantum paths,Microsoft,,,1,0,ok
+Classiq Academy,Classiq,,,0,0,ok
+D-Wave Learn,D-Wave,,,1,0,ok
+QURECA training,QURECA,online,page,3,1,ok
+AWS Braket training,Amazon Web Services,,,0,0,ok
+Quantum Learning for Organizations,IBM Quantum,,,0,0,ok
+Azure Quantum QDK Learning Path,Microsoft Quantum,,,0,0,ok
+IBM Quantum Events and Technical Workshops,IBM Quantum,online,page,2,0,ok
+Leap Quantum Annealing Learning,D-Wave,,,0,1,ok
+Microsoft Learn: Azure Quantum training,Microsoft,,,0,0,ok
+Caltech Space Challenge,Caltech and JPL,,,0,0,ok
+ESA Academy Training and Learning Programme,European Space Agency,online,page,2,0,ok
+Sagan Exoplanet Summer Workshop,NASA Exoplanet Science Institute,,,0,0,ok
+Small Satellite Conference,Utah State University,,,0,1,ok
+CubeSat Developers Workshop,Cal Poly,,,0,1,ok
+International Astronautical Congress,International Astronautical Federation,,,0,1,ok
+Ladybird Guide to Spacecraft Communications,ESA Academy,online,page,3,1,ok
+Navigation Training Course,ESA Academy,online,page,3,1,ok
+Space Weather Training Course,ESA Academy,online,page,3,1,ok
+CubeSat Hands-On Training Week,ESA Academy,online,page,3,1,ok
+Spacecraft Testing Workshop,ESA Academy,online,page,3,1,ok
+Access to Space Training Course,ESA Academy,online,page,3,1,ok
+Keck Institute for Space Studies (KISS) Workshops,Caltech / JPL,,,0,0,ok
+ESA Academy Workshops,European Space Agency,online,page,2,0,ok
+KiboCUBE Academy,UNOOSA and JAXA,online,page,7,2,ok
+Space Systems Engineering Training Course,ESA Academy,online,page,3,1,ok
+CubeSat Launch Initiative,NASA,online,page,6,1,ok
+Fly Your Satellite!,ESA Education,online,page,3,0,ok
+REXUS/BEXUS,DLR and SNSA with ESA,,,0,0,ok
+RockOn and RockSat,Colorado Space Grant Consortium with NASA Wallops,,,0,0,error URLError
+ESA Academy Experiments,ESA Education,online,page,3,0,ok
+MIT Space Exploration Initiative,MIT Media Lab,in person,page,2,4,ok
+ESA Fly Your Satellite!,European Space Agency,,,1,0,ok
+USC Rocket Propulsion Laboratory,USC,,,0,0,ok
+NASA APPEL Knowledge Services,NASA,online,page,4,0,ok
+Teaching Science and Technology Inc,TSTI,online,page,3,0,ok
+Nova Space,Nova Space,,,0,0,ok
+Space Commerce Institute Courses,Space Foundation,,,1,0,ok
+Professional Space Systems Training Portfolio,ESA Academy,online,page,4,1,ok
+CSHL Meetings,Cold Spring Harbor Laboratory,in person,page,2,5,ok
+Keystone Symposia,Keystone Symposia,online,page,26,12,ok
+EMBO Workshops,EMBO,in person,page,0,6,ok
+Broad Institute workshops,Broad Institute,,,1,0,ok
+Short Course on Medical and Experimental Mammalian Genetics,Jackson Laboratory,online,page,3,1,ok
+SynBioBeta,SynBioBeta,online,page,2,1,ok
+Laboratory courses,Cold Spring Harbor Laboratory,,,0,0,ok
+Gordon Research Conferences,GRC,in person,page,0,5,ok
+Genome Bioinformatics from Short- to Long-read Sequencing,EMBL-EBI,hybrid,page,3,5,ok
+iGEM Synthetic Biology Workshops and Jamboree,iGEM,,,0,0,ok
+EMBL Courses and Conferences,EMBL,in person,page,2,5,ok
+Bioversity,MassBio,,,0,1,ok
+BioWork,North Carolina Community Colleges,,,0,1,ok
+Biomedical Careers Program,"Just-A-Start, Cambridge MA",in person,page,0,17,ok
+Advanced Sequencing Technologies and Bioinformatics Analysis,Cold Spring Harbor Laboratory,in person,page,0,2,ok
+Computational Genomics,Cold Spring Harbor Laboratory,,,0,0,ok
+Synthetic Biology,Cold Spring Harbor Laboratory,,,0,0,ok
+Single Cell and Spatial Transcriptomics Analysis,Cold Spring Harbor Laboratory,,,0,0,ok
+Proteomics,Cold Spring Harbor Laboratory,,,0,0,ok
+Advanced Bacterial Genetics,Cold Spring Harbor Laboratory,,,0,0,ok
+Chromatin Epigenetics and Gene Expression,Cold Spring Harbor Laboratory,,,0,0,ok
+BTEC Bioprocessing Short Courses,NC State Biomanufacturing Training and Education Center,hybrid,page,3,4,ok
+"The Carpentries workshops (Data/Software Carpentry, genomics)",The Carpentries,,,0,0,ok
+How to Grow (Almost) Anything,MIT Media Lab and Bio Academy,,,0,0,ok
+Stanford Biodesign Innovation Fellowship,Stanford Byers Center for Biodesign,online,page,2,0,ok
+Genspace,"Genspace, New York",,,0,0,ok
+BioCurious,"BioCurious, Bay Area",in person,page,0,2,ok
+Biodesign Challenge,Biodesign Challenge,,,0,0,ok
+EMBL Microscopy and Molecular Tools Workshops,EMBL,online,page,6,0,ok
+BioBuilder Club Projects,BioBuilder,hybrid,page,3,2,ok
+iGEM Biological Parts Registry,iGEM,,,0,0,ok
+NIBRT,"National Institute for Bioprocessing Research and Training, Ireland",online,page,13,2,ok
+Jefferson Institute for Bioprocessing,Thomas Jefferson University,hybrid,page,15,8,ok
+Cytiva Fast Trak,Cytiva,,,0,0,ok
+NIIMBL workforce programs,NIIMBL,,,0,1,ok
+BioFabUSA workforce,ARMI,,,0,0,ok
+PDA Training and Research Institute,Parenteral Drug Association,,,0,0,http 403
+ISPE training,ISPE,online,page,15,4,ok
+Genomics Internships,Illumina,hybrid,page,2,2,ok
+Illumina Sequencing Training and Education,Illumina,online,page,7,1,ok
+Summer Workshop on the Dynamic Brain,Allen Institute and University of Washington,,,0,0,ok
+UCL Neuropixels Course,University College London,in person,page,1,2,ok
+COSYNE workshops,Computational and Systems Neuroscience,in person,page,0,16,ok
+Society for Neuroscience annual meeting short courses,Society for Neuroscience,online,page,11,0,ok
+International BCI Meeting,BCI Society,online,page,2,1,ok
+IEEE EMBS Neural Engineering Conference,IEEE EMBS,,,0,0,ok
+Computational Neuroscience Imbizo,IBRO-Simons,,,0,0,ok
+Brainhack Global Events,Brainhack,hybrid,page,9,5,ok
+CuttingEEG EEG/MEG Workshops,CuttingEEG,,,0,0,ok
+CapoCaccia Workshop toward Neuromorphic Intelligence,Institute of Neuroinformatics UZH/ETH,,,0,0,ok
+Neurohackademy,University of Washington eScience Institute,in person,page,1,2,ok
+Methods in Cancer Neuroscience,Cold Spring Harbor Laboratory,,,0,0,ok
+Ion Channels in Synaptic and Neural Circuit Physiology,Cold Spring Harbor Laboratory,,,0,0,ok
+Quantitative Imaging from Acquisition to Analysis,Cold Spring Harbor Laboratory,,,0,0,ok
+Brainhack School,"Brainhack, Montreal",,,0,0,ok
+NeuroTechX student clubs,NeuroTechX,,,0,0,ok
+OpenBCI community projects,OpenBCI,,,0,0,ok
+Backyard Brains experiments,Backyard Brains,,,0,0,ok
+EEG and MEG Data Analysis Workbooks,MNE-Python,,,0,0,ok
+SpikerBox Classroom Electrophysiology Labs,Backyard Brains,,,0,0,ok
+OpenBCI EEG/EMG Hardware Projects,OpenBCI,,,0,0,ok
+Collaborative Neuroscience Research Project,Neuromatch Academy,,,0,0,ok
+Medtronic Academy,Medtronic,,,0,0,error URLError
+Boston Scientific EDUCARE,Boston Scientific,,,0,0,error URLError
+Brain Products Academy,Brain Products,,,1,0,ok
+OpenBCI Hardware Training Resources,OpenBCI,,,0,0,ok
+BCI Research and Neurotechnology Training,g.tec,,,0,0,ok
+"ISSCC tutorials, short courses and forums",IEEE Solid-State Circuits Society,,,0,0,ok
+IEDM short courses and tutorials,IEEE Electron Devices Society,hybrid,page,3,3,ok
+VLSI Symposium short courses,IEEE and JSAP,online,page,5,1,ok
+Hot Chips tutorials,IEEE,,,0,1,ok
+Design Automation Conference,ACM and IEEE,in person,page,0,3,ok
+SEMICON West,SEMI,,,0,0,http 403
+SRC TECHCON,Semiconductor Research Corporation,,,0,0,error URLError
+imec Technology Forum,imec,,,0,1,ok
+SEMI University courses,SEMI,,,0,0,http 403
+VLSI Symposium Short Courses,Symposium on VLSI Technology and Circuits,online,page,5,1,ok
+SPIE Advanced Lithography + Patterning courses,SPIE,hybrid,page,6,4,ok
+DAC (Design Automation Conference) tutorials & workshops,DAC (ACM/IEEE),in person,page,0,3,ok
+Next Gen Circuit Designer Workshop (Women in Circuits @ ISSCC),IEEE Solid-State Circuits Society,online,page,6,3,ok
+CHIPS Technician Fellows Program,"California DREAMS hub, USC",online,page,3,1,ok
+ExSTENT,UC San Diego,in person,page,0,2,ok
+Semiconductor Technician Quick Start,Maricopa Community Colleges with Intel,,,0,0,http 403
+STARS,Purdue University,,,0,0,ok
+Tiny Tapeout,Tiny Tapeout,,,0,0,ok
+IHP open PDK and free MPW runs,IHP Microelectronics,,,0,0,error URLError
+OpenROAD Digital ASIC Flow,OpenROAD,,,0,0,ok
+EUROPRACTICE IC Service (MPW prototyping for academia),EUROPRACTICE (EU),,,0,1,ok
+Synopsys training and academic alliances,Synopsys,,,0,0,error URLError
+Cadence Training Services,Cadence,online,page,7,0,ok
+Siemens EDA learning,Siemens EDA,,,1,0,ok
+TSMC Newcomer Training Center,TSMC,hybrid,page,3,5,ok
+ASML training,ASML,,,0,0,ok
+Arm Education,Arm,online,page,12,0,ok
+SEMI University Industry Courses,SEMI,,,0,0,http 403
+Synopsys Training and Education,Synopsys,,,0,0,http 404
+Digital Physical Design Domain Certification,Cadence,online,page,6,0,ok
+SEMI University Semiconductor Workforce Training,SEMI,,,0,0,http 403
+Synopsys EDA Training,Synopsys,,,0,0,http 404
+ASML Industry Lithography Education,ASML,,,0,0,ok
+Synopsys Customer Education / Training,Synopsys,online,page,16,1,ok
+ARPA-E Energy Innovation Summit,ARPA-E,,,0,1,ok
+Introduction to Fusion Energy and Plasma Physics course,Princeton Plasma Physics Laboratory,,,0,0,error URLError
+ITER International School,ITER Organization,online,page,3,1,ok
+Joint ICTP-IAEA plasma and fusion schools,ICTP and IAEA,,,0,0,error TimeoutError
+MIT Energy Conference,MIT Energy and Climate Club,,,0,0,ok
+ECS short courses,Electrochemical Society,in person,page,0,2,ok
+APS Division of Plasma Physics meeting,American Physical Society,,,0,0,http 403
+Energy Seminar and Short Course Events,MIT Energy Initiative,,,0,0,http 403
+Understand Energy Academic Course,Stanford University,online,page,2,0,ok
+Fusion Innovation Bootcamp,ORNL IGNITE Fusion Energy,,,0,0,ok
+Nuclear Innovation Bootcamp,Nuclear Innovation Bootcamp,online,page,4,1,ok
+SEI hands-on solar training,Solar Energy International,,,0,0,error TimeoutError
+Installation Basics Training,GRID Alternatives,,,0,0,http 403
+Stanford Climate Energy Executive Education,Stanford University,,,0,0,ok
+TomKat Center Innovation Transfer,Stanford TomKat Center,,,0,0,ok
+EPRI U,Electric Power Research Institute,,,0,0,error URLError
+National Academy for Nuclear Training,Institute of Nuclear Power Operations,,,0,0,ok
+Siemens Power Academy,Siemens Energy,,,0,0,ok
+Schneider Electric University,Schneider Electric,,,0,0,ok
+Energy Institute Professional Training,Energy Institute,,,0,1,ok
+EPRI training,Electric Power Research Institute,,,0,0,ok
+SEL University (power-system protection training),Schweitzer Engineering Laboratories,,,0,0,ok
+MRS Meeting tutorials,Materials Research Society,online,page,3,0,ok
+IEEE NANO,IEEE Nanotechnology Council,,,0,0,ok
+Foresight molecular nanotechnology workshops,Foresight Institute,,,1,1,ok
+FNANO,Foundations of Nanoscience,in person,page,0,5,ok
+EIPBN,"Electron, Ion and Photon Beam Technology and Nanofabrication",in person,page,0,4,ok
+IEN short courses,Georgia Tech Institute for Electronics and Nanotechnology,in person,page,0,3,ok
+MRS Fall Meeting tutorials,Materials Research Society,online,page,3,0,ok
+MNT-EC programs,Micro Nano Technology Education Center,,,0,1,ok
+RTNN Nanotechnology Design Workshops,Research Triangle Nanotechnology Network,,,0,0,http 404
+Nanotechnology Engineering Design Capstone,University of Waterloo,in person,page,0,3,ok
+nanoHUB Computational Nanodevice Projects,nanoHUB / Purdue University,online,page,5,1,ok
+Nanofabrication Design and Build Projects,Stanford Nano Shared Facilities,,,0,0,ok
+Nanotechnology Laboratory Projects,University of Pennsylvania,,,0,1,ok
+CNF Nanosystems Capstone Projects,Cornell NanoScale Facility,,,1,1,ok
+Thermo Fisher electron microscopy training,Thermo Fisher Scientific,online,page,2,0,ok
+ZEISS Microscopy training,ZEISS,,,0,0,ok
+Bruker AFM training,Bruker,,,0,0,ok
+Oxford Instruments Asylum Research training,Oxford Instruments,,,1,1,ok
+JEOL training,JEOL,,,1,1,ok
+Nanotechnology Industry Workshops,Research Triangle Nanotechnology Network,,,0,0,http 404
+CNF Professional Short Courses,Cornell NanoScale Facility,hybrid,page,6,11,ok
+Nanofabrication and Microelectronics Professional Training,SEMI University,,,0,0,http 403
+Nanofabrication User and Industry Training,Stanford Nanofabrication Facility,hybrid,page,2,2,ok
+Anthropic Fellows Program,Anthropic,,,0,0,ok
+Google PhD Fellowship,Google,,,0,0,ok
+Apple Scholars in AI/ML,Apple,,,0,1,ok
+NVIDIA Graduate Fellowship,NVIDIA,in person,page,0,5,ok
+Vitalik Buterin PhD Fellowship in AI Existential Safety,Future of Life Institute,in person,page,0,5,ok
+AI2050 Early Career Fellows,Schmidt Sciences,,,0,0,ok
+Kempner Institute Research Fellowship,Harvard University,,,0,1,ok
+Cohere Labs Scholars Program,Cohere,,,0,0,ok
+Horizon Fellowship,Horizon Institute for Public Service,online,page,5,0,ok
+IAPS AI Policy Fellowship,Institute for AI Policy and Strategy,,,0,0,ok
+Meta Research PhD Fellowship,Meta,online,page,9,0,ok
+Schmidt AI in Science Postdoctoral Fellowship,Schmidt Sciences,,,1,0,ok
+AI2050 Fellowships,Schmidt Sciences,,,0,0,ok
+Y Combinator,Y Combinator,in person,page,0,4,ok
+a16z Speedrun,Andreessen Horowitz,,,0,1,ok
+HF0 Residency,HF0,,,0,0,http 429
+South Park Commons Founder Fellowship,South Park Commons,,,0,0,ok
+Conviction Embed,Conviction,,,0,0,ok
+AI Grant,AI Grant,online,page,3,0,ok
+Neo Accelerator,Neo,,,0,0,ok
+NVIDIA Inception,NVIDIA,online,page,18,5,ok
+Google for Startups Accelerator: AI First,Google,,,1,0,ok
+AWS Generative AI Accelerator,Amazon Web Services,online,page,3,1,ok
+Entrepreneur First,Entrepreneur First,in person,page,0,7,ok
+Startup Accelerator (AI companies),Y Combinator,in person,page,0,4,ok
+HF0 Residency for technical founders,HF0,,,0,0,http 429
+Creative Destruction Lab (AI stream),Creative Destruction Lab,,,0,0,ok
+ARC Prize,ARC Prize Foundation,,,0,0,ok
+NeurIPS Competition Track,NeurIPS,in person,page,0,5,ok
+AI Mathematical Olympiad Progress Prize,XTX Markets,,,0,1,ok
+International Olympiad in Artificial Intelligence,IOAI,,,0,0,error URLError
+Vesuvius Challenge,Vesuvius Challenge,online,page,2,0,ok
+MLPerf,MLCommons,,,0,0,ok
+DrivenData,DrivenData,online,page,2,0,ok
+Apart Research sprints,Apart Research,online,page,2,1,ok
+Gray Swan Arena,Gray Swan AI,,,0,0,ok
+AIcrowd challenges,AIcrowd,online,page,18,5,ok
+Konwinski Prize,Andy Konwinski / Laude Institute,,,0,0,ok
+DrivenData Competitions,DrivenData,online,page,2,0,ok
+Stanford AI Graduate Certificate,Stanford Online,,,0,0,http 403
+MIT Professional Certificate in Machine Learning and AI,MIT Professional Education,online,page,148,70,ok
+AI: Implications for Business Strategy,MIT Sloan and CSAIL,online,page,34,14,ok
+Berkeley Executive Education AI programs,UC Berkeley,hybrid,page,14,20,ok
+Oxford Artificial Intelligence Programme,Said Business School,,,0,0,http 403
+Stanford HAI education programs,Stanford HAI,,,0,0,ok
+Wharton AI executive programs,Wharton,online,page,44,9,ok
+Amazon Robotics Day One Fellowship,Amazon Robotics,online,page,8,0,ok
+Microsoft Research PhD Fellowship,Microsoft Research,,,0,0,ok
+Hertz Fellowship,Fannie and John Hertz Foundation,,,0,0,ok
+NSF Graduate Research Fellowship (GRFP),U.S. National Science Foundation,,,0,0,ok
+NDSEG Fellowship,U.S. Department of Defense,,,0,0,ok
+Schmidt Science Fellows,Schmidt Sciences with Rhodes Trust,,,0,0,ok
+Thiel Fellowship,Thiel Foundation,,,0,0,ok
+Activate Fellowship,Activate,,,0,0,ok
+Qualcomm Innovation Fellowship,Qualcomm,,,0,0,ok
+Robotics Institute Summer Scholars RISS,Carnegie Mellon University,,,0,0,ok
+RAS Student Research and Travel Support,IEEE Robotics and Automation Society,in person,page,0,2,ok
+Google DeepMind Accelerator: Robotics,Google DeepMind,,,0,0,ok
+AWS Robotics Startup Accelerator,AWS with MassRobotics,in person,page,1,2,ok
+Healthcare Robotics Startup Catalyst,"MassRobotics with Festo, Mitsubishi Electric, Novanta, MITRE",in person,page,1,2,ok
+MassRobotics Accelerator,MassRobotics,in person,page,0,10,ok
+Robotics Factory Accelerate,"Innovation Works, Pittsburgh",,,0,0,ok
+Odense Robotics StartUp Hub,"Odense Robotics, Denmark",,,0,0,ok
+Creative Destruction Lab,CDL (Rotman and partner schools),,,0,0,ok
+The Engine (Blueprint and accelerator),"The Engine, built by MIT",in person,page,0,2,ok
+HAX,SOSV,,,1,0,ok
+MassRobotics Accelerator / Startup Residency,MassRobotics,,,0,0,ok
+RoboCup,RoboCup Federation,,,0,1,ok
+DARPA robotics challenges,DARPA,,,0,0,ok
+FIRST Robotics Competition,FIRST,,,0,0,ok
+University Rover Challenge,Mars Society,,,0,0,ok
+European Rover Challenge,European Space Foundation,in person,page,0,5,ok
+RoboSub and RoboBoat,RoboNation,,,0,0,ok
+Indy Autonomous Challenge,Indy Autonomous Challenge,,,1,0,ok
+F1TENTH Autonomous Grand Prix,F1TENTH Foundation,,,0,0,ok
+MBZIRC,"ASPIRE, Abu Dhabi",,,0,0,http 401
+ICRA competitions,IEEE Robotics and Automation Society,in person,page,0,2,ok
+DARPA Triage Challenge,DARPA,,,1,0,ok
+Lunabotics,NASA,online,page,4,2,ok
+RoboMaster,DJI,,,0,0,ok
+F1TENTH Autonomous Racing Competition,F1TENTH,,,0,0,ok
+VEX Robotics Competition,VEX Robotics,,,0,0,ok
+ICRA Robotics Challenges,IEEE ICRA,,,0,0,ok
+Mohamed Bin Zayed International Robotics Challenge,MBZIRC,,,0,0,http 401
+Stanford Robotics and Autonomous Systems Graduate Certificate,Stanford Online,,,0,0,http 403
+MS in Robotics and Autonomous Systems,Johns Hopkins Engineering for Professionals,,,0,0,http 403
+MIT Professional Education robotics programs,MIT,in person,page,1,4,ok
+Automate,Association for Advancing Automation,,,1,0,ok
+Robotics Summit and Expo,WTWH Media,,,0,0,ok
+Automate seminars,A3,,,1,0,ok
+ISA Training,International Society of Automation,online,page,3,1,ok
+IBM PhD Fellowship,IBM,,,0,0,ok
+Open Quantum Initiative Undergraduate Fellowship,Chicago Quantum Exchange,,,0,0,ok
+MathQuantum Fellowships,University of Maryland,,,0,0,ok
+Simons Institute Quantum Postdoctoral Fellowships,"Simons Institute, UC Berkeley",,,0,1,ok
+HQI Prize Postdoctoral Fellowship,Harvard Quantum Initiative,,,0,0,http 403
+QuICS Hartree Postdoctoral Fellowship,University of Maryland,,,1,0,ok
+IQIM Postdoctoral Scholars,Caltech,in person,page,0,2,ok
+Unitary Foundation microgrants,Unitary Foundation,,,0,1,ok
+Computational Science Graduate Fellowship Quantum Research,DOE,online,page,4,2,ok
+NRC Research Associateships in Quantum Research,NASEM,,,0,0,http 404
+Graduate Research Fellowship Quantum Projects,NSF,,,0,0,ok
+QISE-NET Research Projects,Quantum Information Science and Engineering Network,,,0,0,error URLError
+Herman Goldstine Memorial Postdoctoral Fellowship,IBM Research,,,1,0,ok
+Munich Quantum Valley Doctoral Fellowships,Munich Quantum Valley,hybrid,page,2,2,ok
+Duality,UChicago Polsky Center and Chicago Quantum Exchange,,,0,0,ok
+Creative Destruction Lab Quantum,CDL Toronto,hybrid,page,2,3,ok
+Quantum Startup Foundry,University of Maryland,,,0,0,ok
+Quantum Technology Enterprise Centre,University of Bristol,in person,page,1,3,ok
+QAI Ventures accelerator,"QAI Ventures, Basel and Calgary",,,0,0,ok
+NQCC SparQ,UK National Quantum Computing Centre,,,1,0,ok
+IBM Quantum Network for startups,IBM,,,0,0,ok
+Lab-Embedded Entrepreneurship Program,"U.S. DOE labs (Cyclotron Road, Chain Reaction Innovations, Innovation Crossroads, West Gate)",,,0,0,error URLError
+Activate Fellowship Quantum Hardware,Activate,online,page,2,0,ok
+Activate Fellowship Quantum Technologies,Activate,online,page,2,0,ok
+Duality Quantum Accelerator,Duality,,,0,0,ok
+Elevate Quantum,Elevate Quantum,,,0,1,ok
+IBM Quantum Challenge,IBM,,,0,0,ok
+QHack,Xanadu,,,1,0,ok
+unitaryHACK,Unitary Foundation,,,1,0,ok
+XPRIZE Quantum Applications,XPRIZE with Google Quantum AI,,,0,0,ok
+Quantum for Bio,Wellcome Leap,,,0,0,ok
+NYUAD International Hackathon,NYU Abu Dhabi,in person,page,0,5,ok
+QWorld Quantum Hackathons,QWorld,online,page,11,0,ok
+iQuHACK Quantum Hackathon,MIT iQuHACK,,,0,0,error URLError
+QHack Quantum Machine Learning Hackathon,Xanadu,,,1,0,ok
+Quantum Open Source Hackathons,Unitary Foundation,,,0,1,ok
+MIT xPRO Quantum Computing Fundamentals,MIT xPRO,online,page,6,1,ok
+IEEE Quantum Education,IEEE,,,0,0,ok
+Q2B,QC Ware,,,0,0,ok
+Brooke Owens Fellowship,Brooke Owens Fellowship,online,page,2,0,ok
+Matthew Isakowitz Fellowship,Matthew Isakowitz Fellowship Program,,,0,0,ok
+Zed Factor Fellowship,Zed Factor Fellowship,,,1,1,ok
+Patti Grace Smith Fellowship,Patti Grace Smith Fellowship,,,0,0,ok
+NASA Hubble Fellowship Program,NASA and STScI,,,0,0,http 403
+51 Pegasi b Fellowship,Heising-Simons Foundation,in person,page,0,3,ok
+NASA FINESST,NASA Science Mission Directorate,online,page,6,0,ok
+NASA Space Technology Graduate Research Opportunities,NASA,online,page,6,1,ok
+Karman Project Fellowship,Karman Project,,,0,0,ok
+Matthew Isakowitz Fellowship,Matthew Isakowitz Fellowship,,,0,0,ok
+Emerging Space Leaders Programme,International Astronautical Federation,,,0,0,http 404
+Graduate Research Fellowship Aerospace Projects,NSF,,,0,0,ok
+Matthew Isakowitz Fellowship Program,Matthew Isakowitz Fellowship,,,0,0,ok
+Astronaut Scholarship,Astronaut Scholarship Foundation,,,0,0,ok
+Techstars Space Accelerator,"Techstars, Los Angeles",,,0,0,ok
+Starburst accelerators,Starburst Aerospace,,,0,0,ok
+Seraphim Space Accelerator,Seraphim Space,,,0,0,ok
+ESA Business Incubation Centres,European Space Agency,online,page,3,0,ok
+Creative Destruction Lab Space,Creative Destruction Lab,in person,page,0,2,ok
+UK Space Agency Accelerator,UK Space Agency,in person,page,1,8,ok
+Orbital Edge Accelerator,ISS National Laboratory,,,1,0,ok
+Catalyst Space Accelerator,"Catalyst Campus, Colorado Springs",,,0,0,ok
+Aerospace Xelerated,Boeing,,,0,0,http 403
+SpaceFounders,CNES and Universitat der Bundeswehr Munchen,,,0,0,ok
+CDL Space Stream,Creative Destruction Lab,,,0,0,ok
+Seraphim Academy (formerly Seraphim Space Accelerator),Seraphim Space,hybrid,page,2,2,ok
+NASA Lunabotics,NASA,online,page,7,0,ok
+NASA Student Launch,NASA,online,page,7,0,ok
+NASA RASC-AL,NASA and NIA,,,0,0,ok
+NASA BIG Idea Challenge,NASA and NIA,,,0,0,ok
+NASA Centennial Challenges,NASA,online,page,4,0,ok
+NASA Human Exploration Rover Challenge,NASA,online,page,7,0,ok
+Spaceport America Cup,ESRA,,,0,0,ok
+European Rocketry Challenge,Portuguese Space Agency,,,0,0,ok
+CanSat Competition,American Astronautical Society,,,0,1,ok
+NASA Space Apps Challenge,NASA,,,0,0,ok
+University Rover Challenge,The Mars Society,,,0,0,ok
+Zero Robotics,MIT,,,0,0,error URLError
+AIAA Student Design Competitions,AIAA,,,0,0,http 404
+Design/Build/Fly Competition,AIAA,online,page,4,1,ok
+Moon Camp Challenge,ESA,online,page,4,1,ok
+"International Rocket Engineering Competition (IREC, formerly Spaceport America Cup)",Experimental Sounding Rocket Association,in person,page,0,3,ok
+ESA Kelvins,European Space Agency,,,0,0,ok
+Space Commerce Institute,Space Foundation,,,1,0,ok
+Executive Space Course,International Space University,,,0,0,http 502
+Distance MS in Astronautical Engineering,University of Southern California,,,1,0,ok
+MS in Space Systems Engineering,Johns Hopkins Engineering for Professionals,,,0,0,http 403
+Caltech CTME aerospace programs,Caltech,online,page,3,0,ok
+Space Symposium,Space Foundation,online,page,2,1,ok
+ASCEND,AIAA,,,0,0,ok
+Guidance and Control Graduate Certificate,Stanford Online (Aeronautics & Astronautics),,,0,0,http 403
+Hanna H. Gray Fellows,Howard Hughes Medical Institute,in person,page,0,3,ok
+Helen Hay Whitney Fellowship,Helen Hay Whitney Foundation,,,0,0,ok
+Jane Coffin Childs Fellowship,Jane Coffin Childs Memorial Fund,,,0,0,ok
+Damon Runyon Fellowship,Damon Runyon Cancer Research Foundation,,,0,0,ok
+Life Sciences Research Foundation Fellowship,LSRF,,,0,0,ok
+Whitehead Fellows,Whitehead Institute,in person,page,1,2,ok
+Arc Science Fellows,Arc Institute,,,0,0,ok
+Sandler Fellows,UCSF,in person,page,0,2,ok
+Rowland Fellows,Rowland Institute at Harvard,,,0,0,http 403
+Gilliam Fellows,Howard Hughes Medical Institute,,,0,0,ok
+Hertz Fellowship,Hertz Foundation,,,0,0,ok
+Schmidt Science Fellows,Schmidt Sciences,,,0,0,ok
+EMBO Postdoctoral Fellowships,EMBO,in person,page,0,8,ok
+Gilliam Fellows Program,HHMI,,,0,0,http 404
+Graduate Research Fellowship Biotechnology,NSF,,,0,0,ok
+IndieBio,SOSV,,,0,0,ok
+Nucleate Activator,Nucleate,,,0,0,ok
+JLABS,Johnson and Johnson Innovation,,,0,0,ok
+BioLabs,BioLabs,online,page,9,1,ok
+Petri,Petri,online,page,3,0,ok
+LabCentral,LabCentral,hybrid,page,4,7,ok
+BII Venture Lab,"BioInnovation Institute, Copenhagen",,,0,0,ok
+Bakar Labs,UC Berkeley QB3,in person,page,0,3,ok
+Start Codon,"Start Codon, Cambridge UK",,,1,1,ok
+KQ Labs,Francis Crick Institute,,,0,0,http 403
+Activate Fellowship,Activate.org,online,page,2,0,ok
+Activate Deep Tech Fellowship,Activate,online,page,2,0,ok
+Illumina for Startups Accelerator,Illumina,,,0,0,http 404
+JLABS Life Sciences Incubator,Johnson & Johnson Innovation,,,0,0,ok
+LabCentral Life Sciences Startup Community,LabCentral,hybrid,page,4,7,ok
+IndieBio Accelerator,IndieBio,,,0,0,ok
+iGEM,iGEM Foundation,,,0,0,ok
+CASP,Protein Structure Prediction Center,,,1,1,ok
+Protein Engineering Tournament,Align Foundation,online,page,3,0,ok
+Adaptyv protein design competition,Adaptyv Bio,,,0,0,ok
+DREAM Challenges,DREAM,,,0,0,ok
+CAGI,CAGI,,,0,1,ok
+BIOMOD,BIOMOD Foundation,,,0,1,ok
+XPRIZE Healthspan,XPRIZE,hybrid,page,3,2,ok
+BioBuilderClub and Student Project Showcase,BioBuilder,hybrid,page,3,2,ok
+International Genetically Engineered Machine Competition,iGEM,,,0,0,ok
+XPRIZE Health and Life Sciences Competitions,XPRIZE,,,0,0,ok
+BIOMOD Biomolecular Design Competition,BIOMOD,,,0,1,ok
+iGEM Competition,iGEM Foundation,,,0,0,ok
+Drug and Medical Device Development,MIT xPRO,online,page,6,1,ok
+Stanford Genetics and Genomics Certificate,Stanford Online,,,0,0,http 403
+BIO International Convention,Biotechnology Innovation Organization,hybrid,page,3,3,ok
+DIA training,Drug Information Association,online,page,2,0,ok
+ASGCT Annual Meeting,American Society of Gene and Cell Therapy,online,page,9,0,ok
+Foundations of Genetics and Genomics Program,Stanford Online (Stanford Medicine),,,0,0,http 403
+Cambridge NeuroWorks Fellowship,ARIA and University of Cambridge,,,0,0,ok
+Grass Fellowship,Grass Foundation at MBL,,,0,0,ok
+Swartz Fellowships for Theoretical Neuroscience,Swartz Foundation,,,0,0,error URLError
+Klingenstein-Simons Fellowship Awards,Klingenstein Fund and Simons Foundation,,,0,1,ok
+McKnight Scholar Awards,McKnight Endowment Fund for Neuroscience,,,0,0,ok
+Wu Tsai Interdisciplinary Scholar Awards,Stanford Wu Tsai Neurosciences Institute,,,0,1,ok
+"BRAIN Initiative fellowships (F32, K99)",U.S. NIH BRAIN Initiative,online,page,2,0,ok
+HFSP Fellowships,Human Frontier Science Program,,,0,0,error URLError
+Career Awards at the Scientific Interface,Burroughs Wellcome Fund,,,0,0,error URLError
+F31 Predoctoral Research Fellowship Neuroscience,NIH,,,1,0,ok
+BRAIN Initiative Research Training Awards,NIH BRAIN Initiative,,,0,0,error URLError
+Human Frontier Science Program Fellowships,HFSP,in person,page,2,6,ok
+Graduate Research Fellowship Neural Engineering,NSF,,,0,0,ok
+Wu Tsai Neurosciences Postdoctoral Scholar Awards (incl. Interdisciplinary Scholars),Stanford Wu Tsai Neurosciences Institute,,,0,0,ok
+Creative Destruction Lab Neuro,CDL Toronto,,,0,0,http 404
+MedTech Innovator,MedTech Innovator,,,0,0,ok
+One Mind Accelerator,One Mind,,,0,0,ok
+Ontario Brain Institute entrepreneur programs,Ontario Brain Institute,,,0,0,ok
+Rosenman Institute ADAPT,UCSF Rosenman Institute,,,0,0,error URLError
+Fogarty Innovation,Fogarty Innovation,online,page,4,0,ok
+TMC Innovation accelerators,Texas Medical Center,in person,page,0,2,ok
+Neurotech-relevant Bio Venture Activator,Nucleate,hybrid,page,2,3,ok
+BR41N.IO,g.tec medical engineering,,,0,0,ok
+BCI Award,BCI Award Foundation,online,page,2,0,ok
+Cybathlon,ETH Zurich,,,0,0,error URLError
+Algonauts Project,Algonauts,,,0,0,ok
+Brain-Score,Brain-Score,,,0,0,ok
+Neural Latents Benchmark,Neural Latents,online,page,2,0,ok
+SENSORIUM,SENSORIUM,,,0,0,ok
+Brainhack Global,Brainhack,hybrid,page,9,5,ok
+PhysioNet Challenges,PhysioNet,,,0,1,ok
+BCI Benchmarks and Leaderboards,MOABB,,,0,0,ok
+Global NeuroHack,NeuroTechX,,,0,0,ok
+BR41N.IO BCI Hackathon,BR41N.IO,,,0,0,ok
+NANS annual meeting and courses,North American Neuromodulation Society,hybrid,page,3,4,ok
+International Neuromodulation Society,International Neuromodulation Society,,,0,0,error URLError
+SRC Graduate Fellowship,Semiconductor Research Corporation,,,0,0,error URLError
+Intel CHIPS Scholarship and Fellowship Program,"Intel, managed by SRC",,,0,0,error URLError
+IEEE SSCS Predoctoral Achievement Award,IEEE Solid-State Circuits Society,online,page,11,4,ok
+IEEE EDS PhD Student Fellowship,IEEE Electron Devices Society,,,0,0,ok
+Activate Deep Tech Fellowship in Semiconductors,Activate,online,page,2,0,ok
+SRC Graduate Fellowship Program,Semiconductor Research Corporation,,,0,0,http 404
+Activate Fellowship,Activate (with Berkeley Lab and others),,,0,0,ok
+Silicon Catalyst,Silicon Catalyst,in person,page,3,9,ok
+imec.istart,imec,in person,page,1,2,ok
+Berkeley SkyDeck Chip Track,UC Berkeley SkyDeck,online,page,2,1,ok
+Arm Flexible Access for Startups,Arm,online,page,6,2,ok
+Intel Ignite,Intel,,,0,0,error URLError
+Activate Fellowship Semiconductor Innovations,Activate,online,page,2,0,ok
+Silicon Catalyst Semiconductor Accelerator,Silicon Catalyst,in person,page,3,9,ok
+Intel Ignite Deep-Tech Startup Program,Intel Ignite,,,0,0,error URLError
+SSCS Chipathon,IEEE Solid-State Circuits Society,online,page,11,4,ok
+ICCAD CAD Contest,IEEE/ACM ICCAD,,,0,1,ok
+ISPD Contest,ACM ISPD,in person,page,0,2,ok
+DAC System Design Contest,Design Automation Conference,in person,page,0,3,ok
+Tiny Tapeout demoscene competition,Tiny Tapeout,,,0,0,ok
+RISC-V Software and Hardware Challenges,RISC-V International,,,0,1,ok
+IEEE Student Design Competitions in Circuits,IEEE,,,0,0,http 202
+OpenROAD Benchmark and Design Contests,OpenROAD,,,0,0,ok
+ISSCC Student Research Preview,IEEE ISSCC,,,0,0,ok
+imec Academy,imec,,,0,0,error URLError
+Semiconductor Technology certificate,UC Berkeley Extension,online,page,6,2,ok
+RISC-V Global Events and Training,RISC-V International,,,0,1,ok
+Breakthrough Energy Fellows,Breakthrough Energy,hybrid,page,6,7,ok
+ARPA-E Fellows,ARPA-E,,,0,0,ok
+FOSTER International Fellowships,UK Atomic Energy Authority,in person,page,1,8,ok
+Fusion Energy Sciences Postdoctoral Research Program,U.S. DOE via ORISE,in person,page,0,4,ok
+DOE Office of Science Graduate Student Research,U.S. Department of Energy,online,page,2,0,ok
+Stewardship Science Graduate Fellowship,DOE NNSA via Krell Institute,in person,page,0,2,ok
+Integrated University Program fellowships,DOE Office of Nuclear Energy,,,0,0,http 403
+Stanford Energy Postdoctoral Fellowship,Stanford Precourt Institute for Energy,,,0,0,ok
+Monaco-ITER Postdoctoral Fellowships,ITER Organization,online,page,3,1,ok
+Clean Energy Leadership Institute Fellowship,CELI,online,page,2,1,ok
+Computational Science Graduate Fellowship,DOE,online,page,4,2,ok
+Activate Climate and Energy Fellowship,Activate,online,page,2,0,ok
+Energy Research Graduate Fellowships and Internships,DOE,,,0,0,ok
+Breakthrough Energy Innovator Fellowship,Breakthrough Energy,,,0,1,ok
+Breakthrough Energy Business Fellowship,Breakthrough Energy,,,0,1,ok
+Graduate Research Fellowship in Energy Systems,NSF,,,0,0,ok
+DOE NEUP University Nuclear Leadership Program Graduate Fellowship,US DOE Office of Nuclear Energy,,,0,0,http 403
+Elemental Impact,Elemental Impact,,,0,0,ok
+Greentown Labs,Greentown Labs,hybrid,page,2,2,ok
+Third Derivative,RMI,,,0,0,ok
+Cleantech Open,Cleantech Open,,,0,0,ok
+Shell GameChanger Accelerator and Wells Fargo IN2,National Renewable Energy Laboratory,,,0,0,error URLError
+Los Angeles Cleantech Incubator,LACI,in person,page,0,5,ok
+Clean Energy Trust,Clean Energy Trust,,,0,0,ok
+Halliburton Labs,Halliburton,,,0,0,ok
+DOE Energy I-Corps,U.S. Department of Energy,,,0,0,error URLError
+CDL Climate Stream,Creative Destruction Lab,,,0,1,ok
+Greentown Labs Greentown Go Programs,Greentown Labs,hybrid,page,2,2,ok
+Third Derivative Climate Tech Accelerator,Third Derivative,,,0,0,ok
+New Energy Nexus Accelerators,New Energy Nexus,,,0,0,ok
+Elemental Accelerator,Elemental Impact,,,0,0,ok
+Solar Decathlon,U.S. Department of Energy,,,0,0,error URLError
+Collegiate Wind Competition,U.S. Department of Energy,,,0,0,error URLError
+American-Made Challenges,U.S. Department of Energy,,,0,0,ok
+MIT Clean Energy Prize,MIT,online,page,6,0,ok
+Bridgestone World Solar Challenge,World Solar Challenge,,,0,0,ok
+Formula SAE Electric,SAE International,,,0,0,ok
+Shell Eco-marathon,Shell,,,0,0,ok
+XPRIZE Carbon Removal,XPRIZE,online,page,4,2,ok
+ClimateLaunchpad,Climate-KIC,,,1,0,ok
+ANS Student Design Competition,American Nuclear Society,,,0,0,ok
+Solar Decathlon,DOE,,,0,0,error URLError
+American-Made Solar Prize,DOE,,,1,1,ok
+Collegiate Wind Competition,DOE / NREL,,,0,0,error TimeoutError
+XPRIZE Climate and Energy Challenges,XPRIZE,,,0,0,ok
+Hydropower Collegiate Competition,DOE,,,0,0,error TimeoutError
+American-Made Challenges,DOE,,,0,0,ok
+Energy District Cup,US DOE,,,0,0,error TimeoutError
+AEE Professional Training,Association of Energy Engineers,online,page,2,1,ok
+Reactor Technology Course for Utility Executives,MIT with INPO,in person,page,1,4,ok
+CERAWeek,S&P Global,,,0,0,http 403
+PES University,IEEE Power and Energy Society,online,page,4,0,ok
+Center on Global Energy Policy programs,Columbia SIPA,,,0,1,ok
+PV Installation Professional Certification,NABCEP,,,0,0,ok
+Solar Energy International (SEI) training,Solar Energy International,in person,page,1,98,ok
+KNI Prize Postdoctoral Fellowship,"Kavli Nanoscience Institute, Caltech",,,0,1,ok
+IIN Postdoctoral and Ryan Fellowships,"International Institute for Nanotechnology, Northwestern",,,0,0,ok
+Kavli ENSI Fellowships,"Kavli Energy NanoScience Institute, UC Berkeley",,,0,1,ok
+WIN Nanofellowships,Waterloo Institute for Nanotechnology,in person,page,1,3,ok
+Foresight Fellowship,Foresight Institute,,,0,0,ok
+Science Graduate Student Research Program Nanomaterials,DOE Office of Science,online,page,2,0,ok
+NRC Research Associateship Programs,National Research Council,in person,page,0,2,ok
+Activate Fellowship for Advanced Materials Innovators,Activate,online,page,2,0,ok
+Moore Inventor Fellows,Gordon and Betty Moore Foundation,,,0,0,ok
+Brains,Speculative Technologies,online,page,6,3,ok
+NSF I-Corps,U.S. National Science Foundation,,,0,0,ok
+Deep Science Ventures,Deep Science Ventures,,,0,0,ok
+Conception X,Conception X (UK),hybrid,page,2,2,ok
+Nucleate Activator for Nanobiotechnology Startups,Nucleate,hybrid,page,2,3,ok
+Activate Advanced Materials Entrepreneurship Fellowship,Activate,online,page,2,0,ok
+The Engine Tough Tech Founder Support,The Engine,in person,page,0,2,ok
+HAX Advanced Materials Hard Tech Accelerator,HAX / SOSV,,,1,0,ok
+CDL Advanced Materials and Deep Tech Programs,Creative Destruction Lab,,,0,0,ok
+NanoCar Race,"CNRS, Toulouse",online,page,2,1,ok
+NNCI Nano Image Contest and Outreach Challenges,NSF NNCI,,,0,0,ok
+MRS Student Poster Awards,Materials Research Society,online,page,3,0,ok
+Foresight Feynman Prizes,Foresight Institute,,,0,0,ok
+AVS short courses,American Vacuum Society,online,page,8,3,ok
+MSE in Nanotechnology,University of Pennsylvania,in person,page,0,3,ok

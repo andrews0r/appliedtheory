@@ -98,24 +98,23 @@
     if (s.dir === 'desc') items.reverse();
 
     const base = ITEMS.filter((i) => s.f === 'all' || (i.fields || [i.field]).includes(s.f));
-    const costCount = {}; for (const i of base) if (i.cost) costCount[i.cost] = (costCount[i.cost] || 0) + 1;
     const modeCount = {}; for (const i of base) if (i.mode) modeCount[i.mode] = (modeCount[i.mode] || 0) + 1;
     const filtered = !!(s.fmt || s.cost || s.mode || s.q || s.f !== 'all');
-    const MODE_TITLE = { text: 'Stated in the source notes', domain: 'Hosted on an online platform', format: 'Derived from the format; not verified' };
+    const MODE_TITLE = { text: 'Stated in the source notes', page: "Read from the program's own page", domain: 'Hosted on an online platform', format: 'Derived from the format; not verified', guess: 'Assumed from what most entries of this format turned out to be; not verified' };
 
     const rows = items.slice(0, s.n).map((i) => `<tr>
         <td class="name" title="${esc(i.provider)}">${logo(i, i.provider || i.name)}${i.url ? ext(i.url, i.name) : esc(i.name)}</td>
         <td>${(i.fmts || [i.fmt]).map((x) => tag(x, link({ fmt: x, n: 0 }))).join('')}${(i.kinds || []).filter((k) => !(i.fmts || [i.fmt]).includes(k)).length ? `<span class="kind">${esc((i.kinds || []).filter((k) => !(i.fmts || [i.fmt]).includes(k)).join(', '))}</span>` : ''}</td>
         <td>${(i.fields || [i.field]).length >= 7 ? tag('All fields', link({ f: 'all', n: 0 })) : (i.fields || [i.field]).map((x) => tag(fieldLabel(x), link({ f: x, n: 0 }))).join('')}</td>
-        <td class="mono-cell mode ${i.mode_src === 'format' ? 'derived' : ''}" title="${MODE_TITLE[i.mode_src] || ''}">${esc(i.mode || '')}</td>
+        <td class="mono-cell mode ${i.mode_src === 'format' || i.mode_src === 'guess' ? 'derived' : ''}" title="${MODE_TITLE[i.mode_src] || ''}">${esc(i.mode || '')}</td>
         <td class="note wide" title="${esc(i.note)}">${esc(i.note)}</td>
         <td class="mono-cell">${i.url ? ext(i.url, i.domain || 'link') : ''}</td>
       </tr>`).join('');
 
     return `
       <div class="filters">
-        <div class="filter-row"><span class="filter-label">Mode</span>${['online', 'in person', 'hybrid'].filter((x) => modeCount[x]).map((x) => chip(x, link({ mode: s.mode === x ? '' : x, n: 0 }), s.mode === x, modeCount[x])).join('')}<span class="filter-hint" title="Mode is read from the notes or the hosting platform where possible, otherwise derived from the format (shown greyed in the table); the source data has no delivery column">${base.filter((i) => !i.mode).length} untagged</span></div>
-        <div class="filter-row"><span class="filter-label">Cost</span>${['free', 'funded', 'paid'].filter((x) => costCount[x]).map((x) => chip(x, link({ cost: s.cost === x ? '' : x, n: 0 }), s.cost === x, costCount[x])).join('')}<span class="filter-hint" title="Cost is known for the entries counted on the chips; the rest have no cost in the source data">${base.filter((i) => !i.cost).length} untagged</span>
+        <div class="filter-row"><span class="filter-label">Mode</span>${['online', 'in person', 'hybrid'].filter((x) => modeCount[x]).map((x) => chip(x, link({ mode: s.mode === x ? '' : x, n: 0 }), s.mode === x, modeCount[x])).join('')}<span class="filter-hint" title="Mode is read from the notes, the program's own page or the hosting platform where possible, otherwise derived from the format or assumed from entries like it (shown greyed in the table); the source data has no delivery column">${base.filter((i) => !i.mode).length} untagged</span></div>
+        <div class="filter-row">
           <span class="filter-meta">${filtered ? `<a href="${link({ f: 'all', fmt: '', cost: '', mode: '', q: '', n: 0 })}">Clear all</a> · ` : ''}${s.sort ? `<a href="${link({ sort: '', dir: '', n: 0 })}">Reset sort</a> · ` : ''}${Math.min(items.length, s.n)} of ${items.length} shown</span>
         </div>
       </div>
