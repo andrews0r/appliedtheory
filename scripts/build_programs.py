@@ -126,6 +126,47 @@ def signal_score(fmt: str, rank: int, sources: int, provider: str, cost: str, pr
     return round(score, 2)
 
 
+# ------------------------------------------------------------ delivery mode
+# online / in person / hybrid. The source data has no such column, so each tag records its evidence:
+# "text" (the notes or access fields say so), "domain" (hosted on an online-only platform), or "format"
+# (a prior from the format alone; the page shows these as derived). Formats with no safe prior stay untagged.
+MODE_PRIOR = {
+    "Open online course / MOOC": "online", "Self-study": "online", "Guided independent study": "online", "Live course": "online",
+    "Cohort-based course": "online", "Professional certification program": "online", "1:1 tutoring / coaching": "online",
+    "Mentorship program": "online", "Community of practice": "online",
+    "Academic degree program": "in person", "Research training program": "in person", "Internship / work placement": "in person",
+    "Laboratory program": "in person", "Residency": "in person", "Apprenticeship": "in person",
+    "Learning retreat / immersion": "in person", "Field school / expedition": "in person",
+}
+ONLINE_DOMAINS = ("coursera.org", "edx.org", "udemy.com", "udacity.com", "youtube.com", "youtu.be", "github.com", "khanacademy.org", "fast.ai",
+                  "ocw.mit.edu", "kaggle.com", "deeplearning.ai", "maven.com", "classcentral.com", "brilliant.org", "discord.com", "discord.gg",
+                  "reddit.com", "substack.com", "arxiv.org", "huggingface.co", "openlearning.mit.edu", "futurelearn.com", "pluralsight.com", "skillshare.com")
+ONLINE_WORDS = ("online", "remote", "virtual", "self-paced", "self paced", "mooc", "webinar", "video", "youtube", "distance learning", "asynchronous", "livestream", "e-learning", "web-based", "browser")
+INPERSON_WORDS = ("in-person", "in person", "on-campus", "on campus", "residential", "on-site", "onsite", "summer school", "winter school", "cleanroom", "retreat",
+                  "expedition", "immersion", "relocat", "campus", "field school", "field course", "hands-on lab", "laboratory access", "facility access", "user facility")
+HYBRID_WORDS = ("hybrid format", "hybrid program", "hybrid course", "hybrid delivery", "hybrid learning", "hybrid cohort", "blended", "online and in-person", "online or in-person", "in-person and online", "remote or on-site", "online and on-campus")
+SELF_PACED_FORMATS = {"Open online course / MOOC", "Self-study", "Guided independent study"}
+
+
+def mode_of(r: dict, fmt_full: str, domain: str) -> tuple[str, str]:
+    t = " ".join((r.get(k) or "") for k in ("notes", "access_chatgpt", "program")).lower()
+    if any(w in t for w in HYBRID_WORDS):
+        return "hybrid", "text"
+    on, inp = any(w in t for w in ONLINE_WORDS), any(w in t for w in INPERSON_WORDS)
+    if fmt_full in SELF_PACED_FORMATS:  # a text, a course page or a video set is consumed online whatever it describes
+        return "online", "text" if on else "format"
+    if on and inp:
+        return "hybrid", "text"
+    if on:
+        return "online", "text"
+    if inp:
+        return "in person", "text"
+    if domain and (domain in ONLINE_DOMAINS or any(domain.endswith("." + d) for d in ONLINE_DOMAINS)):
+        return "online", "domain"
+    prior = MODE_PRIOR.get(fmt_full, "")
+    return (prior, "format") if prior else ("", "")
+
+
 def host(url: str) -> str:
     try:
         h = urlparse(url.strip()).netloc.lower()
@@ -282,6 +323,7 @@ def load_top20():
             "note": note_of(r),
         })
         it = items[-1]
+        it["mode"], it["mode_src"] = mode_of(r, fmt, host(url))
         it["score"] = signal_score(it["fmt"], it["rank"], it["sources"], it["provider"], it["cost"], it["name"])
         it["kind"] = it["fmt"]
         it["fmt"] = FORMAT_GROUP.get(it["kind"], it["kind"])
@@ -302,6 +344,9 @@ def merge_duplicates(items: list[dict]) -> list[dict]:
         best["fields"] = list(dict.fromkeys(r["field"] for r in rows))
         best["fmts"] = list(dict.fromkeys(r["fmt"] for r in rows))
         best["kinds"] = list(dict.fromkeys(r["kind"] for r in rows))
+        strength = {"text": 3, "domain": 2, "format": 1, "": 0}
+        m = max(rows, key=lambda r: strength[r["mode_src"]])
+        best["mode"], best["mode_src"] = m["mode"], m["mode_src"]
         best["score"] = round(max(r["score"] for r in rows) + 1.5 * (len(best["fields"]) - 1), 2)  # cross-field presence is a mild plus
         best["url"] = best["url"] or next((r["url"] for r in rows if r["url"]), "")
         best["domain"] = best["domain"] or next((r["domain"] for r in rows if r["domain"]), "")

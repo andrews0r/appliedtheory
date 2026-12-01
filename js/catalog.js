@@ -27,7 +27,7 @@
   const fieldLabel = (slug) => (field(slug) || {}).label || slug;
 
   // ------------------------------------------------------------------ state
-  const KEYS = ['f', 'fmt', 'cost', 'q', 'sort', 'dir', 'view', 'cat', 'src'];
+  const KEYS = ['f', 'fmt', 'cost', 'mode', 'q', 'sort', 'dir', 'view', 'cat', 'src'];
   function state() {
     const p = new URLSearchParams(location.hash.replace(/^#/, ''));
     const s = {}; for (const k of KEYS) s[k] = p.get(k) || '';
@@ -82,6 +82,7 @@
     if (s.f !== 'all') items = items.filter((i) => (i.fields || [i.field]).includes(s.f));
     if (s.fmt) items = items.filter((i) => (i.fmts || [i.fmt]).includes(s.fmt));
     if (s.cost) items = items.filter((i) => i.cost === s.cost);
+    if (s.mode) items = items.filter((i) => i.mode === s.mode);
     if (s.q) { const terms = s.q.toLowerCase().split(/\s+/); items = items.filter((i) => { const hay = (i.name + ' ' + i.provider + ' ' + i.note + ' ' + i.fmt + ' ' + fieldLabel(i.field)).toLowerCase(); return terms.every((t) => hay.includes(t)); }); }
     const cmp = {
       rank: (a, b) => a.rank - b.rank || b.sources - a.sources,
@@ -91,31 +92,36 @@
       field: (a, b) => fieldLabel(a.field).localeCompare(fieldLabel(b.field)) || a.rank - b.rank,
       cost: (a, b) => (a.cost || 'zz').localeCompare(b.cost || 'zz') || a.rank - b.rank,
       level: (a, b) => (a.level || 'zz').localeCompare(b.level || 'zz') || a.rank - b.rank,
+      mode: (a, b) => (a.mode || 'zz').localeCompare(b.mode || 'zz') || a.rank - b.rank,
     }[s.sort] || ((a, b) => (b.score || 0) - (a.score || 0) || a.rank - b.rank || b.sources - a.sources);
     items.sort(cmp);
     if (s.dir === 'desc') items.reverse();
 
     const base = ITEMS.filter((i) => s.f === 'all' || (i.fields || [i.field]).includes(s.f));
     const costCount = {}; for (const i of base) if (i.cost) costCount[i.cost] = (costCount[i.cost] || 0) + 1;
-    const filtered = !!(s.fmt || s.cost || s.q || s.f !== 'all');
+    const modeCount = {}; for (const i of base) if (i.mode) modeCount[i.mode] = (modeCount[i.mode] || 0) + 1;
+    const filtered = !!(s.fmt || s.cost || s.mode || s.q || s.f !== 'all');
+    const MODE_TITLE = { text: 'Stated in the source notes', domain: 'Hosted on an online platform', format: 'Derived from the format; not verified' };
 
     const rows = items.slice(0, s.n).map((i) => `<tr>
         <td class="name" title="${esc(i.provider)}">${logo(i, i.provider || i.name)}${i.url ? ext(i.url, i.name) : esc(i.name)}</td>
         <td>${(i.fmts || [i.fmt]).map((x) => tag(x, link({ fmt: x, n: 0 }))).join('')}${(i.kinds || []).filter((k) => !(i.fmts || [i.fmt]).includes(k)).length ? `<span class="kind">${esc((i.kinds || []).filter((k) => !(i.fmts || [i.fmt]).includes(k)).join(', '))}</span>` : ''}</td>
         <td>${(i.fields || [i.field]).length >= 7 ? tag('All fields', link({ f: 'all', n: 0 })) : (i.fields || [i.field]).map((x) => tag(fieldLabel(x), link({ f: x, n: 0 }))).join('')}</td>
+        <td class="mono-cell mode ${i.mode_src === 'format' ? 'derived' : ''}" title="${MODE_TITLE[i.mode_src] || ''}">${esc(i.mode || '')}</td>
         <td class="note wide" title="${esc(i.note)}">${esc(i.note)}</td>
         <td class="mono-cell">${i.url ? ext(i.url, i.domain || 'link') : ''}</td>
       </tr>`).join('');
 
     return `
       <div class="filters">
+        <div class="filter-row"><span class="filter-label">Mode</span>${['online', 'in person', 'hybrid'].filter((x) => modeCount[x]).map((x) => chip(x, link({ mode: s.mode === x ? '' : x, n: 0 }), s.mode === x, modeCount[x])).join('')}<span class="filter-hint" title="Mode is read from the notes or the hosting platform where possible, otherwise derived from the format (shown greyed in the table); the source data has no delivery column">${base.filter((i) => !i.mode).length} untagged</span></div>
         <div class="filter-row"><span class="filter-label">Cost</span>${['free', 'funded', 'paid'].filter((x) => costCount[x]).map((x) => chip(x, link({ cost: s.cost === x ? '' : x, n: 0 }), s.cost === x, costCount[x])).join('')}<span class="filter-hint" title="Cost is known for the entries counted on the chips; the rest have no cost in the source data">${base.filter((i) => !i.cost).length} untagged</span>
-          <span class="filter-meta">${filtered ? `<a href="${link({ f: 'all', fmt: '', cost: '', q: '', n: 0 })}">Clear all</a> · ` : ''}${s.sort ? `<a href="${link({ sort: '', dir: '', n: 0 })}">Reset sort</a> · ` : ''}${Math.min(items.length, s.n)} of ${items.length} shown</span>
+          <span class="filter-meta">${filtered ? `<a href="${link({ f: 'all', fmt: '', cost: '', mode: '', q: '', n: 0 })}">Clear all</a> · ` : ''}${s.sort ? `<a href="${link({ sort: '', dir: '', n: 0 })}">Reset sort</a> · ` : ''}${Math.min(items.length, s.n)} of ${items.length} shown</span>
         </div>
       </div>
       <div class="table-wrap"><table class="table">
-        <thead><tr>${th('Name', 'name', s, 'name')}${th('Format', 'format', s)}${th('Field', 'field', s)}<th>About</th><th>Link</th></tr></thead>
-        <tbody>${rows || '<tr><td colspan="5" class="empty-row">Nothing matches. Clear a filter or try another word.</td></tr>'}</tbody>
+        <thead><tr>${th('Name', 'name', s, 'name')}${th('Format', 'format', s)}${th('Field', 'field', s)}${th('Mode', 'mode', s)}<th>About</th><th>Link</th></tr></thead>
+        <tbody>${rows || '<tr><td colspan="6" class="empty-row">Nothing matches. Clear a filter or try another word.</td></tr>'}</tbody>
       </table></div>
       ${items.length > s.n ? `<div class="more"><a class="pill-btn" href="${link({ n: s.n + 100 })}">Show more</a></div>` : ''}`;
   }
