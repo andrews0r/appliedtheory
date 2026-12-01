@@ -57,7 +57,7 @@
           <span class="cnt">${count(x.key)}</span>
           <span class="plus" aria-hidden="true">${open.has(x.key) ? '−' : '+'}</span>
         </button>
-        <div class="v2-row-body"><p>${esc(x.line)}</p>${x.key !== 'home' && !x.soon ? `<p class="fields">${(P.fields || []).map((f) => `<a href="${fieldHref(x.key, f.slug)}">${esc(f.label)} <b>${n((P.by[f.slug] || { counts: {} }).counts[x.key])}</b></a>`).join('')}</p>` : ''}<a class="go" href="${x.href}" ${ext(x.href)}>${esc(x.cta || `Open ${x.label.toLowerCase()} →`)}</a></div>
+        <div class="v2-row-body"><p>${esc(x.line)}</p><a class="go" href="${x.href}" ${ext(x.href)}>${esc(x.cta || `Open ${x.label.toLowerCase()} →`)}</a></div>
       </div>`).join('');
   }
 
@@ -89,7 +89,7 @@
   function renderMain() {
     const s = state(), by = P.by[s.f] || P.by.all || { counts: {} };
     const fld = (P.fields || []).find((f) => f.slug === s.f);
-    let html = `<div class="v2-chips"><span class="lbl">Field</span><a class="chip small ${s.f === 'all' ? 'active' : ''}" href="${link({ f: 'all' })}">All</a>${(P.fields || []).map((f) => `<a class="chip small ${s.f === f.slug ? 'active' : ''}" href="${link({ f: f.slug })}">${esc(f.label)}</a>`).join('')}${fld ? `<a class="v2-guide" href="/learn/${fld.slug}/">How to learn ${esc(fld.label.toLowerCase())} →</a>` : ''}</div>`;
+    let html = '';
     for (const x of SECTIONS) {
       if (x.key === 'home') continue;
       const total = x.key === 'opportunities' ? '' : n((by.counts || {})[x.key]);

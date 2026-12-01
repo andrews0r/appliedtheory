@@ -11,7 +11,7 @@ body.v2 { --card: var(--bg-elev); }
 .v2-nav, .v2-main { min-width: 0; }
 
 /* ------------------------------------------------------------------ left */
-.v2-nav { position: sticky; top: 14px; background: var(--card); border-radius: 14px; box-shadow: 0 1px 0 rgba(0,0,0,.04), 0 10px 30px rgba(0,0,0,.06); padding: 4px 14px; }
+.v2-nav { position: sticky; top: 50vh; transform: translateY(-50%); background: var(--card); border-radius: 14px; box-shadow: 0 1px 0 rgba(0,0,0,.04), 0 10px 30px rgba(0,0,0,.06); padding: 4px 14px; }
 .v2-row { border-bottom: 1px dashed var(--line); }
 .v2-row:last-child { border-bottom: 0; }
 .v2-row-head { width: 100%; display: grid; grid-template-columns: 20px 1fr auto 16px; align-items: center; gap: 10px; padding: 10px 2px; text-align: left; color: var(--ink); }
@@ -111,7 +111,7 @@ body.v2 { --card: var(--bg-elev); }
 
 @media (max-width: 1000px) {
   .v2-stage { grid-template-columns: minmax(0, 1fr); gap: 16px; }
-  .v2-nav { position: static; }
+  .v2-nav { position: static; transform: none; }
   .v2-li { grid-template-columns: minmax(0, 1fr) auto; }
   .v2-li .why { display: none; }
 }
