@@ -208,27 +208,6 @@ def main():
                        "startup": sum(1 for v in videos if "startup" in v["directions"]), "theory": sum(1 for v in videos if "theory" in v["directions"])},
         }
         (DATA / "home.js").write_text("window.FC_HOME = " + json.dumps(home, ensure_ascii=False) + ";\n")
-        # Preview data for the v2 home (/v2/): the top few entries of every section, for all fields and per field.
-        lib = json.loads((DATA / "library.json").read_text()) if (DATA / "library.json").exists() else {"people": [], "research": [], "explainers": []}
-        slugs = ["all"] + [d["slug"] for d in dirs if d["slug"] not in ("startup", "theory")]
-        in_f = lambda item, slug: slug == "all" or slug in item.get("fields", [item.get("field")])
-        def pick(items, slug, key, n):
-            return [{k: i.get(k) for k in key} for i in items if in_f(i, slug)][:n]
-        prog_all = sorted(progs["courses"] + progs["programs"], key=lambda i: -i.get("score", 0))
-        vids_all = sorted(videos, key=lambda v: -v.get("views", 0))
-        preview = {"fields": [{"slug": d["slug"], "label": d["label"], "name": d["name"]} for d in dirs if d["slug"] not in ("startup", "theory")], "by": {}}
-        for slug in slugs:
-            vs = [v for v in vids_all if slug == "all" or slug in v["directions"]]
-            preview["by"][slug] = {
-                "videos": [{"id": v["id"], "title": v["title"], "channel": v["channel"], "duration": v["duration"], "views": v["views"]} for v in vs[:12]],
-                "explainers": pick(lib["explainers"], slug, ("name", "by", "kind", "url", "logo", "field"), 8),
-                "programs": pick(prog_all, slug, ("name", "provider", "fmt", "kind", "url", "logo", "field", "fields", "mode"), 8),
-                "research": pick(lib["research"], slug, ("name", "authors", "year", "kind", "url", "field", "note"), 8),
-                "people": pick(lib["people"], slug, ("name", "role", "org", "url", "logo", "field", "kind"), 10),
-                "counts": {"videos": len(vs), "explainers": sum(1 for i in lib["explainers"] if in_f(i, slug)), "programs": sum(1 for i in prog_all if in_f(i, slug)),
-                           "research": sum(1 for i in lib["research"] if in_f(i, slug)), "people": sum(1 for i in lib["people"] if in_f(i, slug))},
-            }
-        (DATA / "home_preview.js").write_text("window.FC_PREVIEW = " + json.dumps(preview, ensure_ascii=False) + ";\n")
     except Exception as e:  # noqa: BLE001
         print(f"home data skipped: {e}")
 
