@@ -1,0 +1,156 @@
+field,name,by,kind,url,note
+foundations,Algebrica,Algebrica,Explainer,https://algebrica.org/,A visual knowledge base: concepts across mathematics and science drawn as linked interactive pages rather than articles
+foundations,Bartosz Ciechanowski,Bartosz Ciechanowski,Explainer,https://ciechanow.ski/,Long-form interactive essays on how things work (GPS; mechanical watches; cameras; bicycles) with every figure a model you can drag
+ai,Distill,Distill,Explainer,https://distill.pub/,The journal that set the standard for interactive machine learning articles; archived since 2021 but every piece still runs
+foundations,3Blue1Brown,Grant Sanderson,Explainer,https://www.3blue1brown.com/,The lessons behind the videos as text with interactive figures; the essence of linear algebra and neural networks series are the entry points
+foundations,Nicky Case,Nicky Case,Explainer,https://ncase.me/,Explorable explanations on trust; segregation; networks and anxiety; the clearest examples of a simulation that argues
+foundations,Explorable Explanations,Bret Victor,Explainer,https://worrydream.com/ExplorableExplanations/,The 2011 essay that named the genre: reactive documents; explorable examples; contextual information
+foundations,Explained Visually,Setosa,Explainer,https://setosa.io/ev/,Short interactive pages on eigenvectors; Markov chains; PCA and conditional probability
+foundations,PhET Interactive Simulations,University of Colorado Boulder,Simulation,https://phet.colorado.edu/,Over 150 research-based simulations in physics; chemistry; maths; biology and earth science; free and open
+foundations,ExploreSims,ExploreSims,Simulation,https://exploresims.com/,A library of browser simulations across the sciences
+foundations,Sims.so,Sims.so,Simulation,https://sims.so/,Interactive simulations across mathematics; physics; biology; chemistry and astronomy
+foundations,How Things Work,Guillem,Explainer,https://guillem.github.io/how-things-work/,Animated explanations of technology from the principle down to the mechanism
+foundations,Wolfram Demonstrations Project,Wolfram Research,Collection,https://demonstrations.wolfram.com/,Thousands of interactive demonstrations across science; maths and engineering; runs in the browser
+foundations,Academo,Academo,Simulation,https://academo.org/,Small interactive demos in physics; maths; engineering and astronomy; each one a single idea
+foundations,JavaLab,JavaLab,Simulation,https://javalab.org/en/,Hundreds of science simulations for school and first-year level; physics; chemistry; biology; earth science
+foundations,MinuteLabs,MinutePhysics,Simulation,https://labs.minutelabs.io/,Interactive labs from the MinutePhysics team: relativity; chaos; sound; evolution
+ai,LLM Visualization,Brendan Bycroft,Visualizer,https://bbycroft.net/llm,A 3D walk through a running GPT: every weight; activation and attention head laid out and animated
+ai,Transformer Explainer,Polo Club of Data Science (Georgia Tech),Explainer,https://poloclub.github.io/transformer-explainer/,A live GPT-2 in the browser with the attention and MLP internals exposed as you type
+ai,Neuronpedia,Neuronpedia,Visualizer,https://www.neuronpedia.org/,Browse sparse autoencoder features of open models; the public face of interpretability research
+ai,PAIR Explorables,Google PAIR,Explainer,https://pair.withgoogle.com/explorables/,Interactive essays on fairness; privacy; uncertainty and how models fail; from Google's People + AI Research group
+ai,MLU-Explain,Amazon Machine Learning University,Explainer,https://mlu-explain.github.io/,Visual explanations of core ML ideas: bias and variance; decision trees; cross-validation; neural networks
+ai,TensorFlow Playground,Google,Simulation,https://playground.tensorflow.org/,Train a small neural network in the browser and watch the decision boundary form
+ai,Diffusion Explainer,Polo Club of Data Science (Georgia Tech),Explainer,https://poloclub.github.io/diffusion-explainer/,How Stable Diffusion turns a prompt into an image; step by step; in the browser
+ai,CNN Explainer,Polo Club of Data Science (Georgia Tech),Explainer,https://poloclub.github.io/cnn-explainer/,A convolutional network you can inspect layer by layer; with the arithmetic shown
+ai,GAN Lab,Polo Club of Data Science (Georgia Tech),Simulation,https://poloclub.github.io/ganlab/,Train a GAN in the browser and watch the generator and discriminator chase each other
+ai,Jay Alammar,Jay Alammar,Explainer,https://jalammar.github.io/,The Illustrated Transformer and its siblings; the diagrams most people learned attention from
+ai,BertViz,Jesse Vig,Visualizer,https://github.com/jessevig/bertviz,Attention-head visualisation for transformer models; runs in a notebook
+ai,Transformer Circuits,Anthropic,Explainer,https://transformer-circuits.pub/,Interpretability research published as interactive articles; the mathematical framework and the scaling monosemanticity work
+ai,Embedding Projector,TensorFlow,Visualizer,https://projector.tensorflow.org/,Explore high-dimensional embeddings with PCA; t-SNE and UMAP in the browser
+ai,Embedding Atlas,Apple,Visualizer,https://apple.github.io/embedding-atlas/,Interactive maps of millions of embeddings with automatic labelling; open source
+ai,Netron,Lutz Roeder,Visualizer,https://netron.app/,Open any model file and see its graph; the first thing to do with a new architecture
+ai,A visual introduction to machine learning,R2D3,Explainer,https://www.r2d3.us/visual-intro-to-machine-learning-part-1/,Decision trees explained by scrolling; the piece that showed what a scrollytelling explainer could be
+ai,abhik.xyz,Abhik,Explainer,https://www.abhik.xyz/,Interactive notes on machine learning ideas
+quantum,Quantum Flytrap,Quantum Flytrap,Simulation,https://quantumflytrap.com/,A drag-and-drop optics table where photons behave quantum mechanically; the Virtual Lab is the entry point
+quantum,Quantum Atlas,University of Maryland,Explainer,https://quantumatlas.umd.edu/,Illustrated entries on the ideas of quantum physics; written for people without the maths
+quantum,Quirk,Craig Gidney,Simulation,https://algassert.com/quirk,A drag-and-drop quantum circuit simulator that shows state as you build; the fastest way to see what a gate does
+quantum,QuVis,University of St Andrews,Simulation,https://www.st-andrews.ac.uk/physics/quvis/,Research-based simulations for teaching quantum mechanics; from spin to entanglement
+quantum,Quantum Country,Andy Matuschak and Michael Nielsen,Course,https://quantum.country/,An essay on quantum computing with spaced-repetition questions built in; the mnemonic medium
+quantum,Quantum Game,Quantum Flytrap,Simulation,https://quantumgame.io/,Puzzle levels that teach interference and entanglement with photons and mirrors
+quantum,Quantum Lab,CD-LC,Simulation,https://github.com/CD-LC/quantum-lab,An open-source browser lab for quantum circuits
+quantum,Quantum Playground (Pisa),University of Pisa,Simulation,https://quantum.dii.unipi.it/playground/,A browser playground for quantum circuits from the Pisa quantum computing group
+quantum,Quantum Vibe Coding gallery,Quantum Vibe Coding,Collection,https://quantumvibecoding.org/gallery,A gallery of small quantum demos and visualisations
+quantum,IBM Quantum Composer,IBM,Simulation,https://quantum.ibm.com/composer,Build circuits visually and run them on simulators or real hardware
+quantum,PennyLane demonstrations,Xanadu,Collection,https://pennylane.ai/qml/demonstrations/,Runnable notebooks on quantum machine learning and variational algorithms
+foundations|quantum,Falstad math and physics applets,Paul Falstad,Simulation,https://www.falstad.com/mathphysics.html,Decades of small applets: quantum states; waves; fields; Fourier; still the quickest way to see a wavefunction evolve
+quantum,Quantum circuit visualizer,IQC Scientific Outreach (Waterloo),Visualizer,https://github.com/IQC-Scientific-Outreach/quantum-circuit-visualizer,Open-source circuit visualiser from the Institute for Quantum Computing's outreach team
+robotics,Robot Explorer,Henrique Ferrolho,Simulation,https://ferrolho.github.io/projects/robot-explorer/,Load a robot model in the browser and move its joints; forward kinematics made tangible
+robotics,KinematicsLab,JoJoFence,Simulation,https://github.com/JoJoFence/KinematicsLab,An open-source interactive kinematics lab
+robotics,RobotForge,RobotForge,Simulation,https://www.robotforge.org/,Build and simulate robots in the browser
+robotics,Modern Robotics,Kevin Lynch and Frank Park (Northwestern),Course,https://modernrobotics.northwestern.edu/,The textbook with videos; software and simulations; the reference for mechanics; planning and control
+robotics,Underactuated Robotics,Russ Tedrake (MIT),Course,https://underactuated.mit.edu/,Online textbook with runnable examples; the course on dynamics and control of legged and underactuated systems
+robotics,Robotic Manipulation,Russ Tedrake (MIT),Course,https://manipulation.mit.edu/,Online textbook with notebooks that run in the browser; perception; planning and control for manipulation
+robotics,Robotics Toolbox,Peter Corke,Tool,https://petercorke.com/toolboxes/robotics-toolbox/,The Python and MATLAB toolboxes behind the Robotics; Vision and Control textbook
+robotics,Swift,Jesse Haviland,Tool,https://github.com/jhavl/swift,A browser-based robot simulator and visualiser for the Robotics Toolbox for Python
+robotics,Industrial Robot Lab,whiteplusms,Simulation,https://whiteplusms.github.io/IndustrialRobot-Lab/,An industrial arm you can jog and program in the browser
+robotics,Control Tutorials for MATLAB and Simulink,University of Michigan,Course,https://ctms.engin.umich.edu/CTMS/,The classic control tutorials: modelling; PID; root locus; state space; with worked systems
+robotics,MuJoCo,Google DeepMind,Tool,https://mujoco.org/,The physics engine behind most robot learning research; free and open source; with a browser demo
+robotics,Webots,Cyberbotics,Tool,https://cyberbotics.com/,Open-source robot simulator with a large library of robots and sensors
+robotics,Drake,MIT and Toyota Research Institute,Tool,https://drake.mit.edu/,Model-based design and verification for robotics; the engine under Tedrake's textbooks
+robotics,Isaac Sim,NVIDIA,Tool,https://developer.nvidia.com/isaac/sim,Photoreal robot simulation for synthetic data and reinforcement learning
+robotics|energy,Spark to Wheels,Spark to Wheels,Course,https://spark-to-wheels.vercel.app/,Automotive engineering as interactive lessons; from combustion to electric drive
+semiconductors,SemiconLearn,SemiconLearn,Explainer,https://semiconlearn.com/,Interactive explanations of how chips are designed and made
+semiconductors,Interactive Semiconductor Demos,ISD,Simulation,https://isd.engineering/,Band diagrams; junctions and transistors as live demos
+semiconductors,Tiny Tapeout GDS Explorer,Tiny Tapeout,Visualizer,https://gds-explorer.tinytapeout.com/,Look inside real chips made through Tiny Tapeout; layer by layer; down to the transistors
+semiconductors,Inside the Microchip,Ahmad Saeed,Explainer,https://github.com/AhmadSaeed4345/inside-the-microchip,An interactive tour of what is inside a microchip
+semiconductors|foundations,Falstad Circuit Simulator,Paul Falstad,Simulation,https://www.falstad.com/circuit/,The browser circuit simulator everyone learns on; current drawn as moving dots
+semiconductors,Visual6502,Visual6502 team,Visualizer,http://visual6502.org/,A transistor-level simulation of the 6502 running in the browser; watch a real CPU think
+semiconductors,Nand2Tetris,Noam Nisan and Shimon Schocken,Course,https://www.nand2tetris.org/,Build a computer from NAND gates up to an operating system; with a hardware simulator
+semiconductors,CPUlator,Henry Wong,Simulation,https://cpulator.01xz.net/,A browser simulator for ARM; RISC-V and Nios II with memory and device views
+semiconductors,CircuitVerse,CircuitVerse,Simulation,https://circuitverse.org/,Design and simulate digital logic circuits online; free and open source
+ai|semiconductors,GPU Puzzles,Sasha Rush,Course,https://github.com/srush/GPU-Puzzles,Learn GPU programming by solving puzzles in a notebook; each one a kernel
+semiconductors|robotics,Learn Arduino,Learn Arduino,Course,https://learn-arduino-red.vercel.app/,An interactive 3D curriculum on microcontrollers; circuits; sensors and motors
+foundations,Immersive Linear Algebra,J. Ström; K. Åström and T. Akenine-Möller,Course,https://immersivemath.com/ila/index.html,The first linear algebra textbook with fully interactive figures
+foundations,Seeing Theory,Brown University,Course,https://seeing-theory.brown.edu/,A visual introduction to probability and statistics; every chapter a simulation
+foundations,Mathigon,Mathigon (Amplify),Course,https://mathigon.org/,Interactive textbooks with a step-by-step tutor; Polypad is the manipulatives playground
+foundations,Math3ma,Tai-Danae Bradley,Explainer,https://www.math3ma.com/,Essays that make category theory and abstract algebra approachable; with diagrams
+foundations,Math Insight,Duane Nykamp (University of Minnesota),Explainer,https://mathinsight.org/,Interactive applets on multivariable calculus and the maths of networks
+foundations,Secant Labs,Secant Labs,Explainer,https://secantlabs.org/,Interactive mathematics explainers
+foundations,BetterExplained,Kalid Azad,Explainer,https://betterexplained.com/,Intuition-first explanations of calculus; exponentials; Fourier and imaginary numbers
+foundations,Desmos,Desmos,Tool,https://www.desmos.com/,The graphing calculator; the fastest way to make a maths idea interactive
+foundations,GeoGebra,GeoGebra,Tool,https://www.geogebra.org/,Dynamic geometry; algebra and calculus; with a huge library of shared applets
+foundations,A Primer on Bézier Curves,Pomax,Course,https://pomax.github.io/bezierinfo/,Everything about Bézier curves; every figure live; the model for a single-topic interactive book
+foundations,Red Blob Games,Amit Patel,Explainer,https://www.redblobgames.com/,Interactive explanations of pathfinding; hexagonal grids; noise and procedural maps; a masterclass in explorable design
+foundations,VisuAlgo,Steven Halim (NUS),Visualizer,https://visualgo.net/en/,Animated data structures and algorithms with step-by-step playback
+foundations,samwho.dev,Sam Rose,Explainer,https://samwho.dev/,Interactive essays on load balancing; queues; memory allocation and hashing
+foundations,The Book of Shaders,Patricio Gonzalez Vivo and Jen Lowe,Course,https://thebookofshaders.com/,Fragment shaders taught with live editable examples on every page
+foundations,The Nature of Code,Daniel Shiffman,Course,https://natureofcode.com/,Simulating natural systems in p5.js: vectors; forces; particles; genetic algorithms; neural networks
+foundations,ENTCS,ENTCS,Explainer,https://entcs.org/,Interactive notes on computer science
+foundations,alg0.dev,alg0,Visualizer,https://alg0.dev/,Algorithm visualisations
+foundations,myPhysicsLab,Erik Neumann,Simulation,https://www.myphysicslab.com/,Physics simulations with the equations shown and editable; pendulums; springs; collisions; roller coasters
+foundations,Interactive Physics,Design Simulation Technologies,Tool,https://interactphysics.com/,The classroom physics simulator; build a mechanism and run it
+foundations,Walter Fendt physics apps,Walter Fendt,Simulation,https://www.walter-fendt.de/html5/phen/,Classic HTML5 physics applets: mechanics; oscillations; optics; electricity; atomic physics
+foundations,oPhysics,Tom Walsh,Simulation,https://ophysics.com/,Interactive physics simulations built in GeoGebra; kinematics to modern physics
+space,NASA's Eyes,NASA JPL,Simulation,https://eyes.nasa.gov/,Fly through the solar system and ride along with every active mission; in real time
+space,Orbital Mechanics,orbital-mechanics.space,Course,https://orbital-mechanics.space/,An interactive textbook on orbital mechanics with runnable examples
+space,Stellarium Web,Stellarium,Simulation,https://stellarium-web.org/,The planetarium in the browser; the sky from anywhere at any time
+space,WorldWide Telescope,American Astronomical Society,Simulation,https://worldwidetelescope.org/,Sky surveys and 3D universe views stitched into one explorer; from Microsoft Research
+space,SpaceEngine,SpaceEngine,Simulation,https://spaceengine.org/,A procedural universe you can fly through at any scale; real catalogues where they exist
+space,Universe Sandbox,Giant Army,Simulation,https://universesandbox.com/,Gravity; collisions and climate as a sandbox; throw a moon at the Earth and see what happens
+biotech,PDB-101,RCSB Protein Data Bank,Explainer,https://pdb101.rcsb.org/,Molecule of the Month and interactive structures; the gentlest entry to structural biology
+biotech,Mol*,RCSB PDB and PDBe,Visualizer,https://molstar.org/,The molecular viewer behind the Protein Data Bank; open source; runs in the browser
+biotech,Foldit,University of Washington,Simulation,https://fold.it/,The protein-folding game whose players have published; folding as play
+biotech,BioInteractive,Howard Hughes Medical Institute,Collection,https://www.biointeractive.org/,Interactives; animations and virtual labs for biology teaching; free
+biotech,AlphaFold Protein Structure Database,Google DeepMind and EMBL-EBI,Visualizer,https://alphafold.ebi.ac.uk/,Predicted structures for over 200 million proteins; each one viewable in 3D
+biotech,Learn.Genetics,University of Utah,Explainer,https://learn.genetics.utah.edu/,Interactive genetics; from cells to epigenetics; the cell size and scale page is the famous one
+biotech,LabXchange,Harvard,Collection,https://www.labxchange.org/,Free interactive lab simulations and pathways in biology and chemistry
+biotech,CellPAINT,Scripps Research,Simulation,https://ccsb.scripps.edu/cellpaint/,Paint a cell with real molecular structures at true scale
+biotech,Eterna,Stanford and Carnegie Mellon,Simulation,https://eternagame.org/,Design RNA in a game; the best designs get synthesised in a lab
+neurotech,OpenWorm,OpenWorm Foundation,Simulation,https://openworm.org/,An open simulation of C. elegans; nervous system and body; in the browser
+neurotech,Allen Brain Map,Allen Institute,Visualizer,https://portal.brain-map.org/,Atlases; cell types and connectivity data for mouse and human brain; with viewers
+neurotech,Neuroglancer,Google,Visualizer,https://github.com/google/neuroglancer,The browser viewer for volumetric brain data; used for connectomics at petabyte scale
+neurotech,NeuroSims,nelurad,Simulation,https://nelurad.github.io/neurosims/,Interactive neuron and network simulations
+neurotech,Neurosimulator,Neurosimulator,Simulation,https://neurosimulator.ai/brain/,A brain simulation you can explore in the browser
+neurotech,Neuronify,CINPLA (University of Oslo),Simulation,https://github.com/CINPLA/neuronify,Build networks of neurons and watch them spike; an educational simulator
+energy,Fusion Simulator,fusionsimulator.io,Simulation,https://fusionsimulator.io/,Confine a plasma and reach ignition; the physics of a tokamak as a game
+energy,Fusion Sim,d-burg,Simulation,https://github.com/d-burg/fusion-sim,An open-source fusion reactor simulation
+energy,FUSEnergy,FUSEnergy,Explainer,https://fusenergy.tech/,Explainers on fusion energy
+energy,IPPEX,Princeton Plasma Physics Laboratory,Simulation,https://ippex.pppl.gov/,The Internet Plasma Physics Experience: interactive lessons on matter; electricity; fusion and the tokamak
+energy,En-ROADS,Climate Interactive and MIT Sloan,Simulation,https://www.climateinteractive.org/en-roads/,A climate and energy policy simulator: move the levers and watch the temperature curve
+energy,Kronos Fusion Energy commons,Kronos Fusion Energy,Explainer,https://commons.kronosfusionenergy.com/,Fusion concepts explained by a fusion company
+nanotech,DoITPoMS,University of Cambridge,Course,https://www.doitpoms.ac.uk/tlplib/index.php,Teaching and learning packages on materials science with interactive figures; crystallography to superconductivity
+nanotech|semiconductors,nanoHUB,Purdue University,Simulation,https://nanohub.org/,Hundreds of simulation tools for nanotechnology and devices that run in the browser; used in courses worldwide
+nanotech,Materials Project,Lawrence Berkeley National Laboratory,Visualizer,https://materialsproject.org/,Computed properties for 150k+ materials with structure viewers; the database behind modern materials discovery
+nanotech,MatterViz,Janosh Riebesell,Visualizer,https://matterviz.janosh.dev/,Interactive visualisation of crystal structures and materials data
+nanotech,Nanocrystallography,Portland State University,Explainer,https://nanocrystallography.research.pdx.edu/,Interactive crystallography teaching resources
+foundations,Marble curriculum,Marble,Visualizer,https://withmarble.com/curriculum/,An open knowledge graph of what children learn; concepts linked by prerequisites; a model for mapping any field
+tools,Video Explainer,Peter Yang,Tool,https://github.com/petergyang/video-explainer,Generate short explainer videos from a topic; document or codebase; motion graphics; illustrated or 3D
+tools,Manim,Manim Community,Tool,https://www.manim.community/,The animation engine behind 3Blue1Brown; maintained as a community edition
+tools,MathBox,Steven Wittens,Tool,https://github.com/unconed/mathbox,Presentation-quality mathematical visualisation on WebGL
+tools,JSXGraph,University of Bayreuth,Tool,https://jsxgraph.org/,Interactive geometry; plotting and visualisation in the browser; built for teaching
+tools,Motion Canvas,Motion Canvas,Tool,https://motioncanvas.io/,Programmatic 2D motion graphics in TypeScript with a live editor
+tools,p5.js,Processing Foundation,Tool,https://p5js.org/,Creative coding for the browser; the easiest place to start making an interactive figure
+tools,Three.js,Three.js,Tool,https://threejs.org/,The 3D library most browser visualisations are built on
+tools,React Three Fiber,Poimandres,Tool,https://r3f.docs.pmnd.rs/,Three.js as React components; the standard for 3D in modern web apps
+tools,PyVista,PyVista,Tool,https://pyvista.org/,3D plotting and mesh analysis in Python on VTK
+tools,vtk.js,Kitware,Tool,https://kitware.github.io/vtk-js/,Scientific visualisation in the browser from the VTK team
+tools,D3,Mike Bostock and contributors,Tool,https://d3js.org/,The library behind most data visualisation on the web
+tools,Plotly,Plotly,Tool,https://plotly.com/,Interactive charts in Python; R and JavaScript
+tools,Observable,Observable,Tool,https://observablehq.com/,Notebooks for visualisation and exploration; where many explainers are prototyped
+tools,Rapier,Dimforge,Tool,https://rapier.rs/,A fast physics engine in Rust with JavaScript bindings
+tools,Taichi,Taichi Graphics,Tool,https://www.taichi-lang.org/,Python-embedded language for high-performance physics simulation
+tools,Warp,NVIDIA,Tool,https://github.com/NVIDIA/warp,Differentiable simulation and graphics kernels in Python
+tools,NetLogo,Northwestern University,Tool,https://ccl.northwestern.edu/netlogo/,Agent-based modelling with a library of models that run in the browser
+tools,Modelica,Modelica Association,Tool,https://modelica.org/,The language for modelling physical systems across domains
+tools,JupyterLite,Project Jupyter,Tool,https://jupyterlite.readthedocs.io/,Jupyter running entirely in the browser; notebooks with no server
+tools,marimo,marimo,Tool,https://marimo.io/,Reactive Python notebooks that can be shared as apps
+tools,Quarto,Posit,Tool,https://quarto.org/,Publish interactive documents; books and sites from notebooks
+tools,MyST,Executable Books,Tool,https://mystmd.org/,Scientific publishing from Markdown with executable content
+tools,Pyodide,Pyodide,Tool,https://pyodide.org/,CPython compiled to WebAssembly; Python in the browser
+foundations,Explorable Explanations hub,explorabl.es,Collection,https://explorabl.es/,The community index of explorable explanations; by subject
+foundations,Awesome Explorables,blob42,Collection,https://github.com/blob42/awesome-explorables,A curated list of explorable explanations
+foundations,Awesome Explanations,BHSPitMonkey,Collection,https://github.com/BHSPitMonkey/awesome-explanations,A curated list of visual and interactive explanations
+foundations,SoME results,3Blue1Brown,Collection,https://3blue1brown.substack.com/p/some3-results,Winners of the Summer of Math Exposition; the best new explainers each year
+foundations,Observable explore,Observable,Collection,https://observablehq.com/explore,Notebooks and visualisations shared by the Observable community
+ai,Hugging Face Spaces,Hugging Face,Collection,https://huggingface.co/spaces,Thousands of model demos that run in the browser; the quickest way to try a new model
+foundations,ComPADRE,American Association of Physics Teachers,Collection,https://www.compadre.org/,Digital library of physics and astronomy teaching resources; simulations included

@@ -50,7 +50,6 @@
 "people": [
 "Researcher",
 "Builder",
-"Educator",
 "Writer"
 ],
 "research": [
@@ -60,6 +59,28 @@
 "Essay",
 "Reading list",
 "Reference"
+],
+"explainers": [
+"Explainer",
+"Simulation",
+"Course",
+"Visualizer",
+"Collection",
+"Tool"
+]
+},
+"sectionFields": {
+"explainers": [
+{
+"slug": "foundations",
+"name": "Foundations: maths, physics, computing",
+"label": "Foundations"
+},
+{
+"slug": "tools",
+"name": "Tools for building explainers",
+"label": "Tools"
+}
 ]
 },
 "sources": {
@@ -70,9 +91,9 @@
 {
 "id": "ai-andrej-karpathy",
 "name": "Andrej Karpathy",
-"kind": "Educator",
+"kind": "Builder",
 "kinds": [
-"Educator"
+"Builder"
 ],
 "role": "Founding member of OpenAI; former head of AI at Tesla",
 "org": "Eureka Labs",
@@ -136,9 +157,9 @@
 {
 "id": "ai-sebastian-raschka",
 "name": "Sebastian Raschka",
-"kind": "Educator",
+"kind": "Builder",
 "kinds": [
-"Educator"
+"Builder"
 ],
 "role": "Author; former professor",
 "org": "Build a Large Language Model (From Scratch)",
@@ -158,9 +179,9 @@
 {
 "id": "ai-andrew-ng",
 "name": "Andrew Ng",
-"kind": "Educator",
+"kind": "Builder",
 "kinds": [
-"Educator"
+"Builder"
 ],
 "role": "Founder; adjunct professor",
 "org": "DeepLearning.AI and Stanford",
@@ -356,9 +377,9 @@
 {
 "id": "ai-jeremy-howard",
 "name": "Jeremy Howard",
-"kind": "Educator",
+"kind": "Builder",
 "kinds": [
-"Educator"
+"Builder"
 ],
 "role": "Co-founder",
 "org": "fast.ai and Answer.AI",
@@ -554,9 +575,9 @@
 {
 "id": "ai-sasha-rush",
 "name": "Sasha Rush",
-"kind": "Educator",
+"kind": "Builder",
 "kinds": [
-"Educator"
+"Builder"
 ],
 "role": "Associate professor",
 "org": "Cornell Tech",
@@ -1104,9 +1125,9 @@
 {
 "id": "quantum-andy-matuschak",
 "name": "Andy Matuschak",
-"kind": "Educator",
+"kind": "Builder",
 "kinds": [
-"Educator"
+"Builder"
 ],
 "role": "Independent researcher; co-author of Quantum Country",
 "org": "andymatuschak.org",
@@ -1192,9 +1213,9 @@
 {
 "id": "space-scott-manley",
 "name": "Scott Manley",
-"kind": "Educator",
+"kind": "Builder",
 "kinds": [
-"Educator"
+"Builder"
 ],
 "role": "Astrophysicist; presenter",
 "org": "Scott Manley on YouTube",
@@ -1214,9 +1235,9 @@
 {
 "id": "space-tim-dodd",
 "name": "Tim Dodd",
-"kind": "Educator",
+"kind": "Builder",
 "kinds": [
-"Educator"
+"Builder"
 ],
 "role": "Founder",
 "org": "Everyday Astronaut",
@@ -2006,9 +2027,9 @@
 {
 "id": "neurotech-dan-goodman",
 "name": "Dan Goodman",
-"kind": "Educator",
+"kind": "Builder",
 "kinds": [
-"Educator"
+"Builder"
 ],
 "role": "Professor",
 "org": "Imperial College London",
@@ -2072,9 +2093,9 @@
 {
 "id": "semiconductors-ben-eater",
 "name": "Ben Eater",
-"kind": "Educator",
+"kind": "Builder",
 "kinds": [
-"Educator"
+"Builder"
 ],
 "role": "Educator",
 "org": "Ben Eater on YouTube",
@@ -2094,9 +2115,9 @@
 {
 "id": "semiconductors-jon-y",
 "name": "Jon Y",
-"kind": "Educator",
+"kind": "Builder",
 "kinds": [
-"Educator"
+"Builder"
 ],
 "role": "Creator",
 "org": "Asianometry",
@@ -2116,9 +2137,9 @@
 {
 "id": "semiconductors-matt-venn",
 "name": "Matt Venn",
-"kind": "Educator",
+"kind": "Builder",
 "kinds": [
-"Educator"
+"Builder"
 ],
 "role": "Founder",
 "org": "Tiny Tapeout and Zero to ASIC",
@@ -7729,6 +7750,2649 @@
 "hn_comments": 15,
 "hn_id": "31780312",
 "mentions": 1
+}
+],
+"explainers": [
+{
+"id": "foundations-algebrica",
+"name": "Algebrica",
+"by": "Algebrica",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://algebrica.org/",
+"domain": "algebrica.org",
+"note": "A visual knowledge base: concepts across mathematics and science drawn as linked interactive pages rather than articles",
+"rank": 1
+},
+{
+"id": "foundations-bartosz-ciechanowski",
+"name": "Bartosz Ciechanowski",
+"by": "Bartosz Ciechanowski",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://ciechanow.ski/",
+"domain": "ciechanow.ski",
+"note": "Long-form interactive essays on how things work (GPS; mechanical watches; cameras; bicycles) with every figure a model you can drag",
+"rank": 2
+},
+{
+"id": "ai-distill",
+"name": "Distill",
+"by": "Distill",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "ai",
+"fields": [
+"ai"
+],
+"url": "https://distill.pub/",
+"domain": "distill.pub",
+"note": "The journal that set the standard for interactive machine learning articles; archived since 2021 but every piece still runs",
+"rank": 1
+},
+{
+"id": "foundations-3blue1brown",
+"name": "3Blue1Brown",
+"by": "Grant Sanderson",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://www.3blue1brown.com/",
+"domain": "3blue1brown.com",
+"note": "The lessons behind the videos as text with interactive figures; the essence of linear algebra and neural networks series are the entry points",
+"rank": 3
+},
+{
+"id": "foundations-nicky-case",
+"name": "Nicky Case",
+"by": "Nicky Case",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://ncase.me/",
+"domain": "ncase.me",
+"note": "Explorable explanations on trust; segregation; networks and anxiety; the clearest examples of a simulation that argues",
+"rank": 4
+},
+{
+"id": "foundations-explorable-explanations",
+"name": "Explorable Explanations",
+"by": "Bret Victor",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://worrydream.com/ExplorableExplanations/",
+"domain": "worrydream.com",
+"note": "The 2011 essay that named the genre: reactive documents; explorable examples; contextual information",
+"rank": 5
+},
+{
+"id": "foundations-explained-visually",
+"name": "Explained Visually",
+"by": "Setosa",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://setosa.io/ev/",
+"domain": "setosa.io",
+"note": "Short interactive pages on eigenvectors; Markov chains; PCA and conditional probability",
+"rank": 6
+},
+{
+"id": "foundations-phet-interactive-simulations",
+"name": "PhET Interactive Simulations",
+"by": "University of Colorado Boulder",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://phet.colorado.edu/",
+"domain": "phet.colorado.edu",
+"note": "Over 150 research-based simulations in physics; chemistry; maths; biology and earth science; free and open",
+"rank": 7
+},
+{
+"id": "foundations-exploresims",
+"name": "ExploreSims",
+"by": "ExploreSims",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://exploresims.com/",
+"domain": "exploresims.com",
+"note": "A library of browser simulations across the sciences",
+"rank": 8
+},
+{
+"id": "foundations-sims-so",
+"name": "Sims.so",
+"by": "Sims.so",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://sims.so/",
+"domain": "sims.so",
+"note": "Interactive simulations across mathematics; physics; biology; chemistry and astronomy",
+"rank": 9
+},
+{
+"id": "foundations-how-things-work",
+"name": "How Things Work",
+"by": "Guillem",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://guillem.github.io/how-things-work/",
+"domain": "guillem.github.io",
+"note": "Animated explanations of technology from the principle down to the mechanism",
+"rank": 10
+},
+{
+"id": "foundations-wolfram-demonstrations-project",
+"name": "Wolfram Demonstrations Project",
+"by": "Wolfram Research",
+"kind": "Collection",
+"kinds": [
+"Collection"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://demonstrations.wolfram.com/",
+"domain": "demonstrations.wolfram.com",
+"note": "Thousands of interactive demonstrations across science; maths and engineering; runs in the browser",
+"rank": 11
+},
+{
+"id": "foundations-academo",
+"name": "Academo",
+"by": "Academo",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://academo.org/",
+"domain": "academo.org",
+"note": "Small interactive demos in physics; maths; engineering and astronomy; each one a single idea",
+"rank": 12
+},
+{
+"id": "foundations-javalab",
+"name": "JavaLab",
+"by": "JavaLab",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://javalab.org/en/",
+"domain": "javalab.org",
+"note": "Hundreds of science simulations for school and first-year level; physics; chemistry; biology; earth science",
+"rank": 13
+},
+{
+"id": "foundations-minutelabs",
+"name": "MinuteLabs",
+"by": "MinutePhysics",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://labs.minutelabs.io/",
+"domain": "labs.minutelabs.io",
+"note": "Interactive labs from the MinutePhysics team: relativity; chaos; sound; evolution",
+"rank": 14
+},
+{
+"id": "ai-llm-visualization",
+"name": "LLM Visualization",
+"by": "Brendan Bycroft",
+"kind": "Visualizer",
+"kinds": [
+"Visualizer"
+],
+"field": "ai",
+"fields": [
+"ai"
+],
+"url": "https://bbycroft.net/llm",
+"domain": "bbycroft.net",
+"note": "A 3D walk through a running GPT: every weight; activation and attention head laid out and animated",
+"rank": 2
+},
+{
+"id": "ai-transformer-explainer",
+"name": "Transformer Explainer",
+"by": "Polo Club of Data Science (Georgia Tech)",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "ai",
+"fields": [
+"ai"
+],
+"url": "https://poloclub.github.io/transformer-explainer/",
+"domain": "poloclub.github.io",
+"note": "A live GPT-2 in the browser with the attention and MLP internals exposed as you type",
+"rank": 3
+},
+{
+"id": "ai-neuronpedia",
+"name": "Neuronpedia",
+"by": "Neuronpedia",
+"kind": "Visualizer",
+"kinds": [
+"Visualizer"
+],
+"field": "ai",
+"fields": [
+"ai"
+],
+"url": "https://www.neuronpedia.org/",
+"domain": "neuronpedia.org",
+"note": "Browse sparse autoencoder features of open models; the public face of interpretability research",
+"rank": 4
+},
+{
+"id": "ai-pair-explorables",
+"name": "PAIR Explorables",
+"by": "Google PAIR",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "ai",
+"fields": [
+"ai"
+],
+"url": "https://pair.withgoogle.com/explorables/",
+"domain": "pair.withgoogle.com",
+"note": "Interactive essays on fairness; privacy; uncertainty and how models fail; from Google's People + AI Research group",
+"rank": 5
+},
+{
+"id": "ai-mlu-explain",
+"name": "MLU-Explain",
+"by": "Amazon Machine Learning University",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "ai",
+"fields": [
+"ai"
+],
+"url": "https://mlu-explain.github.io/",
+"domain": "mlu-explain.github.io",
+"note": "Visual explanations of core ML ideas: bias and variance; decision trees; cross-validation; neural networks",
+"rank": 6
+},
+{
+"id": "ai-tensorflow-playground",
+"name": "TensorFlow Playground",
+"by": "Google",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "ai",
+"fields": [
+"ai"
+],
+"url": "https://playground.tensorflow.org/",
+"domain": "playground.tensorflow.org",
+"note": "Train a small neural network in the browser and watch the decision boundary form",
+"rank": 7
+},
+{
+"id": "ai-diffusion-explainer",
+"name": "Diffusion Explainer",
+"by": "Polo Club of Data Science (Georgia Tech)",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "ai",
+"fields": [
+"ai"
+],
+"url": "https://poloclub.github.io/diffusion-explainer/",
+"domain": "poloclub.github.io",
+"note": "How Stable Diffusion turns a prompt into an image; step by step; in the browser",
+"rank": 8
+},
+{
+"id": "ai-cnn-explainer",
+"name": "CNN Explainer",
+"by": "Polo Club of Data Science (Georgia Tech)",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "ai",
+"fields": [
+"ai"
+],
+"url": "https://poloclub.github.io/cnn-explainer/",
+"domain": "poloclub.github.io",
+"note": "A convolutional network you can inspect layer by layer; with the arithmetic shown",
+"rank": 9
+},
+{
+"id": "ai-gan-lab",
+"name": "GAN Lab",
+"by": "Polo Club of Data Science (Georgia Tech)",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "ai",
+"fields": [
+"ai"
+],
+"url": "https://poloclub.github.io/ganlab/",
+"domain": "poloclub.github.io",
+"note": "Train a GAN in the browser and watch the generator and discriminator chase each other",
+"rank": 10
+},
+{
+"id": "ai-jay-alammar",
+"name": "Jay Alammar",
+"by": "Jay Alammar",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "ai",
+"fields": [
+"ai"
+],
+"url": "https://jalammar.github.io/",
+"domain": "jalammar.github.io",
+"note": "The Illustrated Transformer and its siblings; the diagrams most people learned attention from",
+"rank": 11
+},
+{
+"id": "ai-bertviz",
+"name": "BertViz",
+"by": "Jesse Vig",
+"kind": "Visualizer",
+"kinds": [
+"Visualizer"
+],
+"field": "ai",
+"fields": [
+"ai"
+],
+"url": "https://github.com/jessevig/bertviz",
+"domain": "github.com",
+"note": "Attention-head visualisation for transformer models; runs in a notebook",
+"rank": 12
+},
+{
+"id": "ai-transformer-circuits",
+"name": "Transformer Circuits",
+"by": "Anthropic",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "ai",
+"fields": [
+"ai"
+],
+"url": "https://transformer-circuits.pub/",
+"domain": "transformer-circuits.pub",
+"note": "Interpretability research published as interactive articles; the mathematical framework and the scaling monosemanticity work",
+"rank": 13
+},
+{
+"id": "ai-embedding-projector",
+"name": "Embedding Projector",
+"by": "TensorFlow",
+"kind": "Visualizer",
+"kinds": [
+"Visualizer"
+],
+"field": "ai",
+"fields": [
+"ai"
+],
+"url": "https://projector.tensorflow.org/",
+"domain": "projector.tensorflow.org",
+"note": "Explore high-dimensional embeddings with PCA; t-SNE and UMAP in the browser",
+"rank": 14
+},
+{
+"id": "ai-embedding-atlas",
+"name": "Embedding Atlas",
+"by": "Apple",
+"kind": "Visualizer",
+"kinds": [
+"Visualizer"
+],
+"field": "ai",
+"fields": [
+"ai"
+],
+"url": "https://apple.github.io/embedding-atlas/",
+"domain": "apple.github.io",
+"note": "Interactive maps of millions of embeddings with automatic labelling; open source",
+"rank": 15
+},
+{
+"id": "ai-netron",
+"name": "Netron",
+"by": "Lutz Roeder",
+"kind": "Visualizer",
+"kinds": [
+"Visualizer"
+],
+"field": "ai",
+"fields": [
+"ai"
+],
+"url": "https://netron.app/",
+"domain": "netron.app",
+"note": "Open any model file and see its graph; the first thing to do with a new architecture",
+"rank": 16
+},
+{
+"id": "ai-a-visual-introduction-to-machine-learning",
+"name": "A visual introduction to machine learning",
+"by": "R2D3",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "ai",
+"fields": [
+"ai"
+],
+"url": "https://www.r2d3.us/visual-intro-to-machine-learning-part-1/",
+"domain": "r2d3.us",
+"note": "Decision trees explained by scrolling; the piece that showed what a scrollytelling explainer could be",
+"rank": 17
+},
+{
+"id": "ai-abhik-xyz",
+"name": "abhik.xyz",
+"by": "Abhik",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "ai",
+"fields": [
+"ai"
+],
+"url": "https://www.abhik.xyz/",
+"domain": "abhik.xyz",
+"note": "Interactive notes on machine learning ideas",
+"rank": 18
+},
+{
+"id": "quantum-quantum-flytrap",
+"name": "Quantum Flytrap",
+"by": "Quantum Flytrap",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"url": "https://quantumflytrap.com/",
+"domain": "quantumflytrap.com",
+"note": "A drag-and-drop optics table where photons behave quantum mechanically; the Virtual Lab is the entry point",
+"rank": 1
+},
+{
+"id": "quantum-quantum-atlas",
+"name": "Quantum Atlas",
+"by": "University of Maryland",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"url": "https://quantumatlas.umd.edu/",
+"domain": "quantumatlas.umd.edu",
+"note": "Illustrated entries on the ideas of quantum physics; written for people without the maths",
+"rank": 2
+},
+{
+"id": "quantum-quirk",
+"name": "Quirk",
+"by": "Craig Gidney",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"url": "https://algassert.com/quirk",
+"domain": "algassert.com",
+"note": "A drag-and-drop quantum circuit simulator that shows state as you build; the fastest way to see what a gate does",
+"rank": 3
+},
+{
+"id": "quantum-quvis",
+"name": "QuVis",
+"by": "University of St Andrews",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"url": "https://www.st-andrews.ac.uk/physics/quvis/",
+"domain": "st-andrews.ac.uk",
+"note": "Research-based simulations for teaching quantum mechanics; from spin to entanglement",
+"rank": 4
+},
+{
+"id": "quantum-quantum-country",
+"name": "Quantum Country",
+"by": "Andy Matuschak and Michael Nielsen",
+"kind": "Course",
+"kinds": [
+"Course"
+],
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"url": "https://quantum.country/",
+"domain": "quantum.country",
+"note": "An essay on quantum computing with spaced-repetition questions built in; the mnemonic medium",
+"rank": 5
+},
+{
+"id": "quantum-quantum-game",
+"name": "Quantum Game",
+"by": "Quantum Flytrap",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"url": "https://quantumgame.io/",
+"domain": "quantumgame.io",
+"note": "Puzzle levels that teach interference and entanglement with photons and mirrors",
+"rank": 6
+},
+{
+"id": "quantum-quantum-lab",
+"name": "Quantum Lab",
+"by": "CD-LC",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"url": "https://github.com/CD-LC/quantum-lab",
+"domain": "github.com",
+"note": "An open-source browser lab for quantum circuits",
+"rank": 7
+},
+{
+"id": "quantum-quantum-playground-pisa",
+"name": "Quantum Playground (Pisa)",
+"by": "University of Pisa",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"url": "https://quantum.dii.unipi.it/playground/",
+"domain": "quantum.dii.unipi.it",
+"note": "A browser playground for quantum circuits from the Pisa quantum computing group",
+"rank": 8
+},
+{
+"id": "quantum-quantum-vibe-coding-gallery",
+"name": "Quantum Vibe Coding gallery",
+"by": "Quantum Vibe Coding",
+"kind": "Collection",
+"kinds": [
+"Collection"
+],
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"url": "https://quantumvibecoding.org/gallery",
+"domain": "quantumvibecoding.org",
+"note": "A gallery of small quantum demos and visualisations",
+"rank": 9
+},
+{
+"id": "quantum-ibm-quantum-composer",
+"name": "IBM Quantum Composer",
+"by": "IBM",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"url": "https://quantum.ibm.com/composer",
+"domain": "quantum.ibm.com",
+"note": "Build circuits visually and run them on simulators or real hardware",
+"rank": 10
+},
+{
+"id": "quantum-pennylane-demonstrations",
+"name": "PennyLane demonstrations",
+"by": "Xanadu",
+"kind": "Collection",
+"kinds": [
+"Collection"
+],
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"url": "https://pennylane.ai/qml/demonstrations/",
+"domain": "pennylane.ai",
+"note": "Runnable notebooks on quantum machine learning and variational algorithms",
+"rank": 11
+},
+{
+"id": "foundations-falstad-math-and-physics-applets",
+"name": "Falstad math and physics applets",
+"by": "Paul Falstad",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "foundations",
+"fields": [
+"foundations",
+"quantum"
+],
+"url": "https://www.falstad.com/mathphysics.html",
+"domain": "falstad.com",
+"note": "Decades of small applets: quantum states; waves; fields; Fourier; still the quickest way to see a wavefunction evolve",
+"rank": 15
+},
+{
+"id": "quantum-quantum-circuit-visualizer",
+"name": "Quantum circuit visualizer",
+"by": "IQC Scientific Outreach (Waterloo)",
+"kind": "Visualizer",
+"kinds": [
+"Visualizer"
+],
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"url": "https://github.com/IQC-Scientific-Outreach/quantum-circuit-visualizer",
+"domain": "github.com",
+"note": "Open-source circuit visualiser from the Institute for Quantum Computing's outreach team",
+"rank": 12
+},
+{
+"id": "robotics-robot-explorer",
+"name": "Robot Explorer",
+"by": "Henrique Ferrolho",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"url": "https://ferrolho.github.io/projects/robot-explorer/",
+"domain": "ferrolho.github.io",
+"note": "Load a robot model in the browser and move its joints; forward kinematics made tangible",
+"rank": 1
+},
+{
+"id": "robotics-kinematicslab",
+"name": "KinematicsLab",
+"by": "JoJoFence",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"url": "https://github.com/JoJoFence/KinematicsLab",
+"domain": "github.com",
+"note": "An open-source interactive kinematics lab",
+"rank": 2
+},
+{
+"id": "robotics-robotforge",
+"name": "RobotForge",
+"by": "RobotForge",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"url": "https://www.robotforge.org/",
+"domain": "robotforge.org",
+"note": "Build and simulate robots in the browser",
+"rank": 3
+},
+{
+"id": "robotics-modern-robotics",
+"name": "Modern Robotics",
+"by": "Kevin Lynch and Frank Park (Northwestern)",
+"kind": "Course",
+"kinds": [
+"Course"
+],
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"url": "https://modernrobotics.northwestern.edu/",
+"domain": "modernrobotics.northwestern.edu",
+"note": "The textbook with videos; software and simulations; the reference for mechanics; planning and control",
+"rank": 4
+},
+{
+"id": "robotics-underactuated-robotics",
+"name": "Underactuated Robotics",
+"by": "Russ Tedrake (MIT)",
+"kind": "Course",
+"kinds": [
+"Course"
+],
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"url": "https://underactuated.mit.edu/",
+"domain": "underactuated.mit.edu",
+"note": "Online textbook with runnable examples; the course on dynamics and control of legged and underactuated systems",
+"rank": 5
+},
+{
+"id": "robotics-robotic-manipulation",
+"name": "Robotic Manipulation",
+"by": "Russ Tedrake (MIT)",
+"kind": "Course",
+"kinds": [
+"Course"
+],
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"url": "https://manipulation.mit.edu/",
+"domain": "manipulation.mit.edu",
+"note": "Online textbook with notebooks that run in the browser; perception; planning and control for manipulation",
+"rank": 6
+},
+{
+"id": "robotics-robotics-toolbox",
+"name": "Robotics Toolbox",
+"by": "Peter Corke",
+"kind": "Tool",
+"kinds": [
+"Tool"
+],
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"url": "https://petercorke.com/toolboxes/robotics-toolbox/",
+"domain": "petercorke.com",
+"note": "The Python and MATLAB toolboxes behind the Robotics; Vision and Control textbook",
+"rank": 7
+},
+{
+"id": "robotics-swift",
+"name": "Swift",
+"by": "Jesse Haviland",
+"kind": "Tool",
+"kinds": [
+"Tool"
+],
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"url": "https://github.com/jhavl/swift",
+"domain": "github.com",
+"note": "A browser-based robot simulator and visualiser for the Robotics Toolbox for Python",
+"rank": 8
+},
+{
+"id": "robotics-industrial-robot-lab",
+"name": "Industrial Robot Lab",
+"by": "whiteplusms",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"url": "https://whiteplusms.github.io/IndustrialRobot-Lab/",
+"domain": "whiteplusms.github.io",
+"note": "An industrial arm you can jog and program in the browser",
+"rank": 9
+},
+{
+"id": "robotics-control-tutorials-for-matlab-and-simulink",
+"name": "Control Tutorials for MATLAB and Simulink",
+"by": "University of Michigan",
+"kind": "Course",
+"kinds": [
+"Course"
+],
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"url": "https://ctms.engin.umich.edu/CTMS/",
+"domain": "ctms.engin.umich.edu",
+"note": "The classic control tutorials: modelling; PID; root locus; state space; with worked systems",
+"rank": 10
+},
+{
+"id": "robotics-mujoco",
+"name": "MuJoCo",
+"by": "Google DeepMind",
+"kind": "Tool",
+"kinds": [
+"Tool"
+],
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"url": "https://mujoco.org/",
+"domain": "mujoco.org",
+"note": "The physics engine behind most robot learning research; free and open source; with a browser demo",
+"rank": 11
+},
+{
+"id": "robotics-webots",
+"name": "Webots",
+"by": "Cyberbotics",
+"kind": "Tool",
+"kinds": [
+"Tool"
+],
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"url": "https://cyberbotics.com/",
+"domain": "cyberbotics.com",
+"note": "Open-source robot simulator with a large library of robots and sensors",
+"rank": 12
+},
+{
+"id": "robotics-drake",
+"name": "Drake",
+"by": "MIT and Toyota Research Institute",
+"kind": "Tool",
+"kinds": [
+"Tool"
+],
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"url": "https://drake.mit.edu/",
+"domain": "drake.mit.edu",
+"note": "Model-based design and verification for robotics; the engine under Tedrake's textbooks",
+"rank": 13
+},
+{
+"id": "robotics-isaac-sim",
+"name": "Isaac Sim",
+"by": "NVIDIA",
+"kind": "Tool",
+"kinds": [
+"Tool"
+],
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"url": "https://developer.nvidia.com/isaac/sim",
+"domain": "developer.nvidia.com",
+"note": "Photoreal robot simulation for synthetic data and reinforcement learning",
+"rank": 14
+},
+{
+"id": "robotics-spark-to-wheels",
+"name": "Spark to Wheels",
+"by": "Spark to Wheels",
+"kind": "Course",
+"kinds": [
+"Course"
+],
+"field": "robotics",
+"fields": [
+"robotics",
+"energy"
+],
+"url": "https://spark-to-wheels.vercel.app/",
+"domain": "spark-to-wheels.vercel.app",
+"note": "Automotive engineering as interactive lessons; from combustion to electric drive",
+"rank": 15
+},
+{
+"id": "semiconductors-semiconlearn",
+"name": "SemiconLearn",
+"by": "SemiconLearn",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"url": "https://semiconlearn.com/",
+"domain": "semiconlearn.com",
+"note": "Interactive explanations of how chips are designed and made",
+"rank": 1
+},
+{
+"id": "semiconductors-interactive-semiconductor-demos",
+"name": "Interactive Semiconductor Demos",
+"by": "ISD",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"url": "https://isd.engineering/",
+"domain": "isd.engineering",
+"note": "Band diagrams; junctions and transistors as live demos",
+"rank": 2
+},
+{
+"id": "semiconductors-tiny-tapeout-gds-explorer",
+"name": "Tiny Tapeout GDS Explorer",
+"by": "Tiny Tapeout",
+"kind": "Visualizer",
+"kinds": [
+"Visualizer"
+],
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"url": "https://gds-explorer.tinytapeout.com/",
+"domain": "gds-explorer.tinytapeout.com",
+"note": "Look inside real chips made through Tiny Tapeout; layer by layer; down to the transistors",
+"rank": 3
+},
+{
+"id": "semiconductors-inside-the-microchip",
+"name": "Inside the Microchip",
+"by": "Ahmad Saeed",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"url": "https://github.com/AhmadSaeed4345/inside-the-microchip",
+"domain": "github.com",
+"note": "An interactive tour of what is inside a microchip",
+"rank": 4
+},
+{
+"id": "semiconductors-falstad-circuit-simulator",
+"name": "Falstad Circuit Simulator",
+"by": "Paul Falstad",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "semiconductors",
+"fields": [
+"semiconductors",
+"foundations"
+],
+"url": "https://www.falstad.com/circuit/",
+"domain": "falstad.com",
+"note": "The browser circuit simulator everyone learns on; current drawn as moving dots",
+"rank": 5
+},
+{
+"id": "semiconductors-visual6502",
+"name": "Visual6502",
+"by": "Visual6502 team",
+"kind": "Visualizer",
+"kinds": [
+"Visualizer"
+],
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"url": "http://visual6502.org/",
+"domain": "visual6502.org",
+"note": "A transistor-level simulation of the 6502 running in the browser; watch a real CPU think",
+"rank": 6
+},
+{
+"id": "semiconductors-nand2tetris",
+"name": "Nand2Tetris",
+"by": "Noam Nisan and Shimon Schocken",
+"kind": "Course",
+"kinds": [
+"Course"
+],
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"url": "https://www.nand2tetris.org/",
+"domain": "nand2tetris.org",
+"note": "Build a computer from NAND gates up to an operating system; with a hardware simulator",
+"rank": 7
+},
+{
+"id": "semiconductors-cpulator",
+"name": "CPUlator",
+"by": "Henry Wong",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"url": "https://cpulator.01xz.net/",
+"domain": "cpulator.01xz.net",
+"note": "A browser simulator for ARM; RISC-V and Nios II with memory and device views",
+"rank": 8
+},
+{
+"id": "semiconductors-circuitverse",
+"name": "CircuitVerse",
+"by": "CircuitVerse",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"url": "https://circuitverse.org/",
+"domain": "circuitverse.org",
+"note": "Design and simulate digital logic circuits online; free and open source",
+"rank": 9
+},
+{
+"id": "ai-gpu-puzzles",
+"name": "GPU Puzzles",
+"by": "Sasha Rush",
+"kind": "Course",
+"kinds": [
+"Course"
+],
+"field": "ai",
+"fields": [
+"ai",
+"semiconductors"
+],
+"url": "https://github.com/srush/GPU-Puzzles",
+"domain": "github.com",
+"note": "Learn GPU programming by solving puzzles in a notebook; each one a kernel",
+"rank": 19
+},
+{
+"id": "semiconductors-learn-arduino",
+"name": "Learn Arduino",
+"by": "Learn Arduino",
+"kind": "Course",
+"kinds": [
+"Course"
+],
+"field": "semiconductors",
+"fields": [
+"semiconductors",
+"robotics"
+],
+"url": "https://learn-arduino-red.vercel.app/",
+"domain": "learn-arduino-red.vercel.app",
+"note": "An interactive 3D curriculum on microcontrollers; circuits; sensors and motors",
+"rank": 10
+},
+{
+"id": "foundations-immersive-linear-algebra",
+"name": "Immersive Linear Algebra",
+"by": "J. Ström; K. Åström and T. Akenine-Möller",
+"kind": "Course",
+"kinds": [
+"Course"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://immersivemath.com/ila/index.html",
+"domain": "immersivemath.com",
+"note": "The first linear algebra textbook with fully interactive figures",
+"rank": 16
+},
+{
+"id": "foundations-seeing-theory",
+"name": "Seeing Theory",
+"by": "Brown University",
+"kind": "Course",
+"kinds": [
+"Course"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://seeing-theory.brown.edu/",
+"domain": "seeing-theory.brown.edu",
+"note": "A visual introduction to probability and statistics; every chapter a simulation",
+"rank": 17
+},
+{
+"id": "foundations-mathigon",
+"name": "Mathigon",
+"by": "Mathigon (Amplify)",
+"kind": "Course",
+"kinds": [
+"Course"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://mathigon.org/",
+"domain": "mathigon.org",
+"note": "Interactive textbooks with a step-by-step tutor; Polypad is the manipulatives playground",
+"rank": 18
+},
+{
+"id": "foundations-math3ma",
+"name": "Math3ma",
+"by": "Tai-Danae Bradley",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://www.math3ma.com/",
+"domain": "math3ma.com",
+"note": "Essays that make category theory and abstract algebra approachable; with diagrams",
+"rank": 19
+},
+{
+"id": "foundations-math-insight",
+"name": "Math Insight",
+"by": "Duane Nykamp (University of Minnesota)",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://mathinsight.org/",
+"domain": "mathinsight.org",
+"note": "Interactive applets on multivariable calculus and the maths of networks",
+"rank": 20
+},
+{
+"id": "foundations-secant-labs",
+"name": "Secant Labs",
+"by": "Secant Labs",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://secantlabs.org/",
+"domain": "secantlabs.org",
+"note": "Interactive mathematics explainers",
+"rank": 21
+},
+{
+"id": "foundations-betterexplained",
+"name": "BetterExplained",
+"by": "Kalid Azad",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://betterexplained.com/",
+"domain": "betterexplained.com",
+"note": "Intuition-first explanations of calculus; exponentials; Fourier and imaginary numbers",
+"rank": 22
+},
+{
+"id": "foundations-desmos",
+"name": "Desmos",
+"by": "Desmos",
+"kind": "Tool",
+"kinds": [
+"Tool"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://www.desmos.com/",
+"domain": "desmos.com",
+"note": "The graphing calculator; the fastest way to make a maths idea interactive",
+"rank": 23
+},
+{
+"id": "foundations-geogebra",
+"name": "GeoGebra",
+"by": "GeoGebra",
+"kind": "Tool",
+"kinds": [
+"Tool"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://www.geogebra.org/",
+"domain": "geogebra.org",
+"note": "Dynamic geometry; algebra and calculus; with a huge library of shared applets",
+"rank": 24
+},
+{
+"id": "foundations-a-primer-on-b-zier-curves",
+"name": "A Primer on Bézier Curves",
+"by": "Pomax",
+"kind": "Course",
+"kinds": [
+"Course"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://pomax.github.io/bezierinfo/",
+"domain": "pomax.github.io",
+"note": "Everything about Bézier curves; every figure live; the model for a single-topic interactive book",
+"rank": 25
+},
+{
+"id": "foundations-red-blob-games",
+"name": "Red Blob Games",
+"by": "Amit Patel",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://www.redblobgames.com/",
+"domain": "redblobgames.com",
+"note": "Interactive explanations of pathfinding; hexagonal grids; noise and procedural maps; a masterclass in explorable design",
+"rank": 26
+},
+{
+"id": "foundations-visualgo",
+"name": "VisuAlgo",
+"by": "Steven Halim (NUS)",
+"kind": "Visualizer",
+"kinds": [
+"Visualizer"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://visualgo.net/en/",
+"domain": "visualgo.net",
+"note": "Animated data structures and algorithms with step-by-step playback",
+"rank": 27
+},
+{
+"id": "foundations-samwho-dev",
+"name": "samwho.dev",
+"by": "Sam Rose",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://samwho.dev/",
+"domain": "samwho.dev",
+"note": "Interactive essays on load balancing; queues; memory allocation and hashing",
+"rank": 28
+},
+{
+"id": "foundations-the-book-of-shaders",
+"name": "The Book of Shaders",
+"by": "Patricio Gonzalez Vivo and Jen Lowe",
+"kind": "Course",
+"kinds": [
+"Course"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://thebookofshaders.com/",
+"domain": "thebookofshaders.com",
+"note": "Fragment shaders taught with live editable examples on every page",
+"rank": 29
+},
+{
+"id": "foundations-the-nature-of-code",
+"name": "The Nature of Code",
+"by": "Daniel Shiffman",
+"kind": "Course",
+"kinds": [
+"Course"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://natureofcode.com/",
+"domain": "natureofcode.com",
+"note": "Simulating natural systems in p5.js: vectors; forces; particles; genetic algorithms; neural networks",
+"rank": 30
+},
+{
+"id": "foundations-entcs",
+"name": "ENTCS",
+"by": "ENTCS",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://entcs.org/",
+"domain": "entcs.org",
+"note": "Interactive notes on computer science",
+"rank": 31
+},
+{
+"id": "foundations-alg0-dev",
+"name": "alg0.dev",
+"by": "alg0",
+"kind": "Visualizer",
+"kinds": [
+"Visualizer"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://alg0.dev/",
+"domain": "alg0.dev",
+"note": "Algorithm visualisations",
+"rank": 32
+},
+{
+"id": "foundations-myphysicslab",
+"name": "myPhysicsLab",
+"by": "Erik Neumann",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://www.myphysicslab.com/",
+"domain": "myphysicslab.com",
+"note": "Physics simulations with the equations shown and editable; pendulums; springs; collisions; roller coasters",
+"rank": 33
+},
+{
+"id": "foundations-interactive-physics",
+"name": "Interactive Physics",
+"by": "Design Simulation Technologies",
+"kind": "Tool",
+"kinds": [
+"Tool"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://interactphysics.com/",
+"domain": "interactphysics.com",
+"note": "The classroom physics simulator; build a mechanism and run it",
+"rank": 34
+},
+{
+"id": "foundations-walter-fendt-physics-apps",
+"name": "Walter Fendt physics apps",
+"by": "Walter Fendt",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://www.walter-fendt.de/html5/phen/",
+"domain": "walter-fendt.de",
+"note": "Classic HTML5 physics applets: mechanics; oscillations; optics; electricity; atomic physics",
+"rank": 35
+},
+{
+"id": "foundations-ophysics",
+"name": "oPhysics",
+"by": "Tom Walsh",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://ophysics.com/",
+"domain": "ophysics.com",
+"note": "Interactive physics simulations built in GeoGebra; kinematics to modern physics",
+"rank": 36
+},
+{
+"id": "space-nasa-s-eyes",
+"name": "NASA's Eyes",
+"by": "NASA JPL",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "space",
+"fields": [
+"space"
+],
+"url": "https://eyes.nasa.gov/",
+"domain": "eyes.nasa.gov",
+"note": "Fly through the solar system and ride along with every active mission; in real time",
+"rank": 1
+},
+{
+"id": "space-orbital-mechanics",
+"name": "Orbital Mechanics",
+"by": "orbital-mechanics.space",
+"kind": "Course",
+"kinds": [
+"Course"
+],
+"field": "space",
+"fields": [
+"space"
+],
+"url": "https://orbital-mechanics.space/",
+"domain": "orbital-mechanics.space",
+"note": "An interactive textbook on orbital mechanics with runnable examples",
+"rank": 2
+},
+{
+"id": "space-stellarium-web",
+"name": "Stellarium Web",
+"by": "Stellarium",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "space",
+"fields": [
+"space"
+],
+"url": "https://stellarium-web.org/",
+"domain": "stellarium-web.org",
+"note": "The planetarium in the browser; the sky from anywhere at any time",
+"rank": 3
+},
+{
+"id": "space-worldwide-telescope",
+"name": "WorldWide Telescope",
+"by": "American Astronomical Society",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "space",
+"fields": [
+"space"
+],
+"url": "https://worldwidetelescope.org/",
+"domain": "worldwidetelescope.org",
+"note": "Sky surveys and 3D universe views stitched into one explorer; from Microsoft Research",
+"rank": 4
+},
+{
+"id": "space-spaceengine",
+"name": "SpaceEngine",
+"by": "SpaceEngine",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "space",
+"fields": [
+"space"
+],
+"url": "https://spaceengine.org/",
+"domain": "spaceengine.org",
+"note": "A procedural universe you can fly through at any scale; real catalogues where they exist",
+"rank": 5
+},
+{
+"id": "space-universe-sandbox",
+"name": "Universe Sandbox",
+"by": "Giant Army",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "space",
+"fields": [
+"space"
+],
+"url": "https://universesandbox.com/",
+"domain": "universesandbox.com",
+"note": "Gravity; collisions and climate as a sandbox; throw a moon at the Earth and see what happens",
+"rank": 6
+},
+{
+"id": "biotech-pdb-101",
+"name": "PDB-101",
+"by": "RCSB Protein Data Bank",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"url": "https://pdb101.rcsb.org/",
+"domain": "pdb101.rcsb.org",
+"note": "Molecule of the Month and interactive structures; the gentlest entry to structural biology",
+"rank": 1
+},
+{
+"id": "biotech-mol",
+"name": "Mol*",
+"by": "RCSB PDB and PDBe",
+"kind": "Visualizer",
+"kinds": [
+"Visualizer"
+],
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"url": "https://molstar.org/",
+"domain": "molstar.org",
+"note": "The molecular viewer behind the Protein Data Bank; open source; runs in the browser",
+"rank": 2
+},
+{
+"id": "biotech-foldit",
+"name": "Foldit",
+"by": "University of Washington",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"url": "https://fold.it/",
+"domain": "fold.it",
+"note": "The protein-folding game whose players have published; folding as play",
+"rank": 3
+},
+{
+"id": "biotech-biointeractive",
+"name": "BioInteractive",
+"by": "Howard Hughes Medical Institute",
+"kind": "Collection",
+"kinds": [
+"Collection"
+],
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"url": "https://www.biointeractive.org/",
+"domain": "biointeractive.org",
+"note": "Interactives; animations and virtual labs for biology teaching; free",
+"rank": 4
+},
+{
+"id": "biotech-alphafold-protein-structure-database",
+"name": "AlphaFold Protein Structure Database",
+"by": "Google DeepMind and EMBL-EBI",
+"kind": "Visualizer",
+"kinds": [
+"Visualizer"
+],
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"url": "https://alphafold.ebi.ac.uk/",
+"domain": "alphafold.ebi.ac.uk",
+"note": "Predicted structures for over 200 million proteins; each one viewable in 3D",
+"rank": 5
+},
+{
+"id": "biotech-learn-genetics",
+"name": "Learn.Genetics",
+"by": "University of Utah",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"url": "https://learn.genetics.utah.edu/",
+"domain": "learn.genetics.utah.edu",
+"note": "Interactive genetics; from cells to epigenetics; the cell size and scale page is the famous one",
+"rank": 6
+},
+{
+"id": "biotech-labxchange",
+"name": "LabXchange",
+"by": "Harvard",
+"kind": "Collection",
+"kinds": [
+"Collection"
+],
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"url": "https://www.labxchange.org/",
+"domain": "labxchange.org",
+"note": "Free interactive lab simulations and pathways in biology and chemistry",
+"rank": 7
+},
+{
+"id": "biotech-cellpaint",
+"name": "CellPAINT",
+"by": "Scripps Research",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"url": "https://ccsb.scripps.edu/cellpaint/",
+"domain": "ccsb.scripps.edu",
+"note": "Paint a cell with real molecular structures at true scale",
+"rank": 8
+},
+{
+"id": "biotech-eterna",
+"name": "Eterna",
+"by": "Stanford and Carnegie Mellon",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"url": "https://eternagame.org/",
+"domain": "eternagame.org",
+"note": "Design RNA in a game; the best designs get synthesised in a lab",
+"rank": 9
+},
+{
+"id": "neurotech-openworm",
+"name": "OpenWorm",
+"by": "OpenWorm Foundation",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "neurotech",
+"fields": [
+"neurotech"
+],
+"url": "https://openworm.org/",
+"domain": "openworm.org",
+"note": "An open simulation of C. elegans; nervous system and body; in the browser",
+"rank": 1
+},
+{
+"id": "neurotech-allen-brain-map",
+"name": "Allen Brain Map",
+"by": "Allen Institute",
+"kind": "Visualizer",
+"kinds": [
+"Visualizer"
+],
+"field": "neurotech",
+"fields": [
+"neurotech"
+],
+"url": "https://portal.brain-map.org/",
+"domain": "portal.brain-map.org",
+"note": "Atlases; cell types and connectivity data for mouse and human brain; with viewers",
+"rank": 2
+},
+{
+"id": "neurotech-neuroglancer",
+"name": "Neuroglancer",
+"by": "Google",
+"kind": "Visualizer",
+"kinds": [
+"Visualizer"
+],
+"field": "neurotech",
+"fields": [
+"neurotech"
+],
+"url": "https://github.com/google/neuroglancer",
+"domain": "github.com",
+"note": "The browser viewer for volumetric brain data; used for connectomics at petabyte scale",
+"rank": 3
+},
+{
+"id": "neurotech-neurosims",
+"name": "NeuroSims",
+"by": "nelurad",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "neurotech",
+"fields": [
+"neurotech"
+],
+"url": "https://nelurad.github.io/neurosims/",
+"domain": "nelurad.github.io",
+"note": "Interactive neuron and network simulations",
+"rank": 4
+},
+{
+"id": "neurotech-neurosimulator",
+"name": "Neurosimulator",
+"by": "Neurosimulator",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "neurotech",
+"fields": [
+"neurotech"
+],
+"url": "https://neurosimulator.ai/brain/",
+"domain": "neurosimulator.ai",
+"note": "A brain simulation you can explore in the browser",
+"rank": 5
+},
+{
+"id": "neurotech-neuronify",
+"name": "Neuronify",
+"by": "CINPLA (University of Oslo)",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "neurotech",
+"fields": [
+"neurotech"
+],
+"url": "https://github.com/CINPLA/neuronify",
+"domain": "github.com",
+"note": "Build networks of neurons and watch them spike; an educational simulator",
+"rank": 6
+},
+{
+"id": "energy-fusion-simulator",
+"name": "Fusion Simulator",
+"by": "fusionsimulator.io",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "energy",
+"fields": [
+"energy"
+],
+"url": "https://fusionsimulator.io/",
+"domain": "fusionsimulator.io",
+"note": "Confine a plasma and reach ignition; the physics of a tokamak as a game",
+"rank": 1
+},
+{
+"id": "energy-fusion-sim",
+"name": "Fusion Sim",
+"by": "d-burg",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "energy",
+"fields": [
+"energy"
+],
+"url": "https://github.com/d-burg/fusion-sim",
+"domain": "github.com",
+"note": "An open-source fusion reactor simulation",
+"rank": 2
+},
+{
+"id": "energy-fusenergy",
+"name": "FUSEnergy",
+"by": "FUSEnergy",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "energy",
+"fields": [
+"energy"
+],
+"url": "https://fusenergy.tech/",
+"domain": "fusenergy.tech",
+"note": "Explainers on fusion energy",
+"rank": 3
+},
+{
+"id": "energy-ippex",
+"name": "IPPEX",
+"by": "Princeton Plasma Physics Laboratory",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "energy",
+"fields": [
+"energy"
+],
+"url": "https://ippex.pppl.gov/",
+"domain": "ippex.pppl.gov",
+"note": "The Internet Plasma Physics Experience: interactive lessons on matter; electricity; fusion and the tokamak",
+"rank": 4
+},
+{
+"id": "energy-en-roads",
+"name": "En-ROADS",
+"by": "Climate Interactive and MIT Sloan",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "energy",
+"fields": [
+"energy"
+],
+"url": "https://www.climateinteractive.org/en-roads/",
+"domain": "climateinteractive.org",
+"note": "A climate and energy policy simulator: move the levers and watch the temperature curve",
+"rank": 5
+},
+{
+"id": "energy-kronos-fusion-energy-commons",
+"name": "Kronos Fusion Energy commons",
+"by": "Kronos Fusion Energy",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "energy",
+"fields": [
+"energy"
+],
+"url": "https://commons.kronosfusionenergy.com/",
+"domain": "commons.kronosfusionenergy.com",
+"note": "Fusion concepts explained by a fusion company",
+"rank": 6
+},
+{
+"id": "nanotech-doitpoms",
+"name": "DoITPoMS",
+"by": "University of Cambridge",
+"kind": "Course",
+"kinds": [
+"Course"
+],
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"url": "https://www.doitpoms.ac.uk/tlplib/index.php",
+"domain": "doitpoms.ac.uk",
+"note": "Teaching and learning packages on materials science with interactive figures; crystallography to superconductivity",
+"rank": 1
+},
+{
+"id": "nanotech-nanohub",
+"name": "nanoHUB",
+"by": "Purdue University",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "nanotech",
+"fields": [
+"nanotech",
+"semiconductors"
+],
+"url": "https://nanohub.org/",
+"domain": "nanohub.org",
+"note": "Hundreds of simulation tools for nanotechnology and devices that run in the browser; used in courses worldwide",
+"rank": 2
+},
+{
+"id": "nanotech-materials-project",
+"name": "Materials Project",
+"by": "Lawrence Berkeley National Laboratory",
+"kind": "Visualizer",
+"kinds": [
+"Visualizer"
+],
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"url": "https://materialsproject.org/",
+"domain": "materialsproject.org",
+"note": "Computed properties for 150k+ materials with structure viewers; the database behind modern materials discovery",
+"rank": 3
+},
+{
+"id": "nanotech-matterviz",
+"name": "MatterViz",
+"by": "Janosh Riebesell",
+"kind": "Visualizer",
+"kinds": [
+"Visualizer"
+],
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"url": "https://matterviz.janosh.dev/",
+"domain": "matterviz.janosh.dev",
+"note": "Interactive visualisation of crystal structures and materials data",
+"rank": 4
+},
+{
+"id": "nanotech-nanocrystallography",
+"name": "Nanocrystallography",
+"by": "Portland State University",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"url": "https://nanocrystallography.research.pdx.edu/",
+"domain": "nanocrystallography.research.pdx.edu",
+"note": "Interactive crystallography teaching resources",
+"rank": 5
+},
+{
+"id": "foundations-marble-curriculum",
+"name": "Marble curriculum",
+"by": "Marble",
+"kind": "Visualizer",
+"kinds": [
+"Visualizer"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://withmarble.com/curriculum/",
+"domain": "withmarble.com",
+"note": "An open knowledge graph of what children learn; concepts linked by prerequisites; a model for mapping any field",
+"rank": 37
+},
+{
+"id": "tools-video-explainer",
+"name": "Video Explainer",
+"by": "Peter Yang",
+"kind": "Tool",
+"kinds": [
+"Tool"
+],
+"field": "tools",
+"fields": [
+"tools"
+],
+"url": "https://github.com/petergyang/video-explainer",
+"domain": "github.com",
+"note": "Generate short explainer videos from a topic; document or codebase; motion graphics; illustrated or 3D",
+"rank": 1
+},
+{
+"id": "tools-manim",
+"name": "Manim",
+"by": "Manim Community",
+"kind": "Tool",
+"kinds": [
+"Tool"
+],
+"field": "tools",
+"fields": [
+"tools"
+],
+"url": "https://www.manim.community/",
+"domain": "manim.community",
+"note": "The animation engine behind 3Blue1Brown; maintained as a community edition",
+"rank": 2
+},
+{
+"id": "tools-mathbox",
+"name": "MathBox",
+"by": "Steven Wittens",
+"kind": "Tool",
+"kinds": [
+"Tool"
+],
+"field": "tools",
+"fields": [
+"tools"
+],
+"url": "https://github.com/unconed/mathbox",
+"domain": "github.com",
+"note": "Presentation-quality mathematical visualisation on WebGL",
+"rank": 3
+},
+{
+"id": "tools-jsxgraph",
+"name": "JSXGraph",
+"by": "University of Bayreuth",
+"kind": "Tool",
+"kinds": [
+"Tool"
+],
+"field": "tools",
+"fields": [
+"tools"
+],
+"url": "https://jsxgraph.org/",
+"domain": "jsxgraph.org",
+"note": "Interactive geometry; plotting and visualisation in the browser; built for teaching",
+"rank": 4
+},
+{
+"id": "tools-motion-canvas",
+"name": "Motion Canvas",
+"by": "Motion Canvas",
+"kind": "Tool",
+"kinds": [
+"Tool"
+],
+"field": "tools",
+"fields": [
+"tools"
+],
+"url": "https://motioncanvas.io/",
+"domain": "motioncanvas.io",
+"note": "Programmatic 2D motion graphics in TypeScript with a live editor",
+"rank": 5
+},
+{
+"id": "tools-p5-js",
+"name": "p5.js",
+"by": "Processing Foundation",
+"kind": "Tool",
+"kinds": [
+"Tool"
+],
+"field": "tools",
+"fields": [
+"tools"
+],
+"url": "https://p5js.org/",
+"domain": "p5js.org",
+"note": "Creative coding for the browser; the easiest place to start making an interactive figure",
+"rank": 6
+},
+{
+"id": "tools-three-js",
+"name": "Three.js",
+"by": "Three.js",
+"kind": "Tool",
+"kinds": [
+"Tool"
+],
+"field": "tools",
+"fields": [
+"tools"
+],
+"url": "https://threejs.org/",
+"domain": "threejs.org",
+"note": "The 3D library most browser visualisations are built on",
+"rank": 7
+},
+{
+"id": "tools-react-three-fiber",
+"name": "React Three Fiber",
+"by": "Poimandres",
+"kind": "Tool",
+"kinds": [
+"Tool"
+],
+"field": "tools",
+"fields": [
+"tools"
+],
+"url": "https://r3f.docs.pmnd.rs/",
+"domain": "r3f.docs.pmnd.rs",
+"note": "Three.js as React components; the standard for 3D in modern web apps",
+"rank": 8
+},
+{
+"id": "tools-pyvista",
+"name": "PyVista",
+"by": "PyVista",
+"kind": "Tool",
+"kinds": [
+"Tool"
+],
+"field": "tools",
+"fields": [
+"tools"
+],
+"url": "https://pyvista.org/",
+"domain": "pyvista.org",
+"note": "3D plotting and mesh analysis in Python on VTK",
+"rank": 9
+},
+{
+"id": "tools-vtk-js",
+"name": "vtk.js",
+"by": "Kitware",
+"kind": "Tool",
+"kinds": [
+"Tool"
+],
+"field": "tools",
+"fields": [
+"tools"
+],
+"url": "https://kitware.github.io/vtk-js/",
+"domain": "kitware.github.io",
+"note": "Scientific visualisation in the browser from the VTK team",
+"rank": 10
+},
+{
+"id": "tools-d3",
+"name": "D3",
+"by": "Mike Bostock and contributors",
+"kind": "Tool",
+"kinds": [
+"Tool"
+],
+"field": "tools",
+"fields": [
+"tools"
+],
+"url": "https://d3js.org/",
+"domain": "d3js.org",
+"note": "The library behind most data visualisation on the web",
+"rank": 11
+},
+{
+"id": "tools-plotly",
+"name": "Plotly",
+"by": "Plotly",
+"kind": "Tool",
+"kinds": [
+"Tool"
+],
+"field": "tools",
+"fields": [
+"tools"
+],
+"url": "https://plotly.com/",
+"domain": "plotly.com",
+"note": "Interactive charts in Python; R and JavaScript",
+"rank": 12
+},
+{
+"id": "tools-observable",
+"name": "Observable",
+"by": "Observable",
+"kind": "Tool",
+"kinds": [
+"Tool"
+],
+"field": "tools",
+"fields": [
+"tools"
+],
+"url": "https://observablehq.com/",
+"domain": "observablehq.com",
+"note": "Notebooks for visualisation and exploration; where many explainers are prototyped",
+"rank": 13
+},
+{
+"id": "tools-rapier",
+"name": "Rapier",
+"by": "Dimforge",
+"kind": "Tool",
+"kinds": [
+"Tool"
+],
+"field": "tools",
+"fields": [
+"tools"
+],
+"url": "https://rapier.rs/",
+"domain": "rapier.rs",
+"note": "A fast physics engine in Rust with JavaScript bindings",
+"rank": 14
+},
+{
+"id": "tools-taichi",
+"name": "Taichi",
+"by": "Taichi Graphics",
+"kind": "Tool",
+"kinds": [
+"Tool"
+],
+"field": "tools",
+"fields": [
+"tools"
+],
+"url": "https://www.taichi-lang.org/",
+"domain": "taichi-lang.org",
+"note": "Python-embedded language for high-performance physics simulation",
+"rank": 15
+},
+{
+"id": "tools-warp",
+"name": "Warp",
+"by": "NVIDIA",
+"kind": "Tool",
+"kinds": [
+"Tool"
+],
+"field": "tools",
+"fields": [
+"tools"
+],
+"url": "https://github.com/NVIDIA/warp",
+"domain": "github.com",
+"note": "Differentiable simulation and graphics kernels in Python",
+"rank": 16
+},
+{
+"id": "tools-netlogo",
+"name": "NetLogo",
+"by": "Northwestern University",
+"kind": "Tool",
+"kinds": [
+"Tool"
+],
+"field": "tools",
+"fields": [
+"tools"
+],
+"url": "https://ccl.northwestern.edu/netlogo/",
+"domain": "ccl.northwestern.edu",
+"note": "Agent-based modelling with a library of models that run in the browser",
+"rank": 17
+},
+{
+"id": "tools-modelica",
+"name": "Modelica",
+"by": "Modelica Association",
+"kind": "Tool",
+"kinds": [
+"Tool"
+],
+"field": "tools",
+"fields": [
+"tools"
+],
+"url": "https://modelica.org/",
+"domain": "modelica.org",
+"note": "The language for modelling physical systems across domains",
+"rank": 18
+},
+{
+"id": "tools-jupyterlite",
+"name": "JupyterLite",
+"by": "Project Jupyter",
+"kind": "Tool",
+"kinds": [
+"Tool"
+],
+"field": "tools",
+"fields": [
+"tools"
+],
+"url": "https://jupyterlite.readthedocs.io/",
+"domain": "jupyterlite.readthedocs.io",
+"note": "Jupyter running entirely in the browser; notebooks with no server",
+"rank": 19
+},
+{
+"id": "tools-marimo",
+"name": "marimo",
+"by": "marimo",
+"kind": "Tool",
+"kinds": [
+"Tool"
+],
+"field": "tools",
+"fields": [
+"tools"
+],
+"url": "https://marimo.io/",
+"domain": "marimo.io",
+"note": "Reactive Python notebooks that can be shared as apps",
+"rank": 20
+},
+{
+"id": "tools-quarto",
+"name": "Quarto",
+"by": "Posit",
+"kind": "Tool",
+"kinds": [
+"Tool"
+],
+"field": "tools",
+"fields": [
+"tools"
+],
+"url": "https://quarto.org/",
+"domain": "quarto.org",
+"note": "Publish interactive documents; books and sites from notebooks",
+"rank": 21
+},
+{
+"id": "tools-myst",
+"name": "MyST",
+"by": "Executable Books",
+"kind": "Tool",
+"kinds": [
+"Tool"
+],
+"field": "tools",
+"fields": [
+"tools"
+],
+"url": "https://mystmd.org/",
+"domain": "mystmd.org",
+"note": "Scientific publishing from Markdown with executable content",
+"rank": 22
+},
+{
+"id": "tools-pyodide",
+"name": "Pyodide",
+"by": "Pyodide",
+"kind": "Tool",
+"kinds": [
+"Tool"
+],
+"field": "tools",
+"fields": [
+"tools"
+],
+"url": "https://pyodide.org/",
+"domain": "pyodide.org",
+"note": "CPython compiled to WebAssembly; Python in the browser",
+"rank": 23
+},
+{
+"id": "foundations-explorable-explanations-hub",
+"name": "Explorable Explanations hub",
+"by": "explorabl.es",
+"kind": "Collection",
+"kinds": [
+"Collection"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://explorabl.es/",
+"domain": "explorabl.es",
+"note": "The community index of explorable explanations; by subject",
+"rank": 38
+},
+{
+"id": "foundations-awesome-explorables",
+"name": "Awesome Explorables",
+"by": "blob42",
+"kind": "Collection",
+"kinds": [
+"Collection"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://github.com/blob42/awesome-explorables",
+"domain": "github.com",
+"note": "A curated list of explorable explanations",
+"rank": 39
+},
+{
+"id": "foundations-awesome-explanations",
+"name": "Awesome Explanations",
+"by": "BHSPitMonkey",
+"kind": "Collection",
+"kinds": [
+"Collection"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://github.com/BHSPitMonkey/awesome-explanations",
+"domain": "github.com",
+"note": "A curated list of visual and interactive explanations",
+"rank": 40
+},
+{
+"id": "foundations-some-results",
+"name": "SoME results",
+"by": "3Blue1Brown",
+"kind": "Collection",
+"kinds": [
+"Collection"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://3blue1brown.substack.com/p/some3-results",
+"domain": "3blue1brown.substack.com",
+"note": "Winners of the Summer of Math Exposition; the best new explainers each year",
+"rank": 41
+},
+{
+"id": "foundations-observable-explore",
+"name": "Observable explore",
+"by": "Observable",
+"kind": "Collection",
+"kinds": [
+"Collection"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://observablehq.com/explore",
+"domain": "observablehq.com",
+"note": "Notebooks and visualisations shared by the Observable community",
+"rank": 42
+},
+{
+"id": "ai-hugging-face-spaces",
+"name": "Hugging Face Spaces",
+"by": "Hugging Face",
+"kind": "Collection",
+"kinds": [
+"Collection"
+],
+"field": "ai",
+"fields": [
+"ai"
+],
+"url": "https://huggingface.co/spaces",
+"domain": "huggingface.co",
+"note": "Thousands of model demos that run in the browser; the quickest way to try a new model",
+"rank": 20
+},
+{
+"id": "foundations-compadre",
+"name": "ComPADRE",
+"by": "American Association of Physics Teachers",
+"kind": "Collection",
+"kinds": [
+"Collection"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://www.compadre.org/",
+"domain": "compadre.org",
+"note": "Digital library of physics and astronomy teaching resources; simulations included",
+"rank": 43
 }
 ]
 }

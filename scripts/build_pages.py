@@ -179,7 +179,7 @@ def main():
     dirs = data["directions"]
     videos = data["videos"]
     today = dt.date.today().isoformat()
-    urls = [(BASE + "/", "weekly", "1.0"), (BASE + "/videos/", "daily", "0.9"), (BASE + "/programs/", "weekly", "0.9"), (BASE + "/research/", "weekly", "0.9"), (BASE + "/people/", "weekly", "0.9")]
+    urls = [(BASE + "/", "weekly", "1.0"), (BASE + "/videos/", "daily", "0.9"), (BASE + "/programs/", "weekly", "0.9"), (BASE + "/research/", "weekly", "0.9"), (BASE + "/people/", "weekly", "0.9"), (BASE + "/explainers/", "weekly", "0.9")]
 
     for d in dirs:
         vids = sorted([v for v in videos if d["slug"] in v["directions"]], key=lambda v: -v["views"])
@@ -191,9 +191,9 @@ def main():
     # People and Research counts for llms.txt (data/library.json, from scripts/build_library.py).
     try:
         lib = json.loads((DATA / "library.json").read_text())
-        lib_n = {"people": len(lib["people"]), "research": len(lib["research"])}
+        lib_n = {"people": len(lib["people"]), "research": len(lib["research"]), "explainers": len(lib.get("explainers", []))}
     except Exception:  # noqa: BLE001
-        lib_n = {"people": 0, "research": 0}
+        lib_n = {"people": 0, "research": 0, "explainers": 0}
     # Small data file for the home page map: counts per field and section.
     try:
         progs = json.loads((DATA / "programs.json").read_text())
@@ -243,7 +243,7 @@ def main():
     for d in dirs:
         n = sum(1 for v in videos if d["slug"] in v["directions"])
         lines.append(f"- [{d['name']}]({BASE}/p/{d['slug']}/): {PLAYLIST_BLURB.get(d['slug'], '')} ({n} videos)")
-    lines += ["", "## Start here: how to learn each field", ""] + guide_lines + ["", "## Sections", "", f"- [Videos]({BASE}/videos/): the open section, {len(videos)} videos", f"- [Programs]({BASE}/programs/): courses and self-study texts, live courses and bootcamps, degrees, fellowships, internships, research training, accelerators, competitions and communities per field, plus programs ranked by founder outcomes", f"- [Research]({BASE}/research/): {lib_n['research']} papers, textbooks, lecture notes and essays each field is built on, each with why it matters", f"- [People]({BASE}/people/): {lib_n['people']} researchers, builders, educators and writers to follow, with where to find their work", "- Opportunities: jobs, paid gigs and model evals from the labs and companies at the frontier; in the works, waitlist open", "", "## Features", "",
+    lines += ["", "## Start here: how to learn each field", ""] + guide_lines + ["", "## Sections", "", f"- [Videos]({BASE}/videos/): the open section, {len(videos)} videos", f"- [Programs]({BASE}/programs/): courses and self-study texts, live courses and bootcamps, degrees, fellowships, internships, research training, accelerators, competitions and communities per field, plus programs ranked by founder outcomes", f"- [Research]({BASE}/research/): {lib_n['research']} papers, textbooks, lecture notes and essays each field is built on, each with why it matters", f"- [People]({BASE}/people/): {lib_n['people']} researchers, builders and writers to follow, with where to find their work", f"- [Interactive explainers]({BASE}/explainers/): {lib_n['explainers']} simulations, visual essays, interactive textbooks and visualizers per field, plus foundations and the tools they are built with", "- Opportunities: jobs, paid gigs and model evals from the labs and companies at the frontier; in the works, waitlist open", "", "## Features", "",
               f"- [TV mode]({BASE}/videos/#/tv): lean-back playback of any playlist with keyboard controls",
               f"- [Builders]({BASE}/videos/#/builders): explainers from the companies building each field",
               f"- [Hacker News favorites]({BASE}/videos/#/hn): videos linked repeatedly on Hacker News",

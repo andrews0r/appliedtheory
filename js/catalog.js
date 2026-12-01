@@ -5,23 +5,25 @@
    State lives in the hash: #f=ai&fmt=MOOC&cost=free&q=rl&sort=provider&dir=asc&view=ranked */
 (function () {
   'use strict';
-  const SECTION = ['programs', 'people', 'research'].includes(document.body.dataset.section) ? document.body.dataset.section : 'programs';
-  const LIB = SECTION === 'people' || SECTION === 'research';
+  const SECTION = ['programs', 'people', 'research', 'explainers'].includes(document.body.dataset.section) ? document.body.dataset.section : 'programs';
+  const LIB = SECTION !== 'programs';
   const D = (LIB ? window.FC_LIBRARY : window.FC_PROGRAMS) || { fields: [], formats: { courses: [], programs: [], short: {} }, kinds: {}, courses: [], programs: [], people: [], research: [], ranked: [], rankedCategories: [] };
   const ITEMS = LIB ? (D[SECTION] || []) : [...(D.courses || []), ...(D.programs || [])];
   const KINDS = LIB ? (D.kinds[SECTION] || []) : D.formats.programs;
-  const FILTER_LABEL = { programs: 'Format', people: 'Kind', research: 'Type' }[SECTION];
+  const FILTER_LABEL = { programs: 'Format', people: 'Kind', research: 'Type', explainers: 'Kind' }[SECTION];
+  const FIELDS = [...(D.fields || []), ...((D.sectionFields || {})[SECTION] || [])];
   const $ = (s, el = document) => el.querySelector(s);
   const main = $('#main');
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const store = { get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
-  const TITLE = { programs: 'Programs', people: 'People', research: 'Research' };
+  const TITLE = { programs: 'Programs', people: 'People', research: 'Research', explainers: 'Interactive explainers' };
   const BLURB = {
     programs: 'Everything you take or join to learn a field: courses and self-study texts, live courses and bootcamps, degrees, fellowships and residencies, internships, research training and labs, accelerators, competitions and communities.',
-    people: 'Who to follow and learn from: the researchers, builders, educators and writers whose work is the primary source. In editorial order within each field, with where to find them.',
+    people: 'Who to follow and learn from: the researchers, builders and writers whose work is the primary source. In editorial order within each field, with where to find them.',
+    explainers: 'Where a frontier idea can be touched rather than read about: simulations, visual essays, interactive textbooks and visualizers, in editorial order within each field, plus the foundations they rest on and the tools they are built with.',
     research: 'What each field is built on: the papers, textbooks, lecture notes and essays to read before the summaries of them: editorial picks first, then the papers Hacker News readers upvoted most, with the discussion a click away.',
   };
-  const field = (slug) => D.fields.find((f) => f.slug === slug);
+  const field = (slug) => FIELDS.find((f) => f.slug === slug);
   const fieldLabel = (slug) => (field(slug) || {}).label || slug;
 
   // ------------------------------------------------------------------ state
@@ -62,7 +64,7 @@
   function renderTabs(s) {
     const tab = (href, label, active, n) => `<a class="chip ${active ? 'active' : ''}" href="${href}">${esc(label)}${n != null ? ` <span>${n}</span>` : ''}</a>`;
     let html = `<div class="tabs-row"><a class="chip back" href="/" title="Frontier Concepts home">‹ Home</a>` + tab(link({ f: 'all', n: 0 }), 'All', s.f === 'all');
-    for (const f of D.fields) html += tab(link({ f: f.slug }), f.label, s.f === f.slug);
+    for (const f of FIELDS) html += tab(link({ f: f.slug }), f.label, s.f === f.slug);
     html += '</div><div class="tabs-row secondary">';
     const ranked = SECTION === 'programs' && s.view === 'ranked';
     const base = ITEMS.filter((i) => s.f === 'all' || (i.fields || [i.field]).includes(s.f));
@@ -107,7 +109,7 @@
 
     return `
       <div class="filters">
-        <div class="filter-row"><span class="filter-label">Cost</span>${['free', 'funded', 'paid'].filter((x) => costCount[x]).map((x) => chip(x, link({ cost: s.cost === x ? '' : x, n: 0 }), s.cost === x, costCount[x])).join('')}
+        <div class="filter-row"><span class="filter-label">Cost</span>${['free', 'funded', 'paid'].filter((x) => costCount[x]).map((x) => chip(x, link({ cost: s.cost === x ? '' : x, n: 0 }), s.cost === x, costCount[x])).join('')}<span class="filter-hint" title="Cost is known for the entries counted on the chips; the rest have no cost in the source data">${base.filter((i) => !i.cost).length} untagged</span>
           <span class="filter-meta">${filtered ? `<a href="${link({ f: 'all', fmt: '', cost: '', q: '', n: 0 })}">Clear all</a> · ` : ''}${s.sort ? `<a href="${link({ sort: '', dir: '', n: 0 })}">Reset sort</a> · ` : ''}${Math.min(items.length, s.n)} of ${items.length} shown</span>
         </div>
       </div>
@@ -124,14 +126,14 @@
     if (s.f !== 'all') items = items.filter((i) => i.fields.includes(s.f));
     if (s.fmt) items = items.filter((i) => i.kinds.includes(s.fmt));
     if (s.src) items = items.filter((i) => i.source === s.src);
-    if (s.q) { const terms = s.q.toLowerCase().split(/\s+/); items = items.filter((i) => { const hay = [i.name, i.role, i.org, i.authors, i.year, i.kind, i.note, i.domain, fieldLabel(i.field)].join(' ').toLowerCase(); return terms.every((t) => hay.includes(t)); }); }
+    if (s.q) { const terms = s.q.toLowerCase().split(/\s+/); items = items.filter((i) => { const hay = [i.name, i.role, i.org, i.by, i.authors, i.year, i.kind, i.note, i.domain, fieldLabel(i.field)].join(' ').toLowerCase(); return terms.every((t) => hay.includes(t)); }); }
     const byRank = (a, b) => fieldOrder(a.field) - fieldOrder(b.field) || a.rank - b.rank;
     const hnCell = (i) => i.hn_points ? `<a href="https://news.ycombinator.com/item?id=${esc(i.hn_id)}" target="_blank" rel="noopener" title="${i.hn_comments} comments on Hacker News">${i.hn_points.toLocaleString()}</a>` : '';
     const cmp = {
       name: (a, b) => a.name.localeCompare(b.name),
       kind: (a, b) => a.kind.localeCompare(b.kind) || byRank(a, b),
       field: byRank,
-      org: (a, b) => (a.org || 'zz').localeCompare(b.org || 'zz') || byRank(a, b),
+      org: (a, b) => (a.org || a.by || 'zz').localeCompare(b.org || b.by || 'zz') || byRank(a, b),
       year: (a, b) => (a.year || 0) - (b.year || 0) || byRank(a, b),
       authors: (a, b) => (a.authors || '').localeCompare(b.authors || '') || byRank(a, b),
       hn: (a, b) => (b.hn_points || 0) - (a.hn_points || 0) || byRank(a, b),
@@ -155,6 +157,16 @@
         <td class="note wide" title="${esc(i.note)}">${esc(i.note)}</td>
         <td class="mono-cell">${follow(i)}</td>
       </tr>`).join('');
+    } else if (SECTION === 'explainers') {
+      head = `${th('Name', 'name', s, 'name')}${th('By', 'org', s)}${th('Kind', 'kind', s)}${th('Field', 'field', s)}<th>Why</th><th>Link</th>`;
+      rows = items.slice(0, s.n).map((i) => `<tr>
+        <td class="name">${logo(i, i.name)}${ext(i.url, i.name)}</td>
+        <td class="mono-cell" title="${esc(i.by)}">${esc(i.by)}</td>
+        <td>${kindTags(i)}</td>
+        <td>${fieldTags(i)}</td>
+        <td class="note wide" title="${esc(i.note)}">${esc(i.note)}</td>
+        <td class="mono-cell">${ext(i.url, i.domain)}</td>
+      </tr>`).join('');
     } else {
       head = `${th('Title', 'name', s, 'name')}${th('Authors', 'authors', s)}${th('Year', 'year', s, 'num')}${th('Type', 'kind', s)}${th('Field', 'field', s)}<th>Why it matters</th>${th('HN', 'hn', s, 'num')}<th>Link</th>`;
       rows = items.slice(0, s.n).map((i) => `<tr>
@@ -168,7 +180,7 @@
         <td class="mono-cell">${ext(i.url, i.domain)}</td>
       </tr>`).join('');
     }
-    const cols = SECTION === 'people' ? 6 : 8;
+    const cols = SECTION === 'research' ? 8 : 6;
     return `
       <div class="filters">
         ${D.sources && Object.keys(srcCount).length > 1 ? `<div class="filter-row"><span class="filter-label">Source</span>${Object.keys(D.sources).filter((x) => srcCount[x]).map((x) => chip(D.sources[x], link({ src: s.src === x ? '' : x, n: 0 }), s.src === x, srcCount[x])).join('')}</div>` : ''}
@@ -182,7 +194,7 @@
       </table></div>
       ${items.length > s.n ? `<div class="more"><a class="pill-btn" href="${link({ n: s.n + 100 })}">Show more</a></div>` : ''}`;
   }
-  const fieldOrder = (slug) => { const i = D.fields.findIndex((f) => f.slug === slug); return i < 0 ? 99 : i; };
+  const fieldOrder = (slug) => { const i = FIELDS.findIndex((f) => f.slug === slug); return i < 0 ? 99 : i; };
 
   // ------------------------------------------------------------ ranked table
   function rankedTable(s) {

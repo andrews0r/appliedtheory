@@ -4,6 +4,8 @@
   data/people.csv     field,name,kind,role,org,site,x,youtube,note
   data/research.csv   field,title,authors,year,kind,url,note          (editorial picks)
   data/research_hn.csv  + hn_points,hn_comments,hn_id,mentions          (scripts/mine_papers.py)
+  data/explainers.csv field,name,by,kind,url,note                     (interactive explainers; field may be
+                                                                       a frontier field, foundations or tools)
 
 Writes data/library.js (window.FC_LIBRARY) and data/library.json for js/catalog.js, and
 people/index.html and research/index.html: the same shell as the Courses page, with the
@@ -27,14 +29,20 @@ FIELDS = [("ai", "Artificial intelligence", "AI"), ("robotics", "Robotics", "Rob
           ("space", "Space exploration", "Space"), ("biotech", "Biotechnology", "Biotech"), ("neurotech", "Neurotechnology", "Neurotech"),
           ("semiconductors", "Semiconductors", "Semiconductors"), ("energy", "Advanced energy", "Energy"), ("nanotech", "Nanotechnology", "Nanotech")]
 LABEL = {s: l for s, _, l in FIELDS}
-PEOPLE_KINDS = ["Researcher", "Builder", "Educator", "Writer"]
+PEOPLE_KINDS = ["Researcher", "Builder", "Writer"]
+PEOPLE_KIND_MERGE = {"Educator": "Builder"}  # educators build the courses; one kind for people who make things
 RESEARCH_KINDS = ["Paper", "Textbook", "Lecture notes", "Essay", "Reading list", "Reference"]
+EXPLAINER_KINDS = ["Explainer", "Simulation", "Course", "Visualizer", "Collection", "Tool"]
+# Extra tabs on the Explainers page beside the nine fields.
+EXPLAINER_FIELDS = [("foundations", "Foundations: maths, physics, computing", "Foundations"), ("tools", "Tools for building explainers", "Tools")]
 
 META = {
-    "people": {"title": "People", "blurb": "Who to follow and learn from in each field: the researchers, builders, educators and writers whose work is the primary source.",
+    "people": {"title": "People", "blurb": "Who to follow and learn from in each field: the researchers, builders and writers whose work is the primary source.",
                "placeholder": "Search people, organizations"},
     "research": {"title": "Research", "blurb": "The papers, textbooks, lecture notes and essays each field is built on, plus the papers Hacker News readers upvoted most in each field.",
                  "placeholder": "Search papers, authors"},
+    "explainers": {"title": "Interactive explainers", "blurb": "Simulations, visual essays, interactive textbooks and visualizers: the places where a frontier idea can be touched rather than read about, plus the tools they are built with.",
+                   "placeholder": "Search explainers, makers"},
 }
 
 
@@ -64,9 +72,20 @@ def people() -> list[dict]:
         url = r["site"] or (f"https://x.com/{r['x']}" if r["x"] else r["youtube"])
         pid = f"{fields[0]}-{slug(r['name'])}"
         avatar = f"/logos/people/{pid}.jpg" if (SITE / "logos" / "people" / f"{pid}.jpg").exists() else ""
-        out.append({"id": pid, "name": r["name"], "kind": r["kind"], "kinds": [r["kind"]], "role": r["role"], "org": r["org"],
+        kind = PEOPLE_KIND_MERGE.get(r["kind"], r["kind"])
+        out.append({"id": pid, "name": r["name"], "kind": kind, "kinds": [kind], "role": r["role"], "org": r["org"],
                     "field": fields[0], "fields": fields, "site": r["site"], "x": r["x"], "youtube": r["youtube"], "url": url, "domain": domain(url),
                     "logo": avatar, "note": r["note"], "rank": rank[fields[0]]})
+    return out
+
+
+def explainers() -> list[dict]:
+    out, rank = [], {}
+    for r in read("explainers.csv"):
+        fields = [x for x in r["field"].split("|") if x]
+        rank[fields[0]] = rank.get(fields[0], 0) + 1
+        out.append({"id": f"{fields[0]}-{slug(r['name'])[:60]}", "name": r["name"], "by": r["by"], "kind": r["kind"], "kinds": [r["kind"]],
+                    "field": fields[0], "fields": fields, "url": r["url"], "domain": domain(r["url"]), "note": r["note"], "rank": rank[fields[0]]})
     return out
 
 
@@ -124,6 +143,10 @@ def page(section: str, items: list[dict], description: str) -> str:
         rows = "".join(f'<tr><td>{"<img src=" + chr(34) + esc(i["logo"]) + chr(34) + " alt=" + chr(34) + chr(34) + " width=24 height=24> " if i.get("logo") else ""}<a href="{esc(i["url"])}" rel="noopener">{esc(i["name"])}</a></td><td>{esc(i["role"])}{" · " + esc(i["org"]) if i["org"] else ""}</td><td>{esc(LABEL[i["field"]])}</td><td>{esc(i["note"])}</td></tr>' for i in items)
         head = "<tr><th>Person</th><th>Role</th><th>Field</th><th>Why</th></tr>"
         ld_items = [{"@type": "ListItem", "position": n, "item": {"@type": "Person", "name": i["name"], "url": i["url"], "jobTitle": i["role"], **({"affiliation": i["org"]} if i["org"] else {})}} for n, i in enumerate(items, 1)]
+    elif section == "explainers":
+        rows = "".join(f'<tr><td><a href="{esc(i["url"])}" rel="noopener">{esc(i["name"])}</a></td><td>{esc(i["by"])}</td><td>{esc(i["kind"])}</td><td>{esc(LABEL.get(i["field"], i["field"].title()))}</td><td>{esc(i["note"])}</td></tr>' for i in items)
+        head = "<tr><th>Name</th><th>By</th><th>Kind</th><th>Field</th><th>Why</th></tr>"
+        ld_items = [{"@type": "ListItem", "position": n, "item": {"@type": "SoftwareApplication" if i["kind"] in ("Tool", "Simulation", "Visualizer") else "CreativeWork", "name": i["name"], "url": i["url"], "author": {"@type": "Organization", "name": i["by"]}, "description": i["note"]}} for n, i in enumerate(items, 1)]
     else:
         rows = "".join(f'<tr><td><a href="{esc(i["url"])}" rel="noopener">{esc(i["name"])}</a></td><td>{esc(i["authors"])} · {i["year"]}</td><td>{esc(i["kind"])}</td><td>{esc(LABEL[i["field"]])}</td><td>{esc(i["note"])}</td><td>{i.get("hn_points", "")}</td></tr>' for i in items)
         head = "<tr><th>Title</th><th>Authors</th><th>Type</th><th>Field</th><th>Why</th><th>HN points</th></tr>"
@@ -137,23 +160,26 @@ def page(section: str, items: list[dict], description: str) -> str:
 
 
 def main():
-    P, R = people(), research()
-    lib = {"fields": [{"slug": s, "name": n, "label": l} for s, n, l in FIELDS], "kinds": {"people": PEOPLE_KINDS, "research": RESEARCH_KINDS},
-           "sources": {"editorial": "Editorial picks", "hn": "Hacker News"}, "people": P, "research": R}
+    P, R, X = people(), research(), explainers()
+    lib = {"fields": [{"slug": s, "name": n, "label": l} for s, n, l in FIELDS], "kinds": {"people": PEOPLE_KINDS, "research": RESEARCH_KINDS, "explainers": EXPLAINER_KINDS},
+           "sectionFields": {"explainers": [{"slug": s, "name": n, "label": l} for s, n, l in EXPLAINER_FIELDS]},
+           "sources": {"editorial": "Editorial picks", "hn": "Hacker News"}, "people": P, "research": R, "explainers": X}
     (DATA / "library.json").write_text(json.dumps(lib, ensure_ascii=False, indent=0))
     (DATA / "library.js").write_text("window.FC_LIBRARY = " + json.dumps(lib, ensure_ascii=False) + ";\n")
     fields_txt = "AI, robotics, quantum, space, biotech, neurotech, semiconductors, energy and nanotech"
     for section, items, desc in (
-        ("people", P, f"{len(P)} people to follow and learn from across {fields_txt}: researchers, builders, educators and writers, with where to find their work."),
+        ("people", P, f"{len(P)} people to follow and learn from across {fields_txt}: researchers, builders and writers, with where to find their work."),
         ("research", R, f"{len(R)} papers, textbooks, lecture notes and essays across {fields_txt}: {sum(1 for r in R if r['source'] == 'editorial')} editorial picks with why each matters, and the papers Hacker News readers upvoted most in each field."),
+        ("explainers", X, f"{len(X)} interactive explainers, simulations, visual essays, interactive textbooks and visualizers across {fields_txt}, plus foundations and the tools they are built with."),
     ):
         d = SITE / section
         d.mkdir(exist_ok=True)
         (d / "index.html").write_text(page(section, items, desc))
-    unknown = {i["kind"] for i in P} - set(PEOPLE_KINDS) | {i["kind"] for i in R} - set(RESEARCH_KINDS)
-    if unknown:
-        raise SystemExit(f"unknown kind: {unknown}")
-    print(f"people {len(P)}, research {len(R)} -> data/library.js, people/index.html, research/index.html")
+    unknown = {i["kind"] for i in P} - set(PEOPLE_KINDS) | {i["kind"] for i in R} - set(RESEARCH_KINDS) | {i["kind"] for i in X} - set(EXPLAINER_KINDS)
+    badf = {f for i in X for f in i["fields"]} - set(LABEL) - {s for s, _, _ in EXPLAINER_FIELDS}
+    if unknown or badf:
+        raise SystemExit(f"unknown kind or field: {unknown} {badf}")
+    print(f"people {len(P)}, research {len(R)}, explainers {len(X)} -> data/library.js, people/, research/, explainers/")
 
 
 if __name__ == "__main__":
