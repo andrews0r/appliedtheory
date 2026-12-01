@@ -154,3 +154,38 @@ foundations,SoME results,3Blue1Brown,Collection,https://3blue1brown.substack.com
 foundations,Observable explore,Observable,Collection,https://observablehq.com/explore,Notebooks and visualisations shared by the Observable community
 ai,Hugging Face Spaces,Hugging Face,Collection,https://huggingface.co/spaces,Thousands of model demos that run in the browser; the quickest way to try a new model
 foundations,ComPADRE,American Association of Physics Teachers,Collection,https://www.compadre.org/,Digital library of physics and astronomy teaching resources; simulations included
+robotics,Inverse Kinematics,Johnathon Selstad,Explainer,https://zalo.github.io/blog/inverse-kinematics,CCD and FABRIK inverse kinematics explained with live arms you drag
+robotics,Control Challenges,Jan Ismac,Simulation,https://janismac.github.io/ControlChallenges,"Write a controller in the browser and watch it balance, dock and land; each level one control problem"
+robotics,"How a Kalman Filter Works, in Pictures",Tim Babb,Explainer,https://www.bzarg.com/p/how-a-kalman-filter-works-in-pictures,The Kalman filter as Gaussians multiplying; the explanation most people finally understood it from
+robotics|foundations,Introduction to A*,Amit Patel (Red Blob Games),Explainer,https://www.redblobgames.com/pathfinding/a-star/introduction.html,Breadth-first search to A* with interactive grids; the path-planning explainer
+robotics,PathFinding.js,Xueqiao Xu,Visualizer,https://qiao.github.io/PathFinding.js/visual,"Draw walls, pick an algorithm, watch the search expand"
+robotics,MuJoCo in the browser,Johnathon Selstad,Simulation,https://zalo.github.io/mujoco_wasm,The MuJoCo physics engine compiled to WebAssembly; poke the humanoid and watch the contacts
+robotics,MuJoCo Live,Google DeepMind,Simulation,https://live.mujoco.org/?model=github:google-deepmind/mujoco_menagerie/main/unitree_g1/scene.xml,Load any Menagerie robot model in the browser; a Unitree G1 by default
+robotics,MuJoCo tutorial notebook,Google DeepMind,Course,https://colab.research.google.com/github/google-deepmind/mujoco/blob/main/python/tutorial.ipynb,"How a physics engine models joints, contacts and actuators, as a runnable Colab"
+robotics,LeRobot dataset visualizer,Hugging Face,Visualizer,https://huggingface.co/spaces/lerobot/visualize_dataset,"Real robot episodes frame by frame: cameras, joint angles and the task; what training data looks like"
+ai,ConvNetJS Deep Q-Learning demo,Andrej Karpathy,Simulation,https://cs.stanford.edu/people/karpathy/convnetjs/demo/rldemo.html,An agent learning to eat apples by DQN in the browser; the classic RL intuition builder
+ai,REINFORCEjs,Andrej Karpathy,Simulation,https://cs.stanford.edu/people/karpathy/reinforcejs,"Dynamic programming, TD learning and DQN in a gridworld you can edit"
+ai,Feature Visualization,"Olah, Mordvintsev and Schubert (Distill)",Explainer,https://distill.pub/2017/feature-visualization,"What individual neurons in a vision model respond to, made visible"
+ai,Activation Atlas,Carter et al. (Distill),Explainer,https://distill.pub/2019/activation-atlas,"A map of everything a network has learned to see, layer by layer"
+ai,Why Momentum Really Works,Gabriel Goh (Distill),Explainer,https://distill.pub/2017/momentum,Optimization dynamics with the knobs exposed; the model for an interactive math article
+ai|robotics,World Models,Ha and Schmidhuber,Explainer,https://worldmodels.github.io,"An agent that learns inside its own dream of the environment; interactive paper, directly relevant to physical AI"
+ai,Convolution Visualizer,Edward Z. Yang,Visualizer,https://ezyang.github.io/convolution-visualizer,"Padding, stride and dilation shown on the input and output grids as you change them"
+ai,Interactive node-link visualization of CNNs,Adam Harley,Visualizer,https://adamharley.com/nn_vis,Draw a digit and watch it flow through a convolutional network in 2D and 3D
+foundations|robotics,Visualizing quaternions,Grant Sanderson and Ben Eater,Explainer,https://eater.net/quaternions,3D rotation explained with stereographic projection you can rotate yourself
+foundations,An Interactive Introduction to Fourier Transforms,Jez Swanson,Explainer,https://www.jezzamon.com/fourier,Epicycles drawing shapes; the Fourier transform from the signal side
+foundations,"Circles, Sines and Signals",Jack Schaedler,Explainer,https://jackschaedler.github.io/circles-sines-signals,A primer on digital signal processing with every figure live
+foundations|robotics,Gears,Bartosz Ciechanowski,Explainer,https://ciechanow.ski/gears,"Gear teeth, ratios and involutes, derived in interactive figures; the actuation essay"
+foundations|robotics,Cameras and Lenses,Bartosz Ciechanowski,Explainer,https://ciechanow.ski/cameras-and-lenses,"Aperture, focal length and sensors as a model you adjust; the vision essay"
+foundations|space,GPS,Bartosz Ciechanowski,Explainer,https://ciechanow.ski/gps,"Trilateration, clocks and orbits; how a receiver knows where it is"
+foundations,Mechanical Watch,Bartosz Ciechanowski,Explainer,https://ciechanow.ski/mechanical-watch,"Every part of a movement, animated and explained"
+foundations|space,Airfoil,Bartosz Ciechanowski,Explainer,https://ciechanow.ski/airfoil,"Lift from pressure and flow, with a wind tunnel you control"
+foundations|robotics,Bicycle,Bartosz Ciechanowski,Explainer,https://ciechanow.ski/bicycle,"Balance, steering and gearing on a bicycle you can ride in the page"
+foundations|robotics,MotionGen,Stony Brook University,Simulation,https://motiongen.io,Design planar linkages and see the motion they trace
+foundations|robotics,507 Mechanical Movements,Matt Keveney,Collection,https://507movements.com,"Henry Brown's 1868 catalogue of mechanisms, animated one by one"
+foundations,Origami Simulator,Amanda Ghassaei,Simulation,https://origamisimulator.org,Fold any crease pattern in the browser and watch the sheet deform
+foundations,WebGL Fluid Simulation,Pavel Dobryakov,Simulation,https://paveldogreat.github.io/WebGL-Fluid-Simulation,Navier-Stokes on the GPU; drag to stir
+foundations,Gear Generator,Abel Vincze,Simulation,https://geargenerator.com,Build gear trains and animate them; export the shapes
+semiconductors,Build an 8-bit computer,Ben Eater,Course,https://eater.net/8bit,A breadboard CPU built wire by wire over 44 videos; the course that explains a computer from the clock up
+semiconductors,NandGame,Olav Junker Kjær,Simulation,https://nandgame.com,"Build a computer from a NAND gate up, as a puzzle game"
+semiconductors|robotics,Wokwi,Wokwi,Simulation,https://wokwi.com,"Arduino, ESP32 and Raspberry Pi Pico simulated in the browser with real code"
+semiconductors|robotics,Tinkercad Circuits,Autodesk,Simulation,https://www.tinkercad.com/circuits,Breadboard circuits and Arduino sketches simulated with a live oscilloscope

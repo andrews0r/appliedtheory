@@ -1928,7 +1928,7 @@
    {
     "name": "MIT",
     "programs": 8,
-    "videos": 67,
+    "videos": 69,
     "formats": [
      "Research training program",
      "Open online course / MOOC",
@@ -2275,7 +2275,7 @@
    {
     "name": "Stanford Online",
     "programs": 2,
-    "videos": 10,
+    "videos": 22,
     "formats": [
      "Live course",
      "Professional development program"
@@ -3271,7 +3271,7 @@
    {
     "name": "UC Berkeley",
     "programs": 1,
-    "videos": 9,
+    "videos": 13,
     "formats": [
      "Academic degree program"
     ]
@@ -3413,7 +3413,7 @@
     ]
    }
   ],
-  "videos": 342
+  "videos": 363
  },
  "quantum": {
   "name": "Quantum computing",

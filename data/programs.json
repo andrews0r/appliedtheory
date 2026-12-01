@@ -30537,6 +30537,614 @@
    "kinds": [
     "Self-study"
    ]
+  },
+  {
+   "id": "robotics-open-online-course-mooc-aa203-optimal-and-learning-based-control",
+   "name": "AA203 Optimal and Learning-Based Control",
+   "provider": "Stanford Online",
+   "field": "robotics",
+   "format": "Open online course / MOOC",
+   "fmt": "Course",
+   "section": "courses",
+   "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rNsMOMF1LG3ohsTqZVJVeVp",
+   "domain": "youtube.com",
+   "logo": "/logos/stanford-online.png",
+   "rank": 1,
+   "sources": 1,
+   "cost": "free",
+   "score": 30.0,
+   "level": "",
+   "access": "Free",
+   "selectivity": "open",
+   "note": "Pavone and Gammelli, spring 2026: LQR, MPC and dynamic programming through imitation learning, flow matching and model-based RL; the bridge from control to learning. Course page stanfordasl.github.io/aa203",
+   "mode": "online",
+   "mode_src": "format",
+   "kind": "Online course",
+   "fields": [
+    "robotics"
+   ],
+   "fmts": [
+    "Course"
+   ],
+   "kinds": [
+    "Online course"
+   ]
+  },
+  {
+   "id": "robotics-open-online-course-mooc-cs224r-deep-reinforcement-learning",
+   "name": "CS224R Deep Reinforcement Learning",
+   "provider": "Stanford Online",
+   "field": "robotics",
+   "format": "Open online course / MOOC",
+   "fmt": "Course",
+   "section": "courses",
+   "url": "https://cs224r.stanford.edu",
+   "domain": "cs224r.stanford.edu",
+   "logo": "/logos/stanford-online.png",
+   "rank": 1,
+   "sources": 1,
+   "cost": "free",
+   "score": 30.0,
+   "level": "",
+   "access": "Free",
+   "selectivity": "open",
+   "note": "Chelsea Finn: imitation learning, policy gradients, actor-critic and RL on real robots; guest lectures from Tesla Optimus. Lectures on YouTube",
+   "mode": "online",
+   "mode_src": "text",
+   "kind": "Online course",
+   "fields": [
+    "robotics"
+   ],
+   "fmts": [
+    "Course"
+   ],
+   "kinds": [
+    "Online course"
+   ]
+  },
+  {
+   "id": "robotics-open-online-course-mooc-robot-learning",
+   "name": "Robot Learning",
+   "provider": "ETH Zurich",
+   "field": "robotics",
+   "format": "Open online course / MOOC",
+   "fmt": "Course",
+   "section": "courses",
+   "url": "https://cvg.ethz.ch/lectures/Robot-Learning",
+   "domain": "cvg.ethz.ch",
+   "logo": "/logos/eth-zurich.svg",
+   "rank": 1,
+   "sources": 1,
+   "cost": "free",
+   "score": 30.0,
+   "level": "",
+   "access": "Free",
+   "selectivity": "open",
+   "note": "Oier Mees, 2026: robot learning from fundamentals to vision-language-action models, with guest lectures from Physical Intelligence, NVIDIA, Google DeepMind and Meta. Two YouTube playlists",
+   "mode": "online",
+   "mode_src": "text",
+   "kind": "Online course",
+   "fields": [
+    "robotics"
+   ],
+   "fmts": [
+    "Course"
+   ],
+   "kinds": [
+    "Online course"
+   ]
+  },
+  {
+   "id": "robotics-open-online-course-mooc-cs-294-277-robots-that-learn",
+   "name": "CS 294-277 Robots That Learn",
+   "provider": "UC Berkeley",
+   "field": "robotics",
+   "format": "Open online course / MOOC",
+   "fmt": "Course",
+   "section": "courses",
+   "url": "https://robots-that-learn.github.io",
+   "domain": "robots-that-learn.github.io",
+   "logo": "/logos/uc-berkeley.svg",
+   "rank": 2,
+   "sources": 1,
+   "cost": "free",
+   "score": 29.4,
+   "level": "",
+   "access": "Free",
+   "selectivity": "open",
+   "note": "Jitendra Malik: robot learning starting from how humans and animals learn to move; kinematics, rapid motor adaptation, learned locomotion. Lectures on YouTube",
+   "mode": "online",
+   "mode_src": "text",
+   "kind": "Online course",
+   "fields": [
+    "robotics"
+   ],
+   "fmts": [
+    "Course"
+   ],
+   "kinds": [
+    "Online course"
+   ]
+  },
+  {
+   "id": "robotics-open-online-course-mooc-ee259-principles-of-sensing-for-autonomy",
+   "name": "EE259 Principles of Sensing for Autonomy",
+   "provider": "Stanford Online",
+   "field": "robotics",
+   "format": "Open online course / MOOC",
+   "fmt": "Course",
+   "section": "courses",
+   "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rOhE007XQu707Dy52qXiZGV",
+   "domain": "youtube.com",
+   "logo": "/logos/stanford-online.png",
+   "rank": 2,
+   "sources": 1,
+   "cost": "free",
+   "score": 29.4,
+   "level": "",
+   "access": "Free",
+   "selectivity": "open",
+   "note": "Twenty-one lectures on GPS, IMUs, radar, lidar and cameras: the sensing side of robots and autonomous vehicles",
+   "mode": "online",
+   "mode_src": "format",
+   "kind": "Online course",
+   "fields": [
+    "robotics"
+   ],
+   "fmts": [
+    "Course"
+   ],
+   "kinds": [
+    "Online course"
+   ]
+  },
+  {
+   "id": "robotics-open-online-course-mooc-introduction-to-robotics",
+   "name": "Introduction to Robotics",
+   "provider": "Princeton University",
+   "field": "robotics",
+   "format": "Open online course / MOOC",
+   "fmt": "Course",
+   "section": "courses",
+   "url": "https://irom-lab.princeton.edu/intro-to-robotics",
+   "domain": "irom-lab.princeton.edu",
+   "logo": "/logos/princeton-university.png",
+   "rank": 2,
+   "sources": 1,
+   "cost": "free",
+   "score": 29.4,
+   "level": "",
+   "access": "Free",
+   "selectivity": "open",
+   "note": "Anirudha Majumdar, fall 2026: dynamics, control, planning, perception and learning in one course, recorded as it runs",
+   "mode": "online",
+   "mode_src": "format",
+   "kind": "Online course",
+   "fields": [
+    "robotics"
+   ],
+   "fmts": [
+    "Course"
+   ],
+   "kinds": [
+    "Online course"
+   ]
+  },
+  {
+   "id": "robotics-open-online-course-mooc-artificial-intelligence-for-robotics",
+   "name": "Artificial Intelligence for Robotics",
+   "provider": "Udacity",
+   "field": "robotics",
+   "format": "Open online course / MOOC",
+   "fmt": "Course",
+   "section": "courses",
+   "url": "https://www.youtube.com/playlist?list=PLAwxTw4SYaPkCSYXw6-a_aAoXVKLDwnHK",
+   "domain": "youtube.com",
+   "logo": "/logos/udacity.png",
+   "rank": 2,
+   "sources": 1,
+   "cost": "free",
+   "score": 7.4,
+   "level": "",
+   "access": "Free",
+   "selectivity": "open",
+   "note": "Sebastian Thrun's short-video course: localization, particle and Kalman filters, search, PID and SLAM for self-driving cars",
+   "mode": "online",
+   "mode_src": "text",
+   "kind": "Online course",
+   "fields": [
+    "robotics"
+   ],
+   "fmts": [
+    "Course"
+   ],
+   "kinds": [
+    "Online course"
+   ]
+  },
+  {
+   "id": "robotics-open-online-course-mooc-hugging-face-robotics-course",
+   "name": "Hugging Face Robotics Course",
+   "provider": "Hugging Face",
+   "field": "robotics",
+   "format": "Open online course / MOOC",
+   "fmt": "Course",
+   "section": "courses",
+   "url": "https://huggingface.co/learn/robotics-course",
+   "domain": "huggingface.co",
+   "logo": "/logos/hugging-face.svg",
+   "rank": 1,
+   "sources": 1,
+   "cost": "free",
+   "score": 30.0,
+   "level": "",
+   "access": "Free",
+   "selectivity": "open",
+   "note": "Robot learning end to end from the LeRobot team: data, imitation learning, RL and VLAs on real low-cost arms",
+   "mode": "online",
+   "mode_src": "format",
+   "kind": "Online course",
+   "fields": [
+    "robotics"
+   ],
+   "fmts": [
+    "Course"
+   ],
+   "kinds": [
+    "Online course"
+   ]
+  },
+  {
+   "id": "robotics-self-study-robot-learning-a-tutorial",
+   "name": "Robot Learning: A Tutorial",
+   "provider": "Hugging Face",
+   "field": "robotics",
+   "format": "Self-study",
+   "fmt": "Course",
+   "section": "courses",
+   "url": "https://huggingface.co/spaces/lerobot/robot-learning-tutorial",
+   "domain": "huggingface.co",
+   "logo": "/logos/hugging-face.svg",
+   "rank": 1,
+   "sources": 1,
+   "cost": "free",
+   "score": 31.0,
+   "level": "",
+   "access": "Free",
+   "selectivity": "open",
+   "note": "The LeRobot team's long-form tutorial on how modern robot policies are trained; the companion text to the course",
+   "mode": "online",
+   "mode_src": "format",
+   "kind": "Self-study",
+   "fields": [
+    "robotics"
+   ],
+   "fmts": [
+    "Course"
+   ],
+   "kinds": [
+    "Self-study"
+   ]
+  },
+  {
+   "id": "robotics-open-online-course-mooc-physical-ai-learning",
+   "name": "Physical AI Learning",
+   "provider": "NVIDIA",
+   "field": "robotics",
+   "format": "Open online course / MOOC",
+   "fmt": "Course",
+   "section": "courses",
+   "url": "https://docs.nvidia.com/learning/physical-ai",
+   "domain": "docs.nvidia.com",
+   "logo": "/logos/nvidia.svg",
+   "rank": 2,
+   "sources": 1,
+   "cost": "free",
+   "score": 29.4,
+   "level": "",
+   "access": "Free",
+   "selectivity": "open",
+   "note": "Free self-paced courses: Isaac Sim, Isaac Lab, Isaac ROS, and training an SO-101 arm from simulation to the real robot",
+   "mode": "online",
+   "mode_src": "text",
+   "kind": "Online course",
+   "fields": [
+    "robotics"
+   ],
+   "fmts": [
+    "Course"
+   ],
+   "kinds": [
+    "Online course"
+   ]
+  },
+  {
+   "id": "robotics-self-study-principles-of-robot-autonomy",
+   "name": "Principles of Robot Autonomy",
+   "provider": "Stanford ASL",
+   "field": "robotics",
+   "format": "Self-study",
+   "fmt": "Course",
+   "section": "courses",
+   "url": "https://porabook.com",
+   "domain": "porabook.com",
+   "logo": "/logos/stanford.png",
+   "rank": 2,
+   "sources": 1,
+   "cost": "free",
+   "score": 30.4,
+   "level": "",
+   "access": "Free",
+   "selectivity": "open",
+   "note": "The free textbook behind Stanford's AA274: mobile robot kinematics, planning, perception and the autonomy stack, with notebooks",
+   "mode": "online",
+   "mode_src": "format",
+   "kind": "Self-study",
+   "fields": [
+    "robotics"
+   ],
+   "fmts": [
+    "Course"
+   ],
+   "kinds": [
+    "Self-study"
+   ]
+  },
+  {
+   "id": "robotics-self-study-cs-4756-robot-learning",
+   "name": "CS 4756 Robot Learning",
+   "provider": "Cornell University",
+   "field": "robotics",
+   "format": "Self-study",
+   "fmt": "Course",
+   "section": "courses",
+   "url": "https://www.cs.cornell.edu/courses/cs4756/2026sp",
+   "domain": "cs.cornell.edu",
+   "logo": "/logos/cornell-university.png",
+   "rank": 3,
+   "sources": 1,
+   "cost": "free",
+   "score": 29.8,
+   "level": "",
+   "access": "Free",
+   "selectivity": "open",
+   "note": "Kuan Fang, spring 2026: imitation learning, RL and VLAs; slides and readings, no recorded lectures",
+   "mode": "online",
+   "mode_src": "format",
+   "kind": "Self-study",
+   "fields": [
+    "robotics"
+   ],
+   "fmts": [
+    "Course"
+   ],
+   "kinds": [
+    "Self-study"
+   ]
+  },
+  {
+   "id": "robotics-open-online-course-mooc-engr108-introduction-to-applied-linear-algebra",
+   "name": "ENGR108 Introduction to Applied Linear Algebra",
+   "provider": "Stanford Online",
+   "field": "robotics",
+   "format": "Open online course / MOOC",
+   "fmt": "Course",
+   "section": "courses",
+   "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rMz-WbFQtNUsUElIh2cPmN9",
+   "domain": "youtube.com",
+   "logo": "/logos/stanford-online.png",
+   "rank": 2,
+   "sources": 1,
+   "cost": "free",
+   "score": 29.4,
+   "level": "",
+   "access": "Free",
+   "selectivity": "open",
+   "note": "Stephen Boyd: vectors, matrices and least squares, ending in control and estimation; the free VMLS book is the text",
+   "mode": "online",
+   "mode_src": "format",
+   "kind": "Online course",
+   "fields": [
+    "robotics"
+   ],
+   "fmts": [
+    "Course"
+   ],
+   "kinds": [
+    "Online course"
+   ]
+  },
+  {
+   "id": "ai-open-online-course-mooc-cs234-reinforcement-learning",
+   "name": "CS234 Reinforcement Learning",
+   "provider": "Stanford Online",
+   "field": "ai",
+   "format": "Open online course / MOOC",
+   "fmt": "Course",
+   "section": "courses",
+   "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rN4wG6Nk6sNpTEbuOSosZdX",
+   "domain": "youtube.com",
+   "logo": "/logos/stanford-online.png",
+   "rank": 2,
+   "sources": 1,
+   "cost": "free",
+   "score": 29.4,
+   "level": "",
+   "access": "Free",
+   "selectivity": "open",
+   "note": "Emma Brunskill, spring 2024: RL theory taken slowly and mathematically",
+   "mode": "online",
+   "mode_src": "format",
+   "kind": "Online course",
+   "fields": [
+    "ai"
+   ],
+   "fmts": [
+    "Course"
+   ],
+   "kinds": [
+    "Online course"
+   ]
+  },
+  {
+   "id": "ai-open-online-course-mooc-deep-reinforcement-learning-course",
+   "name": "Deep Reinforcement Learning Course",
+   "provider": "Hugging Face",
+   "field": "ai",
+   "format": "Open online course / MOOC",
+   "fmt": "Course",
+   "section": "courses",
+   "url": "https://huggingface.co/learn/deep-rl-course/unit0/introduction",
+   "domain": "huggingface.co",
+   "logo": "/logos/hugging-face.svg",
+   "rank": 2,
+   "sources": 1,
+   "cost": "free",
+   "score": 29.4,
+   "level": "",
+   "access": "Free",
+   "selectivity": "open",
+   "note": "Q-learning, policy gradients and PPO, hands-on, with trained agents pushed to the Hub",
+   "mode": "online",
+   "mode_src": "format",
+   "kind": "Online course",
+   "fields": [
+    "ai"
+   ],
+   "fmts": [
+    "Course"
+   ],
+   "kinds": [
+    "Online course"
+   ]
+  },
+  {
+   "id": "ai-open-online-course-mooc-18-06-linear-algebra",
+   "name": "18.06 Linear Algebra",
+   "provider": "MIT OpenCourseWare",
+   "field": "ai",
+   "format": "Open online course / MOOC",
+   "fmt": "Course",
+   "section": "courses",
+   "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010",
+   "domain": "ocw.mit.edu",
+   "logo": "/logos/mit-opencourseware.png",
+   "rank": 2,
+   "sources": 1,
+   "cost": "free",
+   "score": 29.4,
+   "level": "",
+   "access": "Free",
+   "selectivity": "open",
+   "note": "Gilbert Strang's lectures; the linear algebra course most of machine learning was learned from",
+   "mode": "online",
+   "mode_src": "format",
+   "kind": "Online course",
+   "fields": [
+    "ai"
+   ],
+   "fmts": [
+    "Course"
+   ],
+   "kinds": [
+    "Online course"
+   ]
+  },
+  {
+   "id": "ai-open-online-course-mooc-introduction-to-probability",
+   "name": "Introduction to Probability",
+   "provider": "MIT OpenCourseWare",
+   "field": "ai",
+   "format": "Open online course / MOOC",
+   "fmt": "Course",
+   "section": "courses",
+   "url": "https://ocw.mit.edu/courses/res-6-012-introduction-to-probability-spring-2018",
+   "domain": "ocw.mit.edu",
+   "logo": "/logos/mit-opencourseware.png",
+   "rank": 3,
+   "sources": 1,
+   "cost": "free",
+   "score": 28.8,
+   "level": "",
+   "access": "Free",
+   "selectivity": "open",
+   "note": "John Tsitsiklis: the probability course behind estimation, filtering and learning",
+   "mode": "online",
+   "mode_src": "format",
+   "kind": "Online course",
+   "fields": [
+    "ai"
+   ],
+   "fmts": [
+    "Course"
+   ],
+   "kinds": [
+    "Online course"
+   ]
+  },
+  {
+   "id": "ai-open-online-course-mooc-6-1200j-mathematics-for-computer-science",
+   "name": "6.1200J Mathematics for Computer Science",
+   "provider": "MIT OpenCourseWare",
+   "field": "ai",
+   "format": "Open online course / MOOC",
+   "fmt": "Course",
+   "section": "courses",
+   "url": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024",
+   "domain": "ocw.mit.edu",
+   "logo": "/logos/mit-opencourseware.png",
+   "rank": 3,
+   "sources": 1,
+   "cost": "free",
+   "score": 28.8,
+   "level": "",
+   "access": "Free",
+   "selectivity": "open",
+   "note": "Proofs, induction, graphs, counting and probability; the free textbook is the course",
+   "mode": "online",
+   "mode_src": "format",
+   "kind": "Online course",
+   "fields": [
+    "ai"
+   ],
+   "fmts": [
+    "Course"
+   ],
+   "kinds": [
+    "Online course"
+   ]
+  },
+  {
+   "id": "ai-open-online-course-mooc-18-s191-introduction-to-computational-thinking",
+   "name": "18.S191 Introduction to Computational Thinking",
+   "provider": "MIT",
+   "field": "ai",
+   "format": "Open online course / MOOC",
+   "fmt": "Course",
+   "section": "courses",
+   "url": "https://computationalthinking.mit.edu",
+   "domain": "computationalthinking.mit.edu",
+   "logo": "/logos/mit.svg",
+   "rank": 3,
+   "sources": 1,
+   "cost": "free",
+   "score": 28.8,
+   "level": "",
+   "access": "Free",
+   "selectivity": "open",
+   "note": "Mathematics through Julia, co-taught with Grant Sanderson: images, epidemics, climate models, each lecture a notebook",
+   "mode": "online",
+   "mode_src": "format",
+   "kind": "Online course",
+   "fields": [
+    "ai"
+   ],
+   "fmts": [
+    "Course"
+   ],
+   "kinds": [
+    "Online course"
+   ]
   }
  ],
  "programs": [

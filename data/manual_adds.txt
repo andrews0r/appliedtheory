@@ -4,3 +4,26 @@
 # Examples (remove the leading # to activate):
 # https://www.youtube.com/watch?v=p0LjpYVjPY4  startup  Mammoth Biosciences
 # https://www.youtube.com/watch?v=FPW2nnEqfMs  startup  Lightmatter
+
+# From @0x_meden's robot-learning roundups (Nov 2026): lectures and seminar talks with a known video id.
+https://www.youtube.com/watch?v=Au2stLALZew  robotics  Stanford Online
+https://www.youtube.com/watch?v=udHX5Auj7ik  robotics  Stanford Online
+https://www.youtube.com/watch?v=Hp1WBWghrak  robotics  Stanford Online
+https://www.youtube.com/watch?v=FacJ_1tTSx4  robotics  Stanford Online
+https://www.youtube.com/watch?v=uyyBT-MHhLE  robotics  MIT
+https://www.youtube.com/watch?v=v04rn86Dehg  robotics  MIT
+https://www.youtube.com/watch?v=DD8APgTEix4  robotics  UC Berkeley
+https://www.youtube.com/watch?v=yatA09E0J00  robotics  UC Berkeley
+https://www.youtube.com/watch?v=xWPViQ6LI-Q  robotics  UC Berkeley
+https://www.youtube.com/watch?v=ac_W9IgKX2c  robotics  UC Berkeley
+https://www.youtube.com/watch?v=Lgt5ONBtFI0  robotics  Stanford ASL
+https://www.youtube.com/watch?v=cMhFAq53v1c  robotics  Princeton University
+https://www.youtube.com/watch?v=D7e7oUbtkFM  robotics  Stanford Online
+https://www.youtube.com/watch?v=99wIpauDEmY  robotics  Stanford Online
+https://www.youtube.com/watch?v=5uWtpDON7Vs  robotics  Stanford Online
+https://www.youtube.com/watch?v=NUtaN10cVDc  robotics  Stanford Online
+https://www.youtube.com/watch?v=popjDuA-whA  robotics  Stanford Online
+https://www.youtube.com/watch?v=XSfmOH_xVSU  robotics  Stanford Online
+https://www.youtube.com/watch?v=TN1M6vg4CsQ  robotics  Stanford Online
+https://www.youtube.com/watch?v=_2NijXqBESI  robotics  Sequoia Capital
+https://www.youtube.com/watch?v=IT734HriiHQ  robotics  Stanford Online

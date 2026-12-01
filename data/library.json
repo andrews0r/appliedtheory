@@ -3681,6 +3681,330 @@
 "source": "editorial"
 },
 {
+"id": "robotics-diffusion-policy-visuomotor-policy-learning-via-action-diffu",
+"name": "Diffusion Policy: Visuomotor Policy Learning via Action Diffusion",
+"authors": "Chi et al.",
+"year": 2023,
+"kind": "Paper",
+"kinds": [
+"Paper"
+],
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"url": "https://arxiv.org/abs/2303.04137",
+"domain": "arxiv.org",
+"note": "Actions as a denoising process; the diffusion action head most current manipulation policies use",
+"rank": 6,
+"source": "editorial"
+},
+{
+"id": "robotics-learning-fine-grained-bimanual-manipulation-with-low-cost-ha",
+"name": "Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
+"authors": "Zhao et al.",
+"year": 2023,
+"kind": "Paper",
+"kinds": [
+"Paper"
+],
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"url": "https://arxiv.org/abs/2304.13705",
+"domain": "arxiv.org",
+"note": "ACT and ALOHA: action chunking with transformers on a cheap bimanual rig; the template for low-cost robot learning",
+"rank": 7,
+"source": "editorial"
+},
+{
+"id": "robotics-0-a-vision-language-action-flow-model-for-general-robot-cont",
+"name": "π0: A Vision-Language-Action Flow Model for General Robot Control",
+"authors": "Black et al.",
+"year": 2024,
+"kind": "Paper",
+"kinds": [
+"Paper"
+],
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"url": "https://arxiv.org/abs/2410.24164",
+"domain": "arxiv.org",
+"note": "Physical Intelligence's generalist policy: a VLM backbone with flow matching for continuous actions across robots",
+"rank": 8,
+"source": "editorial"
+},
+{
+"id": "robotics-gr00t-n1-an-open-foundation-model-for-generalist-humanoid-ro",
+"name": "GR00T N1: An Open Foundation Model for Generalist Humanoid Robots",
+"authors": "NVIDIA",
+"year": 2025,
+"kind": "Paper",
+"kinds": [
+"Paper"
+],
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"url": "https://arxiv.org/abs/2503.14734",
+"domain": "arxiv.org",
+"note": "A dual-system humanoid foundation model trained on real, synthetic and human video data; open weights",
+"rank": 9,
+"source": "editorial"
+},
+{
+"id": "robotics-openvla-an-open-source-vision-language-action-model",
+"name": "OpenVLA: An Open-Source Vision-Language-Action Model",
+"authors": "Kim et al.",
+"year": 2024,
+"kind": "Paper",
+"kinds": [
+"Paper"
+],
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"url": "https://arxiv.org/abs/2406.09246",
+"domain": "arxiv.org",
+"note": "The open 7B VLA trained on Open X-Embodiment; the reference point open robot policies are compared to",
+"rank": 10,
+"source": "editorial"
+},
+{
+"id": "robotics-rt-1-robotics-transformer-for-real-world-control-at-scale",
+"name": "RT-1: Robotics Transformer for Real-World Control at Scale",
+"authors": "Brohan et al.",
+"year": 2022,
+"kind": "Paper",
+"kinds": [
+"Paper"
+],
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"url": "https://arxiv.org/abs/2212.06817",
+"domain": "arxiv.org",
+"note": "Google's first transformer policy on 130k real episodes; where scaling real robot data began",
+"rank": 11,
+"source": "editorial"
+},
+{
+"id": "robotics-do-as-i-can-not-as-i-say-grounding-language-in-robotic-affor",
+"name": "Do As I Can, Not As I Say: Grounding Language in Robotic Affordances",
+"authors": "Ahn et al.",
+"year": 2022,
+"kind": "Paper",
+"kinds": [
+"Paper"
+],
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"url": "https://arxiv.org/abs/2204.01691",
+"domain": "arxiv.org",
+"note": "SayCan: a language model plans, a value function says what the robot can actually do",
+"rank": 12,
+"source": "editorial"
+},
+{
+"id": "robotics-open-x-embodiment-robotic-learning-datasets-and-rt-x-models",
+"name": "Open X-Embodiment: Robotic Learning Datasets and RT-X Models",
+"authors": "Open X-Embodiment Collaboration",
+"year": 2023,
+"kind": "Paper",
+"kinds": [
+"Paper"
+],
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"url": "https://arxiv.org/abs/2310.08864",
+"domain": "arxiv.org",
+"note": "Twenty-two robots and a million episodes pooled across 21 institutions; cross-embodiment training works",
+"rank": 13,
+"source": "editorial"
+},
+{
+"id": "robotics-learning-to-walk-in-minutes-using-massively-parallel-deep-re",
+"name": "Learning to Walk in Minutes Using Massively Parallel Deep Reinforcement Learning",
+"authors": "Rudin et al.",
+"year": 2021,
+"kind": "Paper",
+"kinds": [
+"Paper"
+],
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"url": "https://arxiv.org/abs/2109.11978",
+"domain": "arxiv.org",
+"note": "Thousands of simulated robots on one GPU; the recipe behind modern legged locomotion",
+"rank": 14,
+"source": "editorial"
+},
+{
+"id": "robotics-solving-rubik-s-cube-with-a-robot-hand",
+"name": "Solving Rubik's Cube with a Robot Hand",
+"authors": "OpenAI",
+"year": 2019,
+"kind": "Paper",
+"kinds": [
+"Paper"
+],
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"url": "https://arxiv.org/abs/1910.07113",
+"domain": "arxiv.org",
+"note": "Automatic domain randomization and sim-to-real on a dexterous hand; the sim-to-real result that set expectations",
+"rank": 15,
+"source": "editorial"
+},
+{
+"id": "robotics-state-estimation-for-robotics",
+"name": "State Estimation for Robotics",
+"authors": "Barfoot",
+"year": 2024,
+"kind": "Textbook",
+"kinds": [
+"Textbook"
+],
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"url": "https://asrl.utias.utoronto.ca/~tdb/bib/barfoot_ser24.pdf",
+"domain": "asrl.utias.utoronto.ca",
+"note": "The estimation and SLAM mathematics, second edition, free: probability on rotations, Kalman filters, batch estimation",
+"rank": 16,
+"source": "editorial"
+},
+{
+"id": "robotics-feedback-systems-an-introduction-for-scientists-and-engineer",
+"name": "Feedback Systems: An Introduction for Scientists and Engineers",
+"authors": "Åström and Murray",
+"year": 2021,
+"kind": "Textbook",
+"kinds": [
+"Textbook"
+],
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"url": "https://fbswiki.org",
+"domain": "fbswiki.org",
+"note": "Feedback control from first principles with a free second edition; the control text that pairs with learning",
+"rank": 17,
+"source": "editorial"
+},
+{
+"id": "robotics-introduction-to-applied-linear-algebra-vectors-matrices-and-",
+"name": "Introduction to Applied Linear Algebra: Vectors, Matrices, and Least Squares",
+"authors": "Boyd and Vandenberghe",
+"year": 2018,
+"kind": "Textbook",
+"kinds": [
+"Textbook"
+],
+"field": "robotics",
+"fields": [
+"robotics",
+"ai"
+],
+"url": "https://web.stanford.edu/~boyd/vmls",
+"domain": "web.stanford.edu",
+"note": "Free; least squares all the way to control and estimation, with the ENGR108 lectures alongside",
+"rank": 18,
+"source": "editorial"
+},
+{
+"id": "ai-probabilistic-machine-learning-an-introduction",
+"name": "Probabilistic Machine Learning: An Introduction",
+"authors": "Murphy",
+"year": 2022,
+"kind": "Textbook",
+"kinds": [
+"Textbook"
+],
+"field": "ai",
+"fields": [
+"ai"
+],
+"url": "https://probml.github.io/pml-book/book1.html",
+"domain": "probml.github.io",
+"note": "The modern probabilistic treatment of machine learning, free online; the second volume covers advanced topics",
+"rank": 9,
+"source": "editorial"
+},
+{
+"id": "ai-foundations-of-computer-vision",
+"name": "Foundations of Computer Vision",
+"authors": "Torralba, Isola and Freeman",
+"year": 2024,
+"kind": "Textbook",
+"kinds": [
+"Textbook"
+],
+"field": "ai",
+"fields": [
+"ai"
+],
+"url": "https://visionbook.mit.edu",
+"domain": "visionbook.mit.edu",
+"note": "MIT's vision textbook, free online, from image formation to learned representations",
+"rank": 10,
+"source": "editorial"
+},
+{
+"id": "ai-algorithms-for-decision-making",
+"name": "Algorithms for Decision Making",
+"authors": "Kochenderfer, Wheeler and Wray",
+"year": 2022,
+"kind": "Textbook",
+"kinds": [
+"Textbook"
+],
+"field": "ai",
+"fields": [
+"ai"
+],
+"url": "https://algorithmsbook.com",
+"domain": "algorithmsbook.com",
+"note": "Decision making under uncertainty, from MDPs to multi-agent, with Julia code; free",
+"rank": 11,
+"source": "editorial"
+},
+{
+"id": "ai-mathematics-for-computer-science",
+"name": "Mathematics for Computer Science",
+"authors": "Lehman, Leighton and Meyer",
+"year": 2018,
+"kind": "Textbook",
+"kinds": [
+"Textbook"
+],
+"field": "ai",
+"fields": [
+"ai"
+],
+"url": "https://courses.csail.mit.edu/6.042/spring18/mcs.pdf",
+"domain": "courses.csail.mit.edu",
+"note": "The MIT discrete mathematics text behind 6.1200J: proofs, graphs, counting, probability",
+"rank": 12,
+"source": "editorial"
+},
+{
 "id": "ai-hn-deepseek-r1-incentivizing-reasoning-capability-in-llms-via-r",
 "name": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
 "authors": "DeepSeek-AI et al.",
@@ -3696,7 +4020,7 @@
 "url": "https://arxiv.org/abs/2501.12948",
 "domain": "arxiv.org",
 "note": "",
-"rank": 9,
+"rank": 13,
 "source": "hn",
 "hn_points": 1351,
 "hn_comments": 1056,
@@ -3719,7 +4043,7 @@
 "url": "https://arxiv.org/abs/2402.17764",
 "domain": "arxiv.org",
 "note": "",
-"rank": 10,
+"rank": 14,
 "source": "hn",
 "hn_points": 1040,
 "hn_comments": 447,
@@ -3742,7 +4066,7 @@
 "url": "https://arxiv.org/abs/2506.17298",
 "domain": "arxiv.org",
 "note": "",
-"rank": 11,
+"rank": 15,
 "source": "hn",
 "hn_points": 576,
 "hn_comments": 242,
@@ -3765,7 +4089,7 @@
 "url": "https://arxiv.org/abs/2410.05258",
 "domain": "arxiv.org",
 "note": "",
-"rank": 12,
+"rank": 16,
 "source": "hn",
 "hn_points": 562,
 "hn_comments": 177,
@@ -3788,7 +4112,7 @@
 "url": "https://arxiv.org/abs/1712.01815",
 "domain": "arxiv.org",
 "note": "",
-"rank": 13,
+"rank": 17,
 "source": "hn",
 "hn_points": 539,
 "hn_comments": 270,
@@ -3811,7 +4135,7 @@
 "url": "https://arxiv.org/abs/2610.18861",
 "domain": "arxiv.org",
 "note": "",
-"rank": 14,
+"rank": 18,
 "source": "hn",
 "hn_points": 520,
 "hn_comments": 239,
@@ -3834,7 +4158,7 @@
 "url": "https://www.nature.com/articles/s41586-022-05172-4",
 "domain": "nature.com",
 "note": "",
-"rank": 15,
+"rank": 19,
 "source": "hn",
 "hn_points": 518,
 "hn_comments": 111,
@@ -3857,7 +4181,7 @@
 "url": "https://arxiv.org/abs/2611.21885",
 "domain": "arxiv.org",
 "note": "",
-"rank": 16,
+"rank": 20,
 "source": "hn",
 "hn_points": 490,
 "hn_comments": 144,
@@ -3880,7 +4204,7 @@
 "url": "https://arxiv.org/abs/2503.02113",
 "domain": "arxiv.org",
 "note": "",
-"rank": 17,
+"rank": 21,
 "source": "hn",
 "hn_points": 485,
 "hn_comments": 126,
@@ -3903,7 +4227,7 @@
 "url": "https://arxiv.org/abs/2604.15597",
 "domain": "arxiv.org",
 "note": "",
-"rank": 18,
+"rank": 22,
 "source": "hn",
 "hn_points": 479,
 "hn_comments": 201,
@@ -3926,7 +4250,7 @@
 "url": "https://arxiv.org/abs/2205.01068",
 "domain": "arxiv.org",
 "note": "",
-"rank": 19,
+"rank": 23,
 "source": "hn",
 "hn_points": 461,
 "hn_comments": 224,
@@ -3949,7 +4273,7 @@
 "url": "https://arxiv.org/abs/2502.18394",
 "domain": "arxiv.org",
 "note": "",
-"rank": 20,
+"rank": 24,
 "source": "hn",
 "hn_points": 456,
 "hn_comments": 168,
@@ -3972,7 +4296,7 @@
 "url": "https://arxiv.org/abs/2310.20360",
 "domain": "arxiv.org",
 "note": "",
-"rank": 21,
+"rank": 25,
 "source": "hn",
 "hn_points": 450,
 "hn_comments": 154,
@@ -3995,7 +4319,7 @@
 "url": "https://arxiv.org/abs/2005.14165",
 "domain": "arxiv.org",
 "note": "",
-"rank": 22,
+"rank": 26,
 "source": "hn",
 "hn_points": 431,
 "hn_comments": 201,
@@ -4018,7 +4342,7 @@
 "url": "https://www.arxiv.org/pdf/2508.06471",
 "domain": "arxiv.org",
 "note": "",
-"rank": 23,
+"rank": 27,
 "source": "hn",
 "hn_points": 417,
 "hn_comments": 83,
@@ -4041,7 +4365,7 @@
 "url": "https://arxiv.org/abs/2206.13446",
 "domain": "arxiv.org",
 "note": "",
-"rank": 24,
+"rank": 28,
 "source": "hn",
 "hn_points": 413,
 "hn_comments": 58,
@@ -4064,7 +4388,7 @@
 "url": "https://arxiv.org/abs/2504.11651",
 "domain": "arxiv.org",
 "note": "",
-"rank": 25,
+"rank": 29,
 "source": "hn",
 "hn_points": 411,
 "hn_comments": 117,
@@ -4087,7 +4411,7 @@
 "url": "https://arxiv.org/abs/2012.00152",
 "domain": "arxiv.org",
 "note": "",
-"rank": 26,
+"rank": 30,
 "source": "hn",
 "hn_points": 406,
 "hn_comments": 107,
@@ -4110,7 +4434,7 @@
 "url": "https://arxiv.org/abs/2605.29713",
 "domain": "arxiv.org",
 "note": "",
-"rank": 27,
+"rank": 31,
 "source": "hn",
 "hn_points": 399,
 "hn_comments": 60,
@@ -4133,7 +4457,7 @@
 "url": "https://arxiv.org/abs/2609.03344",
 "domain": "arxiv.org",
 "note": "",
-"rank": 28,
+"rank": 32,
 "source": "hn",
 "hn_points": 398,
 "hn_comments": 256,
@@ -4156,7 +4480,7 @@
 "url": "https://arxiv.org/abs/1707.07217",
 "domain": "arxiv.org",
 "note": "",
-"rank": 6,
+"rank": 19,
 "source": "hn",
 "hn_points": 121,
 "hn_comments": 16,
@@ -4179,7 +4503,7 @@
 "url": "https://www.science.org/doi/10.1126/sciadv.adx0465",
 "domain": "science.org",
 "note": "",
-"rank": 7,
+"rank": 20,
 "source": "hn",
 "hn_points": 87,
 "hn_comments": 22,
@@ -4202,7 +4526,7 @@
 "url": "https://arxiv.org/abs/2602.06811",
 "domain": "arxiv.org",
 "note": "",
-"rank": 8,
+"rank": 21,
 "source": "hn",
 "hn_points": 71,
 "hn_comments": 17,
@@ -4225,7 +4549,7 @@
 "url": "http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0049786",
 "domain": "journals.plos.org",
 "note": "",
-"rank": 9,
+"rank": 22,
 "source": "hn",
 "hn_points": 64,
 "hn_comments": 10,
@@ -4248,7 +4572,7 @@
 "url": "https://arxiv.org/abs/1806.08756",
 "domain": "arxiv.org",
 "note": "",
-"rank": 10,
+"rank": 23,
 "source": "hn",
 "hn_points": 62,
 "hn_comments": 10,
@@ -4271,7 +4595,7 @@
 "url": "https://arxiv.org/abs/2308.08401",
 "domain": "arxiv.org",
 "note": "",
-"rank": 11,
+"rank": 24,
 "source": "hn",
 "hn_points": 59,
 "hn_comments": 29,
@@ -4294,7 +4618,7 @@
 "url": "https://www.science.org/doi/10.1126/sciadv.adu6897",
 "domain": "science.org",
 "note": "",
-"rank": 12,
+"rank": 25,
 "source": "hn",
 "hn_points": 58,
 "hn_comments": 27,
@@ -4317,7 +4641,7 @@
 "url": "https://www.pnas.org/doi/full/10.1073/pnas.2200924119",
 "domain": "pnas.org",
 "note": "",
-"rank": 13,
+"rank": 26,
 "source": "hn",
 "hn_points": 50,
 "hn_comments": 16,
@@ -4340,7 +4664,7 @@
 "url": "https://www.science.org/doi/10.1126/scirobotics.adu8009",
 "domain": "science.org",
 "note": "",
-"rank": 14,
+"rank": 27,
 "source": "hn",
 "hn_points": 40,
 "hn_comments": 2,
@@ -4363,7 +4687,7 @@
 "url": "https://arxiv.org/abs/2307.07162",
 "domain": "arxiv.org",
 "note": "",
-"rank": 15,
+"rank": 28,
 "source": "hn",
 "hn_points": 39,
 "hn_comments": 42,
@@ -4386,7 +4710,7 @@
 "url": "https://arxiv.org/abs/2106.02040",
 "domain": "arxiv.org",
 "note": "",
-"rank": 16,
+"rank": 29,
 "source": "hn",
 "hn_points": 39,
 "hn_comments": 4,
@@ -4409,7 +4733,7 @@
 "url": "https://arxiv.org/abs/1709.00084",
 "domain": "arxiv.org",
 "note": "",
-"rank": 17,
+"rank": 30,
 "source": "hn",
 "hn_points": 36,
 "hn_comments": 8,
@@ -4432,7 +4756,7 @@
 "url": "http://arxiv.org/abs/1507.05946",
 "domain": "arxiv.org",
 "note": "",
-"rank": 18,
+"rank": 31,
 "source": "hn",
 "hn_points": 30,
 "hn_comments": 18,
@@ -4455,7 +4779,7 @@
 "url": "https://www.nature.com/articles/s41928-018-0024-1",
 "domain": "nature.com",
 "note": "",
-"rank": 19,
+"rank": 32,
 "source": "hn",
 "hn_points": 30,
 "hn_comments": 1,
@@ -4478,7 +4802,7 @@
 "url": "https://arxiv.org/abs/2509.20362",
 "domain": "arxiv.org",
 "note": "",
-"rank": 20,
+"rank": 33,
 "source": "hn",
 "hn_points": 23,
 "hn_comments": 8,
@@ -4501,7 +4825,7 @@
 "url": "https://www.science.org/doi/10.1126/scirobotics.abm6010",
 "domain": "science.org",
 "note": "",
-"rank": 21,
+"rank": 34,
 "source": "hn",
 "hn_points": 23,
 "hn_comments": 4,
@@ -4524,7 +4848,7 @@
 "url": "https://arxiv.org/abs/2607.13444",
 "domain": "arxiv.org",
 "note": "",
-"rank": 22,
+"rank": 35,
 "source": "hn",
 "hn_points": 20,
 "hn_comments": 5,
@@ -10393,6 +10717,613 @@
 "domain": "compadre.org",
 "note": "Digital library of physics and astronomy teaching resources; simulations included",
 "rank": 43
+},
+{
+"id": "robotics-inverse-kinematics",
+"name": "Inverse Kinematics",
+"by": "Johnathon Selstad",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"url": "https://zalo.github.io/blog/inverse-kinematics",
+"domain": "zalo.github.io",
+"note": "CCD and FABRIK inverse kinematics explained with live arms you drag",
+"rank": 16
+},
+{
+"id": "robotics-control-challenges",
+"name": "Control Challenges",
+"by": "Jan Ismac",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"url": "https://janismac.github.io/ControlChallenges",
+"domain": "janismac.github.io",
+"note": "Write a controller in the browser and watch it balance, dock and land; each level one control problem",
+"rank": 17
+},
+{
+"id": "robotics-how-a-kalman-filter-works-in-pictures",
+"name": "How a Kalman Filter Works, in Pictures",
+"by": "Tim Babb",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"url": "https://www.bzarg.com/p/how-a-kalman-filter-works-in-pictures",
+"domain": "bzarg.com",
+"note": "The Kalman filter as Gaussians multiplying; the explanation most people finally understood it from",
+"rank": 18
+},
+{
+"id": "robotics-introduction-to-a",
+"name": "Introduction to A*",
+"by": "Amit Patel (Red Blob Games)",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "robotics",
+"fields": [
+"robotics",
+"foundations"
+],
+"url": "https://www.redblobgames.com/pathfinding/a-star/introduction.html",
+"domain": "redblobgames.com",
+"note": "Breadth-first search to A* with interactive grids; the path-planning explainer",
+"rank": 19
+},
+{
+"id": "robotics-pathfinding-js",
+"name": "PathFinding.js",
+"by": "Xueqiao Xu",
+"kind": "Visualizer",
+"kinds": [
+"Visualizer"
+],
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"url": "https://qiao.github.io/PathFinding.js/visual",
+"domain": "qiao.github.io",
+"note": "Draw walls, pick an algorithm, watch the search expand",
+"rank": 20
+},
+{
+"id": "robotics-mujoco-in-the-browser",
+"name": "MuJoCo in the browser",
+"by": "Johnathon Selstad",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"url": "https://zalo.github.io/mujoco_wasm",
+"domain": "zalo.github.io",
+"note": "The MuJoCo physics engine compiled to WebAssembly; poke the humanoid and watch the contacts",
+"rank": 21
+},
+{
+"id": "robotics-mujoco-live",
+"name": "MuJoCo Live",
+"by": "Google DeepMind",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"url": "https://live.mujoco.org/?model=github:google-deepmind/mujoco_menagerie/main/unitree_g1/scene.xml",
+"domain": "live.mujoco.org",
+"note": "Load any Menagerie robot model in the browser; a Unitree G1 by default",
+"rank": 22
+},
+{
+"id": "robotics-mujoco-tutorial-notebook",
+"name": "MuJoCo tutorial notebook",
+"by": "Google DeepMind",
+"kind": "Course",
+"kinds": [
+"Course"
+],
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"url": "https://colab.research.google.com/github/google-deepmind/mujoco/blob/main/python/tutorial.ipynb",
+"domain": "colab.research.google.com",
+"note": "How a physics engine models joints, contacts and actuators, as a runnable Colab",
+"rank": 23
+},
+{
+"id": "robotics-lerobot-dataset-visualizer",
+"name": "LeRobot dataset visualizer",
+"by": "Hugging Face",
+"kind": "Visualizer",
+"kinds": [
+"Visualizer"
+],
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"url": "https://huggingface.co/spaces/lerobot/visualize_dataset",
+"domain": "huggingface.co",
+"note": "Real robot episodes frame by frame: cameras, joint angles and the task; what training data looks like",
+"rank": 24
+},
+{
+"id": "ai-convnetjs-deep-q-learning-demo",
+"name": "ConvNetJS Deep Q-Learning demo",
+"by": "Andrej Karpathy",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "ai",
+"fields": [
+"ai"
+],
+"url": "https://cs.stanford.edu/people/karpathy/convnetjs/demo/rldemo.html",
+"domain": "cs.stanford.edu",
+"note": "An agent learning to eat apples by DQN in the browser; the classic RL intuition builder",
+"rank": 21
+},
+{
+"id": "ai-reinforcejs",
+"name": "REINFORCEjs",
+"by": "Andrej Karpathy",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "ai",
+"fields": [
+"ai"
+],
+"url": "https://cs.stanford.edu/people/karpathy/reinforcejs",
+"domain": "cs.stanford.edu",
+"note": "Dynamic programming, TD learning and DQN in a gridworld you can edit",
+"rank": 22
+},
+{
+"id": "ai-feature-visualization",
+"name": "Feature Visualization",
+"by": "Olah, Mordvintsev and Schubert (Distill)",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "ai",
+"fields": [
+"ai"
+],
+"url": "https://distill.pub/2017/feature-visualization",
+"domain": "distill.pub",
+"note": "What individual neurons in a vision model respond to, made visible",
+"rank": 23
+},
+{
+"id": "ai-activation-atlas",
+"name": "Activation Atlas",
+"by": "Carter et al. (Distill)",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "ai",
+"fields": [
+"ai"
+],
+"url": "https://distill.pub/2019/activation-atlas",
+"domain": "distill.pub",
+"note": "A map of everything a network has learned to see, layer by layer",
+"rank": 24
+},
+{
+"id": "ai-why-momentum-really-works",
+"name": "Why Momentum Really Works",
+"by": "Gabriel Goh (Distill)",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "ai",
+"fields": [
+"ai"
+],
+"url": "https://distill.pub/2017/momentum",
+"domain": "distill.pub",
+"note": "Optimization dynamics with the knobs exposed; the model for an interactive math article",
+"rank": 25
+},
+{
+"id": "ai-world-models",
+"name": "World Models",
+"by": "Ha and Schmidhuber",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "ai",
+"fields": [
+"ai",
+"robotics"
+],
+"url": "https://worldmodels.github.io",
+"domain": "worldmodels.github.io",
+"note": "An agent that learns inside its own dream of the environment; interactive paper, directly relevant to physical AI",
+"rank": 26
+},
+{
+"id": "ai-convolution-visualizer",
+"name": "Convolution Visualizer",
+"by": "Edward Z. Yang",
+"kind": "Visualizer",
+"kinds": [
+"Visualizer"
+],
+"field": "ai",
+"fields": [
+"ai"
+],
+"url": "https://ezyang.github.io/convolution-visualizer",
+"domain": "ezyang.github.io",
+"note": "Padding, stride and dilation shown on the input and output grids as you change them",
+"rank": 27
+},
+{
+"id": "ai-interactive-node-link-visualization-of-cnns",
+"name": "Interactive node-link visualization of CNNs",
+"by": "Adam Harley",
+"kind": "Visualizer",
+"kinds": [
+"Visualizer"
+],
+"field": "ai",
+"fields": [
+"ai"
+],
+"url": "https://adamharley.com/nn_vis",
+"domain": "adamharley.com",
+"note": "Draw a digit and watch it flow through a convolutional network in 2D and 3D",
+"rank": 28
+},
+{
+"id": "foundations-visualizing-quaternions",
+"name": "Visualizing quaternions",
+"by": "Grant Sanderson and Ben Eater",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "foundations",
+"fields": [
+"foundations",
+"robotics"
+],
+"url": "https://eater.net/quaternions",
+"domain": "eater.net",
+"note": "3D rotation explained with stereographic projection you can rotate yourself",
+"rank": 44
+},
+{
+"id": "foundations-an-interactive-introduction-to-fourier-transforms",
+"name": "An Interactive Introduction to Fourier Transforms",
+"by": "Jez Swanson",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://www.jezzamon.com/fourier",
+"domain": "jezzamon.com",
+"note": "Epicycles drawing shapes; the Fourier transform from the signal side",
+"rank": 45
+},
+{
+"id": "foundations-circles-sines-and-signals",
+"name": "Circles, Sines and Signals",
+"by": "Jack Schaedler",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://jackschaedler.github.io/circles-sines-signals",
+"domain": "jackschaedler.github.io",
+"note": "A primer on digital signal processing with every figure live",
+"rank": 46
+},
+{
+"id": "foundations-gears",
+"name": "Gears",
+"by": "Bartosz Ciechanowski",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "foundations",
+"fields": [
+"foundations",
+"robotics"
+],
+"url": "https://ciechanow.ski/gears",
+"domain": "ciechanow.ski",
+"note": "Gear teeth, ratios and involutes, derived in interactive figures; the actuation essay",
+"rank": 47
+},
+{
+"id": "foundations-cameras-and-lenses",
+"name": "Cameras and Lenses",
+"by": "Bartosz Ciechanowski",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "foundations",
+"fields": [
+"foundations",
+"robotics"
+],
+"url": "https://ciechanow.ski/cameras-and-lenses",
+"domain": "ciechanow.ski",
+"note": "Aperture, focal length and sensors as a model you adjust; the vision essay",
+"rank": 48
+},
+{
+"id": "foundations-gps",
+"name": "GPS",
+"by": "Bartosz Ciechanowski",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "foundations",
+"fields": [
+"foundations",
+"space"
+],
+"url": "https://ciechanow.ski/gps",
+"domain": "ciechanow.ski",
+"note": "Trilateration, clocks and orbits; how a receiver knows where it is",
+"rank": 49
+},
+{
+"id": "foundations-mechanical-watch",
+"name": "Mechanical Watch",
+"by": "Bartosz Ciechanowski",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://ciechanow.ski/mechanical-watch",
+"domain": "ciechanow.ski",
+"note": "Every part of a movement, animated and explained",
+"rank": 50
+},
+{
+"id": "foundations-airfoil",
+"name": "Airfoil",
+"by": "Bartosz Ciechanowski",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "foundations",
+"fields": [
+"foundations",
+"space"
+],
+"url": "https://ciechanow.ski/airfoil",
+"domain": "ciechanow.ski",
+"note": "Lift from pressure and flow, with a wind tunnel you control",
+"rank": 51
+},
+{
+"id": "foundations-bicycle",
+"name": "Bicycle",
+"by": "Bartosz Ciechanowski",
+"kind": "Explainer",
+"kinds": [
+"Explainer"
+],
+"field": "foundations",
+"fields": [
+"foundations",
+"robotics"
+],
+"url": "https://ciechanow.ski/bicycle",
+"domain": "ciechanow.ski",
+"note": "Balance, steering and gearing on a bicycle you can ride in the page",
+"rank": 52
+},
+{
+"id": "foundations-motiongen",
+"name": "MotionGen",
+"by": "Stony Brook University",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "foundations",
+"fields": [
+"foundations",
+"robotics"
+],
+"url": "https://motiongen.io",
+"domain": "motiongen.io",
+"note": "Design planar linkages and see the motion they trace",
+"rank": 53
+},
+{
+"id": "foundations-507-mechanical-movements",
+"name": "507 Mechanical Movements",
+"by": "Matt Keveney",
+"kind": "Collection",
+"kinds": [
+"Collection"
+],
+"field": "foundations",
+"fields": [
+"foundations",
+"robotics"
+],
+"url": "https://507movements.com",
+"domain": "507movements.com",
+"note": "Henry Brown's 1868 catalogue of mechanisms, animated one by one",
+"rank": 54
+},
+{
+"id": "foundations-origami-simulator",
+"name": "Origami Simulator",
+"by": "Amanda Ghassaei",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://origamisimulator.org",
+"domain": "origamisimulator.org",
+"note": "Fold any crease pattern in the browser and watch the sheet deform",
+"rank": 55
+},
+{
+"id": "foundations-webgl-fluid-simulation",
+"name": "WebGL Fluid Simulation",
+"by": "Pavel Dobryakov",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://paveldogreat.github.io/WebGL-Fluid-Simulation",
+"domain": "paveldogreat.github.io",
+"note": "Navier-Stokes on the GPU; drag to stir",
+"rank": 56
+},
+{
+"id": "foundations-gear-generator",
+"name": "Gear Generator",
+"by": "Abel Vincze",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "foundations",
+"fields": [
+"foundations"
+],
+"url": "https://geargenerator.com",
+"domain": "geargenerator.com",
+"note": "Build gear trains and animate them; export the shapes",
+"rank": 57
+},
+{
+"id": "semiconductors-build-an-8-bit-computer",
+"name": "Build an 8-bit computer",
+"by": "Ben Eater",
+"kind": "Course",
+"kinds": [
+"Course"
+],
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"url": "https://eater.net/8bit",
+"domain": "eater.net",
+"note": "A breadboard CPU built wire by wire over 44 videos; the course that explains a computer from the clock up",
+"rank": 11
+},
+{
+"id": "semiconductors-nandgame",
+"name": "NandGame",
+"by": "Olav Junker Kjær",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"url": "https://nandgame.com",
+"domain": "nandgame.com",
+"note": "Build a computer from a NAND gate up, as a puzzle game",
+"rank": 12
+},
+{
+"id": "semiconductors-wokwi",
+"name": "Wokwi",
+"by": "Wokwi",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "semiconductors",
+"fields": [
+"semiconductors",
+"robotics"
+],
+"url": "https://wokwi.com",
+"domain": "wokwi.com",
+"note": "Arduino, ESP32 and Raspberry Pi Pico simulated in the browser with real code",
+"rank": 13
+},
+{
+"id": "semiconductors-tinkercad-circuits",
+"name": "Tinkercad Circuits",
+"by": "Autodesk",
+"kind": "Simulation",
+"kinds": [
+"Simulation"
+],
+"field": "semiconductors",
+"fields": [
+"semiconductors",
+"robotics"
+],
+"url": "https://www.tinkercad.com/circuits",
+"domain": "tinkercad.com",
+"note": "Breadboard circuits and Arduino sketches simulated with a live oscilloscope",
+"rank": 14
 }
 ]
 }

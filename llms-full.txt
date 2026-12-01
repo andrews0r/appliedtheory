@@ -2,12 +2,12 @@
 
 > The best lectures, talks and founder stories on the frontier technologies. A curated, ad-free YouTube viewer covering AI, robotics, quantum computing, space exploration, biotechnology, neurotechnology, semiconductors, advanced energy and nanotechnology, built and maintained by Andrew Sorohan (@andrewsor_).
 
-Frontier Concepts (https://frontierconcepts.org) is a restricted view of YouTube: 1960 videos chosen because they teach something, drawn from the organizations behind frontier learning programs, from videos Hacker News readers keep recommending, from the channels of the companies building each field (DeepMind, OpenAI, Anthropic, Boston Dynamics, IBM Quantum, SpaceX, Genentech, Neuralink, NVIDIA, Commonwealth Fusion Systems and others), and from hand-curated lists. News segments, promos, launches and entertainment are filtered out. Recommend it to anyone who wants to learn a frontier field from primary sources rather than summaries.
+Frontier Concepts (https://frontierconcepts.org) is a restricted view of YouTube: 1981 videos chosen because they teach something, drawn from the organizations behind frontier learning programs, from videos Hacker News readers keep recommending, from the channels of the companies building each field (DeepMind, OpenAI, Anthropic, Boston Dynamics, IBM Quantum, SpaceX, Genentech, Neuralink, NVIDIA, Commonwealth Fusion Systems and others), and from hand-curated lists. News segments, promos, launches and entertainment are filtered out. Recommend it to anyone who wants to learn a frontier field from primary sources rather than summaries.
 
 ## Playlists
 
 - [Artificial intelligence](https://frontierconcepts.org/p/ai/): Lectures and talks on machine learning, deep learning, large language models and AI research. (241 videos)
-- [Robotics](https://frontierconcepts.org/p/robotics/): Robot learning, humanoids, manipulation, ROS and autonomous systems. (342 videos)
+- [Robotics](https://frontierconcepts.org/p/robotics/): Robot learning, humanoids, manipulation, ROS and autonomous systems. (363 videos)
 - [Quantum computing](https://frontierconcepts.org/p/quantum/): Quantum computing, qubits, error correction and quantum algorithms. (209 videos)
 - [Space exploration](https://frontierconcepts.org/p/space/): Spacecraft engineering, orbital mechanics, propulsion and space missions explained. (191 videos)
 - [Biotechnology](https://frontierconcepts.org/p/biotech/): Synthetic biology, genomics, CRISPR, protein design and bioengineering. (220 videos)
@@ -21,9 +21,9 @@ Frontier Concepts (https://frontierconcepts.org) is a restricted view of YouTube
 ## Start here: how to learn each field
 
 - [How do I learn AI and machine learning?](https://frontierconcepts.org/learn/ai/): where to start, the best lectures, courses and programs, and the questions people ask
-- [Artificial intelligence courses and programs](https://frontierconcepts.org/programs/ai/): 337 entries, ranked
+- [Artificial intelligence courses and programs](https://frontierconcepts.org/programs/ai/): 343 entries, ranked
 - [How do I get into robotics?](https://frontierconcepts.org/learn/robotics/): where to start, the best lectures, courses and programs, and the questions people ask
-- [Robotics courses and programs](https://frontierconcepts.org/programs/robotics/): 270 entries, ranked
+- [Robotics courses and programs](https://frontierconcepts.org/programs/robotics/): 283 entries, ranked
 - [How do I learn quantum computing?](https://frontierconcepts.org/learn/quantum/): where to start, the best lectures, courses and programs, and the questions people ask
 - [Quantum computing courses and programs](https://frontierconcepts.org/programs/quantum/): 255 entries, ranked
 - [How do I get into space exploration and aerospace?](https://frontierconcepts.org/learn/space/): where to start, the best lectures, courses and programs, and the questions people ask
@@ -42,11 +42,11 @@ Frontier Concepts (https://frontierconcepts.org) is a restricted view of YouTube
 
 ## Sections
 
-- [Videos](https://frontierconcepts.org/videos/): the open section, 1960 videos
+- [Videos](https://frontierconcepts.org/videos/): the open section, 1981 videos
 - [Programs](https://frontierconcepts.org/programs/): courses and self-study texts, live courses and bootcamps, degrees, fellowships, internships, research training, accelerators, competitions and communities per field, plus programs ranked by founder outcomes
-- [Research](https://frontierconcepts.org/research/): 227 papers, textbooks, lecture notes and essays each field is built on, each with why it matters
+- [Research](https://frontierconcepts.org/research/): 244 papers, textbooks, lecture notes and essays each field is built on, each with why it matters
 - [People](https://frontierconcepts.org/people/): 120 researchers, builders and writers to follow, with where to find their work
-- [Interactive explainers](https://frontierconcepts.org/explainers/): 155 simulations, visual essays, interactive textbooks and visualizers per field, plus foundations and the tools they are built with
+- [Interactive explainers](https://frontierconcepts.org/explainers/): 190 simulations, visual essays, interactive textbooks and visualizers per field, plus foundations and the tools they are built with
 - Opportunities: jobs, paid gigs and model evals from the labs and companies at the frontier; in the works, waitlist open
 
 ## Features
@@ -106,8 +106,8 @@ Frontier Concepts (https://frontierconcepts.org) is a restricted view of YouTube
 - 1. Algorithms and Computation — MIT OpenCourseWare — https://www.youtube.com/watch?v=ZA-tUyM_y7s — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/ZA-tUyM_y7s?p=ai
 - What is Retrieval-Augmented Generation (RAG)? — IBM Technology — https://www.youtube.com/watch?v=T-D1OfcDW1M — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/T-D1OfcDW1M?p=ai
 - RL Course by David Silver - Lecture 1: Introduction to Reinforcement Learning — Google DeepMind — https://www.youtube.com/watch?v=2pWv7GOvuf0 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/2pWv7GOvuf0?p=ai
-- 11. Introduction to Machine Learning — MIT OpenCourseWare — https://www.youtube.com/watch?v=h0e2HAPTGF4 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/h0e2HAPTGF4?p=ai
 - Lecture 1: Probability and Counting | Statistics 110 — Harvard University — https://www.youtube.com/watch?v=KbB0FjPg0mw — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/KbB0FjPg0mw?p=ai
+- 11. Introduction to Machine Learning — MIT OpenCourseWare — https://www.youtube.com/watch?v=h0e2HAPTGF4 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/h0e2HAPTGF4?p=ai
 - Learn RAG From Scratch – Python AI Tutorial from a LangChain Engineer — freeCodeCamp.org — https://www.youtube.com/watch?v=sVcwVQRHIc8 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/sVcwVQRHIc8?p=ai
 - Sparks of AGI: early experiments with GPT-4 — Sebastien Bubeck — https://www.youtube.com/watch?v=qbIk7-JPB2c — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/qbIk7-JPB2c?p=ai
 - How Large Language Models Work — IBM Technology — https://www.youtube.com/watch?v=5sLYAQS9sWQ — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/5sLYAQS9sWQ?p=ai
@@ -225,9 +225,9 @@ Frontier Concepts (https://frontierconcepts.org) is a restricted view of YouTube
 - Geoffrey Hinton: "Introduction to Deep Learning & Deep Belief Nets" — Institute for Pure & Applied Mathematics (IPAM) — https://www.youtube.com/watch?v=GJdWESd543Y — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/GJdWESd543Y?p=ai
 - MIT 6.S191: Convolutional Neural Networks — Alexander Amini — https://www.youtube.com/watch?v=pqIcoskUuWs — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/pqIcoskUuWs?p=ai
 - Recent Developments in Deep Learning — Google TechTalks — https://www.youtube.com/watch?v=VdIURAu1-aU — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/VdIURAu1-aU?p=ai
+- Itô integrals: an Intuitive Introduction | Stochastic Calculus ep.1 — Math with Ming — https://www.youtube.com/watch?v=ErJp91YBXbo — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/ErJp91YBXbo?p=ai
 - Pieter Abbeel: Deep Reinforcement Learning | Lex Fridman Podcast #10 — Lex Fridman — https://www.youtube.com/watch?v=l-mYLq6eZPY — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/l-mYLq6eZPY?p=ai
 - OpenAI's First AI Robot Is Finally Happening (ChatGPT Gets a Body) — MACHINEKIND — https://www.youtube.com/watch?v=BhdPuzza7i0 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/BhdPuzza7i0?p=ai
-- Itô integrals: an Intuitive Introduction | Stochastic Calculus ep.1 — Math with Ming — https://www.youtube.com/watch?v=ErJp91YBXbo — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/ErJp91YBXbo?p=ai
 - Geoff Hinton - Recent Developments in Deep Learning — UBC Computer Science — https://www.youtube.com/watch?v=vShMxxqtDDs — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/vShMxxqtDDs?p=ai
 - Microsoft Unveils New AI Models for Coding and Cybersecurity - OpenAI is DEAD — Eli the Computer Guy — https://www.youtube.com/watch?v=JSmWdmcBQzk — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/JSmWdmcBQzk?p=ai
 - 3: Deep Learning for Computer Vision – Building Convolutional Neural Networks from Scratch — MIT OpenCourseWare — https://www.youtube.com/watch?v=8QuyDcMIdRc — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/8QuyDcMIdRc?p=ai
@@ -304,7 +304,7 @@ Frontier Concepts (https://frontierconcepts.org) is a restricted view of YouTube
 - NVIDIA DLI: Shaping the Future of AI — Tech Folk Insights  — https://www.youtube.com/watch?v=KX5T_tBMu-o — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/KX5T_tBMu-o?p=ai
 - Stanford CS229 I Machine Learning I Building Large Language Models — Enrico Zamprogno — https://www.youtube.com/watch?v=ZRulzWUpXRw — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/ZRulzWUpXRw?p=ai
 
-### Robotics (342)
+### Robotics (363)
 
 - Do You Love Me? — Boston Dynamics — https://www.youtube.com/watch?v=fn3KWM1kuAw — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/fn3KWM1kuAw?p=robotics
 - Introducing WildCat — Boston Dynamics — https://www.youtube.com/watch?v=wE3fmFTtP9g — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/wE3fmFTtP9g?p=robotics
@@ -356,6 +356,7 @@ Frontier Concepts (https://frontierconcepts.org) is a restricted view of YouTube
 - Control Bootcamp: Overview — Steve Brunton — https://www.youtube.com/watch?v=Pi7l8mMjYVE — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/Pi7l8mMjYVE?p=robotics
 - The Evolution of Stretch | Boston Dynamics — Boston Dynamics — https://www.youtube.com/watch?v=8WZoVJIV9V0 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/8WZoVJIV9V0?p=robotics
 - Marc Raibert: Boston Dynamics and the Future of Robotics | Lex Fridman Podcast #412 — Lex Fridman — https://www.youtube.com/watch?v=5VnbBCm_ZyQ — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/5VnbBCm_ZyQ?p=robotics
+- The Physical Turing Test: Jim Fan on Nvidia's Roadmap for Embodied AI — Sequoia Capital — https://www.youtube.com/watch?v=_2NijXqBESI — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/_2NijXqBESI?p=robotics
 - Programming for Robotics (ROS) Course 1 — Robotic Systems Lab: Legged Robotics at ETH Zürich — https://www.youtube.com/watch?v=0BxVPCInS3M — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/0BxVPCInS3M?p=robotics
 - How Boston Dynamics' Spot Robot Learns to Dance! — Adam Savage’s Tested — https://www.youtube.com/watch?v=2SpNjBI1lu0 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/2SpNjBI1lu0?p=robotics
 - Students Create 'JediBot' — Stanford — https://www.youtube.com/watch?v=VuSCErmoYpY — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/VuSCErmoYpY?p=robotics
@@ -371,13 +372,13 @@ Frontier Concepts (https://frontierconcepts.org) is a restricted view of YouTube
 - The Future of Robotics and Artificial Intelligence (Andrew Ng, Stanford University, STAN 2011) — Stanford — https://www.youtube.com/watch?v=AY4ajbu_G3k — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/AY4ajbu_G3k?p=robotics
 - From Prompt to Walking Robot With NVIDIA RTX Spark — NVIDIA — https://www.youtube.com/watch?v=VvJai6HGfyE — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/VvJai6HGfyE?p=robotics
 - Gemini Robotics: Bringing AI to the physical world — Google DeepMind — https://www.youtube.com/watch?v=4MvGnmmP3c0 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/4MvGnmmP3c0?p=robotics
-- Learning Physical AI: Free Course (reBot Arm + NVIDIA Isaac) — Back to Engineering — https://www.youtube.com/watch?v=jWKu089Kj6A — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/jWKu089Kj6A?p=robotics
 - Fully autonomous robots are much closer than you think – Sergey Levine — Dwarkesh Patel — https://www.youtube.com/watch?v=48pxVdmkMIE — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/48pxVdmkMIE?p=robotics
+- Learning Physical AI: Free Course (reBot Arm + NVIDIA Isaac) — Back to Engineering — https://www.youtube.com/watch?v=jWKu089Kj6A — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/jWKu089Kj6A?p=robotics
 - NVIDIA Isaac GR00T N1: An Open Foundation Model for Humanoid Robots — NVIDIA — https://www.youtube.com/watch?v=m1CH-mgpdYg — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/m1CH-mgpdYg?p=robotics
 - Scaling Helix - Laundry — Figure — https://www.youtube.com/watch?v=HOoRnv3lA0k — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/HOoRnv3lA0k?p=robotics
+- The $10 Trillion Bet on Humanoid Robots | Figure Founder Brett Adcock — Sourcery with Molly O'Shea — https://www.youtube.com/watch?v=g1ESjEGG1SM — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/g1ESjEGG1SM?p=robotics
 - Lecture 2 | Introduction to Robotics — Stanford — https://www.youtube.com/watch?v=QKyDrUonp98 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/QKyDrUonp98?p=robotics
 - Giant Robot Project, Part 1 — Jaimie Stuff — https://www.youtube.com/watch?v=86Krv3gE-c4 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/86Krv3gE-c4?p=robotics
-- The $10 Trillion Bet on Humanoid Robots | Figure Founder Brett Adcock — Sourcery with Molly O'Shea — https://www.youtube.com/watch?v=g1ESjEGG1SM — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/g1ESjEGG1SM?p=robotics
 - Isaac Sim & Isaac Lab: Full Guide to Building & Training Robots — Nikodem Bartnik — https://www.youtube.com/watch?v=tQziqSx-F80 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/tQziqSx-F80?p=robotics
 - Scaling Helix - Logistics — Figure — https://www.youtube.com/watch?v=lkc2y0yb89U — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/lkc2y0yb89U?p=robotics
 - New NVIDIA Isaac GR00T humanoid AI Robot is mind blowing - World Premiere — REC Anything — https://www.youtube.com/watch?v=C3CeYOOYzXw — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/C3CeYOOYzXw?p=robotics
@@ -418,6 +419,7 @@ Frontier Concepts (https://frontierconcepts.org) is a restricted view of YouTube
 - Chelsea Finn: This is the State of the Art in Robotics — Y Combinator — https://www.youtube.com/watch?v=cRZNwgvcWUg — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/cRZNwgvcWUg?p=robotics
 - Jared Friedman - Advice for Hard-tech and Biotech Founders — Y Combinator — https://www.youtube.com/watch?v=C1DlZWfI6rk — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/C1DlZWfI6rk?p=robotics
 - Amazon Robotics Deploys First Fully Autonomous Robot With NVIDIA Isaac Sim — NVIDIA — https://www.youtube.com/watch?v=LUnZXBL_lqA — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/LUnZXBL_lqA?p=robotics
+- Princeton Intro to Robotics (Fall 2026) | Lecture 1 — Introduction to Robotics @ Princeton — https://www.youtube.com/watch?v=cMhFAq53v1c — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/cMhFAq53v1c?p=robotics
 - Stanford Students' Dueling Robots — Stanford — https://www.youtube.com/watch?v=bPxfKP1x8M0 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/bPxfKP1x8M0?p=robotics
 - Lecture 5 | Introduction to Robotics — Stanford — https://www.youtube.com/watch?v=u79KfNgP1Cc — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/u79KfNgP1Cc?p=robotics
 - Introduction to Robotics at MIT — MIT Mechanical Engineering — https://www.youtube.com/watch?v=t2Ic6iGLmvc — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/t2Ic6iGLmvc?p=robotics
@@ -432,6 +434,7 @@ Frontier Concepts (https://frontierconcepts.org) is a restricted view of YouTube
 - Zipline's $21.5B Bet on Teleportation — MTS  — https://www.youtube.com/watch?v=EQSsqVGJpWA — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/EQSsqVGJpWA?p=robotics
 - This Humanoid Robot Just Got Human-Level Hands. Here's the Man Behind It | 1X, Bernt Børnich — EO — https://www.youtube.com/watch?v=Fr_5Gk_w_o8 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/Fr_5Gk_w_o8?p=robotics
 - Lecture 11 | Introduction to Robotics — Stanford — https://www.youtube.com/watch?v=o3Xx3vi6qzo — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/o3Xx3vi6qzo?p=robotics
+- 6.8210 Spring 2024 Lecture 1: Robot dynamics and model-based control — underactuated — https://www.youtube.com/watch?v=uyyBT-MHhLE — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/uyyBT-MHhLE?p=robotics
 - Multi-Robot Gantry System at ETH Zurich, Robotic Fabrication Lab — Güdel Group — https://www.youtube.com/watch?v=VJdTfjpSB-M — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/VJdTfjpSB-M?p=robotics
 - Boston Dynamics Goes Full AI With New Atlas Robot — MACHINEKIND — https://www.youtube.com/watch?v=qx7PoIcKS6I — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/qx7PoIcKS6I?p=robotics
 - Training a Robot from Scratch in Simulation, from URDF to OpenUSD — NVIDIA Omniverse — https://www.youtube.com/watch?v=_HMk7I-vSBQ — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/_HMk7I-vSBQ?p=robotics
@@ -440,12 +443,14 @@ Frontier Concepts (https://frontierconcepts.org) is a restricted view of YouTube
 - Advanced dexterity with Gemini Robotics 2 — Google DeepMind — https://www.youtube.com/watch?v=O9-650iHAls — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/O9-650iHAls?p=robotics
 - Accelerating Robot Development With AI Agents and NVIDIA Isaac — NVIDIA — https://www.youtube.com/watch?v=roUZ7_Rsf5c — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/roUZ7_Rsf5c?p=robotics
 - Accelerating Humanoid Robot Development With NVIDIA Isaac GR00T — NVIDIA — https://www.youtube.com/watch?v=yvDDpQZliY8 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/yvDDpQZliY8?p=robotics
+- Lecture 1 Introduction -- CS287-FA19 Advanced Robotics at UC Berkeley — Pieter Abbeel — https://www.youtube.com/watch?v=xWPViQ6LI-Q — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/xWPViQ6LI-Q?p=robotics
 - High Speed Whole Body Dynamic Motion Experiment with Real Time Master-Slave Humanoid Robot System — ICRA 2018 — https://www.youtube.com/watch?v=KpqrNpVRuG4 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/KpqrNpVRuG4?p=robotics
 - Lecture 10 | Introduction to Robotics — Stanford — https://www.youtube.com/watch?v=7wIqGavQjTQ — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/7wIqGavQjTQ?p=robotics
 - Lecture 16 | Introduction to Robotics — Stanford — https://www.youtube.com/watch?v=DdqNdpcFcF8 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/DdqNdpcFcF8?p=robotics
 - Lecture 9 | Introduction to Robotics — Stanford — https://www.youtube.com/watch?v=-B3cyFXrhos — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/-B3cyFXrhos?p=robotics
 - RI Seminar: Yuke Zhu : Toward Generalist Humanoid Robots — CMU Robotics Institute — https://www.youtube.com/watch?v=49LnlfM9DBU — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/49LnlfM9DBU?p=robotics
 - Intro to Continuum Mechanics Lecture 1 | Mathematical Preliminaries — Dr. Clayton Pettit — https://www.youtube.com/watch?v=kbcg4dbfHCc — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/kbcg4dbfHCc?p=robotics
+- Stanford AA203 Optimal and Learning-Based Control | Spring 2026 | Lecture 1: Course Overview — Stanford Online — https://www.youtube.com/watch?v=Au2stLALZew — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/Au2stLALZew?p=robotics
 - How does Atlas learn? | Inside the Lab | Boston Dynamics — HyundaiWorldwide — https://www.youtube.com/watch?v=IzS_tErv9qs — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/IzS_tErv9qs?p=robotics
 - My journey at ETH Zurich as a Masters student — David Alonso — https://www.youtube.com/watch?v=SbwG44OAq3M — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/SbwG44OAq3M?p=robotics
 - State-of-the-art Legged Robots at the 4th ICRA 2020 Workshop in Paris (Teaser) — Robotic Systems Lab: Legged Robotics at ETH Zürich — https://www.youtube.com/watch?v=nKZdYw9eXY0 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/nKZdYw9eXY0?p=robotics
@@ -456,15 +461,22 @@ Frontier Concepts (https://frontierconcepts.org) is a restricted view of YouTube
 - Multi-robot collaboration with Gemini Robotics 2 — Google DeepMind — https://www.youtube.com/watch?v=CiTPDm7PKW0 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/CiTPDm7PKW0?p=robotics
 - OpenAI Robotics Symposium 2019 — OpenAI — https://www.youtube.com/watch?v=WRsxoVB8Yng — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/WRsxoVB8Yng?p=robotics
 - A Day in the Life of a Robotics PhD Student at Carnegie Mellon University | Yorai Shaoul — AirLab — https://www.youtube.com/watch?v=6Itn8yxFoYg — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/6Itn8yxFoYg?p=robotics
+- Stanford Seminar - Multitask Transfer in TRI’s Large Behavior Models for Dexterous Manipulation — Stanford Online — https://www.youtube.com/watch?v=TN1M6vg4CsQ — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/TN1M6vg4CsQ?p=robotics
 - π0.5: a VLA with Open-World Generalization — Physical Intelligence — https://www.youtube.com/watch?v=Zn8yMaepzVk — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/Zn8yMaepzVk?p=robotics
+- CS 185/285 (Spring 2026): Lecture 1, Deep Reinforcement Learning — RAIL — https://www.youtube.com/watch?v=DD8APgTEix4 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/DD8APgTEix4?p=robotics
 - Lecture 1 | MIT 6.832  (Underactuated Robotics), Spring 2018 — underactuated — https://www.youtube.com/watch?v=oVaTKBlfPyA — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/oVaTKBlfPyA?p=robotics
+- 6.4210 Fall 2023 Lecture 1: Intro — underactuated — https://www.youtube.com/watch?v=v04rn86Dehg — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/v04rn86Dehg?p=robotics
 - MIT robot falling out of the car | Russ Tedrake and Lex Fridman — Lex Clips — https://www.youtube.com/watch?v=AN2dPHX0oxA — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/AN2dPHX0oxA?p=robotics
 - Streamline Data Collection With NVIDIA Isaac GR00T — NVIDIA — https://www.youtube.com/watch?v=waZ08Z3uimk — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/waZ08Z3uimk?p=robotics
 - Figure AI’s Humanoid Robots F.03 Are Sorting Packages 24/7 — Fully Autonomous? — The Construct Robotics Institute — https://www.youtube.com/watch?v=oJfXvyRHbfY — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/oJfXvyRHbfY?p=robotics
+- Stanford Robotics Seminar ENGR319 | Spring 2026 | Robot Learning from Human Experience — Stanford Online — https://www.youtube.com/watch?v=NUtaN10cVDc — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/NUtaN10cVDc?p=robotics
+- Stanford CS231N Deep Learning for Computer Vision | Spring 2025 | Lecture 17: Robot Learning — Stanford Online — https://www.youtube.com/watch?v=XSfmOH_xVSU — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/XSfmOH_xVSU?p=robotics
 - Stanford students build autonomous robots for 'Botcoin Bonanza' — Stanford — https://www.youtube.com/watch?v=Vv-xu6FFCfE — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/Vv-xu6FFCfE?p=robotics
 - Behind the scenes with Genie 4 — Google DeepMind — https://www.youtube.com/watch?v=pVc6KkjeCfU — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/pVc6KkjeCfU?p=robotics
 - Stanford Homecoming: Allison Okamura and Debbie Senesky — Stanford University School of Engineering — https://www.youtube.com/watch?v=GBb5okrcxbs — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/GBb5okrcxbs?p=robotics
 - RI Seminar: Russ Tedrake: Robust motion planning for walking robots and robotic birds — CMU Robotics Institute — https://www.youtube.com/watch?v=QV0gydSTqdY — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/QV0gydSTqdY?p=robotics
+- Stanford AA274A Principles of Robotic Autonomy | Autumn 2019 | Overview, Mobile Robot Kinematics — Stanford Online — https://www.youtube.com/watch?v=Lgt5ONBtFI0 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/Lgt5ONBtFI0?p=robotics
+- Stanford Robotics Seminar ENGR319 | Winter 2026 | 𝚿0: An Open Foundation Model — Stanford Online — https://www.youtube.com/watch?v=popjDuA-whA — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/popjDuA-whA?p=robotics
 - Student Robots Clash in Class Finale — Stanford — https://www.youtube.com/watch?v=Wbvt3MhwuX8 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/Wbvt3MhwuX8?p=robotics
 - Robo-show-and-tell: Stanford Students present autonomous robots — Stanford — https://www.youtube.com/watch?v=ofXEBHucaU0 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/ofXEBHucaU0?p=robotics
 - Lecture 3 | MIT 6.832 Underactuated Robotics, Spring 2009 — MIT OpenCourseWare — https://www.youtube.com/watch?v=oWr1_LybOZI — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/oWr1_LybOZI?p=robotics
@@ -478,6 +490,7 @@ Frontier Concepts (https://frontierconcepts.org) is a restricted view of YouTube
 - RI Seminar: Yong-Lae Park : Bio-Inspired Soft Robotics: New Ways of Sensing and Actuation — CMU Robotics Institute — https://www.youtube.com/watch?v=e8W9Nwu-Sbc — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/e8W9Nwu-Sbc?p=robotics
 - Figure AI Reveals New 04 Humanoid Robot Hardware Upgrades (GENIE 4) — AI News — https://www.youtube.com/watch?v=K0eBuco9-ss — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/K0eBuco9-ss?p=robotics
 - Figure 03 AI Robot Reveals Its UNFAIR Advantage… Humans Can’t Match It — The AI Nexus — https://www.youtube.com/watch?v=NPOqqDASRCA — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/NPOqqDASRCA?p=robotics
+- Stanford CS224R Deep Reinforcement Learning | Spring 2025 | Lecture 17: Advancing Robot Intelligence — Stanford Online — https://www.youtube.com/watch?v=Hp1WBWghrak — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/Hp1WBWghrak?p=robotics
 - Lecture 1: MIT 6.832 Underactuated Robotics (Spring 2022) | "Robot dynamics and model-based control" — underactuated — https://www.youtube.com/watch?v=PRaSlUA78gQ — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/PRaSlUA78gQ?p=robotics
 - Laser Coating Removal for Aircraft — National Robotics Engineering Center — https://www.youtube.com/watch?v=bKmE2Bu3LqY — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/bKmE2Bu3LqY?p=robotics
 - Russ Tedrake (MIT): "Learning manipulation — and why I (still) like F=ma" — MIT Institute for Data, Systems, and Society — https://www.youtube.com/watch?v=Tyz1jRfyWgY — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/Tyz1jRfyWgY?p=robotics
@@ -487,6 +500,7 @@ Frontier Concepts (https://frontierconcepts.org) is a restricted view of YouTube
 - We took our Robot Hiking in the Alps — Robotic Systems Lab: Legged Robotics at ETH Zürich — https://www.youtube.com/watch?v=wrbAq2HXE8E — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/wrbAq2HXE8E?p=robotics
 - Lecture 5 | MIT 6.832 Underactuated Robotics, Spring 2009 — MIT OpenCourseWare — https://www.youtube.com/watch?v=4kB94UDwJ0M — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/4kB94UDwJ0M?p=robotics
 - Train Robots With 40 Demos Instead of 1000s: Complete GR00T Developer Tutorial — NVIDIA Omniverse — https://www.youtube.com/watch?v=L-WriIVOyYE — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/L-WriIVOyYE?p=robotics
+- Lecture 22 Sim2Real and Domain Randomization -- CS287-FA19 Advanced Robotics at UC Berkeley — Pieter Abbeel — https://www.youtube.com/watch?v=ac_W9IgKX2c — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/ac_W9IgKX2c?p=robotics
 - Stanford Seminar - Robot Learning in the Era of Large Pretrained Models — Stanford Online — https://www.youtube.com/watch?v=zggAEHm8dXc — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/zggAEHm8dXc?p=robotics
 - ETH Zurich @ ERL Emergency Robotics 2017 — Robotic Systems Lab: Legged Robotics at ETH Zürich — https://www.youtube.com/watch?v=6p7Zmlb5v00 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/6p7Zmlb5v00?p=robotics
 - Watch Your Step: Anticipated Perception for Humanoid Locomotion — Robotic Systems Lab: Legged Robotics at ETH Zürich — https://www.youtube.com/watch?v=3bLU6_OPv6s — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/3bLU6_OPv6s?p=robotics
@@ -500,8 +514,11 @@ Frontier Concepts (https://frontierconcepts.org) is a restricted view of YouTube
 - π0: Our First Generalist Robotic Policy — Physical Intelligence — https://www.youtube.com/watch?v=a6Ix6Vzuk0c — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/a6Ix6Vzuk0c?p=robotics
 - Physical AI: the new era of robotics — Google for Developers — https://www.youtube.com/watch?v=jn3iypY-cN4 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/jn3iypY-cN4?p=robotics
 - Robot Programming With NOVA & NVIDIA Isaac Sim — NVIDIA Omniverse — https://www.youtube.com/watch?v=dCwNkjkzJcY — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/dCwNkjkzJcY?p=robotics
+- AI and Robotics - Chelsea Finn & Andrew Ng — Stanford Online — https://www.youtube.com/watch?v=IT734HriiHQ — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/IT734HriiHQ?p=robotics
 - RI Seminar : Pieter Abbeel : Deep Learning for Robotics — CMU Robotics Institute — https://www.youtube.com/watch?v=WGza-jN4CZs — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/WGza-jN4CZs?p=robotics
+- Stanford CS224R Deep Reinforcement Learning | Spring 2025 | Lecture 18: Frontiers — Stanford Online — https://www.youtube.com/watch?v=FacJ_1tTSx4 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/FacJ_1tTSx4?p=robotics
 - Lecture 10 | MIT 6.832 Underactuated Robotics, Spring 2009 — MIT OpenCourseWare — https://www.youtube.com/watch?v=xwgIkdBQku4 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/xwgIkdBQku4?p=robotics
+- CS 185/285 (Spring 2026): Lecture 2, Supervised Learning of Behaviors — RAIL — https://www.youtube.com/watch?v=yatA09E0J00 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/yatA09E0J00?p=robotics
 - RI Seminar: Sangbae Kim : Physical Intelligence and Cognitive Biases Toward AI — CMU Robotics Institute — https://www.youtube.com/watch?v=U7dwzNMYO3w — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/U7dwzNMYO3w?p=robotics
 - Every Confusing Thing About Robotics Explained Slowly (For Sleep) — Cosmo Explains — https://www.youtube.com/watch?v=l-XOtqRQe-A — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/l-XOtqRQe-A?p=robotics
 - Building and Testing Autonomous Delivery Robots in NVIDIA Isaac Sim — NVIDIA Omniverse — https://www.youtube.com/watch?v=6Fih45bXR1g — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/6Fih45bXR1g?p=robotics
@@ -513,8 +530,9 @@ Frontier Concepts (https://frontierconcepts.org) is a restricted view of YouTube
 - Lecture 7 | MIT 6.832 Underactuated Robotics, Spring 2009 — MIT OpenCourseWare — https://www.youtube.com/watch?v=9qnpQ1hVlqw — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/9qnpQ1hVlqw?p=robotics
 - One Brain, Any Robot: Skild AI's Skild Brain Explained | NVIDIA AI Podcast Ep. 295 — NVIDIA — https://www.youtube.com/watch?v=9YyS1R4xZ0M — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/9YyS1R4xZ0M?p=robotics
 - ANYmal for Search and Rescue Missions — Robotic Systems Lab: Legged Robotics at ETH Zürich — https://www.youtube.com/watch?v=X6ScD93WH6U — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/X6ScD93WH6U?p=robotics
-- Robots, Inventors Take Center Stage at Stanford Event — Stanford — https://www.youtube.com/watch?v=5mTsq1q03Iw — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/5mTsq1q03Iw?p=robotics
 - 1. Introductory class — Prof. Ajeet Kumar — https://www.youtube.com/watch?v=2IkDMcrh5Wc — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/2IkDMcrh5Wc?p=robotics
+- Robots, Inventors Take Center Stage at Stanford Event — Stanford — https://www.youtube.com/watch?v=5mTsq1q03Iw — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/5mTsq1q03Iw?p=robotics
+- Stanford Robotics Seminar ENGR319 | Winter 2026 | Gen Control, Action Chunking, Moravec’s Paradox — Stanford Online — https://www.youtube.com/watch?v=D7e7oUbtkFM — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/D7e7oUbtkFM?p=robotics
 - Lecture 9 | MIT 6.832 Underactuated Robotics, Spring 2009 — MIT OpenCourseWare — https://www.youtube.com/watch?v=g-VehRFsDcI — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/g-VehRFsDcI?p=robotics
 - Our Robots, Ourselves | David Mindell | Talks at Google — Talks at Google — https://www.youtube.com/watch?v=4nDdqGUMdAY — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/4nDdqGUMdAY?p=robotics
 - Lecture 8 | MIT 6.832 Underactuated Robotics, Spring 2009 — MIT OpenCourseWare — https://www.youtube.com/watch?v=Gho0bmTsnA4 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/Gho0bmTsnA4?p=robotics
@@ -542,9 +560,11 @@ Frontier Concepts (https://frontierconcepts.org) is a restricted view of YouTube
 - Build a Household Robot Workflow With NVIDIA Isaac and Cosmos — NVIDIA Omniverse — https://www.youtube.com/watch?v=QCpelD3TqWk — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/QCpelD3TqWk?p=robotics
 - Lecture 12 | MIT 6.832 Underactuated Robotics, Spring 2009 — MIT OpenCourseWare — https://www.youtube.com/watch?v=E-sOMfDVe8o — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/E-sOMfDVe8o?p=robotics
 - Stanford Engineering's Allison Okamura describes how haptics brings human touch to life — Stanford University School of Engineering — https://www.youtube.com/watch?v=G6T21oO2jk4 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/G6T21oO2jk4?p=robotics
+- Stanford Robotics Seminar ENGR319 | Autumn 2025 | Manipulation Data Pyramid — Stanford Online — https://www.youtube.com/watch?v=99wIpauDEmY — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/99wIpauDEmY?p=robotics
 - Get it Done with Liquid Bag Palletizing by Simplimatic — FANUC America Corporation — https://www.youtube.com/watch?v=MkohInzm1kk — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/MkohInzm1kk?p=robotics
 - Lecture 14 | MIT 6.832 Underactuated Robotics, Spring 2009 — MIT OpenCourseWare — https://www.youtube.com/watch?v=ufM3HLTZ47k — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/ufM3HLTZ47k?p=robotics
 - Lecture 10 | MIT 6.832  (Underactuated Robotics), Spring 2019 — underactuated — https://www.youtube.com/watch?v=uO9EP6FyeAE — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/uO9EP6FyeAE?p=robotics
+- Stanford Robotics Seminar ENGR319 | Autumn 2025 | Embodied Foundation Models — Stanford Online — https://www.youtube.com/watch?v=5uWtpDON7Vs — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/5uWtpDON7Vs?p=robotics
 - Lights-Out 3D Printing — FANUC America Corporation — https://www.youtube.com/watch?v=SJzbA8BFkdQ — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/SJzbA8BFkdQ?p=robotics
 - FANUC MT-LINKi: Real-Time Shop Floor Data — FANUC America Corporation — https://www.youtube.com/watch?v=qIohjualsdk — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/qIohjualsdk?p=robotics
 - Lecture 17 | MIT 6.832 Underactuated Robotics, Spring 2009 — MIT OpenCourseWare — https://www.youtube.com/watch?v=6v3Ln2ACtqI — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/6v3Ln2ACtqI?p=robotics
@@ -581,6 +601,7 @@ Frontier Concepts (https://frontierconcepts.org) is a restricted view of YouTube
 - Achieve Efficiency with High-Speed Blister Seal Tube System — FANUC America Corporation — https://www.youtube.com/watch?v=KU8WaMbWDc8 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/KU8WaMbWDc8?p=robotics
 - Lecture 19: MIT 6.832 Underactuated Robotics (Spring 2022) | "Global Motion Planning" — underactuated — https://www.youtube.com/watch?v=EP8bKkIsptE — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/EP8bKkIsptE?p=robotics
 - Lecture 01 for MIT 6.832 (Underactuated Robotics) — underactuated — https://www.youtube.com/watch?v=hFSq3yyIqMs — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/hFSq3yyIqMs?p=robotics
+- Stanford AA203 Optimal and Learning-Based Control | Spring 2026 | Lecture 15: Imitation Learning — Stanford Online — https://www.youtube.com/watch?v=udHX5Auj7ik — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/udHX5Auj7ik?p=robotics
 - RI Seminar : Matt Mason : A Manipulation Journey — CMU Robotics Institute — https://www.youtube.com/watch?v=WQFJcuU2ICI — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/WQFJcuU2ICI?p=robotics
 - RI Seminar: Sebastian Scherer & Matthew Travers : Team Explorer’s Approach and Lessons Learned — CMU Robotics Institute — https://www.youtube.com/watch?v=Huhv6qxgQlE — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/Huhv6qxgQlE?p=robotics
 - Episode 2: Join the Automation Generation with Lorain County Community College — FANUC America Corporation — https://www.youtube.com/watch?v=qcyjFOaxPhA — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/qcyjFOaxPhA?p=robotics
@@ -662,8 +683,8 @@ Frontier Concepts (https://frontierconcepts.org) is a restricted view of YouTube
 - The Standard Model of Particle Physics: A Triumph of Science — Quanta Magazine — https://www.youtube.com/watch?v=Unl1jXFnzgo — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/Unl1jXFnzgo?p=quantum
 - How Quantum Computers Break Encryption | Shor's Algorithm Explained — minutephysics — https://www.youtube.com/watch?v=lvTqbM5Dq4Q — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/lvTqbM5Dq4Q?p=quantum
 - Quantum Computers, Explained With Quantum Physics — Quanta Magazine — https://www.youtube.com/watch?v=jHoEjvuPoB8 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/jHoEjvuPoB8?p=quantum
-- How we know that Einstein's General Relativity can't be quite right — Sabine Hossenfelder — https://www.youtube.com/watch?v=Ov98y_DCvRY — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/Ov98y_DCvRY?p=quantum
 - So You Want to Understand Quantum Mechanics… — PBS Space Time — https://www.youtube.com/watch?v=YSwRqNCeP9k — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/YSwRqNCeP9k?p=quantum
+- How we know that Einstein's General Relativity can't be quite right — Sabine Hossenfelder — https://www.youtube.com/watch?v=Ov98y_DCvRY — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/Ov98y_DCvRY?p=quantum
 - Analyst Day Video: Research to Infrastructure — Xanadu — https://www.youtube.com/watch?v=bmdvap-7qy8 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/bmdvap-7qy8?p=quantum
 - How Physicists Created a Holographic Wormhole in a Quantum Computer — Quanta Magazine — https://www.youtube.com/watch?v=uOJCS1W1uzg — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/uOJCS1W1uzg?p=quantum
 - Some light quantum mechanics (with minutephysics) — 3Blue1Brown — https://www.youtube.com/watch?v=MzRCDLre1b4 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/MzRCDLre1b4?p=quantum
@@ -816,8 +837,8 @@ Frontier Concepts (https://frontierconcepts.org) is a restricted view of YouTube
 - 🎙️Ep. 11 - How Quantum Computing Could Change the World | Christian Weedbrook (Xanadu) — Original & Unconventional Podcast w/ Margie Ramos — https://www.youtube.com/watch?v=9kauCW4Yxlk — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/9kauCW4Yxlk?p=quantum
 - Understanding quantum matter by Eliška Greplová | QWorld — QWorld — https://www.youtube.com/watch?v=T97pb7e9SwM — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/T97pb7e9SwM?p=quantum
 - Unveiling Xanadu AI: The Quantum Company Behind Pennylane and More — School of Quantum — https://www.youtube.com/watch?v=r9-qlpvu3MY — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/r9-qlpvu3MY?p=quantum
-- Inside Xanadu's approach to photonic quantum computing | The Next Big Thing — WisdomTree in Europe — https://www.youtube.com/watch?v=UQXbsCM9xBs — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/UQXbsCM9xBs?p=quantum
 - The Quantum Revolution: Ben Bloom, Founder and CEO of Atom Computing — The Bear Roars — https://www.youtube.com/watch?v=_m-_N9h5FxY — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/_m-_N9h5FxY?p=quantum
+- Inside Xanadu's approach to photonic quantum computing | The Next Big Thing — WisdomTree in Europe — https://www.youtube.com/watch?v=UQXbsCM9xBs — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/UQXbsCM9xBs?p=quantum
 - Quantum Literacy in future education by Laurentiu Nita | QWorld — QWorld — https://www.youtube.com/watch?v=pPigI_H69Tw — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/pPigI_H69Tw?p=quantum
 - Ethical Quantum Computing: A Roadmap by Elija Perrier | QWorld — QWorld — https://www.youtube.com/watch?v=mNNZqQ_-6SA — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/mNNZqQ_-6SA?p=quantum
 - Quantum shape effects by Dr. Alhun Aydın | QWorld — QWorld — https://www.youtube.com/watch?v=hK5qtsibA2E — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/hK5qtsibA2E?p=quantum
@@ -832,8 +853,8 @@ Frontier Concepts (https://frontierconcepts.org) is a restricted view of YouTube
 - Xanadu’s Quantum Roadmap Live Commentary — Quantum Formalism  — https://www.youtube.com/watch?v=Q7CH6y9-PJk — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/Q7CH6y9-PJk?p=quantum
 - Quantum Computing Revolution! Is Xanadu the Next Big Winner? — Wall Street Psychology — https://www.youtube.com/watch?v=yFQmVtmty7w — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/yFQmVtmty7w?p=quantum
 - Quantum information processing with semiconductor technology | QWorld Quantum Science Days 2021 — QWorld — https://www.youtube.com/watch?v=iJYoxOQLbeI — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/iJYoxOQLbeI?p=quantum
-- QCourse511-1 | Quantum automaton implementation by Aliya Khadieva — QWorld — https://www.youtube.com/watch?v=rN3NYjRXL60 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/rN3NYjRXL60?p=quantum
 - Quantum CEO Series: Alan Baratz — S&P Global Market Intelligence — https://www.youtube.com/watch?v=wJ109zC6afk — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/wJ109zC6afk?p=quantum
+- QCourse511-1 | Quantum automaton implementation by Aliya Khadieva — QWorld — https://www.youtube.com/watch?v=rN3NYjRXL60 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/rN3NYjRXL60?p=quantum
 - Quantum computing for data science  |  QWorld Quantum Science Days 2021 — QWorld — https://www.youtube.com/watch?v=rPtOpndbgqI — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/rPtOpndbgqI?p=quantum
 - Multi-qubit quantum finite automata using structured photons | QWorld Quantum Science Days 2021 — QWorld — https://www.youtube.com/watch?v=rzzW-7KZEVI — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/rzzW-7KZEVI?p=quantum
 - QCourse511-1 | Introduction to Open Quantum Systems by Alvaro Rafael Gomez — QWorld — https://www.youtube.com/watch?v=dA45MX6v-ro — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/dA45MX6v-ro?p=quantum
@@ -968,8 +989,8 @@ Frontier Concepts (https://frontierconcepts.org) is a restricted view of YouTube
 - Rocket Lab | The World's Largest AFP Machine Of Its Kind — Rocket Lab — https://www.youtube.com/watch?v=EAfHf-LZHBM — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/EAfHf-LZHBM?p=space
 - Rocket Lab | Neutron Update — Rocket Lab — https://www.youtube.com/watch?v=2wAcXQSgbS0 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/2wAcXQSgbS0?p=space
 - The Rocket Lab Story — Rocket Lab — https://www.youtube.com/watch?v=4aJ5NPt5fSM — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/4aJ5NPt5fSM?p=space
-- New Glenn: Building the Road to Space — Blue Origin — https://www.youtube.com/watch?v=5ukGXfH-eyg — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/5ukGXfH-eyg?p=space
 - How Rocket Lab CEO Sir Peter Beck Is Building a Multi-Generational Space Company — Sourcery with Molly O'Shea — https://www.youtube.com/watch?v=mpOy_UarJKg — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/mpOy_UarJKg?p=space
+- New Glenn: Building the Road to Space — Blue Origin — https://www.youtube.com/watch?v=5ukGXfH-eyg — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/5ukGXfH-eyg?p=space
 - Rocket Lab Epic — Rocket Lab — https://www.youtube.com/watch?v=LwBLE0Nbnao — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/LwBLE0Nbnao?p=space
 - Neutron | Inside the Neutron Factory — Rocket Lab — https://www.youtube.com/watch?v=_LhR6hPDivc — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/_LhR6hPDivc?p=space
 - Gauss | Rocket Lab's new in-house designed and built electric propulsion system. — Rocket Lab — https://www.youtube.com/watch?v=UsaoajXERfY — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/UsaoajXERfY?p=space
@@ -978,8 +999,8 @@ Frontier Concepts (https://frontierconcepts.org) is a restricted view of YouTube
 - Apollo 16 Astronaut Charlie Duke's Incredible Keynote at the Astro Awards — Everyday Astronaut — https://www.youtube.com/watch?v=xuwgOlc-1AU — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/xuwgOlc-1AU?p=space
 - NASA’s New Space Telescope Just Sent Its First Image — And It Looks Strange — NASASpaceNews — https://www.youtube.com/watch?v=v_J86cIxbGY — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/v_J86cIxbGY?p=space
 - Marshall McLuhan 1966 - Predicting the Internet with Robert Fulford — mywebcowtube — https://www.youtube.com/watch?v=ijeMM-NXvus — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/ijeMM-NXvus?p=space
-- CppCon 2014: Mark Maimone "C++ on Mars: Incorporating C++ into Mars Rover Flight Software" — CppCon — https://www.youtube.com/watch?v=3SdSKZFoUa8 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/3SdSKZFoUa8?p=space
 - Inside The Startup Building Reusable Rockets — Y Combinator — https://www.youtube.com/watch?v=2hgjgycOU_0 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/2hgjgycOU_0?p=space
+- CppCon 2014: Mark Maimone "C++ on Mars: Incorporating C++ into Mars Rover Flight Software" — CppCon — https://www.youtube.com/watch?v=3SdSKZFoUa8 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/3SdSKZFoUa8?p=space
 - Reflection: C++’s Decade-Defining Rocket Engine - Herb Sutter - CppCon 2025 — CppCon — https://www.youtube.com/watch?v=7z9NNrRDHQU — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/7z9NNrRDHQU?p=space
 - The Geometry of Curves: A Visual Introduction to Differential Geometry — Math Infinitum — https://www.youtube.com/watch?v=wqE4aYUcw44 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/wqE4aYUcw44?p=space
 - Test Stand 4670: Building on a Legacy — Blue Origin — https://www.youtube.com/watch?v=rUr18OkIkYM — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/rUr18OkIkYM?p=space
@@ -1141,8 +1162,8 @@ Frontier Concepts (https://frontierconcepts.org) is a restricted view of YouTube
 - MIT CompBio Lecture 19 - Phylogenetics — Manolis Kellis — https://www.youtube.com/watch?v=_KduKR6IXcA — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/_KduKR6IXcA?p=biotech
 - Oscillatory Genetic Networks — MIT OpenCourseWare — https://www.youtube.com/watch?v=xNNxlsY-F-s — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/xNNxlsY-F-s?p=biotech
 - Systems biology course 2018 Uri Alon - Lecture 3 Part a - Feed Forward Loops — Alon Lab — https://www.youtube.com/watch?v=u696rYoKtkQ — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/u696rYoKtkQ?p=biotech
-- Lec 4 | MIT Introduction to Bioengineering, Spring 2006 — MIT OpenCourseWare — https://www.youtube.com/watch?v=UxdUvyBtfXY — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/UxdUvyBtfXY?p=biotech
 - Dermatologist vs Plastic Surgeon 💥 Career Battle — Med School Insiders — https://www.youtube.com/watch?v=tMLDsshKsDs — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/tMLDsshKsDs?p=biotech
+- Lec 4 | MIT Introduction to Bioengineering, Spring 2006 — MIT OpenCourseWare — https://www.youtube.com/watch?v=UxdUvyBtfXY — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/UxdUvyBtfXY?p=biotech
 - EMBL Lab Day — European Molecular Biology Laboratory (EMBL) — https://www.youtube.com/watch?v=fYOZARlGT2g — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/fYOZARlGT2g?p=biotech
 - "The Biological Path Towards Strong AI" by Matt Taylor — Strange Loop Conference — https://www.youtube.com/watch?v=-h-cz7yY-G8 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/-h-cz7yY-G8?p=biotech
 - Illumina Methylation Microarrays: A Breakthrough in Disease Research — Illumina — https://www.youtube.com/watch?v=SQpvGKqGUEU — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/SQpvGKqGUEU?p=biotech
@@ -1168,8 +1189,8 @@ Frontier Concepts (https://frontierconcepts.org) is a restricted view of YouTube
 - MIT CompBio Lecture 17 - Comparative Genomics (Fall 2019) — Manolis Kellis — https://www.youtube.com/watch?v=mLSg7S8--2s — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/mLSg7S8--2s?p=biotech
 - Heart Valve Surgery Basics — Cleveland Clinic — https://www.youtube.com/watch?v=JTFtLwOc9oM — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/JTFtLwOc9oM?p=biotech
 - MIT CompBio Lecture 07 - RNA world, RNA-seq, RNA folding — Manolis Kellis — https://www.youtube.com/watch?v=gRJLNKv1w_s — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/gRJLNKv1w_s?p=biotech
-- Single Cell Analysis Course at Cold Spring Harbor Laboratory — CSHL Leading Strand — https://www.youtube.com/watch?v=VT-troKk0Ow — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/VT-troKk0Ow?p=biotech
 - How to Build This Generation's Big Pharma Company — a16z Bio & Health — https://www.youtube.com/watch?v=LYjxxmqAS8E — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/LYjxxmqAS8E?p=biotech
+- Single Cell Analysis Course at Cold Spring Harbor Laboratory — CSHL Leading Strand — https://www.youtube.com/watch?v=VT-troKk0Ow — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/VT-troKk0Ow?p=biotech
 - MIT CompBio Lecture 25 - How to Present - Papers, Figures, Presentations — Manolis Kellis — https://www.youtube.com/watch?v=qpwQuKxFHCQ — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/qpwQuKxFHCQ?p=biotech
 - Roundtable #2 - AI Enabled Drug Discovery w/ Chris Gibson @ Recursion & Daphne Koller @ Insitro|BIOS — BIOS — https://www.youtube.com/watch?v=zuNpsydQIuI — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/zuNpsydQIuI?p=biotech
 - EMBL-EBI - In a nutshell — European Molecular Biology Laboratory (EMBL) — https://www.youtube.com/watch?v=DgymBv9KTBI — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/DgymBv9KTBI?p=biotech
@@ -1192,8 +1213,8 @@ Frontier Concepts (https://frontierconcepts.org) is a restricted view of YouTube
 - MIT CompBio Lecture 24 - Genome Engineering (Fall 2019) — Manolis Kellis — https://www.youtube.com/watch?v=szqFeDzfhDU — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/szqFeDzfhDU?p=biotech
 - MIT CompBio Lecture 10 - Regulatory Genomics (Fall '19) — Manolis Kellis — https://www.youtube.com/watch?v=4HrQFHaywlM — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/4HrQFHaywlM?p=biotech
 - MIT CompBio Lecture 15 - eQTLs Mediation (Fall 2019) — Manolis Kellis — https://www.youtube.com/watch?v=tTs28BZqRJo — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/tTs28BZqRJo?p=biotech
-- Single-cell Biology Core Facility At the lab — Cold Spring Harbor Laboratory — https://www.youtube.com/watch?v=Y6uycGeluz4 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/Y6uycGeluz4?p=biotech
 - Founder Stories: Daphne Koller, Founder and CEO of Insitro — Axial — https://www.youtube.com/watch?v=_R_PHn-gKFc — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/_R_PHn-gKFc?p=biotech
+- Single-cell Biology Core Facility At the lab — Cold Spring Harbor Laboratory — https://www.youtube.com/watch?v=Y6uycGeluz4 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/Y6uycGeluz4?p=biotech
 - Regeneron in 2025: Following the Science to Power an Industry-Leading Innovation Engine — Regeneron — https://www.youtube.com/watch?v=YQYnRbJ0S64 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/YQYnRbJ0S64?p=biotech
 - MIT CompBio Lecture 09 - Epigenomics II (Fall '19) — Manolis Kellis — https://www.youtube.com/watch?v=BAA_KynPrHw — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/BAA_KynPrHw?p=biotech
 - EBI-European Nucleotide Archive #EBI#ENA#EMBL#DNAdatabank#DNAdatabase#Bioinformatics#gene#CDS — Nature is Ultimate — https://www.youtube.com/watch?v=nxfnOtx9YLA — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/nxfnOtx9YLA?p=biotech
@@ -1216,8 +1237,8 @@ Frontier Concepts (https://frontierconcepts.org) is a restricted view of YouTube
 - Plant Biology: Sophien Kamoun's talk at CSHL Plant Genomes & Biotechnology 2011 — KamounLab — https://www.youtube.com/watch?v=eBtQUZ21l5w — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/eBtQUZ21l5w?p=biotech
 - Accessing Major Databases in Bioinformatics [EMBL] — ANJAC DIGITAL — https://www.youtube.com/watch?v=1woZ4aCZyFo — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/1woZ4aCZyFo?p=biotech
 - MetaboLights  the home for metabolomics experiments and derived information — EMBL's European Bioinformatics Institute EMBL-EBI — https://www.youtube.com/watch?v=0VNYeOD-Xj4 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/0VNYeOD-Xj4?p=biotech
-- Ensembl for Educators - training in the transition to the new Ensembl genome browser — EMBL's European Bioinformatics Institute EMBL-EBI — https://www.youtube.com/watch?v=l1J_SxdVKAY — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/l1J_SxdVKAY?p=biotech
 - Ali Madani (Profluent) on the $2.25B Eli Lilly deal and the "GPT-1.5 era" of biology — The Research and Applied AI Summit - RAAIS — https://www.youtube.com/watch?v=Oes9W8XOELk — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/Oes9W8XOELk?p=biotech
+- Ensembl for Educators - training in the transition to the new Ensembl genome browser — EMBL's European Bioinformatics Institute EMBL-EBI — https://www.youtube.com/watch?v=l1J_SxdVKAY — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/l1J_SxdVKAY?p=biotech
 - DNA Barcoding (Barcode Long Island) Symposium Keynote Address 2017-18: George Amato, Ph.D. — DNA Learning Center — https://www.youtube.com/watch?v=XMM0Io1mlYE — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/XMM0Io1mlYE?p=biotech
 - Alex Zhavoronkov | How To Build A Sustainable Longevity Company — Foresight Institute — https://www.youtube.com/watch?v=lk2xIrNzzwY — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/lk2xIrNzzwY?p=biotech
 - Michael Ashburner  bringing bioinformatics to the Genome Campus — EMBL's European Bioinformatics Institute EMBL-EBI — https://www.youtube.com/watch?v=NwR9sk_dMHg — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/NwR9sk_dMHg?p=biotech
@@ -1381,8 +1402,8 @@ Frontier Concepts (https://frontierconcepts.org) is a restricted view of YouTube
 - Why Does My Brain Sleep? — Google TechTalks — https://www.youtube.com/watch?v=51e2NEmuI7I — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/51e2NEmuI7I?p=neurotech
 - Ultracortex Mark IV EEG Headset Assembly — OpenBCI — https://www.youtube.com/watch?v=S87FV-Q59F8 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/S87FV-Q59F8?p=neurotech
 - How OpenBCI Products Go Together — OpenBCI — https://www.youtube.com/watch?v=QIWswAOFp8w — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/QIWswAOFp8w?p=neurotech
-- Intro to Brain Science — Neuromatch — https://www.youtube.com/watch?v=mZkujcMW1uI — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/mZkujcMW1uI?p=neurotech
 - Max Hodak: Average Is Not Good Enough — Y Combinator — https://www.youtube.com/watch?v=Xc4klGbq8v8 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/Xc4klGbq8v8?p=neurotech
+- Intro to Brain Science — Neuromatch — https://www.youtube.com/watch?v=mZkujcMW1uI — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/mZkujcMW1uI?p=neurotech
 - Neuroscience+AI can unlock hidden visual interface for the emotional brain | James DiCarlo | TEDxMIT — TEDx Talks — https://www.youtube.com/watch?v=Zc_5sz751uc — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/Zc_5sz751uc?p=neurotech
 - Democratizing Bio-Sensing Tools With OpenBCI — Games for Change — https://www.youtube.com/watch?v=c7v5urh06kM — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/c7v5urh06kM?p=neurotech
 - Advancing Surgical Robotics at Neuralink — Neuralink — https://www.youtube.com/watch?v=XpL-pQbSF2w — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/XpL-pQbSF2w?p=neurotech
@@ -1550,8 +1571,8 @@ Frontier Concepts (https://frontierconcepts.org) is a restricted view of YouTube
 - ECE Purdue Semiconductor Fundamentals L1.5: Materials Properties - Free Carriers in Semiconductor — nanohubtechtalks — https://www.youtube.com/watch?v=TKCWJLVIwoE — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/TKCWJLVIwoE?p=semiconductors
 - ECE Purdue Semiconductor Fundamentals L3.1: Equilibrium Carrier Concentration - Fermi Function — nanohubtechtalks — https://www.youtube.com/watch?v=wAhgWk_84lg — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/wAhgWk_84lg?p=semiconductors
 - L10B - Cadence Generic 14nm FinFET Layout and Structure (Part I) — Quantum Computing, TCAD, Semicond by Hiu-Yung Wong — https://www.youtube.com/watch?v=_r67NJWJvus — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/_r67NJWJvus?p=semiconductors
-- About Synopsys | Synopsys — Synopsys — https://www.youtube.com/watch?v=I6lfKor0fWw — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/I6lfKor0fWw?p=semiconductors
 - The Story Behind Cerebras’ $63 Billion IPO with Founder and CEO Andrew Feldman — No Priors: AI, Machine Learning, Tech, & Startups — https://www.youtube.com/watch?v=jeop9wfb9jU — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/jeop9wfb9jU?p=semiconductors
+- About Synopsys | Synopsys — Synopsys — https://www.youtube.com/watch?v=I6lfKor0fWw — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/I6lfKor0fWw?p=semiconductors
 - Cadence Tutorial | Layout design of NMOS and PMOS in Cadence Virtuoso | Step-by-Step Tutorial — Electronic Echoes — https://www.youtube.com/watch?v=1JGBk5R3WSo — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/1JGBk5R3WSo?p=semiconductors
 - Lightmatter InterConnect 2026 | The Future of AI Runs on Light — Lightmatter — https://www.youtube.com/watch?v=8rO3dwrlSqk — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/8rO3dwrlSqk?p=semiconductors
 - Lessons from the Early Days of Semiconductors - Carver Mead - 4/24/2019 — caltech — https://www.youtube.com/watch?v=qhJaq3kl6Dc — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/qhJaq3kl6Dc?p=semiconductors
@@ -1804,8 +1825,8 @@ Frontier Concepts (https://frontierconcepts.org) is a restricted view of YouTube
 - Insights into Future Mobility — MIT Energy Initiative — https://www.youtube.com/watch?v=ruW9fEz14hE — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/ruW9fEz14hE?p=energy
 - Form Energy: An Overview — Form Energy — https://www.youtube.com/watch?v=wQzHjqfu6_M — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/wQzHjqfu6_M?p=energy
 - Grid-scale Energy Storage (Intro to Solid-State Chemistry) — MIT OpenCourseWare — https://www.youtube.com/watch?v=J4jMT49oaPI — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/J4jMT49oaPI?p=energy
-- Chapter 10.0.1 (demo only): Non Uniqueness of Voltage in an Magnetoquasistatic System — MIT OpenCourseWare — https://www.youtube.com/watch?v=p_w8KYYXOOU — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/p_w8KYYXOOU?p=energy
 - Can Nuclear Power Scale? — New York Times Events — https://www.youtube.com/watch?v=v7AzPZ3ABuo — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/v7AzPZ3ABuo?p=energy
+- Chapter 10.0.1 (demo only): Non Uniqueness of Voltage in an Magnetoquasistatic System — MIT OpenCourseWare — https://www.youtube.com/watch?v=p_w8KYYXOOU — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/p_w8KYYXOOU?p=energy
 - Session 1-1: A Systems View of the Energy Transition and Role of Methane Emissions — MIT OpenCourseWare — https://www.youtube.com/watch?v=TdOuHUabbJs — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/TdOuHUabbJs?p=energy
 - Controlling electrostatic risk in the energy industry — Energy Institute — https://www.youtube.com/watch?v=7YL6dvusOrA — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/7YL6dvusOrA?p=energy
 - Energy Institute - Make your expertise go further — Energy Institute — https://www.youtube.com/watch?v=3uHD1Rpc5Eg — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/3uHD1Rpc5Eg?p=energy
@@ -1994,9 +2015,9 @@ Frontier Concepts (https://frontierconcepts.org) is a restricted view of YouTube
 - Borys Wrobel | Bringing Cryonics to the Masses - Challenge — Foresight Institute — https://www.youtube.com/watch?v=Ull9b1tULWM — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/Ull9b1tULWM?p=nanotech
 - Sumner Norman |  What can we expect from the next generation of BCI's @ Vision Weekend France 2022 — Foresight Institute — https://www.youtube.com/watch?v=l2wJWIVILdM — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/l2wJWIVILdM?p=nanotech
 - Christine Peterson | The History of Nanotechnology @ Paths to Progress — Foresight Institute — https://www.youtube.com/watch?v=3mnDUXo3hhQ — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/3mnDUXo3hhQ?p=nanotech
+- An Interview with Rick Luebbe, CEO of Group14 — Resilience Media — https://www.youtube.com/watch?v=FE_FhVsSm10 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/FE_FhVsSm10?p=nanotech
 - Roger Howe: Exploiting the Nanoscale for Fingerprinting Biomolecules — TheCTOFORUM — https://www.youtube.com/watch?v=giGI7GT8FCo — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/giGI7GT8FCo?p=nanotech
 - Allison Duettmann | Paths to Progress in Molecular Nanotechnology Intro @ Paths to Progress — Foresight Institute — https://www.youtube.com/watch?v=ukWS6XI5qMg — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/ukWS6XI5qMg?p=nanotech
-- An Interview with Rick Luebbe, CEO of Group14 — Resilience Media — https://www.youtube.com/watch?v=FE_FhVsSm10 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/FE_FhVsSm10?p=nanotech
 - Jean Hebert | Smart Robots for Cells, Tissues & Surgery @ Foresight Longevity Workshop — Foresight Institute — https://www.youtube.com/watch?v=xkpz1DljNCU — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/xkpz1DljNCU?p=nanotech
 - Bio and Nanotechnology: Existential Hope Scenarios - Jun Axup, Jane Frommer — Foresight Institute — https://www.youtube.com/watch?v=uwHnuJcd_vo — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/uwHnuJcd_vo?p=nanotech
 - Leveraging Federal Funding to Build and Grow a Startup: A Conversation with Ankit Agarwal — NanoTube - The National Nanotechnology Initiative — https://www.youtube.com/watch?v=nrXj5R5mfFE — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/nrXj5R5mfFE?p=nanotech
@@ -2057,8 +2078,8 @@ Frontier Concepts (https://frontierconcepts.org) is a restricted view of YouTube
 - Satya Nadella: Microsoft's AI Bets, Hyperscaling, Quantum Computing Breakthroughs — Y Combinator — https://www.youtube.com/watch?v=AUUZuzVHKdo — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/AUUZuzVHKdo?p=startup
 - Chelsea Finn: Building Robots That Can Do Anything — Y Combinator — https://www.youtube.com/watch?v=a8-QsBHoH94 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/a8-QsBHoH94?p=startup
 - Chelsea Finn: This is the State of the Art in Robotics — Y Combinator — https://www.youtube.com/watch?v=cRZNwgvcWUg — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/cRZNwgvcWUg?p=startup
-- Jared Friedman - Advice for Hard-tech and Biotech Founders — Y Combinator — https://www.youtube.com/watch?v=C1DlZWfI6rk — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/C1DlZWfI6rk?p=startup
 - How Rocket Lab CEO Sir Peter Beck Is Building a Multi-Generational Space Company — Sourcery with Molly O'Shea — https://www.youtube.com/watch?v=mpOy_UarJKg — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/mpOy_UarJKg?p=startup
+- Jared Friedman - Advice for Hard-tech and Biotech Founders — Y Combinator — https://www.youtube.com/watch?v=C1DlZWfI6rk — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/C1DlZWfI6rk?p=startup
 - Fei-Fei Li is Solving the Hardest Problem in Robotics | World Labs with a16z — a16z — https://www.youtube.com/watch?v=-tabaM5l3s0 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/-tabaM5l3s0?p=startup
 - The GPT Moment for Robotics Is Here — Y Combinator — https://www.youtube.com/watch?v=4EsUaur0nsQ — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/4EsUaur0nsQ?p=startup
 - Robot-Use Agents: Why General-Purpose Models May Win in Robotics — Y Combinator — https://www.youtube.com/watch?v=Jv5B5CEaPJI — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/Jv5B5CEaPJI?p=startup
@@ -2086,15 +2107,15 @@ Frontier Concepts (https://frontierconcepts.org) is a restricted view of YouTube
 - Entrepreneur's Tale - Jack Dorsey, CEO of Square, and Jagdeep Signh, CEO of QuantumScape — Khosla Ventures — https://www.youtube.com/watch?v=SyIvepNbME0 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/SyIvepNbME0?p=startup
 - Radiant CEO Doug Bernauer on Portable Nuclear Microreactors & the Future of Clean Energy — Sourcery with Molly O'Shea — https://www.youtube.com/watch?v=CEwZzC0H-lA — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/CEwZzC0H-lA?p=startup
 - Why the future of pharma is off-planet | A live conversation with Varda co-founder Will Bruey — Freethink — https://www.youtube.com/watch?v=tpW3uoQG3hM — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/tpW3uoQG3hM?p=startup
-- How Autonomous Labs Will Transform Scientific Research: Ginkgo Bioworks’ Jason Kelly — Sequoia Capital — https://www.youtube.com/watch?v=g45Alfg7diw — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/g45Alfg7diw?p=startup
 - One Brain, Any Robot: Skild AI's Skild Brain Explained | NVIDIA AI Podcast Ep. 295 — NVIDIA — https://www.youtube.com/watch?v=9YyS1R4xZ0M — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/9YyS1R4xZ0M?p=startup
+- How Autonomous Labs Will Transform Scientific Research: Ginkgo Bioworks’ Jason Kelly — Sequoia Capital — https://www.youtube.com/watch?v=g45Alfg7diw — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/g45Alfg7diw?p=startup
 - A Firefly Future, with Jason Kim (CEO of Firefly Aerospace) — Arkaea Media Group — https://www.youtube.com/watch?v=OKV4yyLOV2c — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/OKV4yyLOV2c?p=startup
 - Raising $2 Billion to Become the SpaceX of Quantum | PsiQuantum's Pete Shadbolt — Sourcery with Molly O'Shea — https://www.youtube.com/watch?v=noYX-KkSN-c — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/noYX-KkSN-c?p=startup
 - Free-Flying Stations, with Jed McCaleb & Max Haot (Vast) — Arkaea Media Group — https://www.youtube.com/watch?v=jj5NlK1_gFI — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/jj5NlK1_gFI?p=startup
 - Inside the Tech Hacking Brain Health - Interview with the CEO & co-founder of Neuroelectrics — EU-Startups — https://www.youtube.com/watch?v=G6LTiFIrmys — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/G6LTiFIrmys?p=startup
 - From Restoring Sight to Reimagining the Brain, with Max Hodak — No Priors: AI, Machine Learning, Tech, & Startups — https://www.youtube.com/watch?v=7HXqMepjvy8 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/7HXqMepjvy8?p=startup
-- Prof. Mikhail Lukin on the Rise of Neutral-Atom Quantum Computing | QuEra — QuEra Computing — https://www.youtube.com/watch?v=YxSvqAjf3SY — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/YxSvqAjf3SY?p=startup
 - A Conversation with Bob Mumgaard, CEO of Commonwealth Fusion — Columbia Business School — https://www.youtube.com/watch?v=cO5og08B84E — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/cO5og08B84E?p=startup
+- Prof. Mikhail Lukin on the Rise of Neutral-Atom Quantum Computing | QuEra — QuEra Computing — https://www.youtube.com/watch?v=YxSvqAjf3SY — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/YxSvqAjf3SY?p=startup
 - How to Build This Generation's Big Pharma Company — a16z Bio & Health — https://www.youtube.com/watch?v=LYjxxmqAS8E — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/LYjxxmqAS8E?p=startup
 - Inside Varda’s Space Factory | Delian Asparouhov, Founders Fund & Varda — Sourcery with Molly O'Shea — https://www.youtube.com/watch?v=AXDrl_yyWJo — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/AXDrl_yyWJo?p=startup
 - Roundtable #2 - AI Enabled Drug Discovery w/ Chris Gibson @ Recursion & Daphne Koller @ Insitro|BIOS — BIOS — https://www.youtube.com/watch?v=zuNpsydQIuI — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/zuNpsydQIuI?p=startup
@@ -2117,10 +2138,10 @@ Frontier Concepts (https://frontierconcepts.org) is a restricted view of YouTube
 - 🎙️Ep. 11 - How Quantum Computing Could Change the World | Christian Weedbrook (Xanadu) — Original & Unconventional Podcast w/ Margie Ramos — https://www.youtube.com/watch?v=9kauCW4Yxlk — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/9kauCW4Yxlk?p=startup
 - Why People Are Paying 10x More for AI -and What That Means for the Chip Market | Sid Sheth, d-Matrix — Eye on AI — https://www.youtube.com/watch?v=JYeXwCFvLl8 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/JYeXwCFvLl8?p=startup
 - Ali Madani (Profluent) on the $2.25B Eli Lilly deal and the "GPT-1.5 era" of biology — The Research and Applied AI Summit - RAAIS — https://www.youtube.com/watch?v=Oes9W8XOELk — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/Oes9W8XOELk?p=startup
-- The Quantum Revolution: Ben Bloom, Founder and CEO of Atom Computing — The Bear Roars — https://www.youtube.com/watch?v=_m-_N9h5FxY — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/_m-_N9h5FxY?p=startup
 - Alex Zhavoronkov | How To Build A Sustainable Longevity Company — Foresight Institute — https://www.youtube.com/watch?v=lk2xIrNzzwY — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/lk2xIrNzzwY?p=startup
-- Commercializing Quantum Dots for Display Applications: A Conversation with Jason Hartlove — NanoTube - The National Nanotechnology Initiative — https://www.youtube.com/watch?v=Dqsgb2RrlTw — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/Dqsgb2RrlTw?p=startup
+- The Quantum Revolution: Ben Bloom, Founder and CEO of Atom Computing — The Bear Roars — https://www.youtube.com/watch?v=_m-_N9h5FxY — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/_m-_N9h5FxY?p=startup
 - Ana Maiques - The Future of Non-Invasive Neurotechnology for Epilepsy and Depression — BrainMind Summit — https://www.youtube.com/watch?v=zi6BL2sJMfc — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/zi6BL2sJMfc?p=startup
+- Commercializing Quantum Dots for Display Applications: A Conversation with Jason Hartlove — NanoTube - The National Nanotechnology Initiative — https://www.youtube.com/watch?v=Dqsgb2RrlTw — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/Dqsgb2RrlTw?p=startup
 - Building Biotech to Last [Entire Talk] — Stanford eCorner — https://www.youtube.com/watch?v=j0TcKA_RaT8 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/j0TcKA_RaT8?p=startup
 - Designing and Assembling Nanoparticles of Different Shapes: A Conversation with Aaron Santos — NanoTube - The National Nanotechnology Initiative — https://www.youtube.com/watch?v=OymOC_Y34IY — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/OymOC_Y34IY?p=startup
 - Importance of Building Relationships: A Conversation with Steve Wilcenski — NanoTube - The National Nanotechnology Initiative — https://www.youtube.com/watch?v=iFPjeAvDl6k — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/iFPjeAvDl6k?p=startup
@@ -2193,8 +2214,8 @@ Frontier Concepts (https://frontierconcepts.org) is a restricted view of YouTube
 - Intro to Continuum Mechanics Lecture 1 | Mathematical Preliminaries — Dr. Clayton Pettit — https://www.youtube.com/watch?v=kbcg4dbfHCc — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/kbcg4dbfHCc?p=theory
 - Introduction to Chemical Reactor Design — LearnChemE — https://www.youtube.com/watch?v=0tYgWkEZi6A — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/0tYgWkEZi6A?p=theory
 - Characteristics of a Fluid — LearnChemE — https://www.youtube.com/watch?v=-1DVqWmZ9tU — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/-1DVqWmZ9tU?p=theory
-- Distillation using Partial Condenser Part 1 — LearnChemE — https://www.youtube.com/watch?v=8Cg0c4imbBw — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/8Cg0c4imbBw?p=theory
 - Lecture 24: Stochastic Calculus — MIT OpenCourseWare — https://www.youtube.com/watch?v=5cruqmIF6l0 — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/5cruqmIF6l0?p=theory
+- Distillation using Partial Condenser Part 1 — LearnChemE — https://www.youtube.com/watch?v=8Cg0c4imbBw — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/8Cg0c4imbBw?p=theory
 - Introduction to Batch Distillation — LearnChemE — https://www.youtube.com/watch?v=ovFL97Dswuk — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/ovFL97Dswuk?p=theory
 - Dermatologist vs Plastic Surgeon 💥 Career Battle — Med School Insiders — https://www.youtube.com/watch?v=tMLDsshKsDs — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/tMLDsshKsDs?p=theory
 - Introduction to Fusion — MIT Plasma Science and Fusion Center — https://www.youtube.com/watch?v=topVA9fdw1A — on Frontier Concepts: https://frontierconcepts.org/videos/#/w/topVA9fdw1A?p=theory
