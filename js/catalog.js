@@ -113,7 +113,7 @@
 
     return `
       <div class="filters">
-        <div class="filter-row"><span class="filter-label">Mode</span>${['online', 'in person', 'hybrid'].filter((x) => modeCount[x]).map((x) => chip(x, link({ mode: s.mode === x ? '' : x, n: 0 }), s.mode === x, modeCount[x])).join('')}${base.some((i) => !i.mode) ? `<span class="filter-hint">${base.filter((i) => !i.mode).length} untagged</span>` : ''}<span class="filter-hint" title="Mode is read from the notes, the program's own page or the hosting platform where possible, otherwise derived from the format or assumed from entries like it; those are greyed in the table">${base.filter((i) => i.mode_src === 'format' || i.mode_src === 'guess').length} derived</span></div>
+        <div class="filter-row"><span class="filter-label">Mode</span>${['online', 'in person', 'hybrid'].filter((x) => modeCount[x]).map((x) => chip(x, link({ mode: s.mode === x ? '' : x, n: 0 }), s.mode === x, modeCount[x])).join('')}</div>
         <div class="filter-row">
           <span class="filter-meta">${filtered ? `<a href="${link({ f: 'all', fmt: '', cost: '', mode: '', q: '', n: 0 })}">Clear all</a> · ` : ''}${s.sort ? `<a href="${link({ sort: '', dir: '', n: 0 })}">Reset sort</a> · ` : ''}${Math.min(items.length, s.n)} of ${items.length} shown</span>
         </div>
