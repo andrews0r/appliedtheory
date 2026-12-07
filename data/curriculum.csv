@@ -1,0 +1,170 @@
+field,level,step,kind,ref,note
+ai,beginner,1,watch,But what is a neural network?,See what a network computes before you write one.
+ai,beginner,2,take,Neural Networks: Zero to Hero,"Build micrograd, then a GPT, by hand; the best first course in deep learning."
+ai,beginner,3,play,TensorFlow Playground,Add layers and watch the decision boundary move.
+ai,beginner,4,read,The Bitter Lesson,One page on why general methods and compute win.
+ai,beginner,5,build,Train a character model on your own text,Use makemore from Zero to Hero on a corpus you choose; sample from it and explain what it learned.
+ai,beginner,6,challenge,"MNIST in under 100 lines, no framework","Write the forward pass, loss and backprop yourself; report test accuracy and training time."
+ai,intermediate,1,take,Practical Deep Learning for Coders,"Ship a working model in week one, then learn why it works."
+ai,intermediate,2,read,Attention Is All You Need,The transformer; read it with the explainer open.
+ai,intermediate,3,play,Transformer Explainer,"Attention heads and token flow, live."
+ai,intermediate,4,watch,Deep Dive into LLMs like ChatGPT,How a modern LLM is trained end to end.
+ai,intermediate,5,take,Hugging Face LLM Course,"Tokenizers, fine-tuning and evaluation with the standard tooling."
+ai,intermediate,6,challenge,Fine-tune an open model on a dataset you assemble,Publish a model card with your evals and an honest failure section.
+ai,advanced,1,take,Spinning Up in Deep RL,The standard entry to deep reinforcement learning.
+ai,advanced,2,take,CS285 Deep Reinforcement Learning,Levine's course; the theory behind the algorithms.
+ai,advanced,3,read,Scaling Laws for Neural Language Models,"Why loss follows power laws in compute, data and parameters."
+ai,advanced,4,read,Training Language Models to Follow Instructions,RLHF as it was first done at scale.
+ai,advanced,5,play,Neuronpedia,Browse interpretability features found inside real models.
+ai,advanced,6,challenge,Reproduce a paper's main table,"Pick one result, reproduce it, and write up the gap between your numbers and theirs."
+ai,advanced,7,apply,Anthropic Fellows Program,Research fellowships are the route into frontier labs.
+robotics,beginner,1,watch,BigDog Overview,Where legged robots started; watch for what is hard.
+robotics,beginner,2,take,QUT Robot Academy,"Short lessons on kinematics, vision and control."
+robotics,beginner,3,play,KinematicsLab,Move joints and see the end effector follow.
+robotics,beginner,4,take,CS223A Introduction to Robotics,"Khatib's course: kinematics, dynamics and control."
+robotics,beginner,5,build,Forward kinematics for a two-link arm,"Write it in Python, plot the reachable workspace, then add a third joint."
+robotics,beginner,6,challenge,Drive a simulated Duckiebot through a lane,Use the Duckietown simulator; log where the controller fails.
+robotics,intermediate,1,take,Underactuated Robotics,Tedrake's course; dynamics and control for systems that cannot do what they like.
+robotics,intermediate,2,take,Robotic Manipulation,"Perception, planning and control with Drake, in simulation."
+robotics,intermediate,3,read,Probabilistic Robotics,Localisation and mapping under uncertainty.
+robotics,intermediate,4,take,ROS 2 documentation and tutorials,The tooling the field runs on; learn it after the fundamentals.
+robotics,intermediate,5,build,A Kalman filter that localises a simulated robot,Compare its estimate against ground truth as you add sensor noise.
+robotics,intermediate,6,challenge,Pick and place in MuJoCo or Drake,Plan a collision-free path and grasp; measure success over 50 trials.
+robotics,advanced,1,take,Robot Learning: A Tutorial,"How modern policies are trained, from the LeRobot team."
+robotics,advanced,2,read,Diffusion Policy,Visuomotor policies as denoising; the current baseline.
+robotics,advanced,3,read,π0: A Vision-Language-Action Flow Model,A generalist policy across robots.
+robotics,advanced,4,take,CS287 Advanced Robotics,"Abbeel's course: estimation, planning and learning."
+robotics,advanced,5,watch,Autonomously folding a pile of 5 previously-unseen towels,The 2010 result that started learned manipulation.
+robotics,advanced,6,challenge,Train an imitation policy on a LeRobot dataset,Report success rate against the dataset's baseline and what breaks.
+robotics,advanced,7,apply,Robotics Institute Summer Scholars,Research summers are the entry into robotics labs.
+quantum,beginner,1,watch,But what is quantum computing?,"Grover's algorithm, drawn."
+quantum,beginner,2,take,Quantum Country,Qubits and quantum gates with built-in spaced repetition.
+quantum,beginner,3,play,Quantum Flytrap,"Photons, beam splitters and interference you can drag around."
+quantum,beginner,4,take,Basics of Quantum Information,IBM's course on the maths you need.
+quantum,beginner,5,build,A Bell state on a simulator,"Prepare it, measure 1,000 shots and show the correlations."
+quantum,beginner,6,challenge,Deutsch–Jozsa in Qiskit,Implement it for three qubits and explain the one-query speedup.
+quantum,intermediate,1,take,Qiskit Global Summer School,Lectures and labs run on real hardware.
+quantum,intermediate,2,read,Quantum Computation and Quantum Information,"Nielsen and Chuang, chapters 1 to 4."
+quantum,intermediate,3,take,Microsoft Quantum Katas,Exercises from gates to algorithms.
+quantum,intermediate,4,play,Quirk,A drag-and-drop circuit simulator that shows the state.
+quantum,intermediate,5,read,Quantum Computing in the NISQ Era and Beyond,Preskill on what today's machines can and cannot do.
+quantum,intermediate,6,challenge,Grover on real hardware,Run it on the IBM Quantum Platform and compare with the simulator; explain the gap.
+quantum,advanced,1,read,Physics 219: Quantum Computation,Preskill's Caltech notes; the full theory.
+quantum,advanced,2,read,Surface Codes,How error correction is expected to work at scale.
+quantum,advanced,3,read,Quantum Hardware lecture notes,"Circuit QED, photonics and measurement, from Stanford."
+quantum,advanced,4,read,Polynomial-Time Algorithms for Prime Factorization,Shor's paper.
+quantum,advanced,5,take,PennyLane Codebook,Variational and photonic quantum computing.
+quantum,advanced,6,challenge,IBM Quantum Challenge,Enter the next one; submit every problem.
+quantum,advanced,7,apply,Quantum Computing Summer School Fellowship,Los Alamos; a paid research summer.
+space,beginner,1,watch,7 Minutes of Terror,"Entry, descent and landing on Mars, from the engineers."
+space,beginner,2,play,NASA's Eyes,Fly along with every active mission.
+space,beginner,3,take,Kerbal Space Program,Orbital mechanics by crashing; the best intuition builder there is.
+space,beginner,4,take,Orbital Mechanics,An interactive course on orbits and transfers.
+space,beginner,5,build,A Hohmann transfer from Earth to Mars,"Compute the delta-v and the launch window by hand, then check it in KSP."
+space,beginner,6,challenge,Reach orbit in Kerbal Space Program,Fewest parts you can; document the ascent profile and why it works.
+space,intermediate,1,read,Fundamentals of Astrodynamics,"Bate, Mueller and White; the classic."
+space,intermediate,2,take,Satellite Engineering (16.851),MIT's course on designing a spacecraft as a system.
+space,intermediate,3,read,Rocket Propulsion Elements,Sutton and Biblarz; how engines work and why they fail.
+space,intermediate,4,watch,Light Years Ahead | The 1969 Apollo Guidance Computer,Software engineering under the hardest constraints.
+space,intermediate,5,build,A two-body propagator,"Write it, propagate the ISS from a TLE and plot its ground track."
+space,intermediate,6,challenge,NASA Space Apps Challenge,Enter with a team; ship a working entry.
+space,advanced,1,read,NASA Systems Engineering Handbook,How missions are actually run.
+space,advanced,2,take,Fly Your Satellite!,ESA's programme for student-built CubeSats.
+space,advanced,3,watch,how NASA writes space-proof code,The coding rules behind flight software.
+space,advanced,4,read,Starship Is Still Not Understood,Handmer on what full reuse changes.
+space,advanced,5,challenge,Design a 1U CubeSat mission,"Requirements, link budget, power budget and a concept of operations."
+space,advanced,6,apply,NASA internships,The recognised entry point; apply early.
+space,advanced,7,apply,Brooke Owens Fellowship,Paid internships plus mentorship for undergraduate women and gender minorities.
+biotech,beginner,1,take,7.00x Introduction to Biology,Eric Lander's course; molecular biology from the start.
+biotech,beginner,2,watch,Genetic Engineering Will Change Everything Forever,CRISPR in twenty minutes.
+biotech,beginner,3,play,Learn.Genetics,"Genes, cells and heredity, interactively."
+biotech,beginner,4,play,PDB-101,"A molecule of the month, with its structure."
+biotech,beginner,5,build,Annotate a protein in Mol*,"Pick one from the PDB, find its active site and explain what binds there."
+biotech,beginner,6,challenge,Foldit,Solve ten puzzles; write down what the scoring taught you about folding.
+biotech,intermediate,1,read,Molecular Biology of the Cell,The reference text; read the chapters you need as you go.
+biotech,intermediate,2,take,EMBL-EBI Training,Free bioinformatics training from the people who run the databases.
+biotech,intermediate,3,read,A Programmable Dual-RNA-Guided DNA Endonuclease,The CRISPR-Cas9 paper.
+biotech,intermediate,4,take,20.109 Laboratory Fundamentals in Biological Engineering,MIT's wet-lab methods course.
+biotech,intermediate,5,play,AlphaFold Protein Structure Database,Predicted structures for nearly every known protein.
+biotech,intermediate,6,challenge,Design a guide RNA for a gene you choose,Check off-targets with a public tool and justify the choice.
+biotech,advanced,1,read,Highly Accurate Protein Structure Prediction with AlphaFold,How the structure problem was cracked.
+biotech,advanced,2,read,De Novo Design of Protein Structure and Function with RFdiffusion,Designing proteins that never existed.
+biotech,advanced,3,read,A Synthetic Oscillatory Network of Transcriptional Regulators,The repressilator; synthetic biology's first circuit.
+biotech,advanced,4,take,Laboratory courses,Cold Spring Harbor's courses; where techniques are taught by the people who invented them.
+biotech,advanced,5,challenge,Model the repressilator,"Write the ODEs, reproduce the oscillations, then break them."
+biotech,advanced,6,apply,Broad Summer Research Program,A research summer at the Broad.
+neurotech,beginner,1,watch,1. Introduction to the Human Brain,Kanwisher's first lecture.
+neurotech,beginner,2,take,Fundamentals of Neuroscience,"Harvard's course: neurons, circuits, the brain."
+neurotech,beginner,3,play,Neuronify,Wire neurons together and watch them fire.
+neurotech,beginner,4,play,NeuroSims,Classic experiments as simulations.
+neurotech,beginner,5,build,A leaky integrate-and-fire neuron,"Simulate it, drive it with current and plot the f-I curve."
+neurotech,beginner,6,challenge,A spiking network with a tuning curve,Build a small network whose output prefers one input; show the curve.
+neurotech,intermediate,1,take,9.40 Introduction to Neural Computation,MIT's course on how neurons compute.
+neurotech,intermediate,2,read,A Quantitative Description of Membrane Current,Hodgkin and Huxley; the model everything builds on.
+neurotech,intermediate,3,take,Neuromatch Academy Computational Neuroscience,"The open curriculum, with tutorials."
+neurotech,intermediate,4,play,Allen Brain Map,Cell types and connectivity across the mouse and human brain.
+neurotech,intermediate,5,take,OpenBCI documentation,Record your own brain signals.
+neurotech,intermediate,6,challenge,Classify eyes open versus closed from EEG,Use OpenBCI or a public dataset; report accuracy with a held-out test set.
+neurotech,advanced,1,read,An Integrated Brain-Machine Interface Platform with Thousands of Channels,Neuralink's device paper.
+neurotech,advanced,2,read,A High-Performance Speech Neuroprosthesis,Decoding speech from cortex.
+neurotech,advanced,3,read,Millisecond-Timescale Genetically Targeted Optical Control,Optogenetics; the method that opened circuits to experiment.
+neurotech,advanced,4,take,Neurohackademy,A summer school in neuroimaging and data science.
+neurotech,advanced,5,challenge,Decode movement from a public BCI dataset,Build the decoder and report where it fails.
+neurotech,advanced,6,apply,Neuralink internships,"The industry route; hardware, software and neuroscience roles."
+semiconductors,beginner,1,watch,How do Transistors Build into a CPU?,"From a transistor to a processor, animated."
+semiconductors,beginner,2,take,nand2tetris,Build a computer from NAND gates up.
+semiconductors,beginner,3,play,Falstad Circuit Simulator,Draw a circuit and watch the current flow.
+semiconductors,beginner,4,watch,How do CPUs read machine code?,Ben Eater on a breadboard 6502.
+semiconductors,beginner,5,build,A 4-bit adder in Falstad,Then make it ripple; count the gate delays.
+semiconductors,beginner,6,challenge,Build the Hack CPU,Finish nand2tetris part one; run a program on your own CPU.
+semiconductors,intermediate,1,take,6.012 Microelectronic Devices and Circuits,MIT's course on how devices work.
+semiconductors,intermediate,2,read,Cramming More Components onto Integrated Circuits,Moore's 1965 paper.
+semiconductors,intermediate,3,play,Visual6502,Watch the transistors of a real chip switch.
+semiconductors,intermediate,4,take,Zero to ASIC Course,Design a chip with open-source tools.
+semiconductors,intermediate,5,play,Interactive Semiconductor Demos,Band diagrams and junctions you can adjust.
+semiconductors,intermediate,6,challenge,Tiny Tapeout,Submit a design to the next shuttle; get silicon back.
+semiconductors,advanced,1,read,Computer Architecture: A Quantitative Approach,Hennessy and Patterson.
+semiconductors,advanced,2,read,Design of Ion-Implanted MOSFETs,"Dennard scaling, from the source."
+semiconductors,advanced,3,take,Semiconductor Fabrication 101,Purdue with Intel; how fabs work.
+semiconductors,advanced,4,watch,The $200M Machine that Prints Microchips,"EUV lithography, explained."
+semiconductors,advanced,5,watch,TSMC founder Morris Chang,How the foundry model was invented.
+semiconductors,advanced,6,challenge,A cycle-accurate simulator of a pipelined RISC core,Measure instructions per cycle on a benchmark and explain the stalls.
+semiconductors,advanced,7,apply,Cornell NanoScale Facility REU,A research summer in a working cleanroom.
+energy,beginner,1,read,Sustainable Energy Without the Hot Air,MacKay's numbers-first book; still the best start.
+energy,beginner,2,watch,"Arithmetic, Population and Energy",Bartlett on exponential growth.
+energy,beginner,3,take,Understand Energy,Stanford's course on the whole system.
+energy,beginner,4,play,En-ROADS,A climate and energy simulator used in policy rooms.
+energy,beginner,5,build,Your own energy budget,Estimate your use in kWh per day the MacKay way; compare with the national average.
+energy,beginner,6,challenge,Hold warming to 2 °C in En-ROADS,Document the policy set and what each lever cost.
+energy,intermediate,1,take,22.081 Introduction to Sustainable Energy,MIT on the technologies and their limits.
+energy,intermediate,2,read,Detailed Balance Limit of Efficiency of p-n Junction Solar Cells,The Shockley–Queisser limit.
+energy,intermediate,3,play,Fusion Simulator,Confine a plasma yourself.
+energy,intermediate,4,watch,MIT's Pathway to Fusion Energy,Hartwig on high-field magnets and SPARC.
+energy,intermediate,5,build,Compute the Shockley–Queisser limit,"Numerically, from the solar spectrum; plot efficiency against band gap."
+energy,intermediate,6,challenge,Size a solar and battery system for a home,Use real irradiance data; show the trade between array size and storage.
+energy,advanced,1,take,22.01 Introduction to Nuclear Engineering,"MIT's course on fission, fusion and radiation."
+energy,advanced,2,read,Some Criteria for a Power Producing Thermonuclear Reactor,"Lawson's criterion, from the source."
+energy,advanced,3,read,Overview of the SPARC Tokamak,The machine Commonwealth Fusion is building.
+energy,advanced,4,read,Achievement of Target Gain Larger than Unity,Ignition at the National Ignition Facility.
+energy,advanced,5,take,ITER International School,Fusion science at graduate level.
+energy,advanced,6,challenge,Plot the triple product,Compute it for historical machines and place SPARC and ITER on the chart.
+energy,advanced,7,apply,Breakthrough Energy Fellows,Funding and support for energy founders and scientists.
+nanotech,beginner,1,read,There's Plenty of Room at the Bottom,Feynman's 1959 talk; the field's founding text.
+nanotech,beginner,2,watch,What is nanotechnology?,"A short, honest definition."
+nanotech,beginner,3,take,3.091 Introduction to Solid-State Chemistry,MIT's course on why materials behave as they do.
+nanotech,beginner,4,play,DoITPoMS,Cambridge's materials science teaching library.
+nanotech,beginner,5,build,Surface-to-volume ratio as particles shrink,Compute it from a metre to a nanometre; explain what changes at the bottom.
+nanotech,beginner,6,challenge,Explain a material from the Materials Project,Pick one entry and explain its band structure and why it matters.
+nanotech,intermediate,1,take,6.701 Introduction to Nanoelectronics,MIT on electrons in small devices.
+nanotech,intermediate,2,read,Surface Studies by Scanning Tunneling Microscopy,Binnig and Rohrer; seeing atoms.
+nanotech,intermediate,3,take,Nanotechnology: A Maker's Course,"Fabrication and characterisation, hands on."
+nanotech,intermediate,4,play,nanoHUB,Run real simulation tools in the browser.
+nanotech,intermediate,5,read,Electric Field Effect in Atomically Thin Carbon Films,"Graphene, isolated."
+nanotech,intermediate,6,challenge,Simulate a quantum dot on nanoHUB,Report its energy levels and how they move with size.
+nanotech,advanced,1,read,Folding DNA to Create Nanoscale Shapes and Patterns,Rothemund's DNA origami.
+nanotech,advanced,2,read,Helical Microtubules of Graphitic Carbon,Iijima's carbon nanotubes.
+nanotech,advanced,3,take,Technology and Characterization at the Nanoscale Short,Cornell's cleanroom course.
+nanotech,advanced,4,watch,Finding the Missing Memristor,Williams on a device predicted before it was found.
+nanotech,advanced,5,read,Engines of Creation,Drexler's book; the long view.
+nanotech,advanced,6,challenge,Design a DNA origami shape,Lay it out in caDNAno and document the staple strategy.
+nanotech,advanced,7,apply,Cornell NanoScale Facility REU,A research summer in the cleanroom.

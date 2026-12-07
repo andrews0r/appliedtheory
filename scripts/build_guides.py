@@ -15,6 +15,8 @@ Called from build_pages.py; returns the URLs it wrote for the sitemap and llms.t
 from __future__ import annotations
 
 import json
+import sys
+import re
 import pathlib
 
 SITE = pathlib.Path(__file__).resolve().parent.parent
@@ -153,9 +155,94 @@ def list_ld(name, url, items, kind="Course"):
             "itemListElement": [{"@type": "ListItem", "position": n + 1, "item": {"@type": kind, "name": i["name"], "url": i.get("url") or url, "provider": {"@type": "Organization", "name": i["provider"]}, "description": i.get("note", "")}} for n, i in enumerate(items)]}
 
 
+LEVELS = [("beginner", "Beginner", "First contact: build intuition and one working thing."),
+          ("intermediate", "Intermediate", "The canonical course, the founding paper, a real project."),
+          ("advanced", "Advanced", "Research-level reading, a serious challenge, and the way in.")]
+KIND_LABEL = {"watch": "Watch", "take": "Take", "play": "Play", "read": "Read", "build": "Build", "challenge": "Challenge", "apply": "Apply"}
+
+
+def _norm(s):
+    return re.sub(r"\s+", " ", re.sub(r"[‘’“”]", "'", str(s or "")).replace("–", "-").replace("—", "-").lower()).strip()
+
+
+def load_curriculum():
+    import csv
+    path = DATA / "curriculum.csv"
+    if not path.exists():
+        return {}
+    out = {}
+    for r in csv.DictReader(path.open(encoding="utf-8")):
+        out.setdefault(r["field"], {}).setdefault(r["level"], []).append(r)
+    return out
+
+
+def resolve_step(step, slug, videos, progs, lib):
+    """Turn a curriculum row into {title, href, by, external}. Links come from the catalogue, matched by name."""
+    ref = _norm(step["ref"])
+    kind = step["kind"]
+    if kind in ("build", "challenge"):
+        return {"title": step["ref"], "href": "", "by": "", "external": False}
+    pools = {
+        "watch": [({"title": v["title"], "href": f"/videos/#/w/{v['id']}?p={slug}", "by": v.get("channel", ""), "external": False}) for v in videos["videos"] if slug in v["directions"]],
+        "take": [({"title": c["name"], "href": c.get("url", ""), "by": c.get("provider", ""), "external": True}) for c in progs["courses"] + progs["programs"]]
+                + [({"title": e["name"], "href": e.get("url", ""), "by": e.get("by", ""), "external": True}) for e in lib.get("explainers", []) if e.get("kind") == "Course"],
+        "play": [({"title": e["name"], "href": e.get("url", ""), "by": e.get("by", ""), "external": True}) for e in lib.get("explainers", [])],
+        "read": [({"title": r["name"], "href": r.get("url", ""), "by": r.get("authors", ""), "external": True}) for r in lib.get("research", [])],
+        "apply": [({"title": c["name"], "href": c.get("url", ""), "by": c.get("provider", ""), "external": True}) for c in progs["programs"] + progs["courses"]],
+    }
+    order = [kind] + [k for k in pools if k != kind]
+    for k in order:
+        for cand in pools[k]:
+            if ref in _norm(cand["title"]):
+                return cand
+    print(f"curriculum: no match for {slug}/{step['level']} {kind} '{step['ref']}'", file=sys.stderr)
+    return {"title": step["ref"], "href": "", "by": "", "external": False}
+
+
+def curriculum_html(slug, cur, videos, progs, lib):
+    if not cur:
+        return "", 0
+    total = sum(len(cur.get(lv, [])) for lv, _, _ in LEVELS)
+    chips = "".join(f'<a class="chip small{" active" if lv == "all" else ""}" href="#level={lv}" data-level="{lv}">{name}</a>'
+                    for lv, name in [("all", "All levels")] + [(lv, nm) for lv, nm, _ in LEVELS])
+    html = [f'<div class="cur-top"><nav class="chips cur-levels" aria-label="Level">{chips}</nav>'
+            f'<span class="cur-progress"><b data-done>0</b> of {total} done · <button type="button" data-reset>reset</button></span></div>']
+    for lv, name, line in LEVELS:
+        steps = cur.get(lv, [])
+        if not steps:
+            continue
+        html.append(f'<section class="cur-level" data-level="{lv}"><h2>{name} <span>{len(steps)} steps · {esc(line)}</span></h2><ol class="cur-steps">')
+        for st in steps:
+            r = resolve_step(st, slug, videos, progs, lib)
+            sid = f"{slug}-{lv}-{st['step']}"
+            ext = ' target="_blank" rel="noopener"' if r["external"] else ""
+            title = f'<a href="{esc(r["href"])}"{ext}>{esc(r["title"])}</a>' if r["href"] else f'<span class="plain">{esc(r["title"])}</span>'
+            by = f'<span class="by">{esc(r["by"])}</span>' if r["by"] else ""
+            html.append(f'<li class="cur-step kind-{st["kind"]}" data-id="{sid}"><label class="tick"><input type="checkbox" aria-label="Done"></label>'
+                        f'<span class="tag">{KIND_LABEL.get(st["kind"], st["kind"])}</span><div class="what">{title}{by}<p>{esc(st["note"])}</p></div></li>')
+        html.append("</ol></section>")
+    return "".join(html), total
+
+
+CUR_JS = """<script>(function(){var slug=document.body.getAttribute('data-field')||'';var key='fc-curriculum-'+slug;var done={};try{done=JSON.parse(localStorage.getItem(key)||'{}')}catch(e){}
+var steps=document.querySelectorAll('.cur-step');var out=document.querySelector('[data-done]');
+function save(){try{localStorage.setItem(key,JSON.stringify(done))}catch(e){}}
+function paint(){var n=0;steps.forEach(function(li){var d=!!done[li.getAttribute('data-id')];li.classList.toggle('done',d);li.querySelector('input').checked=d;if(d)n++});if(out)out.textContent=n}
+steps.forEach(function(li){li.querySelector('input').addEventListener('change',function(e){var id=li.getAttribute('data-id');if(e.target.checked)done[id]=1;else delete done[id];save();paint()})});
+var reset=document.querySelector('[data-reset]');if(reset)reset.addEventListener('click',function(){done={};save();paint()});
+var chips=document.querySelectorAll('.cur-levels .chip');function level(lv){chips.forEach(function(c){c.classList.toggle('active',c.getAttribute('data-level')===lv)});document.querySelectorAll('.cur-level').forEach(function(s){s.hidden=lv!=='all'&&s.getAttribute('data-level')!==lv})}
+chips.forEach(function(c){c.addEventListener('click',function(e){e.preventDefault();var lv=c.getAttribute('data-level');history.replaceState(null,'',lv==='all'?location.pathname:'#level='+lv);level(lv)})});
+var m=(location.hash||'').match(/level=(\\w+)/);level(m?m[1]:'all');paint()})();</script>"""
+
+
 def main():
     videos = json.loads((DATA / "videos.json").read_text())
     progs = json.loads((DATA / "programs.json").read_text())
+    try:
+        lib = json.loads((DATA / "library.json").read_text())
+    except Exception:  # noqa: BLE001
+        lib = {}
+    curricula = load_curriculum()
     fields = [d for d in videos["directions"] if d["slug"] in FIELD_GUIDE]
     by_score = lambda xs: sorted(xs, key=lambda i: -i.get("score", 0))
     urls, llms = [], []
@@ -170,31 +257,26 @@ def main():
         url = f"{BASE}/learn/{slug}/"
         title = f"{g['q']} · {NAME}"
         desc = g["intro"][:155].rsplit(" ", 1)[0] + "…"
+        cur_html, cur_total = curriculum_html(slug, curricula.get(slug, {}), videos, progs, lib)
+        n_videos = sum(1 for v in videos['videos'] if slug in v['directions'])
         body = brand_nav() + f"""
           <h1>{esc(g['q'])}</h1>
           <p class="lede">{esc(g['intro'])}</p>
-          <h2>Where to start</h2>
-          <p>{esc(g['start'])}</p>
-          <h2>The most watched lectures and talks</h2>
-          <ul class="vlist">{"".join(f'<li><a href="/videos/#/w/{v["id"]}?p={slug}"><img loading="lazy" src="https://i.ytimg.com/vi/{v["id"]}/mqdefault.jpg" alt=""></a><div><h3 style="font-size:15px;margin:0 0 4px"><a href="/videos/#/w/{v["id"]}?p={slug}">{esc(v["title"])}</a></h3><div class="meta">{esc(v["channel"])} · {v["views"]:,} views</div></div></li>' for v in vids)}</ul>
-          <p><a href="/p/{slug}/">All {sum(1 for v in videos['videos'] if slug in v['directions'])} {esc(d['name'].lower())} videos</a> · <a href="/videos/#/tv?p={slug}">watch in TV mode</a></p>
-          <h2>Courses worth your time</h2>
-          {table([course_row(i) for i in courses[:10]], ["Course", "Provider", "Format", "About"])}
-          <p><a href="/programs/#f={slug}&fmt=Course">All {len(courses)} {esc(d['label'].lower())} courses</a></p>
-          <h2>Programs that take you into the field</h2>
-          {table([course_row(i) for i in programs[:10]], ["Program", "Provider", "Format", "About"])}
-          <p><a href="/programs/{slug}/">All {len(programs)} {esc(d['label'].lower())} programs</a> · <a href="/programs/#f={slug}">filter them in the app</a> · <a href="/programs/#view=ranked">programs ranked by founder outcomes</a></p>
-          <h2>Questions people ask before starting</h2>
+          <p class="cur-start"><b>Where to start.</b> {esc(g['start'])}</p>
+          {cur_html}
+          <h2 class="cur-h2">Everything in {esc(d['name'].lower())}</h2>
+          <p class="cur-all"><a href="/videos/#/p/{slug}">{n_videos} videos</a> · <a href="/videos/#/tv?p={slug}">TV mode</a> · <a href="/explainers/#f={slug}">explainers</a> · <a href="/programs/#f={slug}&fmt=Course">{len(courses)} courses</a> · <a href="/programs/#f={slug}">{len(programs)} programs</a> · <a href="/research/#f={slug}">research</a> · <a href="/people/#f={slug}">people</a> · <a href="/programs/#view=ranked">ranked by founder outcomes</a></p>
+          <h2 class="cur-h2">Questions people ask before starting</h2>
           {"".join(f"<h3 id='q{n}' style='font-size:15px;margin:14px 0 4px'>{esc(q)}</h3><p>{esc(a)}</p>" for n, (q, a) in enumerate(g['faq'], 1))}
-          <h2>How this list is made</h2>
-          <p>{NAME} is a curated subset of YouTube and of the public program lists, not a search engine: every video is a lecture, talk, explainer or interview from a listed organization, a company building the field, or a link Hacker News readers kept sharing; courses and programs come from a research pass across four sources, merged and ranked by agreement, format and provider standing. <a href="/about/">How it is built</a>.</p>
+          <h2 class="cur-h2">How this page is made</h2>
+          <p>The curriculum is hand-written: {cur_total} steps in three levels, each one a resource already in the catalogue or a task you can finish and show. Your ticks stay in this browser. {NAME} is a curated subset of YouTube and of the public program lists, not a search engine: every video is a lecture, talk, explainer or interview from a listed organization, a company building the field, or a link Hacker News readers kept sharing. <a href="/about/">How it is built</a>.</p>
           <p class="lede"><a href="/">{NAME} home</a> · <a href="/learn/">All fields</a></p>
-        """
+        """ + CUR_JS
         ld = {"@type": "FAQPage", "name": title, "url": url, "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in [(g["q"], g["start"])] + g["faq"]]}
         out = SITE / "learn" / slug / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(shell(title, desc, url, body, ld, [(NAME, BASE + "/"), ("Learn", BASE + "/learn/"), (d["name"], url)]))
+        out.write_text(shell(title, desc, url, body, ld, [(NAME, BASE + "/"), ("Learn", BASE + "/learn/"), (d["name"], url)]).replace("<body>", f'<body data-field="{slug}">', 1))
         urls.append((url, "weekly", "0.9"))
         llms.append(f"- [{g['q']}]({url}): where to start, the best lectures, courses and programs, and the questions people ask")
 
