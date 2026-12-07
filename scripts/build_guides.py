@@ -158,7 +158,16 @@ def list_ld(name, url, items, kind="Course"):
 LEVELS = [("beginner", "Beginner", "First contact: build intuition and one working thing."),
           ("intermediate", "Intermediate", "The canonical course, the founding paper, a real project."),
           ("advanced", "Advanced", "Research-level reading, a serious challenge, and the way in.")]
-KIND_LABEL = {"watch": "Watch", "take": "Take", "play": "Play", "read": "Read", "build": "Build", "challenge": "Challenge", "apply": "Apply"}
+KIND_LABEL = {"watch": "Watch", "take": "Take", "play": "Play", "read": "Read", "follow": "Follow", "build": "Build", "challenge": "Challenge", "apply": "Apply", "join": "Join", "attend": "Attend"}
+STEP_URLS = {  # catalogue entries that carry no URL of their own
+    "Cirq tutorials": "https://quantumai.google/cirq",
+    "Theoretical Neuroscience": "https://mitpress.mit.edu/9780262541855/theoretical-neuroscience/",
+    "Digital Design and Computer Architecture": "https://pages.hmc.edu/harris/ddca/",
+    "Spacecraft Systems Engineering": "https://www.wiley.com/en-us/Spacecraft+Systems+Engineering%2C+4th+Edition-p-9780470750124",
+    "Orekit space flight dynamics library": "https://www.orekit.org/",
+    "caDNAno": "https://cadnano.org/",
+}
+COMMUNITY_URL = "https://x.com/andrewsor_"  # where "Join the community" points until there is a home of its own
 
 
 def _norm(s):
@@ -180,8 +189,6 @@ def resolve_step(step, slug, videos, progs, lib):
     """Turn a curriculum row into {title, href, by, external}. Links come from the catalogue, matched by name."""
     ref = _norm(step["ref"])
     kind = step["kind"]
-    if kind in ("build", "challenge"):
-        return {"title": step["ref"], "href": "", "by": "", "external": False}
     pools = {
         "watch": [({"title": v["title"], "href": f"/videos/#/w/{v['id']}?p={slug}", "by": v.get("channel", ""), "external": False}) for v in videos["videos"] if slug in v["directions"]],
         "take": [({"title": c["name"], "href": c.get("url", ""), "by": c.get("provider", ""), "external": True}) for c in progs["courses"] + progs["programs"]]
@@ -189,13 +196,25 @@ def resolve_step(step, slug, videos, progs, lib):
         "play": [({"title": e["name"], "href": e.get("url", ""), "by": e.get("by", ""), "external": True}) for e in lib.get("explainers", [])],
         "read": [({"title": r["name"], "href": r.get("url", ""), "by": r.get("authors", ""), "external": True}) for r in lib.get("research", [])],
         "apply": [({"title": c["name"], "href": c.get("url", ""), "by": c.get("provider", ""), "external": True}) for c in progs["programs"] + progs["courses"]],
+        "follow": [({"title": h["name"], "href": h.get("url", ""), "by": h.get("org", "") or h.get("role", ""), "external": True}) for h in lib.get("people", [])],
     }
-    order = [kind] + [k for k in pools if k != kind]
-    for k in order:
-        for cand in pools[k]:
-            if ref in _norm(cand["title"]):
-                return cand
-    print(f"curriculum: no match for {slug}/{step['level']} {kind} '{step['ref']}'", file=sys.stderr)
+    pools["join"] = pools["attend"] = pools["apply"]
+    task = kind in ("build", "challenge")
+    order = [kind] if task else [kind] + [k for k in pools if k != kind]
+    if task:
+        order = ["apply", "play", "take"]  # a task links only when it names a catalogue entry outright (Tiny Tapeout, Foldit, a competition)
+    def finish(cand):
+        if not cand["href"]:
+            cand = dict(cand, href=STEP_URLS.get(step["ref"], ""), external=True)
+        return cand if not task else {"title": step["ref"], "href": cand["href"], "by": cand["by"], "external": cand["external"]}
+    for exact in (True, False):  # an exact name wins over a longer title that merely contains it
+        for k in order:
+            for cand in pools[k]:
+                t = _norm(cand["title"])
+                if (t == ref) if exact else (ref in t):
+                    return finish(cand)
+    if not task:
+        print(f"curriculum: no match for {slug}/{step['level']} {kind} '{step['ref']}'", file=sys.stderr)
     return {"title": step["ref"], "href": "", "by": "", "external": False}
 
 
@@ -264,6 +283,7 @@ def main():
           <p class="lede">{esc(g['intro'])}</p>
           <p class="cur-start"><b>Where to start.</b> {esc(g['start'])}</p>
           {cur_html}
+          <div class="cur-community"><div><b>Learn with others.</b> A cohort working through this list, with people a level ahead of you.</div><a class="cur-join" href="{COMMUNITY_URL}" target="_blank" rel="noopener">Join the community →</a></div>
           <h2 class="cur-h2">Everything in {esc(d['name'].lower())}</h2>
           <p class="cur-all"><a href="/videos/#/p/{slug}">{n_videos} videos</a> · <a href="/videos/#/tv?p={slug}">TV mode</a> · <a href="/explainers/#f={slug}">explainers</a> · <a href="/programs/#f={slug}&fmt=Course">{len(courses)} courses</a> · <a href="/programs/#f={slug}">{len(programs)} programs</a> · <a href="/research/#f={slug}">research</a> · <a href="/people/#f={slug}">people</a> · <a href="/programs/#view=ranked">ranked by founder outcomes</a></p>
           <h2 class="cur-h2">Questions people ask before starting</h2>

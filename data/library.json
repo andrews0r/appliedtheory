@@ -4085,6 +4085,139 @@
 "source": "editorial"
 },
 {
+"id": "ai-training-compute-optimal-large-language-models",
+"name": "Training Compute-Optimal Large Language Models",
+"authors": "Hoffmann et al.",
+"year": 2022,
+"kind": "Paper",
+"kinds": [
+"Paper"
+],
+"field": "ai",
+"fields": [
+"ai"
+],
+"url": "https://arxiv.org/abs/2203.15556",
+"domain": "arxiv.org",
+"note": "Chinchilla: for a fixed compute budget, model size and data should scale together; reset how labs size training runs",
+"rank": 16,
+"source": "editorial"
+},
+{
+"id": "ai-proximal-policy-optimization-algorithms",
+"name": "Proximal Policy Optimization Algorithms",
+"authors": "Schulman et al.",
+"year": 2017,
+"kind": "Paper",
+"kinds": [
+"Paper"
+],
+"field": "ai",
+"fields": [
+"ai"
+],
+"url": "https://arxiv.org/abs/1707.06347",
+"domain": "arxiv.org",
+"note": "PPO: the policy-gradient method behind most RL and RLHF training since",
+"rank": 17,
+"source": "editorial"
+},
+{
+"id": "ai-playing-atari-with-deep-reinforcement-learning",
+"name": "Playing Atari with Deep Reinforcement Learning",
+"authors": "Mnih et al.",
+"year": 2013,
+"kind": "Paper",
+"kinds": [
+"Paper"
+],
+"field": "ai",
+"fields": [
+"ai"
+],
+"url": "https://arxiv.org/abs/1312.5602",
+"domain": "arxiv.org",
+"note": "DQN: the first deep network to learn control from pixels; the start of deep RL",
+"rank": 18,
+"source": "editorial"
+},
+{
+"id": "ai-mastering-the-game-of-go-with-deep-neural-networks-and-tree-",
+"name": "Mastering the Game of Go with Deep Neural Networks and Tree Search",
+"authors": "Silver et al.",
+"year": 2016,
+"kind": "Paper",
+"kinds": [
+"Paper"
+],
+"field": "ai",
+"fields": [
+"ai"
+],
+"url": "https://www.nature.com/articles/nature16961",
+"domain": "nature.com",
+"note": "AlphaGo: search plus learned value and policy networks; the result that made deep RL a field",
+"rank": 19,
+"source": "editorial"
+},
+{
+"id": "ai-an-image-is-worth-16x16-words",
+"name": "An Image is Worth 16x16 Words",
+"authors": "Dosovitskiy et al.",
+"year": 2020,
+"kind": "Paper",
+"kinds": [
+"Paper"
+],
+"field": "ai",
+"fields": [
+"ai"
+],
+"url": "https://arxiv.org/abs/2010.11929",
+"domain": "arxiv.org",
+"note": "The Vision Transformer: patches as tokens, and the end of convolution as a default",
+"rank": 20,
+"source": "editorial"
+},
+{
+"id": "ai-toy-models-of-superposition",
+"name": "Toy Models of Superposition",
+"authors": "Elhage et al.",
+"year": 2022,
+"kind": "Paper",
+"kinds": [
+"Paper"
+],
+"field": "ai",
+"fields": [
+"ai"
+],
+"url": "https://transformer-circuits.pub/2022/toy_model/index.html",
+"domain": "transformer-circuits.pub",
+"note": "Why networks pack more features than they have neurons; the paper that set up mechanistic interpretability's agenda",
+"rank": 21,
+"source": "editorial"
+},
+{
+"id": "ai-zoom-in-an-introduction-to-circuits",
+"name": "Zoom In: An Introduction to Circuits",
+"authors": "Olah et al.",
+"year": 2020,
+"kind": "Essay",
+"kinds": [
+"Essay"
+],
+"field": "ai",
+"fields": [
+"ai"
+],
+"url": "https://distill.pub/2020/circuits/zoom-in/",
+"domain": "distill.pub",
+"note": "Features and circuits as the units of understanding a network; the manifesto of interpretability",
+"rank": 22,
+"source": "editorial"
+},
+{
 "id": "ai-hn-deepseek-r1-incentivizing-reasoning-capability-in-llms-via-r",
 "name": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
 "authors": "DeepSeek-AI et al.",
@@ -4100,7 +4233,7 @@
 "url": "https://arxiv.org/abs/2501.12948",
 "domain": "arxiv.org",
 "note": "",
-"rank": 16,
+"rank": 23,
 "source": "hn",
 "hn_points": 1351,
 "hn_comments": 1056,
@@ -4123,7 +4256,7 @@
 "url": "https://arxiv.org/abs/2402.17764",
 "domain": "arxiv.org",
 "note": "",
-"rank": 17,
+"rank": 24,
 "source": "hn",
 "hn_points": 1040,
 "hn_comments": 447,
@@ -4146,7 +4279,7 @@
 "url": "https://arxiv.org/abs/2506.17298",
 "domain": "arxiv.org",
 "note": "",
-"rank": 18,
+"rank": 25,
 "source": "hn",
 "hn_points": 576,
 "hn_comments": 242,
@@ -4169,7 +4302,7 @@
 "url": "https://arxiv.org/abs/2410.05258",
 "domain": "arxiv.org",
 "note": "",
-"rank": 19,
+"rank": 26,
 "source": "hn",
 "hn_points": 562,
 "hn_comments": 177,
@@ -4192,7 +4325,7 @@
 "url": "https://arxiv.org/abs/1712.01815",
 "domain": "arxiv.org",
 "note": "",
-"rank": 20,
+"rank": 27,
 "source": "hn",
 "hn_points": 539,
 "hn_comments": 270,
@@ -4215,7 +4348,7 @@
 "url": "https://arxiv.org/abs/2610.18861",
 "domain": "arxiv.org",
 "note": "",
-"rank": 21,
+"rank": 28,
 "source": "hn",
 "hn_points": 520,
 "hn_comments": 239,
@@ -4238,7 +4371,7 @@
 "url": "https://www.nature.com/articles/s41586-022-05172-4",
 "domain": "nature.com",
 "note": "",
-"rank": 22,
+"rank": 29,
 "source": "hn",
 "hn_points": 518,
 "hn_comments": 111,
@@ -4261,7 +4394,7 @@
 "url": "https://arxiv.org/abs/2611.21885",
 "domain": "arxiv.org",
 "note": "",
-"rank": 23,
+"rank": 30,
 "source": "hn",
 "hn_points": 490,
 "hn_comments": 144,
@@ -4284,7 +4417,7 @@
 "url": "https://arxiv.org/abs/2503.02113",
 "domain": "arxiv.org",
 "note": "",
-"rank": 24,
+"rank": 31,
 "source": "hn",
 "hn_points": 485,
 "hn_comments": 126,
@@ -4307,7 +4440,7 @@
 "url": "https://arxiv.org/abs/2604.15597",
 "domain": "arxiv.org",
 "note": "",
-"rank": 25,
+"rank": 32,
 "source": "hn",
 "hn_points": 479,
 "hn_comments": 201,
@@ -4330,7 +4463,7 @@
 "url": "https://arxiv.org/abs/2205.01068",
 "domain": "arxiv.org",
 "note": "",
-"rank": 26,
+"rank": 33,
 "source": "hn",
 "hn_points": 461,
 "hn_comments": 224,
@@ -4353,7 +4486,7 @@
 "url": "https://arxiv.org/abs/2502.18394",
 "domain": "arxiv.org",
 "note": "",
-"rank": 27,
+"rank": 34,
 "source": "hn",
 "hn_points": 456,
 "hn_comments": 168,
@@ -4376,7 +4509,7 @@
 "url": "https://arxiv.org/abs/2310.20360",
 "domain": "arxiv.org",
 "note": "",
-"rank": 28,
+"rank": 35,
 "source": "hn",
 "hn_points": 450,
 "hn_comments": 154,
@@ -4399,7 +4532,7 @@
 "url": "https://arxiv.org/abs/2005.14165",
 "domain": "arxiv.org",
 "note": "",
-"rank": 29,
+"rank": 36,
 "source": "hn",
 "hn_points": 431,
 "hn_comments": 201,
@@ -4422,7 +4555,7 @@
 "url": "https://www.arxiv.org/pdf/2508.06471",
 "domain": "arxiv.org",
 "note": "",
-"rank": 30,
+"rank": 37,
 "source": "hn",
 "hn_points": 417,
 "hn_comments": 83,
@@ -4445,7 +4578,7 @@
 "url": "https://arxiv.org/abs/2206.13446",
 "domain": "arxiv.org",
 "note": "",
-"rank": 31,
+"rank": 38,
 "source": "hn",
 "hn_points": 413,
 "hn_comments": 58,
@@ -4468,7 +4601,7 @@
 "url": "https://arxiv.org/abs/2504.11651",
 "domain": "arxiv.org",
 "note": "",
-"rank": 32,
+"rank": 39,
 "source": "hn",
 "hn_points": 411,
 "hn_comments": 117,
@@ -4491,7 +4624,7 @@
 "url": "https://arxiv.org/abs/2012.00152",
 "domain": "arxiv.org",
 "note": "",
-"rank": 33,
+"rank": 40,
 "source": "hn",
 "hn_points": 406,
 "hn_comments": 107,
@@ -4514,7 +4647,7 @@
 "url": "https://arxiv.org/abs/2605.29713",
 "domain": "arxiv.org",
 "note": "",
-"rank": 34,
+"rank": 41,
 "source": "hn",
 "hn_points": 399,
 "hn_comments": 60,
@@ -4537,7 +4670,7 @@
 "url": "https://arxiv.org/abs/2609.03344",
 "domain": "arxiv.org",
 "note": "",
-"rank": 35,
+"rank": 42,
 "source": "hn",
 "hn_points": 398,
 "hn_comments": 256,

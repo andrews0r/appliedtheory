@@ -31241,6 +31241,38 @@
    "kinds": [
     "Online course"
    ]
+  },
+  {
+   "id": "semiconductors-self-study-hdlbits",
+   "name": "HDLBits",
+   "provider": "HDLBits",
+   "field": "semiconductors",
+   "format": "Self-study",
+   "fmt": "Course",
+   "section": "courses",
+   "url": "https://hdlbits.01xz.net/",
+   "domain": "hdlbits.01xz.net",
+   "logo": "",
+   "rank": 2,
+   "sources": 1,
+   "cost": "free",
+   "score": 20.4,
+   "level": "",
+   "access": "Free",
+   "selectivity": "open",
+   "note": "Verilog practice problems with instant checking, from gates to finite state machines; the fastest way to get fluent in hardware description",
+   "mode": "online",
+   "mode_src": "format",
+   "kind": "Self-study",
+   "fields": [
+    "semiconductors"
+   ],
+   "fmts": [
+    "Course"
+   ],
+   "kinds": [
+    "Self-study"
+   ]
   }
  ],
  "programs": [
