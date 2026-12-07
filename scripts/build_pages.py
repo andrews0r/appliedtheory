@@ -208,6 +208,26 @@ def main():
             from build_guides import FIELD_GUIDE
         except Exception:  # noqa: BLE001
             FIELD_GUIDE = {}
+        def picks(slug):
+            """One named pick per kind for a field: most-watched video, top course, program, paper, explainer and person."""
+            out = []
+            vs = [v for v in videos if slug in v["directions"]]
+            if vs:
+                hn = [v for v in vs if v.get("hn")]  # lectures HN keeps linking beat view counts, which favour promos
+                v = max(hn, key=lambda x: (x["hn"].get("mentions", 0), x.get("views", 0))) if hn else max(vs, key=lambda x: x.get("views", 0))
+                out.append({"kind": "Video", "name": v["title"], "by": v.get("channel", ""), "href": f"/videos/#/w/{v['id']}?p={slug}"})
+            for key, kind in (("courses", "Course"), ("programs", "Program")):
+                cs = [c for c in progs[key] if slug in c.get("fields", [c["field"]])]
+                own = [c for c in cs if len(c.get("fields", [1])) <= 2]  # field-specific beats YC and the big fellowships listed everywhere
+                if cs:
+                    c = max(own or cs, key=lambda x: x.get("score") or 0)
+                    out.append({"kind": kind, "name": c["name"], "by": c.get("provider", ""), "href": c.get("url", "")})
+            for key, kind, by in (("research", "Paper", "authors"), ("explainers", "Explainer", "by"), ("people", "Person", "org")):
+                items = [i for i in lib.get(key, []) if slug in i.get("fields", [i.get("field")])]
+                if items:
+                    i = min(items, key=lambda x: x.get("rank", 9999))
+                    out.append({"kind": i.get("kind", kind) if key == "research" else kind, "name": i["name"], "by": i.get(by, ""), "href": i.get("url", "")})
+            return out
         home = {
             "fields": [{"slug": d["slug"], "label": d["label"], "name": d["name"],
                         "videos": sum(1 for v in videos if d["slug"] in v["directions"]),
@@ -215,7 +235,8 @@ def main():
                         "programs": sum(1 for c in progs["courses"] + progs["programs"] if d["slug"] in c.get("fields", [c["field"]])),
                         "research": lib_count("research", d["slug"]), "people": lib_count("people", d["slug"]), "explainers": lib_count("explainers", d["slug"]),
                         "q": FIELD_GUIDE.get(d["slug"], {}).get("q", ""),
-                        "faq": [q for q, _ in FIELD_GUIDE.get(d["slug"], {}).get("faq", [])]}
+                        "faq": [q for q, _ in FIELD_GUIDE.get(d["slug"], {}).get("faq", [])],
+                        "start": FIELD_GUIDE.get(d["slug"], {}).get("start", ""), "picks": picks(d["slug"])}
                        for d in dirs if d["slug"] not in ("startup", "theory")],
             "totals": {"videos": len(videos), "courses": len(progs["courses"]), "programs": len(progs["courses"]) + len(progs["programs"]), "ranked": len(progs["ranked"]), **lib_n,
                        "hn": sum(1 for v in videos if v.get("hn")), "builders": sum(1 for v in videos if v.get("leader")),

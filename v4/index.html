@@ -41,6 +41,8 @@
   .ch-head .n { font-family: var(--mono); font-size: 12px; color: var(--ink-2); }
   .ch-head .t { font-size: 18px; font-weight: 600; letter-spacing: -.2px; transition: color .12s; }
   .ch-head .s { font-family: var(--mono); font-size: 11px; letter-spacing: .03em; color: var(--ink-3); white-space: nowrap; }
+  .ch-head .s a { color: var(--ink-3); }
+  .ch-head .s a:hover { color: var(--ink); }
   .ch-head .s i { font-style: normal; color: var(--ink-2); }
   .ch-head .tg { width: 14px; height: 14px; border: 1.2px solid var(--ink); border-radius: 3px; position: relative; justify-self: end; align-self: center; }
   .ch-head .tg::before { content: ""; position: absolute; left: 3px; right: 3px; top: 50%; height: 1.2px; background: var(--ink); }
@@ -53,9 +55,15 @@
   .ch-body .c { font-family: var(--mono); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-3); white-space: nowrap; }
   .ch-body li.soon a { color: var(--ink-3); }
   .ch-body li.soon .c { color: var(--cardinal); }
-  .ch-body .sources { display: flex; flex-wrap: wrap; gap: 2px 0; padding: 10px 0 0 32px; }
-  .ch-body .sources .chip.small { height: 28px; font-size: 11px; }
-  .ch-body .sources .chip span { color: var(--ink-3); opacity: 1; margin-left: 6px; }
+  .ch-body .start { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 0 12px; padding: 2px 0 10px; }
+  .ch-body .start p { grid-column: 2; margin: 0; font-size: 14px; line-height: 1.55; color: var(--ink-2); max-width: 62ch; }
+  .ch-body .start p a { color: var(--ink); font-family: var(--mono); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; margin-left: 8px; white-space: nowrap; }
+  .ch-body .start p a:hover { color: var(--cardinal); }
+  .ch-body li.e .by { color: var(--ink-3); font-weight: 400; }
+  .ch-body li.e .by::before { content: " — "; }
+  .ch-body .more { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 0 12px; padding: 10px 0 0; font-family: var(--mono); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-3); }
+  .ch-body .more span { grid-column: 2; display: flex; flex-wrap: wrap; gap: 4px 14px; }
+  .ch-body .more a:hover { color: var(--ink); }
 
   .foot { padding: 18px 24px 26px; display: flex; gap: 18px; flex-wrap: wrap; justify-content: space-between; font-family: var(--mono); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-3); }
   .foot a { color: var(--ink-2); }
@@ -74,7 +82,7 @@
     .ch-head { grid-template-columns: 34px minmax(0, 1fr) 20px; padding: 13px 0; }
     .ch-head .t { font-size: 16px; }
     .ch-body li a { grid-template-columns: 34px minmax(0, 1fr) auto; font-size: 14px; }
-    .ch-body .sources { padding-left: 0; }
+    .ch-body .start, .ch-body .more { grid-template-columns: 34px minmax(0, 1fr); }
   }
 </style>
 </head>
@@ -106,22 +114,25 @@
   var H = window.FC_HOME || { fields: [], totals: {} }, T = H.totals || {};
   var n = function (x) { return (x || 0).toLocaleString(); };
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
-  var item = function (num, label, href, tail, cls, ext) {
-    return '<li class="e' + (cls ? ' ' + cls : '') + '"><a href="' + href + '"' + (ext ? ' target="_blank" rel="noopener"' : '') + '><span class="n">' + num + '</span><span>' + esc(label) + '</span><span class="c">' + (tail || '') + '</span></a></li>';
+  var item = function (num, label, href, tail, cls, ext, by) {
+    return '<li class="e' + (cls ? ' ' + cls : '') + '"><a href="' + href + '"' + (ext ? ' target="_blank" rel="noopener"' : '') + '><span class="n">' + num + '</span><span>' + esc(label) + (by ? '<span class="by">' + esc(by) + '</span>' : '') + '</span><span class="c">' + (tail || '') + '</span></a></li>';
   };
-  var chip = function (label, href, count) { return '<a class="chip small" href="' + href + '">' + label + (count ? '<span>' + n(count) + '</span>' : '') + '</a>'; };
-  var chapter = function (id, num, title, summary, items, sources) {
+  var chapter = function (id, num, title, summary, body) {
     return '<section class="ch closed" id="' + id + '"><button class="ch-head" type="button" aria-expanded="false"><span class="n">' + num + '.</span><span class="t">' + esc(title) + '</span>' +
-      (summary ? '<span class="s">' + summary + '</span>' : '') + '<span class="tg" aria-hidden="true"></span></button><ul class="ch-body">' + items.join('') + (sources ? '<li class="sources">' + sources + '</li>' : '') + '</ul></section>';
+      (summary ? '<span class="s">' + summary + '</span>' : '') + '<span class="tg" aria-hidden="true"></span></button><ul class="ch-body">' + body + '</ul></section>';
   };
   var html = '';
   H.fields.forEach(function (f, i) {
-    var k = i + 1, s = f.slug, items = [];
-    items.push(item(k + '.1', f.q || ('How do I learn ' + f.name + '?'), '/learn/' + s + '/', 'Guide →'));
-    (f.faq || []).forEach(function (q, j) { items.push(item(k + '.' + (j + 2), q, '/learn/' + s + '/#q' + (j + 1), '')); });
-    var summary = '<i>' + n(f.videos) + '</i> vid · <i>' + n(f.explainers) + '</i> expl · <i>' + n(f.programs) + '</i> prog · <i>' + n(f.research) + '</i> res · <i>' + n(f.people) + '</i> ppl';
-    var sources = chip('Videos', '/videos/#/p/' + s, f.videos) + chip('Explainers', '/explainers/#f=' + s, f.explainers) + chip('Programs', '/programs/#f=' + s, f.programs) + chip('Research', '/research/#f=' + s, f.research) + chip('People', '/people/#f=' + s, f.people);
-    html += chapter(s, k, f.name, summary, items, sources);
+    var k = i + 1, s = f.slug, guide = '/learn/' + s + '/';
+    var links = [['videos', '/videos/#/p/' + s, 'vid'], ['explainers', '/explainers/#f=' + s, 'expl'], ['programs', '/programs/#f=' + s, 'prog'], ['research', '/research/#f=' + s, 'res'], ['people', '/people/#f=' + s, 'ppl']];
+    var summary = links.map(function (l) { return '<a href="' + l[1] + '"><i>' + n(f[l[0]]) + '</i> ' + l[2] + '</a>'; }).join(' · ');
+    var body = '<li class="start"><p>' + esc(f.start || '') + '<a href="' + guide + '">Guide →</a></p></li>';
+    (f.picks || []).forEach(function (p, j) {
+      var ext = p.href.charAt(0) !== '/';
+      body += item(k + '.' + (j + 1), p.name, p.href, esc(p.kind), '', ext, p.by);
+    });
+    body += '<li class="more"><span>' + links.map(function (l, j) { return '<a href="' + l[1] + '">All ' + n(f[l[0]]) + ' ' + l[0] + '</a>'; }).join('') + '</span></li>';
+    html += chapter(s, k, f.name, summary, body);
   });
   var k = H.fields.length + 1;
   html += chapter('across', k, 'Across fields', 'playlists and rankings', [
@@ -132,7 +143,7 @@
     item(k + '.5', 'Foundations: maths, physics, computing', '/explainers/#f=foundations', 'Explainers'),
     item(k + '.6', 'Programs ranked by founder outcomes', '/programs/#view=ranked', n(T.ranked) + ' programs'),
     item(k + '.7', 'Opportunities: jobs, gigs and evals', 'https://x.com/andrewsor_', 'Coming · waitlist →', 'soon', true)
-  ], '');
+  ].join(''));
   var kb = document.getElementById('kb');
   kb.insertAdjacentHTML('beforeend', html);
   document.getElementById('meta').textContent = H.fields.length + ' fields';
@@ -142,7 +153,7 @@
   var sync = function () { all.textContent = kb.querySelector('.ch.closed') ? 'Expand all' : 'Collapse all'; };
   kb.addEventListener('click', function (e) {
     var head = e.target.closest('.ch-head');
-    if (!head) return;
+    if (!head || e.target.closest('a')) return;
     var ch = head.closest('.ch');
     setOpen(ch, ch.classList.contains('closed'));
     if (!ch.classList.contains('closed')) history.replaceState(null, '', '#' + ch.id);
