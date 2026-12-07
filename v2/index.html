@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frontier Concepts · v2</title>
+<meta name="description" content="Frontier Concepts: an educational source for the frontier technologies. Videos, explainers, programs, research and people on AI, robotics, quantum, space, biotech, neurotech, semiconductors, energy and nanotech.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#f4f4f2">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/styles.css">
+<style>
+  html, body { height: 100%; }
+  body { margin: 0; overflow-x: hidden; background: var(--bg); color: var(--ink); font-family: var(--font); display: flex; flex-direction: column; min-height: 100vh; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; text-decoration: none; }
+
+  .top { display: flex; align-items: center; justify-content: space-between; padding: 18px 24px; }
+  .brand { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: 17px; letter-spacing: -.2px; }
+  .brand em { font-style: normal; color: var(--cardinal); }
+  .top .tag { font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
+
+  .page { flex: 1; width: 100%; max-width: 680px; margin: 0 auto; padding: 6vh 24px 48px; box-sizing: border-box; }
+
+  .lede { margin: 0 0 40px; font-size: 20px; line-height: 1.4; font-weight: 400; color: var(--ink-2); letter-spacing: -.1px; max-width: 34ch; }
+  .lede b { color: var(--ink); font-weight: 600; }
+
+  .sections { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+  .sections li { border-bottom: 1px solid var(--line); }
+  .sections a, .sections .soon { display: grid; grid-template-columns: 34px minmax(0, 1fr) auto; align-items: baseline; gap: 0 12px; padding: 16px 0; }
+  .sections .num { font-family: var(--mono); font-size: 11px; color: var(--ink-3); letter-spacing: .04em; }
+  .sections .name { font-size: 26px; line-height: 1.15; font-weight: 600; letter-spacing: -.4px; transition: color .15s; }
+  .sections .sub { grid-column: 2; font-family: var(--mono); font-size: 11px; letter-spacing: .05em; text-transform: uppercase; color: var(--ink-3); margin-top: 4px; }
+  .sections .count { font-family: var(--mono); font-size: 12px; color: var(--ink-3); letter-spacing: .02em; white-space: nowrap; }
+  .sections .count::after { content: "→"; margin-left: 10px; color: var(--ink-3); opacity: 0; transition: opacity .15s, transform .15s; display: inline-block; transform: translateX(-4px); }
+  .sections a:hover .name { color: var(--cardinal); }
+  .sections a:hover .count::after { opacity: 1; transform: none; }
+  .sections .soon .name { color: var(--ink-3); }
+  .sections .soon .count { color: var(--cardinal); white-space: normal; }
+  .sections .soon .count::after { content: none; }
+  .sections .soon .count a { border-bottom: 1px solid currentColor; }
+
+  .fields { margin: 36px 0 0; }
+  .fields .label { font-family: var(--mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); margin: 0 0 8px 2px; }
+  .fields .chips { display: flex; flex-wrap: wrap; gap: 2px 0; padding: 0; overflow: visible; }
+  .fields .chip { height: 30px; font-size: 12px; }
+
+  .foot { padding: 18px 24px 26px; display: flex; gap: 18px; flex-wrap: wrap; justify-content: space-between; font-family: var(--mono); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-3); }
+  .foot a { color: var(--ink-2); }
+  .foot a:hover { color: var(--ink); }
+
+  @media (max-width: 640px) {
+    .top .tag { display: none; }
+    .page { padding: 4vh 16px 32px; }
+    .lede { font-size: 18px; margin-bottom: 28px; }
+    .sections .name { font-size: 22px; }
+    .sections a, .sections .soon { grid-template-columns: 28px minmax(0, 1fr) auto; padding: 14px 0; }
+    .sections .count { font-size: 11px; }
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/"><span>frontier <em>concepts.</em></span></a>
+  <span class="tag">Explore the concepts shaping frontier technologies</span>
+</header>
+
+<main class="page">
+  <p class="lede"><b>A curated guide to learning the frontier technologies</b>, from the people doing the work. Nine fields, five kinds of source.</p>
+
+  <ol class="sections" id="sections">
+    <li><a href="/videos/"><span class="num">01</span><span class="name">Videos</span><span class="count" data-k="videos"></span><span class="sub">Lectures + talks + founders</span></a></li>
+    <li><a href="/explainers/"><span class="num">02</span><span class="name">Explainers</span><span class="count" data-k="explainers"></span><span class="sub">Simulations + visual essays</span></a></li>
+    <li><a href="/programs/"><span class="num">03</span><span class="name">Programs</span><span class="count" data-k="programs"></span><span class="sub">Courses + fellowships + degrees</span></a></li>
+    <li><a href="/research/"><span class="num">04</span><span class="name">Research</span><span class="count" data-k="research"></span><span class="sub">Papers + textbooks + essays</span></a></li>
+    <li><a href="/people/"><span class="num">05</span><span class="name">People</span><span class="count" data-k="people"></span><span class="sub">Who to follow + learn from</span></a></li>
+    <li><div class="soon"><span class="num">06</span><span class="name">Opportunities</span><span class="count"><a href="https://x.com/andrewsor_" target="_blank" rel="noopener">Waitlist&nbsp;→</a></span><span class="sub">Jobs + gigs + evals · coming</span></div></li>
+  </ol>
+
+  <section class="fields" aria-label="Fields">
+    <p class="label">How to learn each field</p>
+    <nav class="chips">
+      <a class="chip" href="/learn/ai/">AI</a><a class="chip" href="/learn/robotics/">Robotics</a><a class="chip" href="/learn/quantum/">Quantum</a><a class="chip" href="/learn/space/">Space</a><a class="chip" href="/learn/biotech/">Biotech</a><a class="chip" href="/learn/neurotech/">Neurotech</a><a class="chip" href="/learn/semiconductors/">Semiconductors</a><a class="chip" href="/learn/energy/">Energy</a><a class="chip" href="/learn/nanotech/">Nanotech</a>
+    </nav>
+  </section>
+</main>
+
+<footer class="foot">
+  <span><a href="/about/">About</a> · <a href="/learnwithai/">Learn with AI · demo</a></span>
+  <span><a href="https://x.com/andrewsor_" target="_blank" rel="noopener">Created by @andrewsor_</a></span>
+</footer>
+
+<script src="/data/home.js"></script>
+<script>
+(function () {
+  var T = (window.FC_HOME || {}).totals || {};
+  var n = function (x) { return (x || 0).toLocaleString(); };
+  var v = { videos: T.videos, explainers: T.explainers, programs: (T.courses || 0) + (T.programs || 0), research: T.research, people: T.people };
+  document.querySelectorAll('#sections .count[data-k]').forEach(function (el) {
+    var x = v[el.getAttribute('data-k')];
+    if (x) el.textContent = n(x);
+  });
+})();
+</script>
+</body>
+</html>
