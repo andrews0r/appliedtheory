@@ -222,36 +222,43 @@ def curriculum_html(slug, cur, videos, progs, lib):
     if not cur:
         return "", 0
     total = sum(len(cur.get(lv, [])) for lv, _, _ in LEVELS)
-    chips = "".join(f'<a class="chip small{" active" if lv == "all" else ""}" href="#level={lv}" data-level="{lv}">{name}</a>'
-                    for lv, name in [("all", "All levels")] + [(lv, nm) for lv, nm, _ in LEVELS])
+    chips = "".join(f'<a class="chip small{" active" if lv == "beginner" else ""}" href="#level={lv}" data-level="{lv}">{name}<span class="n"><i data-lv-done="{lv}">0</i>/{len(cur.get(lv, []))}</span></a>'
+                    for lv, name, _ in LEVELS if cur.get(lv))
     html = [f'<div class="cur-top"><nav class="chips cur-levels" aria-label="Level">{chips}</nav>'
-            f'<span class="cur-progress"><b data-done>0</b> of {total} done · <button type="button" data-reset>reset</button></span></div>']
-    for lv, name, line in LEVELS:
+            f'<span class="cur-progress"><b data-done>0</b>/{total} · <button type="button" data-reset>reset</button></span></div>'
+            f'<div class="cur-bar" aria-hidden="true"><i data-bar></i></div>']
+    for li, (lv, name, line) in enumerate(LEVELS):
         steps = cur.get(lv, [])
         if not steps:
             continue
-        html.append(f'<section class="cur-level" data-level="{lv}"><h2>{name} <span>{len(steps)} steps · {esc(line)}</span></h2><ol class="cur-steps">')
-        for st in steps:
+        nxt = LEVELS[li + 1] if li + 1 < len(LEVELS) and cur.get(LEVELS[li + 1][0]) else None
+        html.append(f'<section class="cur-level" data-level="{lv}"{"" if lv == "beginner" else " hidden"}><p class="cur-line">{esc(line)}</p><ol class="cur-steps">')
+        for n, st in enumerate(steps, 1):
             r = resolve_step(st, slug, videos, progs, lib)
             sid = f"{slug}-{lv}-{st['step']}"
             ext = ' target="_blank" rel="noopener"' if r["external"] else ""
             title = f'<a href="{esc(r["href"])}"{ext}>{esc(r["title"])}</a>' if r["href"] else f'<span class="plain">{esc(r["title"])}</span>'
             by = f'<span class="by">{esc(r["by"])}</span>' if r["by"] else ""
             html.append(f'<li class="cur-step kind-{st["kind"]}" data-id="{sid}"><label class="tick"><input type="checkbox" aria-label="Done"></label>'
-                        f'<span class="tag">{KIND_LABEL.get(st["kind"], st["kind"])}</span><div class="what">{title}{by}<p>{esc(st["note"])}</p></div></li>')
-        html.append("</ol></section>")
+                        f'<span class="num">{n:02d}</span><span class="tag">{KIND_LABEL.get(st["kind"], st["kind"])}</span><div class="what">{title}{by}<p>{esc(st["note"])}</p></div></li>')
+        html.append("</ol>")
+        if nxt:
+            html.append(f'<p class="cur-next" data-next hidden>Level complete. <a href="#level={nxt[0]}" data-level="{nxt[0]}">Start {esc(nxt[1].lower())} →</a></p>')
+        html.append("</section>")
     return "".join(html), total
 
 
 CUR_JS = """<script>(function(){var slug=document.body.getAttribute('data-field')||'';var key='fc-curriculum-'+slug;var done={};try{done=JSON.parse(localStorage.getItem(key)||'{}')}catch(e){}
-var steps=document.querySelectorAll('.cur-step');var out=document.querySelector('[data-done]');
+var steps=document.querySelectorAll('.cur-step');var out=document.querySelector('[data-done]');var bar=document.querySelector('[data-bar]');
 function save(){try{localStorage.setItem(key,JSON.stringify(done))}catch(e){}}
-function paint(){var n=0;steps.forEach(function(li){var d=!!done[li.getAttribute('data-id')];li.classList.toggle('done',d);li.querySelector('input').checked=d;if(d)n++});if(out)out.textContent=n}
+function paint(){var n=0,per={};steps.forEach(function(li){var d=!!done[li.getAttribute('data-id')];li.classList.toggle('done',d);li.querySelector('input').checked=d;var lv=li.closest('.cur-level').getAttribute('data-level');per[lv]=per[lv]||{d:0,t:0};per[lv].t++;if(d){n++;per[lv].d++}});
+if(out)out.textContent=n;if(bar)bar.style.width=(steps.length?Math.round(100*n/steps.length):0)+'%';
+Object.keys(per).forEach(function(lv){var el=document.querySelector('[data-lv-done="'+lv+'"]');if(el)el.textContent=per[lv].d;var sec=document.querySelector('.cur-level[data-level="'+lv+'"]');var nx=sec&&sec.querySelector('[data-next]');if(nx)nx.hidden=!(per[lv].d===per[lv].t)})}
 steps.forEach(function(li){li.querySelector('input').addEventListener('change',function(e){var id=li.getAttribute('data-id');if(e.target.checked)done[id]=1;else delete done[id];save();paint()})});
 var reset=document.querySelector('[data-reset]');if(reset)reset.addEventListener('click',function(){done={};save();paint()});
-var chips=document.querySelectorAll('.cur-levels .chip');function level(lv){chips.forEach(function(c){c.classList.toggle('active',c.getAttribute('data-level')===lv)});document.querySelectorAll('.cur-level').forEach(function(s){s.hidden=lv!=='all'&&s.getAttribute('data-level')!==lv})}
-chips.forEach(function(c){c.addEventListener('click',function(e){e.preventDefault();var lv=c.getAttribute('data-level');history.replaceState(null,'',lv==='all'?location.pathname:'#level='+lv);level(lv)})});
-var m=(location.hash||'').match(/level=(\\w+)/);level(m?m[1]:'all');paint()})();</script>"""
+var chips=document.querySelectorAll('.cur-levels .chip');function level(lv){chips.forEach(function(c){c.classList.toggle('active',c.getAttribute('data-level')===lv)});document.querySelectorAll('.cur-level').forEach(function(s){s.hidden=s.getAttribute('data-level')!==lv})}
+document.addEventListener('click',function(e){var a=e.target.closest('[data-level]');if(!a||!a.getAttribute('href'))return;e.preventDefault();var lv=a.getAttribute('data-level');history.replaceState(null,'',lv==='beginner'?location.pathname:'#level='+lv);level(lv);if(a.closest('[data-next]'))document.querySelector('.cur-top').scrollIntoView({behavior:'smooth'})});
+var m=(location.hash||'').match(/level=(\\w+)/);level(m&&document.querySelector('.cur-level[data-level="'+m[1]+'"]')?m[1]:'beginner');paint()})();</script>"""
 
 
 def main():
@@ -284,11 +291,10 @@ def main():
           <p class="cur-start"><b>Where to start.</b> {esc(g['start'])}</p>
           {cur_html}
           <div class="cur-community"><div><b>Learn with others.</b> A cohort working through this list, with people a level ahead of you.</div><a class="cur-join" href="{COMMUNITY_URL}" target="_blank" rel="noopener">Join the community →</a></div>
-          <p class="cur-note">Written by hand from the catalogue; your ticks stay in this browser. <a href="/about/">How the site is made</a>.</p>
           <h2 class="cur-h2">More in {esc(d['name'].lower())}</h2>
           <p class="cur-all"><a href="/videos/#/p/{slug}">{n_videos} videos</a> · <a href="/videos/#/tv?p={slug}">TV mode</a> · <a href="/explainers/#f={slug}">explainers</a> · <a href="/programs/#f={slug}&fmt=Course">{len(courses)} courses</a> · <a href="/programs/#f={slug}">{len(programs)} programs</a> · <a href="/research/#f={slug}">research</a> · <a href="/people/#f={slug}">people</a> · <a href="/programs/#view=ranked">ranked by founder outcomes</a></p>
           <h2 class="cur-h2">Questions people ask before starting</h2>
-          {"".join(f"<h3 id='q{n}' style='font-size:15px;margin:14px 0 4px'>{esc(q)}</h3><p>{esc(a)}</p>" for n, (q, a) in enumerate(g['faq'], 1))}
+          <div class="faq">{"".join(f"<details id='q{n}'><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for n, (q, a) in enumerate(g['faq'], 1))}</div>
           <p class="lede"><a href="/">{NAME} home</a> · <a href="/learn/">All fields</a></p>
         """ + CUR_JS
         ld = {"@type": "FAQPage", "name": title, "url": url, "mainEntity": [
