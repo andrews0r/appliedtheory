@@ -384,7 +384,7 @@
     }).join('');
     return `<article class="about">
       <h1>About Frontier Concepts</h1>
-      <p class="lede">A lean-back way to watch the best lectures, talks and courses on the frontier technologies: AI, robotics, quantum, space, biotech, neurotech, semiconductors, energy and nanotech.</p>
+      <p class="lede">The lectures, talks and founder stories worth your time on the frontier technologies, with a lean-back TV mode. No ads, no accounts, no recommendation engine.</p>
       <h2>Where the videos come from</h2>
       <p>Frontier Concepts is a restricted view of YouTube. Videos come from the organizations behind a curated list of frontier learning programs, from what Hacker News readers keep recommending, and from the channels of the companies building each field. Everything is filtered to lectures, talks, explainers and interviews; news, promos and entertainment are left out.</p>
       <table class="dir-table">
@@ -397,7 +397,7 @@
         <li><b>${esc(BUILDERS.nav)}</b>: explainers and technical updates from the leading companies' own channels.</li>
         <li><b>HN favorites</b>: videos Hacker News has linked again and again over the years.</li>
         <li><b>Start a Company</b>: hand-picked founder stories, podcasts and interviews where company building meets the frontier.</li>
-        <li><b>Advanced Theory</b>: a curated set of the hardest, deepest lectures behind each field.</li>
+        <li><b>${esc(((DATA.directions || []).find((d) => d.slug === 'theory') || {}).label || 'Theory')}</b>: a curated set of the hardest, deepest lectures behind each field.</li>
       </ul>
       <h2>TV mode</h2>
       <p>Pick a playlist and let it play. Controls fade while you watch: <span class="kbd">→</span> next, <span class="kbd">←</span> previous, <span class="kbd">Space</span> pause, <span class="kbd">S</span> shuffle, <span class="kbd">F</span> full screen, <span class="kbd">Esc</span> exit.</p>

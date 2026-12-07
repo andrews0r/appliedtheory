@@ -1,8 +1,17 @@
 # Frontier Concepts
 
-**[frontierconcepts.org](https://frontierconcepts.org)** — the best lectures, talks and founder stories on the frontier technologies: AI, robotics, quantum computing, space, biotech, neurotech, semiconductors, energy and nanotech.
+**[frontierconcepts.org](https://frontierconcepts.org)** — a free, open guide to learning the frontier technologies: AI, robotics, quantum computing, space, biotech, neurotech, semiconductors, energy and nanotech.
 
-A curated, ad-free view of YouTube. Nine topic playlists plus Builders, Hacker News favorites, Start a Company and Advanced Theory; dark and light mode; a lean-back TV mode. Vanilla HTML, CSS and JavaScript, no build step, hosted on GitHub Pages.
+A curated catalogue, not a search engine: the lectures and talks, interactive explainers, courses and programs, research and people behind each field, chosen because they teach and ranked by who made them and who recommends them, with a hand-written three-level curriculum per field. Vanilla HTML, CSS and JavaScript, no build step, hosted on GitHub Pages. No ads, no accounts, no tracking.
+
+## Status
+
+- [x] Nine fields, each with videos, explainers, programs, research and people
+- [x] Programs merged from four research passes, with delivery mode and founder-outcome ranking
+- [x] A curriculum per field in three levels, with tasks, challenges and progress kept in the browser
+- [ ] Opportunities: jobs, paid gigs and model evals from the labs and companies at the frontier
+- [ ] A community for people working through the curricula together
+- [ ] A license and a contributing guide, so the data can be reused and corrected by others
 
 ## Run locally
 

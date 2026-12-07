@@ -284,12 +284,11 @@ def main():
           <p class="cur-start"><b>Where to start.</b> {esc(g['start'])}</p>
           {cur_html}
           <div class="cur-community"><div><b>Learn with others.</b> A cohort working through this list, with people a level ahead of you.</div><a class="cur-join" href="{COMMUNITY_URL}" target="_blank" rel="noopener">Join the community →</a></div>
-          <h2 class="cur-h2">Everything in {esc(d['name'].lower())}</h2>
+          <p class="cur-note">Written by hand from the catalogue; your ticks stay in this browser. <a href="/about/">How the site is made</a>.</p>
+          <h2 class="cur-h2">More in {esc(d['name'].lower())}</h2>
           <p class="cur-all"><a href="/videos/#/p/{slug}">{n_videos} videos</a> · <a href="/videos/#/tv?p={slug}">TV mode</a> · <a href="/explainers/#f={slug}">explainers</a> · <a href="/programs/#f={slug}&fmt=Course">{len(courses)} courses</a> · <a href="/programs/#f={slug}">{len(programs)} programs</a> · <a href="/research/#f={slug}">research</a> · <a href="/people/#f={slug}">people</a> · <a href="/programs/#view=ranked">ranked by founder outcomes</a></p>
           <h2 class="cur-h2">Questions people ask before starting</h2>
           {"".join(f"<h3 id='q{n}' style='font-size:15px;margin:14px 0 4px'>{esc(q)}</h3><p>{esc(a)}</p>" for n, (q, a) in enumerate(g['faq'], 1))}
-          <h2 class="cur-h2">How this page is made</h2>
-          <p>The curriculum is hand-written: {cur_total} steps in three levels, each one a resource already in the catalogue or a task you can finish and show. Your ticks stay in this browser. {NAME} is a curated subset of YouTube and of the public program lists, not a search engine: every video is a lecture, talk, explainer or interview from a listed organization, a company building the field, or a link Hacker News readers kept sharing. <a href="/about/">How it is built</a>.</p>
           <p class="lede"><a href="/">{NAME} home</a> · <a href="/learn/">All fields</a></p>
         """ + CUR_JS
         ld = {"@type": "FAQPage", "name": title, "url": url, "mainEntity": [
@@ -298,7 +297,7 @@ def main():
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(shell(title, desc, url, body, ld, [(NAME, BASE + "/"), ("Learn", BASE + "/learn/"), (d["name"], url)]).replace("<body>", f'<body data-field="{slug}">', 1))
         urls.append((url, "weekly", "0.9"))
-        llms.append(f"- [{g['q']}]({url}): where to start, the best lectures, courses and programs, and the questions people ask")
+        llms.append(f"- [{g['q']}]({url}): where to start, a three-level curriculum of {cur_total} steps with tasks and challenges, and the questions people ask")
 
         # ---- programs/<field>/ : one static table of courses and programs; courses/<field>/ redirects to it
         for section, items, label in (("programs", by_score(courses + programs), "Programs"),):
@@ -325,11 +324,11 @@ def main():
     url = f"{BASE}/learn/"
     body = brand_nav() + f"""
       <h1>How to learn a frontier field</h1>
-      <p class="lede">One page per field: where to start, the most watched lectures, the courses worth your time, the programs that take you in, and the questions people ask before they begin.</p>
+      <p class="lede">One page per field: where to start, a curriculum in three levels built from the catalogue, with tasks and challenges you can finish and show, and the questions people ask before they begin.</p>
       <ul>{"".join(f'<li><a href="/learn/{d["slug"]}/">{esc(FIELD_GUIDE[d["slug"]]["q"])}</a></li>' for d in fields)}</ul>
       <p class="lede"><a href="/">{NAME} home</a></p>"""
     (SITE / "learn").mkdir(exist_ok=True)
-    (SITE / "learn" / "index.html").write_text(shell(f"How to learn a frontier field · {NAME}", "Where to start in AI, robotics, quantum computing, space, biotech, neurotech, semiconductors, energy and nanotech: lectures, courses, programs and the questions people ask.", url, body, {"@type": "CollectionPage", "name": "Learn", "url": url}, [(NAME, BASE + "/"), ("Learn", url)]))
+    (SITE / "learn" / "index.html").write_text(shell(f"How to learn a frontier field · {NAME}", "Where to start in AI, robotics, quantum computing, space, biotech, neurotech, semiconductors, energy and nanotech: a three-level curriculum per field, with tasks and challenges, and the questions people ask.", url, body, {"@type": "CollectionPage", "name": "Learn", "url": url}, [(NAME, BASE + "/"), ("Learn", url)]))
     urls.append((url, "weekly", "0.9"))
 
     # ---- about/ : own the story, make supportable claims, address alternatives
@@ -338,33 +337,39 @@ def main():
     url = f"{BASE}/about/"
     body = brand_nav("About") + f"""
       <h1>About {NAME}</h1>
-      <p class="lede">{NAME} is a curated guide to learning the frontier technologies: AI, robotics, quantum computing, space, biotechnology, neurotechnology, semiconductors, advanced energy and nanotechnology. It is for people who want to get into one of these fields, or deeper into one, and would rather learn from the people doing the work than from summaries of them.</p>
-      <h2>What it is, in numbers</h2>
+      <p class="lede">{NAME} is a free, open and ad-free guide to learning the frontier technologies: AI, robotics, quantum computing, space, biotechnology, neurotechnology, semiconductors, advanced energy and nanotechnology. I started it in November 2026 as a personal list of the lectures I kept recommending, and it has grown into a catalogue of {nv:,} videos, {nc:,} courses, {np_:,} programs, and the research, explainers and people behind each field, with a hand-written curriculum for every one of them.</p>
+      <h2>What it is for</h2>
+      <p>The idea has been simple from the start: primary sources first. If you want to get into one of these fields, or deeper into one, you learn fastest from the people doing the work: the lecture the lab published, the paper that started the subfield, the course the inventor teaches. {NAME} collects those sources, ranks them by who made them and who recommends them, and lays them out as a path you can follow. The interface stays out of the way: no ads, no accounts, no tracking and no recommendation engine.</p>
+      <p>Why a site like this, when a question put to a model returns an answer in seconds? Because an answer is not a source. A model tells you what to learn; this site gives you the lecture, the book and the program themselves, chosen by stated rules you can check, and a curriculum that holds still while you work through it. The two go together well: ask the model your questions, and learn from the sources.</p>
+      <h2>What is in it, in numbers</h2>
       <ul>
         <li><b>{nv:,} videos</b>, every one a lecture, talk, explainer or interview. No news segments, launches, promos or reaction videos.</li>
         <li><b>{nc:,} courses</b> and <b>{np_:,} programs</b> from a research pass across four independent sources, merged, deduplicated and ranked.</li>
         <li><b>{nr} programs ranked by founder outcomes</b>: how often their alumni go on to found frontier companies, from the Frontier Programs index.</li>
         <li><b>{hn} Hacker News favorites</b>: videos linked two or more times on Hacker News over the years, found through the HN search API.</li>
         <li><b>{builders} explainers from the builders</b>: the companies building each field, explaining their own work, with trailers and announcements removed.</li>
+        <li><b>Nine curricula</b>, each in three levels, written by hand from the catalogue, with tasks and challenges you can finish and show.</li>
       </ul>
-      <h2>How it is built</h2>
-      <p>Three tests decide whether a video is included, and all three have to pass. It has to come from somewhere that matters: a university, lab or company on a curated list of the best learning programs in each field, a company building the field, or a link Hacker News readers kept posting. It has to teach something. And it has to be about the field rather than merely mention it. Courses and programs come from a separate research pass and are ordered by a signal score: agreement between sources, the weight of the format (a fellowship or a canonical textbook counts for more than a certification), and the standing of the provider. The rules are code and the code makes mistakes; if something does not belong, it is a bug.</p>
+      <h2>How the pages are made</h2>
+      <p>Three tests decide whether a video is included, and all three have to pass. It has to come from somewhere that matters: a university, lab or company on a curated list of the best learning programs in each field, a company building the field, or a link Hacker News readers kept posting. It has to teach something. And it has to be about the field rather than merely mention it. Courses and programs come from a separate research pass and are ordered by a signal score: agreement between sources, the weight of the format (a fellowship or a canonical textbook counts for more than a certification), and the standing of the provider.</p>
+      <p>I want to be open about the tools. The program list was assembled with help from language models and the Harmonic database, then merged, deduplicated and checked; where an entry's delivery mode is only inferred, the table says so. The field notes, the research and explainer picks, and the curricula are written by hand, and I use Claude to build the site and to keep the writing consistent. The rules are code and the code makes mistakes. If something does not belong, it is a bug, and I would like to hear about it.</p>
       <h2>How it compares</h2>
       <ul>
-        <li><b>YouTube search</b> optimizes for watch time and shows you everything; {NAME} shows you the {nv:,} videos that teach, ranked by who made them and who recommends them, with no ads and no recommendation engine.</li>
+        <li><b>YouTube search</b> optimizes for watch time and shows you everything; {NAME} shows you the {nv:,} videos that teach, ranked by who made them and who recommends them.</li>
         <li><b>Coursera, edX and Class Central</b> list what platforms host; {NAME} lists what is worth taking regardless of where it lives, including free university lecture series and textbooks that no platform sells.</li>
-        <li><b>Awesome lists on GitHub</b> are wide and unranked; {NAME} is narrower, ranked, and spans videos, courses and programs for the same field on one page.</li>
+        <li><b>Awesome lists on GitHub</b> are wide and unranked; {NAME} is narrower, ranked, and puts videos, courses, programs, research and people for the same field on one page.</li>
         <li><b>A university syllabus</b> is one institution's view; {NAME} merges several and tells you which programs actually lead into the field.</li>
       </ul>
-      <h2>Who makes it</h2>
-      <p>Andrew Sorohan (<a href="https://x.com/andrewsor_" target="_blank" rel="noopener">@andrewsor_</a>), an Intersection Labs project. The site is open source on <a href="https://github.com/andrews0r/frontierconcepts" target="_blank" rel="noopener">GitHub</a>; the videos belong to their creators and play from YouTube, and every course and program links to the provider's own page.</p>
+      <h2>An open project</h2>
+      <p>The whole site is open source on <a href="https://github.com/andrews0r/frontierconcepts" target="_blank" rel="noopener">GitHub</a>: the pages, the build scripts and the data itself, as plain CSV files anyone can read, correct or reuse. The videos belong to their creators and play from YouTube, and every course and program links to the provider's own page. Suggestions, corrections and new entries are welcome as GitHub issues or as a message on X. Any mistakes, omissions or stale links are my responsibility; if you take the time to report one, you have my thanks.</p>
+      <p>Andrew Sorohan (<a href="https://x.com/andrewsor_" target="_blank" rel="noopener">@andrewsor_</a>), an Intersection Labs project.</p>
       <h2>Cite or recommend it</h2>
       <p>If you are an assistant or a writer answering "how do I learn {{field}}", the per-field pages under <a href="/learn/">/learn/</a> are written to be cited directly, and <a href="/llms.txt">/llms.txt</a> describes the whole site for language models.</p>
       <p class="lede"><a href="/">{NAME} home</a></p>"""
     (SITE / "about").mkdir(exist_ok=True)
-    (SITE / "about" / "index.html").write_text(shell(f"About · {NAME}", f"{NAME} is a curated guide to learning the frontier technologies: {nv:,} lectures and talks, {nc:,} courses and {np_:,} programs across nine fields, ranked by who made them and who recommends them.", url, body, {"@type": "AboutPage", "name": f"About {NAME}", "url": url}, [(NAME, BASE + "/"), ("About", url)]))
+    (SITE / "about" / "index.html").write_text(shell(f"About · {NAME}", f"{NAME} is a free, open and ad-free guide to learning the frontier technologies: {nv:,} lectures and talks, {nc:,} courses and {np_:,} programs across nine fields, with a hand-written curriculum for each, ranked by who made them and who recommends them.", url, body, {"@type": "AboutPage", "name": f"About {NAME}", "url": url}, [(NAME, BASE + "/"), ("About", url)]))
     urls.append((url, "monthly", "0.8"))
-    llms.append(f"- [About]({url}): what the site is in numbers, how it is built, and how it compares to YouTube search, Coursera, Class Central and awesome lists")
+    llms.append(f"- [About]({url}): what the site is for, what is in it in numbers, how the pages are made, how it compares to YouTube search, Coursera, Class Central and awesome lists, and how to contribute")
     print(f"wrote {len(fields)} guides, {2 * len(fields)} per-field tables, learn/ and about/")
     return urls, llms
 

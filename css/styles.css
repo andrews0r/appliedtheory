@@ -456,3 +456,6 @@ body.tv-on .footer, body.tv-on .tabs { display: none; }
   .cur-step .what { grid-column: 2; }
   .cur-step .what .by { display: block; margin: 2px 0 0; }
 }
+.cur-note { font-family: var(--mono); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-3); margin: 6px 0 0; }
+.cur-note a { color: var(--ink-2); }
+.cur-note a:hover { color: var(--ink); }
