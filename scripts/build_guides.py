@@ -285,16 +285,27 @@ def main():
         desc = g["intro"][:155].rsplit(" ", 1)[0] + "…"
         cur_html, cur_total = curriculum_html(slug, curricula.get(slug, {}), videos, progs, lib)
         n_videos = sum(1 for v in videos['videos'] if slug in v['directions'])
+        lib_n = lambda key: sum(1 for i in lib.get(key, []) if slug in i.get("fields", [i.get("field")]))  # noqa: E731
+        n_expl, n_res, n_ppl = lib_n("explainers"), lib_n("research"), lib_n("people")
         body = brand_nav() + f"""
           <h1>{esc(g['q'])}</h1>
           <p class="lede">{esc(g['intro'])}</p>
           <p class="cur-start"><b>Where to start.</b> {esc(g['start'])}</p>
           {cur_html}
           <div class="cur-community"><div><b>Learn with others.</b> A cohort working through this list, with people a level ahead of you.</div><a class="cur-join" href="{COMMUNITY_URL}" target="_blank" rel="noopener">Join the community →</a></div>
-          <h2 class="cur-h2">More in {esc(d['name'].lower())}</h2>
-          <p class="cur-all"><a href="/videos/#/p/{slug}">{n_videos} videos</a> · <a href="/videos/#/tv?p={slug}">TV mode</a> · <a href="/explainers/#f={slug}">explainers</a> · <a href="/programs/#f={slug}&fmt=Course">{len(courses)} courses</a> · <a href="/programs/#f={slug}">{len(programs)} programs</a> · <a href="/research/#f={slug}">research</a> · <a href="/people/#f={slug}">people</a> · <a href="/programs/#view=ranked">ranked by founder outcomes</a></p>
           <h2 class="cur-h2">Questions people ask before starting</h2>
           <div class="faq">{"".join(f"<details id='q{n}'><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for n, (q, a) in enumerate(g['faq'], 1))}</div>
+          <h2 class="cur-h2">More in {esc(d['name'].lower())}</h2>
+          <nav class="chips cur-more" aria-label="More in this field">
+            <a class="chip small" href="/videos/#/p/{slug}">Videos<span>{n_videos}</span></a>
+            <a class="chip small" href="/videos/#/tv?p={slug}">TV mode</a>
+            <a class="chip small" href="/explainers/#f={slug}">Explainers<span>{n_expl}</span></a>
+            <a class="chip small" href="/programs/#f={slug}&fmt=Course">Courses<span>{len(courses)}</span></a>
+            <a class="chip small" href="/programs/#f={slug}">Programs<span>{len(programs)}</span></a>
+            <a class="chip small" href="/research/#f={slug}">Research<span>{n_res}</span></a>
+            <a class="chip small" href="/people/#f={slug}">People<span>{n_ppl}</span></a>
+            <a class="chip small" href="/programs/#view=ranked">Ranked by founder outcomes</a>
+          </nav>
           <p class="lede"><a href="/">{NAME} home</a> · <a href="/learn/">All fields</a></p>
         """ + CUR_JS
         ld = {"@type": "FAQPage", "name": title, "url": url, "mainEntity": [

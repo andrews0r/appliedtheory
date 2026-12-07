@@ -455,9 +455,11 @@ body.tv-on .footer, body.tv-on .tabs { display: none; }
 .cur-join { flex: 0 0 auto; display: inline-flex; align-items: center; height: 38px; padding: 0 18px; border-radius: 999px; background: var(--ink); color: var(--bg); font-family: var(--mono); font-size: 12px; letter-spacing: .05em; text-transform: uppercase; white-space: nowrap; }
 .cur-join:hover { background: var(--cardinal); color: #fff; }
 .cur-h2 { font-size: 20px; letter-spacing: -.3px; margin: 34px 0 8px; }
-.cur-all { font-size: 14px; color: var(--ink-2); line-height: 1.7; }
-.cur-all a { color: var(--ink); }
-.cur-all a:hover { color: var(--cardinal); }
+.cur-more { padding: 4px 0 0; gap: 4px 2px; flex-wrap: wrap; overflow: visible; }
+.cur-more .chip.small { height: 30px; font-size: 11px; }
+.cur-more .chip.small span { opacity: 1; color: var(--ink-3); margin-left: 7px; letter-spacing: 0; }
+.cur-more .chip.small:hover { color: var(--cardinal); }
+.cur-more .chip.small:hover span { color: var(--ink-2); }
 .faq details { border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: none; padding: 0; margin: 0; }
 .faq details:first-child { border-top: 1px solid var(--line); }
 .faq summary { padding: 12px 28px 12px 0; font-size: 15px; font-weight: 600; list-style: none; position: relative; cursor: pointer; }
@@ -476,3 +478,4 @@ body.tv-on .footer, body.tv-on .tabs { display: none; }
   .cur-step .what { grid-column: 2; }
   .cur-step .what .by { display: block; margin: 2px 0 0; }
 }
+.cur-more + .lede { margin-top: 26px; }
