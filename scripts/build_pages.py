@@ -214,7 +214,8 @@ def main():
                         "courses": sum(1 for c in progs["courses"] if d["slug"] in c.get("fields", [c["field"]])),
                         "programs": sum(1 for c in progs["courses"] + progs["programs"] if d["slug"] in c.get("fields", [c["field"]])),
                         "research": lib_count("research", d["slug"]), "people": lib_count("people", d["slug"]), "explainers": lib_count("explainers", d["slug"]),
-                        "q": FIELD_GUIDE.get(d["slug"], {}).get("q", "")}
+                        "q": FIELD_GUIDE.get(d["slug"], {}).get("q", ""),
+                        "faq": [q for q, _ in FIELD_GUIDE.get(d["slug"], {}).get("faq", [])]}
                        for d in dirs if d["slug"] not in ("startup", "theory")],
             "totals": {"videos": len(videos), "courses": len(progs["courses"]), "programs": len(progs["courses"]) + len(progs["programs"]), "ranked": len(progs["ranked"]), **lib_n,
                        "hn": sum(1 for v in videos if v.get("hn")), "builders": sum(1 for v in videos if v.get("leader")),

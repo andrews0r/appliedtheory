@@ -185,7 +185,7 @@ def main():
           {table([course_row(i) for i in programs[:10]], ["Program", "Provider", "Format", "About"])}
           <p><a href="/programs/{slug}/">All {len(programs)} {esc(d['label'].lower())} programs</a> · <a href="/programs/#f={slug}">filter them in the app</a> · <a href="/programs/#view=ranked">programs ranked by founder outcomes</a></p>
           <h2>Questions people ask before starting</h2>
-          {"".join(f"<h3 style='font-size:15px;margin:14px 0 4px'>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in g['faq'])}
+          {"".join(f"<h3 id='q{n}' style='font-size:15px;margin:14px 0 4px'>{esc(q)}</h3><p>{esc(a)}</p>" for n, (q, a) in enumerate(g['faq'], 1))}
           <h2>How this list is made</h2>
           <p>{NAME} is a curated subset of YouTube and of the public program lists, not a search engine: every video is a lecture, talk, explainer or interview from a listed organization, a company building the field, or a link Hacker News readers kept sharing; courses and programs come from a research pass across four sources, merged and ranked by agreement, format and provider standing. <a href="/about/">How it is built</a>.</p>
           <p class="lede"><a href="/">{NAME} home</a> · <a href="/learn/">All fields</a></p>
