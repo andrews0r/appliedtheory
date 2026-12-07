@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frontier Concepts · v4</title>
+<meta name="description" content="Frontier Concepts: an educational source for the frontier technologies. Videos, explainers, programs, research and people on AI, robotics, quantum, space, biotech, neurotech, semiconductors, energy and nanotech.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#f4f4f2">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/styles.css">
+<style>
+  html, body { height: 100%; }
+  body { margin: 0; overflow-x: hidden; background: var(--bg); color: var(--ink); font-family: var(--font); display: flex; flex-direction: column; min-height: 100vh; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; text-decoration: none; }
+
+  .top { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; padding: 18px 24px; }
+  .brand { grid-column: 2; display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: 17px; letter-spacing: -.2px; }
+  .brand em { font-style: normal; color: var(--cardinal); }
+  .top .about { grid-column: 3; justify-self: end; font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
+  .top .about:hover { color: var(--ink); }
+
+  .hero { text-align: center; padding: 7vh 24px 5vh; }
+  .hero h1 { margin: 0 0 14px; font-size: 44px; font-weight: 400; letter-spacing: -.8px; line-height: 1.1; }
+  .hero .quote { margin: 0 auto; max-width: 46ch; font-size: 16px; line-height: 1.5; color: var(--ink-2); }
+  .hero .quote cite { font-style: normal; color: var(--ink-3); }
+  .hero .intro { margin: 28px auto 0; max-width: 60ch; font-size: 15px; line-height: 1.55; color: var(--ink-2); }
+
+  .kb { width: 100%; max-width: 760px; margin: 0 auto; padding: 0 24px 56px; box-sizing: border-box; }
+  .kb-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 0 0 10px; border-bottom: 1px solid var(--ink); font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
+  .kb-head b { color: var(--ink); font-weight: 600; }
+  .kb-head button { white-space: nowrap; background: none; border: 0; padding: 0; font: inherit; color: var(--ink-2); cursor: pointer; letter-spacing: inherit; text-transform: inherit; }
+  .kb-head button:hover { color: var(--ink); }
+
+  .ch { border-bottom: 1px solid var(--line); padding: 14px 0 10px; }
+  .ch-head { display: grid; grid-template-columns: 44px minmax(0, 1fr) 20px; align-items: center; gap: 0 8px; padding: 6px 0; width: 100%; background: none; border: 0; text-align: left; font: inherit; color: var(--ink); cursor: pointer; }
+  .ch-head .n { font-family: var(--mono); font-size: 12px; color: var(--ink-2); }
+  .ch-head .t { font-size: 17px; font-weight: 600; letter-spacing: -.2px; }
+  .ch-head .t a:hover { color: var(--cardinal); }
+  .ch-head .tg { width: 16px; height: 16px; border: 1.2px solid var(--ink); border-radius: 3px; position: relative; justify-self: end; }
+  .ch-head .tg::before { content: ""; position: absolute; left: 3px; right: 3px; top: 50%; height: 1.2px; background: var(--ink); }
+  .ch.closed .ch-head .tg::after { content: ""; position: absolute; top: 3px; bottom: 3px; left: 50%; width: 1.2px; background: var(--ink); }
+  .ch-body { margin: 0; padding: 0; list-style: none; }
+  .ch.closed .ch-body { display: none; }
+  .ch-body li a { display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; align-items: baseline; gap: 0 8px; padding: 7px 0; font-size: 15px; color: var(--ink); border-radius: 4px; }
+  .ch-body li a:hover { color: var(--cardinal); }
+  .ch-body .n { font-family: var(--mono); font-size: 11px; color: var(--ink-3); }
+  .ch-body .c { font-family: var(--mono); font-size: 12px; color: var(--ink-3); white-space: nowrap; }
+  .ch-body li a:hover .c { color: var(--ink-2); }
+  .ch-body .soon { color: var(--ink-3); }
+  .ch-body .soon .c { color: var(--cardinal); }
+
+  .foot { padding: 18px 24px 26px; display: flex; gap: 18px; flex-wrap: wrap; justify-content: space-between; font-family: var(--mono); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-3); }
+  .foot a { color: var(--ink-2); }
+  .foot a:hover { color: var(--ink); }
+
+  @media (max-width: 640px) {
+    .top { grid-template-columns: 1fr auto; }
+    .brand { grid-column: 1; }
+    .top .about { grid-column: 2; }
+    .hero { padding: 5vh 16px 4vh; }
+    .hero h1 { font-size: 32px; }
+    .hero .quote { font-size: 15px; }
+    .hero .intro { font-size: 14px; margin-top: 20px; }
+    .kb { padding: 0 16px 40px; }
+    .ch-head, .ch-body li a { grid-template-columns: 36px minmax(0, 1fr) auto; }
+    .ch-head .t { font-size: 16px; }
+    .ch-body li a { font-size: 14px; }
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/"><span>frontier <em>concepts.</em></span></a>
+  <a class="about" href="/about/">About</a>
+</header>
+
+<section class="hero">
+  <h1>Learn the frontier.</h1>
+  <p class="quote">“The best way to predict the future is to invent it.” <cite>— Alan Kay</cite></p>
+  <p class="intro">Frontier Concepts is a free, open and curated guide to learning the frontier technologies: the lectures, explainers, programs, papers and people behind nine fields, chosen because they teach something and ranked by who made them and who recommends them.</p>
+</section>
+
+<main class="kb" id="kb">
+  <div class="kb-head"><span><b>Knowledge base</b> · <span id="meta"></span></span><button type="button" id="toggle-all">Collapse all</button></div>
+  <noscript><p><a href="/videos/">Videos</a> · <a href="/explainers/">Explainers</a> · <a href="/programs/">Programs</a> · <a href="/research/">Research</a> · <a href="/people/">People</a> · <a href="/learn/">How to learn each field</a></p></noscript>
+</main>
+
+<footer class="foot">
+  <span><a href="/about/">About</a></span>
+  <span><a href="https://x.com/andrewsor_" target="_blank" rel="noopener">Created by @andrewsor_</a></span>
+</footer>
+
+<script src="/data/home.js"></script>
+<script>
+(function () {
+  var H = window.FC_HOME || { fields: [], totals: {} }, T = H.totals || {};
+  var n = function (x) { return (x || 0).toLocaleString(); };
+  var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+  var item = function (num, label, href, count, cls, ext) {
+    return '<li><a class="' + (cls || '') + '" href="' + href + '"' + (ext ? ' target="_blank" rel="noopener"' : '') + '><span class="n">' + num + '</span><span>' + esc(label) + '</span><span class="c">' + (count == null ? '' : esc(count)) + '</span></a></li>';
+  };
+  var chapter = function (num, title, href, items) {
+    return '<section class="ch"><button class="ch-head" type="button" aria-expanded="true"><span class="n">' + num + '.</span><span class="t">' + (href ? '<a href="' + href + '">' + esc(title) + '</a>' : esc(title)) + '</span><span class="tg" aria-hidden="true"></span></button><ul class="ch-body">' + items.join('') + '</ul></section>';
+  };
+  var html = '', entries = 0;
+  H.fields.forEach(function (f, i) {
+    var k = i + 1, s = f.slug, items = [];
+    items.push(item(k + '.1', f.q || ('How do I learn ' + f.name + '?'), '/learn/' + s + '/', 'Guide'));
+    items.push(item(k + '.2', 'Videos', '/videos/#/p/' + s, n(f.videos)));
+    items.push(item(k + '.3', 'Explainers', '/explainers/#f=' + s, n(f.explainers)));
+    items.push(item(k + '.4', 'Programs', '/programs/#f=' + s, n(f.programs)));
+    items.push(item(k + '.5', 'Research', '/research/#f=' + s, n(f.research)));
+    items.push(item(k + '.6', 'People', '/people/#f=' + s, n(f.people)));
+    entries += items.length;
+    html += chapter(k, f.name, '/learn/' + s + '/', items);
+  });
+  var k = H.fields.length + 1;
+  var across = [
+    item(k + '.1', 'Hacker News favorites', '/videos/#/hn', n(T.hn)),
+    item(k + '.2', 'From the builders', '/videos/#/builders', n(T.builders)),
+    item(k + '.3', 'Start a company', '/videos/#/p/startup', n(T.startup)),
+    item(k + '.4', 'Theory', '/videos/#/p/theory', n(T.theory)),
+    item(k + '.5', 'Foundations: maths, physics, computing', '/explainers/#f=foundations', ''),
+    item(k + '.6', 'Programs ranked by founder outcomes', '/programs/#view=ranked', n(T.ranked)),
+    item(k + '.7', 'Opportunities: jobs, gigs and evals', 'https://x.com/andrewsor_', 'Coming · waitlist →', 'soon', true)
+  ];
+  entries += across.length;
+  html += chapter(k, 'Across fields', '', across);
+  var kb = document.getElementById('kb');
+  kb.insertAdjacentHTML('beforeend', html);
+  document.getElementById('meta').textContent = H.fields.length + ' fields · ' + entries + ' entries';
+  kb.addEventListener('click', function (e) {
+    var head = e.target.closest('.ch-head');
+    if (!head || e.target.closest('a')) return;
+    var ch = head.closest('.ch'), closed = ch.classList.toggle('closed');
+    head.setAttribute('aria-expanded', !closed);
+  });
+  var all = document.getElementById('toggle-all');
+  all.addEventListener('click', function () {
+    var chs = kb.querySelectorAll('.ch'), collapse = all.textContent === 'Collapse all';
+    chs.forEach(function (c) { c.classList.toggle('closed', collapse); c.querySelector('.ch-head').setAttribute('aria-expanded', !collapse); });
+    all.textContent = collapse ? 'Expand all' : 'Collapse all';
+  });
+})();
+</script>
+</body>
+</html>

@@ -31,7 +31,6 @@
   .contents thead th a { display: inline-block; padding-bottom: 1px; border-bottom: 1px solid transparent; }
   .contents thead th a:hover { color: var(--ink); border-bottom-color: var(--ink); }
   .contents thead th .short { display: none; }
-  .contents thead th .n { display: block; margin-top: 3px; color: var(--ink-3); letter-spacing: .02em; }
   .contents tbody tr { border-bottom: 1px solid var(--line); }
   .contents tbody tr:hover td { background: var(--bg-elev); }
   .contents tbody td { height: 54px; }
@@ -62,7 +61,7 @@
     .page { padding: 3vh 16px 32px; }
     .lede { font-size: 17px; margin-bottom: 22px; }
     .contents thead th { font-size: 9px; letter-spacing: .04em; }
-    .contents thead th .n, .contents thead th .full { display: none; }
+    .contents thead th .full { display: none; }
     .contents thead th .short { display: inline; }
     .contents tfoot td { text-align: left; }
     .contents td.field a { font-size: 14px; gap: 6px; }
@@ -88,11 +87,11 @@
     <colgroup><col class="f" style="width:34%"><col><col><col><col><col></colgroup>
     <thead><tr>
       <th></th>
-      <th><a href="/videos/"><span class="full">Videos</span><span class="short">Vid</span></a><span class="n" data-t="videos"></span></th>
-      <th><a href="/explainers/"><span class="full">Explainers</span><span class="short">Expl</span></a><span class="n" data-t="explainers"></span></th>
-      <th><a href="/programs/"><span class="full">Programs</span><span class="short">Prog</span></a><span class="n" data-t="programs"></span></th>
-      <th><a href="/research/"><span class="full">Research</span><span class="short">Res</span></a><span class="n" data-t="research"></span></th>
-      <th><a href="/people/"><span class="full">People</span><span class="short">Ppl</span></a><span class="n" data-t="people"></span></th>
+      <th><a href="/videos/"><span class="full">Videos</span><span class="short">Vid</span></a></th>
+      <th><a href="/explainers/"><span class="full">Explainers</span><span class="short">Expl</span></a></th>
+      <th><a href="/programs/"><span class="full">Programs</span><span class="short">Prog</span></a></th>
+      <th><a href="/research/"><span class="full">Research</span><span class="short">Res</span></a></th>
+      <th><a href="/people/"><span class="full">People</span><span class="short">Ppl</span></a></th>
     </tr></thead>
     <tbody id="rows">
       <noscript><tr><td colspan="6"><a href="/learn/ai/">AI</a> · <a href="/learn/robotics/">Robotics</a> · <a href="/learn/quantum/">Quantum</a> · <a href="/learn/space/">Space</a> · <a href="/learn/biotech/">Biotech</a> · <a href="/learn/neurotech/">Neurotech</a> · <a href="/learn/semiconductors/">Semiconductors</a> · <a href="/learn/energy/">Energy</a> · <a href="/learn/nanotech/">Nanotech</a></td></tr></noscript>
@@ -126,8 +125,6 @@
       cell('/research/#f=' + s, f.research) + cell('/people/#f=' + s, f.people) + '</tr>';
   }).join('');
   document.getElementById('rows').insertAdjacentHTML('beforeend', rows);
-  var totals = { videos: T.videos, explainers: T.explainers, programs: (T.courses || 0) + (T.programs || 0), research: T.research, people: T.people };
-  document.querySelectorAll('.contents thead .n').forEach(function (el) { el.textContent = n(totals[el.getAttribute('data-t')]); });
 })();
 </script>
 </body>

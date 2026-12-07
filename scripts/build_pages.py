@@ -202,12 +202,19 @@ def main():
         except Exception:  # noqa: BLE001
             lib = {"people": [], "research": [], "explainers": []}
         lib_count = lambda key, slug: sum(1 for i in lib.get(key, []) if slug in i.get("fields", [i.get("field")]))  # noqa: E731
+        try:
+            import sys as _sys
+            _sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+            from build_guides import FIELD_GUIDE
+        except Exception:  # noqa: BLE001
+            FIELD_GUIDE = {}
         home = {
             "fields": [{"slug": d["slug"], "label": d["label"], "name": d["name"],
                         "videos": sum(1 for v in videos if d["slug"] in v["directions"]),
                         "courses": sum(1 for c in progs["courses"] if d["slug"] in c.get("fields", [c["field"]])),
                         "programs": sum(1 for c in progs["courses"] + progs["programs"] if d["slug"] in c.get("fields", [c["field"]])),
-                        "research": lib_count("research", d["slug"]), "people": lib_count("people", d["slug"]), "explainers": lib_count("explainers", d["slug"])}
+                        "research": lib_count("research", d["slug"]), "people": lib_count("people", d["slug"]), "explainers": lib_count("explainers", d["slug"]),
+                        "q": FIELD_GUIDE.get(d["slug"], {}).get("q", "")}
                        for d in dirs if d["slug"] not in ("startup", "theory")],
             "totals": {"videos": len(videos), "courses": len(progs["courses"]), "programs": len(progs["courses"]) + len(progs["programs"]), "ranked": len(progs["ranked"]), **lib_n,
                        "hn": sum(1 for v in videos if v.get("hn")), "builders": sum(1 for v in videos if v.get("leader")),
