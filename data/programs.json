@@ -31145,6 +31145,102 @@
    "kinds": [
     "Online course"
    ]
+  },
+  {
+   "id": "ai-self-study-ai-engineering-from-scratch",
+   "name": "AI Engineering from Scratch",
+   "provider": "Rohit Ghumare and contributors",
+   "field": "ai",
+   "format": "Self-study",
+   "fmt": "Course",
+   "section": "courses",
+   "url": "https://aiengineeringfromscratch.com/",
+   "domain": "aiengineeringfromscratch.com",
+   "logo": "/logos/fav-aiengineeringfromscratch.com.png",
+   "rank": 1,
+   "sources": 1,
+   "cost": "free",
+   "score": 21.0,
+   "level": "",
+   "access": "Free",
+   "selectivity": "open",
+   "note": "542 lessons in 20 phases that have you write backprop, the tokenizer, attention and the agent loop by hand; open source, MIT, no signup",
+   "mode": "online",
+   "mode_src": "format",
+   "kind": "Self-study",
+   "fields": [
+    "ai"
+   ],
+   "fmts": [
+    "Course"
+   ],
+   "kinds": [
+    "Self-study"
+   ]
+  },
+  {
+   "id": "ai-open-online-course-mooc-10-414-714-deep-learning-systems",
+   "name": "10-414/714 Deep Learning Systems",
+   "provider": "Carnegie Mellon University",
+   "field": "ai",
+   "format": "Open online course / MOOC",
+   "fmt": "Course",
+   "section": "courses",
+   "url": "https://dlsyscourse.org/",
+   "domain": "dlsyscourse.org",
+   "logo": "/logos/carnegie-mellon-university.svg",
+   "rank": 1,
+   "sources": 1,
+   "cost": "free",
+   "score": 30.0,
+   "level": "",
+   "access": "Free",
+   "selectivity": "open",
+   "note": "Kolter and Chen: build a deep learning framework from scratch, automatic differentiation to GPU kernels; lectures and homework public",
+   "mode": "online",
+   "mode_src": "format",
+   "kind": "Online course",
+   "fields": [
+    "ai"
+   ],
+   "fmts": [
+    "Course"
+   ],
+   "kinds": [
+    "Online course"
+   ]
+  },
+  {
+   "id": "ai-open-online-course-mooc-11-768-ai-agents",
+   "name": "11-768 AI Agents",
+   "provider": "Carnegie Mellon University",
+   "field": "ai",
+   "format": "Open online course / MOOC",
+   "fmt": "Course",
+   "section": "courses",
+   "url": "https://www.cmu-agents.com/",
+   "domain": "cmu-agents.com",
+   "logo": "/logos/carnegie-mellon-university.svg",
+   "rank": 2,
+   "sources": 1,
+   "cost": "free",
+   "score": 29.4,
+   "level": "",
+   "access": "Free",
+   "selectivity": "open",
+   "note": "Fried and Neubig, fall 2026: LLM agents, tool use, planning, memory, training and safety; graduate course with public schedule and readings",
+   "mode": "online",
+   "mode_src": "format",
+   "kind": "Online course",
+   "fields": [
+    "ai"
+   ],
+   "fmts": [
+    "Course"
+   ],
+   "kinds": [
+    "Online course"
+   ]
   }
  ],
  "programs": [

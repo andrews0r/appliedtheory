@@ -189,3 +189,6 @@ semiconductors,Build an 8-bit computer,Ben Eater,Course,https://eater.net/8bit,A
 semiconductors,NandGame,Olav Junker Kjær,Simulation,https://nandgame.com,"Build a computer from a NAND gate up, as a puzzle game"
 semiconductors|robotics,Wokwi,Wokwi,Simulation,https://wokwi.com,"Arduino, ESP32 and Raspberry Pi Pico simulated in the browser with real code"
 semiconductors|robotics,Tinkercad Circuits,Autodesk,Simulation,https://www.tinkercad.com/circuits,Breadboard circuits and Arduino sketches simulated with a live oscilloscope
+ai,Cited by AGI,Will DePue,Visualizer,https://citedbyagi.com/,"Explore the authors cited in AI mathematics research; compare OpenAI, Anthropic, Google and others by mathematical field and release"
+foundations,Well-Kept Secrets,,Explainer,https://well-kept-secrets.vercel.app/,"Interactive lessons on what runs on cryptography: phones, cards, grids and Bitcoin traced down to the few math problems beneath them"
+foundations,CSverse,CSverse,Course,https://csverse.alttab.live/,"1,326 visual lessons from data structures to system design, with code in Java, Python and TypeScript"

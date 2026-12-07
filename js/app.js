@@ -108,7 +108,7 @@
     }
     html += '</div><div class="tabs-row secondary"><span class="tabs-label">Playlists</span>';
     for (const d of DATA.directions) if (SPECIAL.has(d.slug)) html += tab(`#/p/${d.slug}`, d.label, d.slug);
-    html += tab('#/builders', BUILDERS.nav, 'leaders') + tab('#/hn', 'HN favorites', 'hn') + tab('#/history', 'History', 'history');
+    html += tab('#/hn', 'HN favorites', 'hn') + tab('#/builders', BUILDERS.nav, 'leaders') + tab('#/history', 'History', 'history');
     html += '</div>';
     tabsEl.innerHTML = html;
   }
@@ -170,13 +170,13 @@
     if (h.length) {
       html += `<section class="section"><div class="section-head"><h2>Continue watching</h2><a href="#/history">See all</a></div><div class="row">${h.slice(0, 8).map((v) => card(v)).join('')}</div></section>`;
     }
-    const leaderPicks = DATA.videos.filter((v) => v.leader).sort(byViews);
-    if (leaderPicks.length) {
-      html += `<section class="section"><div class="section-head"><h2>${BUILDERS.title}</h2><a href="#/builders">All ${leaderPicks.length} ${BUILDERS.unit}</a></div><div class="row">${leaderPicks.slice(0, 12).map((v) => card(v)).join('')}</div></section>`;
-    }
     const hnPicks = DATA.videos.filter((v) => v.hn).sort((a, b) => b.hn.mentions - a.hn.mentions || b.views - a.views);
     if (hnPicks.length) {
       html += `<section class="section"><div class="section-head"><h2>Hacker News favorites</h2><a href="#/hn">All ${hnPicks.length} HN picks</a></div><div class="row">${hnPicks.slice(0, 12).map((v) => card(v)).join('')}</div></section>`;
+    }
+    const leaderPicks = DATA.videos.filter((v) => v.leader).sort(byViews);
+    if (leaderPicks.length) {
+      html += `<section class="section"><div class="section-head"><h2>${BUILDERS.title}</h2><a href="#/builders">All ${leaderPicks.length} ${BUILDERS.unit}</a></div><div class="row">${leaderPicks.slice(0, 12).map((v) => card(v)).join('')}</div></section>`;
     }
     html += `<section class="section"><div class="section-head"><h2>${sort === 'new' ? 'Newest' : 'Most viewed'} across Frontier Concepts</h2>
       <div class="sort"><a class="chip small ${sort === 'views' ? 'active' : ''}" href="#/?sort=views">Most viewed</a><a class="chip small ${sort === 'new' ? 'active' : ''}" href="#/?sort=new">Newest</a>${viewToggle()}</div></div>
