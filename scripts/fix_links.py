@@ -6,7 +6,8 @@ root, search for "<name> <provider>", prefer a result on the provider's own doma
 fetch it and keep it only if the page mentions the entry. Results go to data/url_overrides.csv, which
 scripts/build_programs.py and scripts/build_library.py apply to entries whose own URL is generic.
 Polite: honest user agent, one search every 2.5 s, one fetch per candidate, cached in cache/links.json.
-Usage: fix_links.py [--limit N] [--only compiler|ranked|top|all]
+Entries listed in data/url_manual.csv (hand-checked) are never searched or overwritten.
+Usage: fix_links.py [--limit N] [--only compiler|ranked|top|all] [--retry-misses] [--sleep SECONDS]
 """
 from __future__ import annotations
 
@@ -25,7 +26,9 @@ SITE = pathlib.Path(__file__).resolve().parent.parent
 DATA, CACHE = SITE / "data", SITE / "cache"
 UA = {"User-Agent": "frontier-concepts-catalogue/1.0 (link audit; github.com/andrews0r/frontierconcepts)", "Accept": "text/html,*/*;q=0.5"}
 STOP = {"the", "and", "for", "of", "in", "a", "an", "to", "with", "on", "at", "by", "program", "programme", "course", "courses", "online", "university", "institute", "school", "lab", "laboratory"}
-BAD_HOSTS = ("youtube.com", "youtu.be", "facebook.com", "twitter.com", "x.com", "linkedin.com", "reddit.com", "wikipedia.org", "instagram.com", "tiktok.com", "quora.com", "medium.com", "coursera.org/search", "classcentral.com", "glassdoor", "indeed.com")
+BAD_HOSTS = ("youtube.com", "youtu.be", "facebook.com", "twitter.com", "x.com", "linkedin.com", "reddit.com", "wikipedia.org", "instagram.com", "tiktok.com", "quora.com", "medium.com", "coursera.org/search", "classcentral.com", "glassdoor", "indeed.com",
+             # aggregators and guides that outrank the programme's own page when the entry has no provider domain
+             "profellow.com", "thefellowships.in", "questd.ai", "startupkit.pro", "scholarshipbob.com", "scholarway.net", "grantedai.com", "prachub.com", "interndock.com", "xraze.ai", "wigsat.org", "deductionlist.com", "mapd.cc", "iiserconnect.com", "titansabroad.org", "scholarshipsinstitute.com", "scribd.com", "substack.com", "preplounge.com", "joinleland.com", "getsmartresume.com", "productleadership.com", "tryvuna.com", "pathwaystoscience.org", "businessinsider.com", "thesaurus.com", "extern.com", "archive.org", "github.com", "opportunitiesforyouth", "opportunitydesk", "scholarships.com", "fastweb", "mladvisor", "yocket", "collegevine", "handshake")
 
 
 def generic(u: str, name: str = "") -> bool:
@@ -78,13 +81,16 @@ def text_of(page: str) -> str:
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"(?s)<[^>]+>", " ", page))).lower()
 
 
-def resolve(name: str, provider: str, old: str, cache: dict) -> dict:
+SLEEP = 2.5
+
+
+def resolve(name: str, provider: str, old: str, cache: dict, retry_misses: bool = False) -> dict:
     key = f"{name}|{provider}"
-    if key in cache:
+    if key in cache and (cache[key].get("url") or not retry_misses):
         return cache[key]
     q = re.sub(r"\([^)]*\)", "", f"{name} {provider}").strip()
     results = search(q)
-    time.sleep(2.5)
+    time.sleep(SLEEP)
     own = urlparse(old).netloc.replace("www.", "") if old else ""
     ptoks = tokens(provider)
     ntoks = tokens(name)
@@ -122,9 +128,18 @@ def resolve(name: str, provider: str, old: str, cache: dict) -> dict:
 
 
 def main():
+    global SLEEP
     args = sys.argv[1:]
     limit = int(args[args.index("--limit") + 1]) if "--limit" in args else 10**9
     only = args[args.index("--only") + 1] if "--only" in args else "all"
+    retry = "--retry-misses" in args
+    if "--sleep" in args:
+        SLEEP = float(args[args.index("--sleep") + 1])
+    manual = set()
+    mpath = DATA / "url_manual.csv"
+    if mpath.exists():
+        for r in csv.DictReader(mpath.open(encoding="utf-8")):
+            manual.add((r["kind"], r["name"].strip().lower(), r["provider"].strip().lower()))
     progs = json.loads((DATA / "programs.json").read_text())
     lib = json.loads((DATA / "library.json").read_text())
     # priority: things the compiler links, then the ranked list, then everything by score
@@ -135,10 +150,18 @@ def main():
     def is_ref(name):
         n = name.lower()
         return any(x and x in n for x in refs)
+    dead = set()
+    rpath = DATA / "link_report.csv"
+    if rpath.exists():  # dead pages from scripts/check_links.py are re-resolved like missing ones
+        for r in csv.DictReader(rpath.open(encoding="utf-8")):
+            if r["verdict"] in ("http 404", "http 410", "http 503", "http 522"):
+                dead.add(r["url"])
     targets = []
     for kind, items in (("course", progs["courses"]), ("program", progs["programs"]), ("ranked", progs["ranked"]), ("research", lib["research"])):
         for i in items:
-            if generic(i.get("url", ""), i["name"]):
+            if (kind, i["name"].strip().lower(), (i.get("provider") or i.get("authors", "")).strip().lower()) in manual:
+                continue
+            if generic(i.get("url", ""), i["name"]) or i.get("url", "") in dead:
                 pri = 0 if is_ref(i["name"]) else 1 if kind == "ranked" else 2
                 targets.append((pri, -(i.get("score") or 0), kind, i["name"], i.get("provider") or i.get("authors", ""), i.get("url", "")))
     targets.sort()
@@ -155,7 +178,7 @@ def main():
     print(f"{len(targets)} targets ({sum(1 for t in targets if f'{t[3]}|{t[4]}' not in cache)} new)", file=sys.stderr, flush=True)
     done = 0
     for pri, _, kind, name, provider, old in targets:
-        r = resolve(name, provider, old, cache)
+        r = resolve(name, provider, old, cache, retry)
         done += 1
         if done % 20 == 0:
             cpath.write_text(json.dumps(cache, ensure_ascii=False, indent=0))

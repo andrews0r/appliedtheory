@@ -307,11 +307,11 @@
 "tracks": [
 "ai"
 ],
-"site": "https://research.google/people/jeff/",
+"site": "https://en.wikipedia.org/wiki/Jeff_Dean",
 "x": "JeffDean",
 "youtube": "",
-"url": "https://research.google/people/jeff/",
-"domain": "research.google",
+"url": "https://en.wikipedia.org/wiki/Jeff_Dean",
+"domain": "en.wikipedia.org",
 "logo": "/logos/people/ai-jeff-dean.jpg",
 "note": "Built the systems behind Google's AI for twenty years; posts the engineering detail behind big results",
 "rank": 9
@@ -983,11 +983,11 @@
 "tracks": [
 "robotics"
 ],
-"site": "https://shuransong.github.io",
+"site": "https://profiles.stanford.edu/shuran-song",
 "x": "SongShuran",
 "youtube": "",
-"url": "https://shuransong.github.io",
-"domain": "shuransong.github.io",
+"url": "https://profiles.stanford.edu/shuran-song",
+"domain": "profiles.stanford.edu",
 "logo": "",
 "note": "Diffusion Policy and UMI; makes robot data collection cheap enough to scale",
 "rank": 9

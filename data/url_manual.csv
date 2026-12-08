@@ -1,0 +1,516 @@
+kind,name,provider,url
+ranked,Rhodes Scholarship,,https://www.rhodeshouse.ox.ac.uk/scholarships/the-rhodes-scholarship/
+ranked,Marshall Scholarship,,https://www.marshallscholarship.org/
+ranked,Knight-Hennessy Scholars,,https://knight-hennessy.stanford.edu/
+ranked,Fulbright U.S. Student Program,,https://us.fulbrightonline.org/
+ranked,Gates Cambridge Scholarship,,https://www.gatescambridge.org/
+ranked,Schwarzman Scholars,,https://www.schwarzmanscholars.org/
+ranked,Churchill Scholarship,,https://www.churchillscholarship.org/
+ranked,Mitchell Scholarship,,https://www.us-irelandalliance.org/mitchellscholarship
+ranked,Paul & Daisy Soros Fellowships for New Americans,,https://www.pdsoros.org/
+ranked,Aspen Institute Henry Crown Fellowship,,https://www.aspeninstitute.org/programs/henry-crown-fellowship-program/
+ranked,Kauffman Fellows,,https://www.kauffmanfellows.org/
+ranked,Stanford Mayfield Fellows,,https://stvp.stanford.edu/mfp/
+ranked,Interact Fellowship,,https://joininteract.com/
+ranked,Contrary Fellowship,,https://contrary.com/
+ranked,Neo Scholars,,https://neo.com/scholars
+ranked,Kairos Society,,https://www.kairoshq.com/
+ranked,Pear Fellows,,https://pear.vc/fellows/
+ranked,776 Fellowship,,https://776.org/fellowship
+ranked,Contrary (student venture partners),,https://contrary.com/
+ranked,O'Shaughnessy Fellowship,,https://www.osvfellowship.com/
+ranked,Emergent Ventures,,https://www.mercatus.org/emergent-ventures
+ranked,Cansbridge Fellowship,,https://www.cansbridgefellowship.com/
+ranked,Breakthrough Energy Fellows,,https://www.breakthroughenergy.org/programs
+ranked,Halcyon Fellowship,,https://halcyonaccelerator.org/
+ranked,Teach For America,,https://www.teachforamerica.org/
+ranked,Thiel Fellowship,,https://thielfellowship.org/
+ranked,Flagship Pioneering Fellows / Origination,,https://www.flagshippioneering.com/join/fellows
+ranked,Entrepreneur First,,https://www.joinef.com/
+ranked,StartX,,https://startx.com/
+ranked,a16z Speedrun,,https://speedrun.a16z.com/
+ranked,Sequoia Arc,,https://www.sequoiacap.com/
+ranked,Neo Accelerator,,https://neo.com/accelerator
+ranked,Third Rock Ventures EIR / Fellows,,https://www.thirdrockventures.com/
+ranked,PearX,,https://pear.vc/pearx/
+ranked,Alchemist Accelerator,,https://www.alchemistaccelerator.com/
+ranked,Seedcamp,,https://seedcamp.com/
+ranked,Atomic (studio),,https://atomic.vc/
+ranked,Plug and Play Accelerator,,https://www.plugandplaytechcenter.com/
+ranked,MIT delta v,,https://entrepreneurship.mit.edu/accelerator/
+ranked,Antler Residency,,https://www.antler.co/
+ranked,HF0,,https://www.hf0.com/
+ranked,Founders Inc. — Artifact,,https://f.inc/artifact
+ranked,Idealab (studio),,https://www.idealab.com/
+ranked,Z Fellows,,https://www.zfellows.com/
+ranked,Lightspeed Fellows,,https://lsvp.com/
+ranked,Unusual Ventures Academy,,https://www.unusual.vc/academy
+ranked,Creative Destruction Lab,,https://creativedestructionlab.com/
+ranked,Google Associate Product Manager,,https://buildyourfuture.withgoogle.com/programs/apm
+ranked,Meta Rotational Product Manager,,https://www.metacareers.com/
+ranked,Google Software Engineering Internship,,https://buildyourfuture.withgoogle.com/internships
+ranked,Jane Street Internship Programs,,https://www.janestreet.com/join-jane-street/programs-and-events/
+ranked,Two Sigma Internship Programs,,https://www.twosigma.com/careers/internships/
+ranked,Citadel Internship Programs,,https://www.citadel.com/careers/students/internships/
+ranked,Palantir Forward Deployed Engineer Program,,https://www.palantir.com/careers/
+ranked,Uber Associate Product Manager,,https://www.uber.com/us/en/careers/teams/university/
+ranked,McKinsey Business Analyst / Fellow,,https://www.mckinsey.com/careers/students
+ranked,Microsoft Research Internship,,https://www.microsoft.com/en-us/research/careers/
+ranked,Bain Associate Consultant,,https://www.bain.com/careers/roles/associate-consultant/
+ranked,Google Summer of Code,,https://summerofcode.withgoogle.com/
+ranked,BCG Associate,,https://careers.bcg.com/associate
+ranked,MLH Fellowship,,https://fellowship.mlh.io/
+ranked,Palantir Deployment Strategist,,https://www.palantir.com/careers/
+ranked,Recurse Center,,https://www.recurse.com/
+ranked,Goldman Sachs Analyst program,,https://www.goldmansachs.com/careers/students/programs-and-internships
+ranked,Shopify Dev Degree,,https://devdegree.ca/
+ranked,Google APMM (Assoc. Product Marketing Mgr),,https://buildyourfuture.withgoogle.com/programs/apmm
+ranked,Microsoft Leap,,https://leap.microsoft.com/
+ranked,Adobe Digital Academy,,https://www.adobe.com/corporate-responsibility/education.html
+ranked,Kleiner Perkins Engineering Fellows,,https://fellows.kleinerperkins.com/
+ranked,Morgan Stanley Analyst program,,https://www.morganstanley.com/careers
+ranked,Bloomberg Engineering Internship,,https://www.bloomberg.com/careers/early-career/
+ranked,J.P. Morgan Analyst program,,https://careers.jpmorgan.com/us/en/students/programs
+ranked,NVIDIA Ignite Internship,,https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/
+ranked,HackNY Fellowship,,https://hackny.org/
+ranked,AI Singapore AI Apprenticeship Programme,,https://aisingapore.org/innovation/aiap/
+ranked,GE Leadership Programs,,https://www.geaerospace.com/company/careers
+ranked,NSF Graduate Research Fellowship,,https://www.nsfgrfp.org/
+ranked,Hertz Fellowship,,https://www.hertzfoundation.org/hertz-fellowship/
+ranked,Schmidt Science Fellows,,https://schmidtsciencefellows.org/
+ranked,Jane Street Graduate Research Fellowship,,https://www.janestreet.com/join-jane-street/programs-and-events/graduate-research-fellowship/
+ranked,Google Brain / Google AI Residency,,https://research.google/programs-and-events/
+ranked,Google DeepMind Research Scholarships,,https://deepmind.google/about/education/
+ranked,Anthropic Fellows Program,,https://alignment.anthropic.com/2024/anthropic-fellows-program/
+ranked,NASA Hubble Fellowship,,https://www.stsci.edu/stsci-research/fellowships/nasa-hubble-fellowship-program
+ranked,NASA Einstein Fellowship,,https://www.stsci.edu/stsci-research/fellowships/nasa-hubble-fellowship-program
+ranked,NASA Sagan Fellowship,,https://www.stsci.edu/stsci-research/fellowships/nasa-hubble-fellowship-program
+ranked,DOE Computational Science Graduate Fellowship,,https://www.krellinst.org/csgf/
+ranked,Research Science Institute (RSI),,https://www.cee.org/programs/research-science-institute
+ranked,DOE Office of Science Graduate Student Research,,https://science.osti.gov/wdts/scgsr
+ranked,NIH Oxford-Cambridge Scholars Program,,https://oxcam.gpp.nih.gov/
+ranked,EMBO Postdoctoral Fellowships,,https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/
+ranked,ARPA-E fellows / PMs,,https://arpa-e.energy.gov/careers
+ranked,Human Frontier Science Program Fellowships,,https://www.hfsp.org/funding/hfsp-funding/postdoctoral-fellowships
+ranked,Marie Skłodowska-Curie Postdoctoral Fellowships,,https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships
+ranked,Banting Postdoctoral Fellowships,,https://banting.fellowships-bourses.gc.ca/en/home-accueil.html
+ranked,Miller Research Fellowship,,https://miller.berkeley.edu/fellowship/
+ranked,Stanford Biodesign Innovation Fellowship,,https://biodesign.stanford.edu/programs/fellowships/innovation-fellowships.html
+ranked,Harvard Society of Fellows — Junior Fellowship,,https://socfell.fas.harvard.edu/
+ranked,Princeton Society of Fellows,,https://sf.princeton.edu/
+ranked,Radcliffe Fellowship,,https://www.radcliffe.harvard.edu/radcliffe-fellowship
+ranked,Presidential Innovation Fellows,,https://presidentialinnovationfellows.gov/
+ranked,Simons Investigators,,https://www.simonsfoundation.org/funding-opportunities/simons-investigators/
+ranked,Santa Fe Institute Complexity Postdoctoral Fellowship,,https://www.santafe.edu/engage/learn/fellowships/complexity-postdoctoral-fellowship
+ranked,CERN Research Fellowship Program,,https://careers.cern/
+program,AIMS CDT (Autonomous Intelligent Machines & Systems),University of Oxford,https://aims.robots.ox.ac.uk/
+program,PhD in Machine Learning,Mila / Université de Montréal,https://mila.quebec/en/study
+program,Vitalik Buterin PhD Fellowship in AI Existential Safety,Future of Life Institute,https://futureoflife.org/grant-program/phd-fellowships/
+program,Hertz Fellowship,Fannie & John Hertz Foundation,https://www.hertzfoundation.org/hertz-fellowship/
+program,Emergent Ventures (AI grants),Mercatus Center (Tyler Cowen),https://www.mercatus.org/emergent-ventures
+program,Predoctoral Young Investigators,Allen Institute for AI,https://allenai.org/predoctoral-young-investigators
+program,LEAP Engineering Acceleration,Microsoft,https://leap.microsoft.com/
+program,Research Scientist / Engineer internships,Google DeepMind,https://deepmind.google/careers/
+program,Neo,Neo (Ali Partovi),https://neo.com/
+program,Arc,Sequoia Capital,https://www.sequoiacap.com/
+program,Startup Accelerator (AI companies),Y Combinator,https://www.ycombinator.com/apply
+program,Mentorship program,Black in AI,https://blackinai.github.io/
+program,New in ML,NeurIPS,https://newinml.github.io/
+program,AI/ML mentors,ADPList,https://adplist.org/
+program,Research Ready Program,Google DeepMind,https://deepmind.google/about/education/
+program,CHAI internship,"Center for Human-Compatible AI, UC Berkeley",https://humancompatible.ai/jobs
+program,SuperUROP,MIT,https://superurop.mit.edu/
+program,ELLIS PhD & Postdoc Program,ELLIS,https://ellis.eu/phd-postdoc
+program,SURF,Caltech,https://sfp.caltech.edu/undergraduate-research/programs/surf
+program,Research Fellowship,Simons Institute (Berkeley),https://simons.berkeley.edu/
+program,DLI hands-on labs,NVIDIA,https://www.nvidia.com/en-us/training/
+program,Learn notebooks,Kaggle,https://www.kaggle.com/learn
+program,MLPerf,MLCommons,https://mlcommons.org/benchmarks/
+program,Battlecode,MIT,https://battlecode.org/
+program,DrivenData challenges,DrivenData,https://www.drivendata.org/competitions/
+program,Data Science for Social Good Fellowship,Carnegie Mellon University,https://www.dssgfellowship.org/
+program,AI challenges,Omdena,https://www.omdena.com/
+program,Conservation tech community,WILDLABS,https://wildlabs.net/
+program,Latent Space,swyx & Alessio,https://www.latent.space/
+program,Khipu,Khipu,https://khipu.ai/
+program,AI for Business,Wharton Online,https://online.wharton.upenn.edu/ai-for-business/
+program,PhD in EECS / MechE (robotics),MIT (CSAIL),https://www.csail.mit.edu/
+program,PhD in CS / ME / AA (robotics),Stanford University,https://robotics.stanford.edu/
+program,Google PhD Fellowship (robotics),Google,https://research.google/programs-and-events/phd-fellowship/
+program,Visiting Student Research Program (robotics),NASA JPL,https://www.jpl.nasa.gov/edu/intern/
+program,RAI Institute internships,Robotics and AI Institute,https://rai-inst.com/careers
+program,Toyota Research Institute internships,Toyota Research Institute,https://www.tri.global/careers
+program,Internships,Figure AI,https://www.figure.ai/careers
+program,Physical AI Fellowship,MassRobotics with AWS and NVIDIA,https://www.massrobotics.org/physical-ai-fellowship/
+program,AlphaLab Gear,Innovation Works (Pittsburgh),https://www.alphalab.org/
+program,Inception,NVIDIA,https://www.nvidia.com/en-us/startups/
+program,FIRST mentors,FIRST,https://www.firstinspires.org/ways-to-help/volunteer
+program,REU sites in robotics,NSF,https://www.nsf.gov/funding/initiatives/reu
+program,Student projects,ETH Zurich Robotic Systems Lab,https://rsl.ethz.ch/education-students.html
+program,RoboSub and RoboBoat,RoboNation,https://robonation.org/programs/
+program,VEX Robotics World Championship,REC Foundation,https://recf.org/
+program,Eurobot,Eurobot,https://www.eurobot.org/
+program,VEX Robotics Competition,VEX Robotics,https://www.vexrobotics.com/competition
+program,Field Robotics Center projects,Carnegie Mellon,https://www.frc.ri.cmu.edu/
+program,ROS community / ROSCon,Open Robotics,https://roscon.ros.org/
+program,IEEE RAS,IEEE,https://www.ieee-ras.org/
+program,MSc / PhD (QuTech),TU Delft,https://qutech.nl/
+program,PhD (JQI / QuICS),University of Maryland,https://jqi.umd.edu/
+program,QISE-NET,University of Chicago with NSF,https://qisenet.uchicago.edu/
+program,IQIM Postdoctoral Fellowship,Caltech,https://iqim.caltech.edu/
+program,Dicke Fellowship,Princeton University,https://phy.princeton.edu/research/dicke-fellowship
+program,Lawrence Fellowship,Lawrence Livermore National Laboratory,https://fellowship.llnl.gov/
+program,Maria Goeppert Mayer Fellowship,Argonne National Laboratory,https://www.anl.gov/hr/maria-goeppert-mayer-fellowship
+program,Truman Fellowship,Sandia National Laboratories,https://www.sandia.gov/careers/students-and-postdocs/fellowships/truman-fellowship/
+program,Visiting Graduate Fellows,Perimeter Institute,https://perimeterinstitute.ca/
+program,Quantum AI internships,Google,https://quantumai.google/
+program,Internships,PsiQuantum,https://www.psiquantum.com/careers
+program,Internships,Xanadu,https://xanadu.ai/careers
+program,Internships,Rigetti Computing,https://www.rigetti.com/careers
+program,Startup programme,Quantum Delta NL,https://quantumdelta.nl/
+program,Mentorship,QWorld,https://qworld.net/
+program,Quantum Computing Summer School Fellowship,Los Alamos National Laboratory,https://www.lanl.gov/engage/collaboration/internships/summer-schools/quantumschool
+program,SURF (NIST),NIST,https://www.nist.gov/surf
+program,REU sites in quantum,NSF,https://www.nsf.gov/funding/initiatives/reu
+program,Quantum for Bio,Wellcome Leap,https://wellcomeleap.org/q4bio/
+program,Quantum Open Source Hackathons,Unitary Foundation,https://unitaryhack.dev/
+program,Les Houches Summer Schools,École de Physique des Houches,https://www.houches-school-physics.com/
+program,Master of Space Studies,International Space University,https://www.isunet.edu/
+program,MSc Space Studies,International Space University,https://www.isunet.edu/
+program,MSc Astronautics & Space Engineering,Cranfield University,https://www.cranfield.ac.uk/courses/taught/astronautics-and-space-engineering
+program,Aerospace engineering,ISAE-SUPAERO,https://www.isae-supaero.fr/en/
+program,NASA Hubble Fellowship Program,NASA and STScI,https://www.stsci.edu/stsci-research/fellowships/nasa-hubble-fellowship-program
+program,NSTGRO,NASA,https://www.nasa.gov/space-technology-research-grants/
+program,Amelia Earhart Fellowship,Zonta International,https://www.zonta.org/Web/Programs/Education/Amelia_Earhart_Fellowship
+program,Young Graduate Trainee,ESA,https://www.esa.int/About_Us/Careers_at_ESA/Graduates_Young_Graduate_Trainees
+program,Space Astronomy Summer Program,Space Telescope Science Institute,https://www.stsci.edu/opportunities/space-astronomy-summer-program
+program,APL internships,Johns Hopkins Applied Physics Laboratory,https://www.jhuapl.edu/careers/internships
+program,Summer internships,NASA JPL,https://www.jpl.nasa.gov/edu/intern/
+program,Internships,Rocket Lab,https://www.rocketlabusa.com/careers/
+program,Orbital Edge Accelerator,ISS National Laboratory,https://issnationallab.org/
+program,Business Incubation Centres,ESA,https://commercialisation.esa.int/esa-business-incubation-centres/
+program,CDL Space Stream,Creative Destruction Lab,https://creativedestructionlab.com/streams/space/
+program,National Space Grant College and Fellowship Project,NASA,https://www.nasa.gov/learning-resources/national-space-grant-college-and-fellowship-project/
+program,Space Grant Consortium,NASA,https://www.nasa.gov/learning-resources/national-space-grant-college-and-fellowship-project/
+program,STK,Ansys AGI,https://www.ansys.com/products/missions/ansys-stk
+program,Spaceport America Cup,ESRA,https://www.soundingrocket.org/
+program,CanSat Competition,AAS / AIAA,https://cansatcompetition.com/
+program,Kibo Robot Programming Challenge,JAXA,https://jaxa.krpc.jp/
+program,American Rocketry Challenge,AIA / NAR,https://rocketcontest.org/
+program,ESA CAVES and PANGAEA,European Space Agency,https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/CAVES_and_Pangaea
+program,Haughton-Mars Project,Mars Institute and SETI Institute,https://www.marsonearth.org/
+program,Executive Space Course,International Space University,https://www.isunet.edu/
+program,Short courses,Teaching Science & Technology (TSTI),https://www.tsti.net/
+program,Continuing education,AIAA,https://aiaa.org/
+program,PhD (MRC LMB / Biochemistry),University of Cambridge,https://www2.mrc-lmb.cam.ac.uk/students/
+program,Hanna H. Gray Fellows,Howard Hughes Medical Institute,https://www.hhmi.org/programs/hanna-h-gray-fellows
+program,Arc Science Fellows,Arc Institute,https://arcinstitute.org/science-fellows
+program,Sandler Fellows,UCSF,https://sandlerfellows.ucsf.edu/
+program,Biodesign Innovation Fellowship,Stanford Byers Center for Biodesign,https://biodesign.stanford.edu/programs/fellowships/innovation-fellowships.html
+program,Junior Fellows,Harvard Society of Fellows,https://socfell.fas.harvard.edu/
+program,Life Sciences Apprenticeship Program,MassBioEd,https://www.massbioed.org/apprenticeship
+program,Biomanufacturing apprenticeships,NIIMBL (US),https://niimbl.org/
+program,Vertex co-ops,Vertex Pharmaceuticals,https://www.vrtx.com/careers/
+program,Summer Research Program in Genomics,Broad Institute,https://www.broadinstitute.org/bsrp
+program,BII Venture Lab,"BioInnovation Institute, Copenhagen",https://bii.dk/programs/venture-lab/
+program,KQ Labs,Francis Crick Institute,https://www.crick.ac.uk/partnerships/kq-labs
+program,Ignite,LabCentral,https://www.labcentral.org/
+program,Graduate Student Mentorship Initiative,Cientifico Latino,https://www.cientificolatino.com/gsmi
+program,Nucleate mentorship,Nucleate,https://nucleate.org/
+program,PREP,NIH,https://www.nigms.nih.gov/research-training
+program,MSRP-Bio,MIT,https://oge.mit.edu/graddiversity/msrp/
+program,MBL Advanced Research Training Courses,Marine Biological Laboratory,https://www.mbl.edu/education/advanced-research-training-courses
+program,DNA Learning Center,Cold Spring Harbor Laboratory,https://dnalc.cshl.edu/
+program,International Biology Olympiad,IBO,https://www.ibo-info.org/
+program,Nucleate,Nucleate,https://nucleate.org/
+program,Summer courses,MBL Woods Hole,https://www.mbl.edu/education/advanced-research-training-courses
+program,Summer courses,Cold Spring Harbor Laboratory,https://meetings.cshl.edu/courseshome.aspx
+program,Short courses,NC State BTEC,https://www.btec.ncsu.edu/
+program,PhD (Gatsby / SWC),University College London,https://www.ucl.ac.uk/gatsby/study-and-work/phd-programme
+program,Biomedical Engineering (neuroengineering),Johns Hopkins University,https://www.bme.jhu.edu/
+program,Career Awards at the Scientific Interface,Burroughs Wellcome Fund,https://www.bwfund.org/funding-opportunities/interfaces-in-science/career-awards-at-the-scientific-interface/
+program,Helen Hay Whitney Fellowship,HHWF,https://hhwf.org/
+program,Neuroscience Scholars Program,Society for Neuroscience,https://www.sfn.org/initiatives/diversity-initiatives/neuroscience-scholars-program
+program,Shenoy Undergraduate Research Fellowship in Neuroscience,Simons Foundation,https://www.simonsfoundation.org/grant/shenoy-undergraduate-research-fellowship-in-neuroscience/
+program,MSRP,MIT,https://oge.mit.edu/graddiversity/msrp/
+program,MBL neuroscience courses,Marine Biological Laboratory,https://www.mbl.edu/education/advanced-research-training-courses
+program,OpenBCI,OpenBCI,https://openbci.com/
+program,NeuroTechX hackathons,NeuroTechX,https://neurotechx.org/
+program,Neuromatch,Neuromatch,https://neuromatch.io/
+program,OpenBCI community,OpenBCI,https://openbci.com/community/
+program,Neurobiology course,MBL Woods Hole,https://www.mbl.edu/education/advanced-research-training-courses
+program,Methods in Computational Neuroscience,MBL Woods Hole,https://www.mbl.edu/education/advanced-research-training-courses
+program,Electrical Engineering,National Taiwan University,https://web.ee.ntu.edu.tw/
+program,Internships,Apple (Silicon Engineering),https://www.apple.com/careers/us/students.html
+program,ChipStart UK,Silicon Catalyst UK with UK government,https://www.siliconcatalyst.uk/
+program,Arm Flexible Access for Startups,Arm,https://www.arm.com/products/flexible-access/startups
+program,imec,imec,https://www.imec-int.com/
+program,Tiny Tapeout community,Tiny Tapeout,https://tinytapeout.com/
+program,FOSSi Foundation / OpenROAD,FOSSi,https://fossi-foundation.org/
+program,Princeton Program in Plasma Physics,Princeton University with PPPL,https://plasma.princeton.edu/
+program,MSc Sustainable Energy Technology,TU Delft,https://www.tudelft.nl/onderwijs/opleidingen/masters/set/msc-sustainable-energy-technology
+program,Inside Wireman apprenticeship,IBEW-NECA,https://www.electricaltrainingalliance.org/
+program,Commonwealth Fusion Systems internships,Commonwealth Fusion Systems,https://cfs.energy/careers/
+program,SULI,DOE,https://science.osti.gov/wdts/suli
+program,Internships,Commonwealth Fusion Systems,https://cfs.energy/careers/
+program,Activate,Activate.org,https://www.activate.org/
+program,SULI (PPPL),Princeton Plasma Physics Laboratory,https://suli.pppl.gov/
+program,REU sites in energy,NSF,https://www.nsf.gov/funding/initiatives/reu
+program,Climatebase,Climatebase,https://climatebase.org/
+program,Fusion Industry Association,FIA,https://www.fusionindustryassociation.org/
+program,Graduate Summer School,Princeton Plasma Physics Laboratory,https://gss.pppl.gov/
+program,Kavli Institute of Nanoscience,TU Delft,https://kavli.tudelft.nl/
+program,User programs,Molecular Foundry (Berkeley Lab),https://foundry.lbl.gov/user-program/
+program,User programs,Center for Functional Nanomaterials (Brookhaven),https://www.bnl.gov/cfn/
+program,NSF I-Corps,U.S. National Science Foundation,https://www.nsf.gov/funding/initiatives/i-corps
+program,Stanford Nanofabrication Facility,Stanford,https://snf.stanford.edu/
+program,Center for Nanoscale Systems,Harvard University,https://cns1.rc.fas.harvard.edu/
+course,Understanding Deep Learning,"Simon Prince (MIT Press, free PDF)",https://udlbook.github.io/udlbook/
+course,Pattern Recognition and Machine Learning,Christopher Bishop (Microsoft Research),https://www.microsoft.com/en-us/research/publication/pattern-recognition-machine-learning/
+course,Neural Networks series + The Illustrated Transformer,3Blue1Brown / Jay Alammar,https://www.3blue1brown.com/topics/neural-networks
+course,5-Day Gen AI Intensive,Google & Kaggle,https://www.kaggle.com/learn-guide/5-day-genai
+course,Elements of AI,University of Helsinki & MinnaLearn,https://www.elementsofai.com/
+course,AI Evals for Engineers and PMs,Hamel Husain and Shreya Shankar (Maven),https://maven.com/parlance-labs/evals
+course,Systematically Improving RAG Applications,Jason Liu (Maven),https://maven.com/applied-llms/rag-playbook
+course,Deep Learning Summer School,Neuromatch Academy,https://neuromatch.io/deep-learning-course/
+course,Machine Learning Zoomcamp,DataTalks.Club,https://github.com/DataTalksClub/machine-learning-zoomcamp
+course,AI Safety Fundamentals (Alignment & Governance),BlueDot Impact,https://bluedot.org/
+course,AI Graduate Certificate cohorts,Stanford Online (SCPD),https://online.stanford.edu/programs/artificial-intelligence-graduate-certificate
+course,AI: Business Strategies and Applications,Berkeley Executive Education,https://executive.berkeley.edu/programs/artificial-intelligence-business-strategies-and-applications
+course,Artificial Intelligence Governance Professional (AIGP),IAPP,https://iapp.org/certify/aigp/
+course,AI Governance Professional (AIGP),IAPP,https://iapp.org/certify/aigp/
+course,Generative AI LLMs Associate,NVIDIA,https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-associate/
+course,Simons Institute boot camps,UC Berkeley Simons Institute,https://simons.berkeley.edu/programs
+course,AI Engineer World's Fair workshops,AI Engineer,https://www.ai.engineer/
+course,NVIDIA GTC training labs,NVIDIA,https://www.nvidia.com/gtc/training/
+course,CVPR tutorials,CVF / IEEE,https://cvpr.thecvf.com/
+course,Data Science for All,Correlation One,https://www.correlation-one.com/data-science-for-all
+course,ML expert mentors,MentorCruise,https://mentorcruise.com/
+course,ML interview coaching,Exponent,https://www.tryexponent.com/
+course,ML engineering coaching,Interview Kickstart,https://interviewkickstart.com/
+course,AI-native teaching assistant (LLM101n),Eureka Labs (Karpathy),https://eurekalabs.ai/
+course,Media Lab master's & PhD,MIT Media Lab,https://www.media.mit.edu/graduate-program/
+course,"School of Machines, Making & Make-Believe",Berlin,https://www.schoolofma.org/
+course,MHCI capstone,Carnegie Mellon HCII,https://www.hcii.cmu.edu/academics/mhci
+course,Creative code programs,Gray Area (San Francisco),https://grayarea.org/education/
+course,Enterprise training,NVIDIA Deep Learning Institute,https://www.nvidia.com/en-us/training/
+course,Machine Learning University,Amazon,https://aws.amazon.com/machine-learning/mlu/
+course,AI for teams,DeepLearning.AI / Coursera for Business,https://www.deeplearning.ai/
+course,AI training,Section,https://www.sectionai.com/
+course,Directed Reading Program network,University math departments (began at UChicago),https://www.mathdrp.org/
+course,Undergraduate Research Opportunities (UROP / 6.UAR),MIT,https://urop.mit.edu/
+course,"Robotics, Vision and Control",Peter Corke,https://petercorke.com/
+course,Introduction to Autonomous Mobile Robots,"Siegwart, Nourbakhsh, Scaramuzza",https://mitpress.mit.edu/9780262015356/introduction-to-autonomous-mobile-robots/
+course,Modern Robotics (Lynch & Park) + video series,Northwestern / Cambridge University Press (free),https://hades.mech.northwestern.edu/index.php/Modern_Robotics
+course,Robotics MicroMasters,University of Pennsylvania (edX),https://www.edx.org/school/pennx
+course,Robotics Software Engineer Nanodegree,Udacity,https://www.udacity.com/course/robotics-software-engineer--nd209
+course,Autonomous Mobile Robots,ETH Zurich (edX),https://www.edx.org/learn/autonomous-robotics/eth-zurich-autonomous-mobile-robots
+course,Robotics Courses with ROS 2 and Gazebo,The Construct,https://app.theconstruct.ai/courses/
+course,Isaac Sim / robotics workshops,NVIDIA Deep Learning Institute,https://www.nvidia.com/en-us/training/
+course,Robotics Developer Masterclass,The Construct,https://www.theconstruct.ai/robotics-developer-masterclass/
+course,ROS masterclasses,The Construct,https://www.theconstruct.ai/robotics-developer-masterclass/
+course,FANUC certification,FANUC,https://www.fanucamerica.com/education/
+course,ABB robotics training certification,ABB,https://new.abb.com/products/robotics/service/training
+course,ICRA workshops and tutorials,IEEE Robotics and Automation Society,https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra
+course,CoRL tutorials,Conference on Robot Learning,https://www.corl.org/
+course,IROS workshops,IEEE / RSJ,https://www.ieee-ras.org/conferences-workshops/financially-co-sponsored/iros
+course,ROS 2 bootcamps,The Construct,https://app.theconstruct.ai/courses/
+course,Robotics expert mentors,MentorCruise,https://mentorcruise.com/
+course,2.007 Design and Manufacturing I,MIT,https://ocw.mit.edu/courses/2-007-design-and-manufacturing-i-spring-2009/
+course,ME210 Mechatronics,Stanford,https://me210.stanford.edu/
+course,Remote Real-Robot Labs,The Construct,https://www.theconstruct.ai/
+course,Yaskawa Academy,Yaskawa Motoman,https://www.motoman.com/en-us/service-training
+course,Training,ABB Robotics,https://new.abb.com/products/robotics/service/training
+course,Robotics Developer Certification Pathways,The Construct,https://www.theconstruct.ai/
+course,UROP,MIT,https://urop.mit.edu/
+course,Quantum Computation and Quantum Information,Nielsen and Chuang,https://www.cambridge.org/highereducation/books/quantum-computation-and-quantum-information/01E10196D0A682A6AEFFEA52D53BE9AE
+course,Quantum Computing Since Democritus,Scott Aaronson,https://www.scottaaronson.com/democritus/
+course,Introduction to Classical and Quantum Computing,Thomas Wong,https://www.thomaswong.net/introduction-to-classical-and-quantum-computing-1e4p.pdf
+course,Quantum Computing: An Applied Approach,Jack Hidary,https://link.springer.com/book/10.1007/978-3-030-83274-2
+course,The Theory of Quantum Information,John Watrous,https://cs.uwaterloo.ca/~watrous/TQI/
+course,Cirq tutorials,Google Quantum AI,https://quantumai.google/cirq
+course,Quantum Computation lectures,"Ryan O'Donnell, CMU (YouTube)",https://www.youtube.com/playlist?list=PLm3J0oaFux3YL5qLskC6xQ24JpMwOAeJz
+course,Understanding Quantum Computers,Keio University (FutureLearn),https://www.futurelearn.com/courses/intro-to-quantum-computing
+course,Introduction to Quantum Information,KAIST (Coursera),https://www.coursera.org/learn/introduction-to-quantum-information
+course,Quantum Computing course,Brilliant (with Microsoft & Google Quantum AI),https://brilliant.org/courses/quantum-computing/
+course,The Theoretical Minimum: Quantum Mechanics,"Stanford (Leonard Susskind, YouTube)",https://theoreticalminimum.com/courses/quantum-mechanics/2012/winter
+course,Quantum+AI program,Womanium,https://womanium.org/
+course,Introduction to Quantum Computing,The Coding School (Qubit by Qubit),https://www.qubitbyqubit.org/
+course,APS March Meeting tutorials,American Physical Society,https://www.aps.org/events/2026/march-meeting
+course,QIP tutorials,QIP Conference,https://qipconference.org/
+course,Quantum boot camps,Simons Institute (Berkeley),https://simons.berkeley.edu/programs
+course,QCSYS,University of Waterloo IQC,https://uwaterloo.ca/institute-for-quantum-computing/programs/qcsys
+course,Quantum Computing Summer Program,Womanium,https://womanium.org/
+course,QIntern,QWorld,https://qworld.net/qintern/
+course,AWS Braket training,Amazon Web Services,https://aws.amazon.com/braket/
+course,Workforce programs,QED-C,https://quantumconsortium.org/workforce/
+course,Fundamentals of Astrodynamics,"Bate, Mueller, White",https://store.doverpublications.com/products/9780486497044
+course,Rocket Propulsion Elements,Sutton and Biblarz,https://www.wiley.com/en-us/Rocket+Propulsion+Elements%2C+9th+Edition-p-9781118753651
+course,Spacecraft Systems Engineering,"Fortescue, Swinerd, Stark",https://www.wiley.com/en-us/Spacecraft+Systems+Engineering%2C+4th+Edition-p-9780470750124
+course,Ignition!,John D. Clark,https://www.rutgersuniversitypress.org/ignition/9780813599182
+course,ESA Academy online resources,ESA,https://www.esa.int/Education/ESA_Academy
+course,Introduction to Aerospace Engineering: Astronautics and Human Spaceflight,"MITx (edX), Jeffrey Hoffman",https://www.edx.org/learn/aerospace-engineering/massachusetts-institute-of-technology-introduction-to-aerospace-engineering-astronautics-and-human-spaceflight
+course,Astronomy: Exploring Time and Space,University of Arizona (Coursera),https://www.coursera.org/learn/astro
+course,The Evolving Universe,Caltech (Coursera),https://www.coursera.org/learn/evolvinguniverse
+course,Introduction to Astrophysics,EPFL (edX),https://www.edx.org/learn/astrophysics/ecole-polytechnique-federale-de-lausanne-introduction-to-astrophysics
+course,Space Studies Program,International Space University,https://www.isunet.edu/
+course,Executive Space Course Completion,International Space University,https://www.isunet.edu/
+course,International Astronautical Congress,International Astronautical Federation,https://www.iafastro.org/events/iac/
+course,Short courses,AIAA SciTech / ASCEND,https://aiaa.org/
+course,Training sessions,ESA Academy,https://www.esa.int/Education/ESA_Academy
+course,KiboCUBE Academy,UNOOSA and JAXA,https://www.unoosa.org/oosa/en/ourwork/access2space4all/KiboCUBE/KiboCUBE_Index.html
+course,Advanced Space Academy,U.S. Space & Rocket Center (Space Camp),https://www.rocketcenter.com/SpaceCamp
+course,CubeSat Launch Initiative,NASA,https://public.ksc.nasa.gov/lspeducation/cubesat-launch-initiative/
+course,Stanford Student Space Initiative,Stanford,https://www.stanfordssi.org/
+course,Rocket Team,MIT,https://rocketry.mit.edu/
+course,ESA Academy training,ESA,https://www.esa.int/Education/ESA_Academy
+course,Molecular Biology of the Cell,Alberts et al.,https://wwnorton.com/books/9780393884821
+course,Physical Biology of the Cell,"Phillips, Kondev, Theriot, Garcia",https://www.routledge.com/Physical-Biology-of-the-Cell/Phillips-Kondev-Theriot-Garcia/p/book/9780815344506
+course,Bioinformatics Algorithms,Compeau & Pevzner,https://www.bioinformaticsalgorithms.org/
+course,Addgene protocols & blog,Addgene,https://www.addgene.org/protocols/
+course,7.28x Molecular Biology,MITx (edX),https://www.edx.org/learn/molecular-biology/massachusetts-institute-of-technology-molecular-biology-part-1-dna-replication-and-repair
+course,Principles of Synthetic Biology,"MITx (edX), Ron Weiss",https://www.edx.org/learn/synthetic-biology/massachusetts-institute-of-technology-principles-of-synthetic-biology
+course,"Drug Discovery, Development and Commercialization",UC San Diego (Coursera),https://www.coursera.org/learn/drug-discovery
+course,Industry training courses,Biotech Primer,https://biotechprimer.com/
+course,Industry training,Biotech Primer,https://biotechprimer.com/
+course,Regulatory Affairs Certification (RAC),RAPS,https://www.raps.org/rac-credential
+course,Regulatory Affairs Certification - Devices,RAPS,https://www.raps.org/rac-credential
+course,Certified Clinical Research Professional,SOCRA and ACRP,https://www.socra.org/certification/
+course,Certified Pharmaceutical GMP Professional,ASQ,https://asq.org/cert/pharmaceutical-gmp
+course,Registered and Certified Biosafety Professional,ABSA International,https://absa.org/credentials/
+course,Short Course on Medical and Experimental Mammalian Genetics,Jackson Laboratory,https://www.jax.org/education-and-learning
+course,Bioversity,MassBio,https://www.massbio.org/bioversity/
+course,BioWork,North Carolina Community Colleges,https://www.ncbionetwork.org/biowork
+course,Biomedical Careers Program,"Just-A-Start, Cambridge MA",https://www.justastart.org/
+course,Biotech Crash Course,Genspace (NYC),https://www.genspace.org/
+course,PDA Training and Research Institute,Parenteral Drug Association,https://www.pda.org/pda-education
+course,Biomanufacturing training,NC State BTEC,https://www.btec.ncsu.edu/
+course,Principles of Neural Science,Kandel et al.,https://www.mhprofessional.com/principles-of-neural-science-sixth-edition-9781259642234-usa
+course,Theoretical Neuroscience,Dayan and Abbott,https://mitpress.mit.edu/9780262541855/theoretical-neuroscience/
+course,Brain-Computer Interfacing: An Introduction,Rajesh Rao,https://www.cambridge.org/9780521769419
+course,Neuromatch Academy materials (open),Neuromatch,https://compneuro.neuromatch.io/
+course,NeuroTechX EDU resources,NeuroTechX,https://neurotechx.org/
+course,Experiments,Backyard Brains,https://backyardbrains.com/experiments/
+course,Neuronal Dynamics,EPFL (edX),https://neuronaldynamics.epfl.ch/
+course,International BCI Meeting Workshops,International BCI Society,https://bcisociety.org/bci-meeting/
+course,International BCI Meeting,BCI Society,https://bcisociety.org/bci-meeting/
+course,Computational Neuroscience & NeuroAI,Neuromatch Academy,https://neuromatch.io/computational-neuroscience/
+course,Computational Neuroscience Summer School,Neuromatch Academy,https://neuromatch.io/computational-neuroscience/
+course,Registered EEG Technologist (R. EEG T.),ABRET,https://abret.org/
+course,R. EEG T. certification,ABRET,https://abret.org/
+course,Certification in Neurophysiologic Intraoperative Monitoring (CNIM),ABRET,https://abret.org/
+course,Board Certification in Neurofeedback,BCIA,https://www.bcia.org/
+course,BCI and Neurotechnology Spring School,g.tec medical engineering,https://www.gtec.at/the-bci-neurotechnology-spring-school/
+course,Summer Workshop on the Dynamic Brain,Allen Institute and University of Washington,https://alleninstitute.org/events/
+course,Neuroscience courses,Cold Spring Harbor Laboratory,https://meetings.cshl.edu/courseshome.aspx
+course,CMOS VLSI Design,Weste and Harris,https://pages.hmc.edu/harris/cmosvlsi/4e/
+course,Digital Design and Computer Architecture,Harris and Harris,https://pages.hmc.edu/harris/ddca/
+course,Fundamentals of Modern VLSI Devices,Taur and Ning,https://www.cambridge.org/9781108480024
+course,Zero to ASIC materials,Matt Venn,https://www.zerotoasiccourse.com/
+course,Zero to ASIC cohort,Matt Venn,https://www.zerotoasiccourse.com/
+course,nanoHUB-U courses,Purdue University,https://nanohub.org/u
+course,nanoHUB-U,Purdue University,https://nanohub.org/u
+course,Nand2Tetris Part I & II,Hebrew University (Coursera),https://www.nand2tetris.org/
+course,FPGA Design for Embedded Systems,CU Boulder (Coursera),https://www.coursera.org/specializations/fpga-design
+course,VLSI Engineering certificate,UCSC Silicon Valley Extension,https://www.ucsc-extension.edu/certificates/vlsi-engineering/
+course,Instructor-led training,Synopsys,https://www.synopsys.com/support/training.html
+course,ESD certification,EOS/ESD Association,https://www.esda.org/committees-and-groups/education/
+course,Cadence certification,Cadence,https://www.cadence.com/en_US/home/training.html
+course,The Physics of Energy,Jaffe and Taylor,https://www.cambridge.org/9781107016651
+course,Plasma Physics and Fusion Energy,Jeffrey Freidberg,https://www.cambridge.org/9780521733175
+course,The Future of Fusion Energy,Parisi and Ball,https://www.worldscientific.com/worldscibooks/10.1142/q0167
+course,Energy and Civilization,Vaclav Smil,https://mitpress.mit.edu/9780262536165/energy-and-civilization/
+course,Introduction to Nuclear Science (22.01),MIT OpenCourseWare,https://ocw.mit.edu/courses/22-01-introduction-to-nuclear-engineering-and-ionizing-radiation-fall-2016/
+course,Sustainable Energy (ENE),MITx,https://www.edx.org/learn/sustainable-energy/massachusetts-institute-of-technology-sustainable-energy
+course,Certified Energy Manager,Association of Energy Engineers,https://www.aeecenter.org/certified-energy-manager
+course,Certified Energy Manager,AEE,https://www.aeecenter.org/certified-energy-manager
+course,Reactor Operator and Senior Reactor Operator license,U.S. Nuclear Regulatory Commission,https://www.nrc.gov/reactors/operator-licensing.html
+course,"Professional Engineer license (Power, Nuclear)",NCEES,https://ncees.org/exams/pe-exam/
+course,NABCEP PV certifications,NABCEP,https://www.nabcep.org/certifications/
+course,ECS short courses,Electrochemical Society,https://www.electrochem.org/short-courses
+course,APS Division of Plasma Physics meeting,American Physical Society,https://engage.aps.org/dpp/home
+course,Naval Nuclear Power Training Command,U.S. Navy,https://www.netc.navy.mil/NNPTC/
+course,Nanosystems,K. Eric Drexler,https://e-drexler.com/d/06/00/Nanosystems/toc.html
+course,Intermolecular and Surface Forces,Jacob Israelachvili,https://www.sciencedirect.com/book/9780123919274/intermolecular-and-surface-forces
+course,Nanotechnology: The Basics,Rice University (Coursera),https://www.coursera.org/learn/nanotechnology
+program,Google PhD Fellowship,Google,https://research.google/programs-and-events/phd-fellowship/
+program,Anthropic Fellows Program,Anthropic,https://alignment.anthropic.com/2024/anthropic-fellows-program/
+program,Nucleate Activator,Nucleate,https://nucleate.org/activator/
+course,CS223A Introduction to Robotics,"Stanford, Oussama Khatib",https://see.stanford.edu/Course/CS223A
+course,6.012 Microelectronic Devices and Circuits,MIT OpenCourseWare,https://ocw.mit.edu/courses/6-012-microelectronic-devices-and-circuits-fall-2009/
+program,NVIDIA Research internships,NVIDIA,https://research.nvidia.com/careers
+program,NVIDIA robotics research internships,NVIDIA,https://research.nvidia.com/careers
+program,Apple Scholars in AI/ML,Apple,https://machinelearning.apple.com/work-with-us
+program,Apple AIML Residency,Apple,https://machinelearning.apple.com/work-with-us
+program,Breakthrough Energy Fellows,Breakthrough Energy,https://www.breakthroughenergy.org/programs
+program,Hertz Fellowship,Fannie and John Hertz Foundation,https://www.hertzfoundation.org/hertz-fellowship/
+program,Hertz Fellowship,Hertz Foundation,https://www.hertzfoundation.org/hertz-fellowship/
+program,NASA Space Technology Graduate Research Opportunities,NASA,https://www.nasa.gov/space-technology-research-grants/
+program,CSHL Undergraduate Research Program,Cold Spring Harbor Laboratory,https://www.cshl.edu/education/undergraduate-research-program/
+course,Microsoft Quantum Katas,Microsoft,https://quantum.microsoft.com/en-us/tools/quantum-katas
+program,XPRIZE Quantum Applications,XPRIZE with Google Quantum AI,https://www.xprize.org/competitions/qc-apps
+program,Google for Startups Accelerator: AI First,Google,https://startup.google.com/programs/accelerator/
+program,FIRST Robotics Competition,FIRST,https://www.firstinspires.org/programs/frc/
+course,Machine Learning Specialization,DeepLearning.AI and Stanford Online (Coursera),https://www.deeplearning.ai/courses/machine-learning-specialization/
+program,Activate Fellowship,Activate,https://activate.org/the-fellowship
+program,Caltech SURF,Caltech,https://sfp.caltech.edu/undergraduate-research/programs/surf
+program,SURF at JPL,Caltech / NASA JPL,https://sfp.caltech.edu/undergraduate-research/programs/surf
+course,Semiconductor Fabrication 101,Purdue University with Intel,https://nanohub.org/groups/semiconductorfabrication101
+program,Damon Runyon Fellowship,Damon Runyon Cancer Research Foundation,https://www.damonrunyon.org/for-scientists/application-guidelines/fellowship
+program,NIH Summer Internship Program,National Institutes of Health,https://www.training.nih.gov/research-training/pb/sip/
+program,Meta Research PhD Fellowship,Meta,https://research.facebook.com/fellows/
+program,Meta FAIR research internships,Meta,https://ai.meta.com/join-us/
+course,Quantum Information Science I-III,"MITx (edX), Shor, Chuang, Harrow",https://ocw.mit.edu/courses/8-370x-quantum-information-science-i-spring-2018/
+program,Kaggle Competitions,Kaggle,https://www.kaggle.com/competitions
+course,Stanford Biodesign Innovation Fellowship,Stanford Byers Center for Biodesign,https://biodesign.stanford.edu/programs/fellowships/innovation-fellowships.html
+course,9.40 Introduction to Neural Computation,MIT OpenCourseWare,https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/
+course,22.01 Introduction to Nuclear Engineering and Ionizing Radiation,MIT OpenCourseWare,https://ocw.mit.edu/courses/22-01-introduction-to-nuclear-engineering-and-ionizing-radiation-fall-2016/
+course,6.701 Introduction to Nanoelectronics,MIT OpenCourseWare,https://ocw.mit.edu/courses/6-701-introduction-to-nanoelectronics-spring-2010/
+course,Robot Dynamics,ETH Zurich,https://rsl.ethz.ch/education-students/lectures.html
+course,A3 Certified Vision Professional,Association for Advancing Automation,https://www.automate.org/vision/certified-vision-professional
+course,Quantum Information Science I,MIT OpenCourseWare,https://ocw.mit.edu/courses/8-370x-quantum-information-science-i-spring-2018/
+course,Lam Research Semiverse Solutions,Lam Research,https://www.lamresearch.com/semiverse-solutions/
+course,Synopsys Training and Education,Synopsys,https://www.synopsys.com/support/training.html
+course,Synopsys EDA Training,Synopsys,https://www.synopsys.com/support/training.html
+course,IAEA Nuclear Energy E-learning,IAEA,https://elearning.iaea.org/
+course,Nuclear Energy Online Learning,IAEA,https://elearning.iaea.org/
+course,Chartered Energy Manager and Energy Institute Qualifications,Energy Institute,https://www.energyinst.org/
+course,RTNN Nanotechnology Design Workshops,Research Triangle Nanotechnology Network,https://rtnn.ncsu.edu/
+course,Nanotechnology Education Workshops,Research Triangle Nanotechnology Network,https://rtnn.ncsu.edu/
+course,Nanotechnology Industry Workshops,Research Triangle Nanotechnology Network,https://rtnn.ncsu.edu/
+program,RTNN Summer Nanotechnology Research Training,Research Triangle Nanotechnology Network,https://rtnn.ncsu.edu/
+program,PhD / MSc in Computer Science,ETH Zurich (ETH AI Center),https://inf.ethz.ch/studies/master.html
+program,MSc Artificial Intelligence,University of Edinburgh,https://informatics.ed.ac.uk/
+program,Master in Quantum Science and Engineering,EPFL,https://www.epfl.ch/education/master/
+program,NRC Research Associateships in Quantum Research,NASEM,https://www.nationalacademies.org/rap
+program,Quantum Computing Mentorship Program,Quantum Open Source Foundation (QOSF),https://qosf.org/
+program,MS Space Systems,Embry-Riddle Aeronautical University,https://erau.edu/degrees/master/space-systems
+program,Emerging Space Leaders Programme,International Astronautical Federation,https://www.iafastro.org/
+program,NASA Analog Missions,NASA,https://www.nasa.gov/analog-missions/
+program,AIAA Student Design Competitions,AIAA,https://aiaa.org/
+program,MSc Biotechnology,Imperial College London,https://www.imperial.ac.uk/study/courses/postgraduate-taught/
+program,Gilliam Fellows Program,HHMI,https://www.hhmi.org/programs/gilliam-fellows
+program,Flagship Pioneering Fellows,Flagship Pioneering,https://www.flagshippioneering.com/join/fellows
+program,Illumina for Startups Accelerator,Illumina,https://www.illumina.com/company/illumina-for-startups.html
+program,PhD Neural Computation,Carnegie Mellon University,https://www.cmu.edu/ni/academics/pnc/index.html
+program,Biomedical Engineering Graduate Program,Georgia Tech,https://bme.gatech.edu/
+program,Creative Destruction Lab Neuro,CDL Toronto,https://creativedestructionlab.com/streams/health/
+program,Electrical & Computer Engineering,Georgia Tech,https://ece.gatech.edu/
+program,TSMC internships,TSMC,https://careers.tsmc.com/
+program,TSMC Student Internships,TSMC,https://careers.tsmc.com/
+program,imec PhD program,imec,https://www.imec-int.com/en/careers
+program,ASML Student Internships,ASML,https://www.asml.com/en/careers
+program,MSc Sustainable Energy Futures,Imperial College London,https://www.imperial.ac.uk/study/courses/postgraduate-taught/sustainable-energy-futures/
+program,MPhil Energy Technologies,University of Cambridge,https://www.energy.cam.ac.uk/
+program,Master of Science in Engineering in Nanotechnology,University of Pennsylvania,https://nanotech.seas.upenn.edu/
+program,Northwestern IIN REU,International Institute for Nanotechnology,https://www.iinano.org/reu/
+program,RAIN network,Penn State NACK Network,https://nano4me.org/
+course,Anthropic Academy,Anthropic,https://academy.claude.com/
+course,Universal Robots Academy,Universal Robots,https://academy.universal-robots.com/
+course,Fly Your Satellite!,ESA Education,https://www.esa.int/Education/CubeSats_-_Fly_Your_Satellite
+course,ESA Academy Experiments,ESA Education,https://www.esa.int/Education/ESA_Academy_Experiments_programme
+program,"Georgia Tech Robotics (MS, PhD)",Georgia Institute of Technology,https://robotics.gatech.edu/
+program,Waymo internships,Waymo,https://careers.withwaymo.com/
+program,Birck Nanotechnology Center,Purdue University,https://birck.research.purdue.edu/
+program,MIT Nuclear Science and Engineering,MIT,https://nse.mit.edu/
+program,EDF nuclear apprenticeships,EDF Energy,https://careers.edfenergy.com/apprenticeships

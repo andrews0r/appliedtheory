@@ -484,10 +484,11 @@ REDIRECT = """<!doctype html><html lang="en"><head><meta charset="utf-8"><title>
 
 
 
-def load_url_overrides():
-    """data/url_overrides.csv from scripts/fix_links.py: (kind, name, provider) -> specific URL."""
+def load_url_overrides(name="url_overrides.csv"):
+    """(kind, name, provider) -> URL. url_overrides.csv is written by scripts/fix_links.py (search-resolved, applied
+    only where an entry's own URL is missing, a bare domain or dead); url_manual.csv is hand-checked and always applied."""
     import csv as _csv
-    path = DATA / "url_overrides.csv"
+    path = DATA / name
     out = {}
     if path.exists():
         for r in _csv.DictReader(path.open(encoding="utf-8")):
@@ -512,12 +513,19 @@ def is_generic_url(u: str, name: str = "") -> bool:
 def main():
     items = load_top20()
     _ov = load_url_overrides()
+    _man = load_url_overrides("url_manual.csv")
+    _dead = set()
+    if (DATA / "link_report.csv").exists():
+        for r in csv.DictReader((DATA / "link_report.csv").open(encoding="utf-8")):
+            if r["verdict"] in ("http 404", "http 410", "http 503", "http 522"):
+                _dead.add(r["url"])
     for it in items:
-        if is_generic_url(it.get("url", ""), it["name"]):
-            k = ("course", it["name"].strip().lower(), (it.get("provider") or "").strip().lower())
-            u = _ov.get(("course",) + k[1:]) or _ov.get(("program",) + k[1:])
-            if u:
-                it["url"] = u
+        k = (it["name"].strip().lower(), (it.get("provider") or "").strip().lower())
+        u = _man.get(("course",) + k) or _man.get(("program",) + k)
+        if not u and (is_generic_url(it.get("url", ""), it["name"]) or it.get("url", "") in _dead):
+            u = _ov.get(("course",) + k) or _ov.get(("program",) + k)
+        if u:
+            it["url"] = u
     # Majority mode per format among entries whose own page or notes settled it; then re-tag the rest as a guess.
     votes: dict[str, Counter] = {}
     for i in items:
@@ -533,10 +541,12 @@ def main():
             i["mode"], i["mode_src"] = GUESS_BY_FORMAT[i["format"]], "guess"
     ranked = load_ranked()
     for it in ranked:
-        if is_generic_url(it.get("url", ""), it["name"]):
-            u = _ov.get(("ranked", it["name"].strip().lower(), (it.get("provider") or "").strip().lower()))
-            if u:
-                it["url"] = u
+        k = ("ranked", it["name"].strip().lower(), (it.get("provider") or "").strip().lower())
+        u = _man.get(k)
+        if not u and (is_generic_url(it.get("url", ""), it["name"]) or it.get("url", "") in _dead):
+            u = _ov.get(k)
+        if u:
+            it["url"] = u
     courses = [i for i in items if i["section"] == "courses"]
     programs = [i for i in items if i["section"] == "programs"]
     out = {
