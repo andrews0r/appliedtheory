@@ -223,6 +223,7 @@ def resolve_step(step, slug, videos, progs, lib):
     return {"title": step["ref"], "href": "", "by": "", "external": False}
 
 
+UNITS = {}
 KIND_HOURS = {"watch": 1.5, "read": 3, "take": 12, "play": 1, "follow": 0.25, "join": 0.5, "attend": 4, "apply": 2, "build": 6, "challenge": 12}
 TASK_KIND = {"exercise": "Exercise", "project": "Project", "challenge": "Challenge", "writeup": "Write-up", "teach": "Teach"}
 
@@ -237,6 +238,33 @@ def load_tasks():
     return out
 
 
+def load_units():
+    import csv
+    path = DATA / "units.csv"
+    out = {}
+    if path.exists():
+        for r in csv.DictReader(path.open(encoding="utf-8")):
+            out.setdefault(r["track"], {}).setdefault(r["level"], []).append(r)
+    return out
+
+
+def attach(units, items):
+    """Give every item (step or task) to a unit at its level with the same subfield; several units share a subfield
+    in order, so its items are split across them in order. Anything left goes to the level's last unit."""
+    from collections import defaultdict
+    by_sub = defaultdict(list)
+    for u in units:
+        by_sub[u["sub"]].append(u)
+    groups = defaultdict(list)
+    for it in items:
+        groups[it["sub"]].append(it)
+    for sub, its in groups.items():
+        us = by_sub.get(sub) or [units[-1]]
+        per = -(-len(its) // len(us))
+        for i, it in enumerate(its):
+            us[min(i // per, len(us) - 1)]["items"].append(it)
+
+
 def track_payload(track, videos, progs, lib, curricula, tasks):
     """Everything the compiler needs for one track: guide text, taxonomy, resolved steps and the task bank."""
     g = FIELD_GUIDE[track]
@@ -249,60 +277,62 @@ def track_payload(track, videos, progs, lib, curricula, tasks):
                           "by": r["by"], "ext": r["external"], "note": st["note"], "h": KIND_HOURS.get(st["kind"], 2)})
     bank = [{"id": f"task-{track}-{r['level']}-{r['n']}", "level": r["level"], "kind": r["kind"], "sub": r["subfield"], "title": r["title"], "h": float(r["hours"]), "note": r["deliverable"]}
             for r in tasks.get(track, [])]
+    subname = {sf["slug"]: sf["name"] for sf in t["subfields"]}
+    levels = {}
+    for lv, _, _ in LEVELS:
+        us = [{"n": int(u["n"]), "sub": u["subfield"], "section": subname.get(u["subfield"], u["subfield"]), "title": u["title"], "desc": u["description"], "items": []}
+              for u in UNITS.get(track, {}).get(lv, [])]
+        if not us:
+            continue
+        attach(us, [x for x in steps if x["level"] == lv] + [x for x in bank if x["level"] == lv])
+        levels[lv] = us
     return {"slug": track, "name": t["name"], "q": g["q"], "intro": g["intro"], "start": g["start"], "faq": [list(x) for x in g["faq"]],
-            "subfields": t["subfields"], "steps": steps, "tasks": bank}
+            "subfields": t["subfields"], "units": levels}
 
 
 COMPILER_JS = r"""<script>(function(){var D=window.FC_COMPILER;if(!D)return;var field=D.field;var $=function(s,el){return (el||document).querySelector(s)};var esc=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
 var LV=['beginner','intermediate','advanced'];
 var KL={watch:'Watch',take:'Take',play:'Play',read:'Read',follow:'Follow',build:'Build',challenge:'Challenge',apply:'Apply',join:'Join',attend:'Attend',exercise:'Exercise',project:'Project',writeup:'Write-up',teach:'Teach'};
-var ORDER={theory:{read:0,watch:0,take:1,play:2,follow:3,join:3,attend:3,apply:4,build:5,challenge:6},hands:{play:0,build:0,watch:1,take:1,follow:2,join:2,read:3,attend:3,apply:4,challenge:3}};
-var key='fc-compiler-'+field,pkey='fc-curriculum-'+field;var S={track:D.tracks[0].slug,level:'beginner',hours:6,style:'balanced'};var done={};var C=null;var SUBN={};
+var LEARN={watch:1,take:1,play:1,follow:1,join:1,attend:1,apply:1},READ={read:1};
+var key='fc-compiler-'+field,pkey='fc-curriculum-'+field;var S={track:D.tracks[0].slug,level:'beginner',hours:6,style:'balanced'};var done={};var C=null;
 try{Object.assign(S,JSON.parse(localStorage.getItem(key)||'{}'));done=JSON.parse(localStorage.getItem(pkey)||'{}')}catch(e){}
 var h=(location.hash||'').replace(/^#/,'');h.split('&').forEach(function(kv){var p=kv.split('=');if(p[0]==='track'&&D.tracks.some(function(t){return t.slug===p[1]}))S.track=p[1];if(p[0]==='level'&&LV.indexOf(p[1])>=0)S.level=p[1]});
 function save(){try{localStorage.setItem(key,JSON.stringify(S));localStorage.setItem(pkey,JSON.stringify(done))}catch(e){}}
 function track(){return D.tracks.find(function(t){return t.slug===S.track})||D.tracks[0]}
-function compile(){var t=track(),lv=S.level,budget=S.hours;var steps=t.steps.filter(function(s){return s.level===lv});var bank=t.tasks.filter(function(x){return x.level===lv}).slice();
- var learn=steps.filter(function(s){return s.kind!=='build'&&s.kind!=='challenge'}),own=steps.filter(function(s){return s.kind==='build'||s.kind==='challenge'});
- if(S.style!=='balanced'){var o=ORDER[S.style==='theory'?'theory':'hands'];learn=learn.map(function(s,i){return[s,i]}).sort(function(a,b){return (o[a[0].kind]||3)-(o[b[0].kind]||3)||a[1]-b[1]}).map(function(x){return x[0]})}
- var every=S.style==='hands'?2:S.style==='theory'?4:3,plan=[],covered={},k=0,bi=0;
- function pickTask(){if(!bank.length)return null;var i=bank.findIndex(function(x){return covered[x.sub]});if(i<0)i=0;return bank.splice(i,1)[0]}
- learn.forEach(function(s){plan.push(s);covered[s.sub]=1;k++;if(k%every===0){if(bi<own.length&&S.style!=='theory'){plan.push(own[bi++])}else{var x=pickTask();if(x)plan.push(x)}}});
- own.slice(bi).forEach(function(s){plan.push(s)});bank.forEach(function(x){plan.push(x)});
- var weeks=[],cum=0;plan.forEach(function(it){var w0=Math.floor(cum/budget)+1;cum+=it.h;var w1=Math.max(w0,Math.ceil(cum/budget));it.w0=w0;it.w1=w1;for(var w=w0;w<=w1;w++){weeks[w]=weeks[w]||[];weeks[w].push({it:it,cont:w>w0})}});
- return{plan:plan,weeks:weeks,hours:cum}}
+function isTask(it){return it.id.indexOf('task-')===0||it.kind==='build'||it.kind==='challenge'}
+function compile(){var t=track(),units=(t.units[S.level]||[]),budget=S.hours,cum=0,out=[];
+ units.forEach(function(u){var learn=u.items.filter(function(i){return LEARN[i.kind]}),reads=u.items.filter(function(i){return READ[i.kind]}),own=u.items.filter(function(i){return (i.kind==='build'||i.kind==='challenge')&&i.id.indexOf('task-')!==0}),bank=u.items.filter(function(i){return i.id.indexOf('task-')===0});
+  var tasks=S.style==='hands'?own.concat(bank):S.style==='theory'?own:own.concat(bank.slice(0,1));
+  if(S.style==='theory')learn=reads.concat(learn),reads=[];
+  var all=learn.concat(reads,tasks),hrs=all.reduce(function(a,i){return a+i.h},0);var w0=Math.floor(cum/budget)+1;cum+=hrs;var w1=Math.max(w0,Math.ceil(cum/budget));
+  out.push({u:u,learn:learn,reads:reads,tasks:tasks,hrs:hrs,w0:w0,w1:w1,ids:all.map(function(i){return i.id})})});
+ return{rows:out,hours:cum}}
 function controls(){var t=track();$('[data-h1]').textContent=t.q;$('[data-intro]').textContent=t.intro;$('[data-start]').textContent=t.start;document.title=t.q+' · Frontier Concepts';
  document.querySelectorAll('[data-track]').forEach(function(c){c.classList.toggle('active',c.getAttribute('data-track')===S.track)});
  document.querySelectorAll('[data-level]').forEach(function(c){c.classList.toggle('active',c.getAttribute('data-level')===S.level)});
  document.querySelectorAll('[data-style]').forEach(function(c){c.classList.toggle('active',c.getAttribute('data-style')===S.style)});
  $('[data-hours]').value=S.hours;$('[data-hours-out]').textContent=S.hours;
- LV.forEach(function(l){var el=$('[data-lv-done="'+l+'"]');if(!el)return;var all=t.steps.filter(function(s){return s.level===l}).concat(t.tasks.filter(function(x){return x.level===l}));el.textContent=all.filter(function(x){return done[x.id]}).length+'/'+all.length});
  $('[data-faq]').innerHTML=t.faq.map(function(qa,i){return'<details id="q'+(i+1)+'"><summary>'+esc(qa[0])+'</summary><p>'+esc(qa[1])+'</p></details>'}).join('');
- SUBN={};t.subfields.forEach(function(sf){SUBN[sf.slug]=sf.name});
- var hh=[];if(S.track!==D.tracks[0].slug)hh.push('track='+S.track);if(S.level!=='beginner')hh.push('level='+S.level);history.replaceState(null,'',hh.length?'#'+hh.join('&'):location.pathname);save()}
+ var hh=[];if(S.track!==D.tracks[0].slug)hh.push('track='+S.track);if(S.level!=='beginner')hh.push('level='+S.level);history.replaceState(null,'',hh.length?'#'+hh.join('&'):location.pathname);save();levels()}
+function levels(){var t=track();LV.forEach(function(l){var el=$('[data-lv-done="'+l+'"]');if(!el)return;var ids=[];(t.units[l]||[]).forEach(function(u){u.items.forEach(function(i){ids.push(i.id)})});el.textContent=ids.filter(function(i){return done[i]}).length+'/'+ids.length})}
 function dirty(d){$('[data-compile]').classList.toggle('dirty',!!d)}
-function plan(){var t=track();C=compile();
- var subs=t.subfields.map(function(sf){var n=C.plan.filter(function(x){return x.sub===sf.slug}).length;return'<li class="cp-sub'+(n?'':' off')+(S.sub===sf.slug?' active':'')+'" data-sub="'+sf.slug+'"><div class="cp-sub-h"><span>'+esc(sf.name)+'</span><i>'+(n||'')+'</i></div><p>'+sf.topics.map(esc).join(' · ')+'</p></li>'}).join('');
- $('[data-subs]').innerHTML=subs;
- var out='';for(var w=1;w<C.weeks.length;w++){var rows=C.weeks[w]||[];var wh=rows.reduce(function(a,r){return a+r.it.h/(r.it.w1-r.it.w0+1)},0);
-  out+='<section class="cp-week"><h3><span class="n">Week '+w+'</span><span class="h">'+Math.round(wh)+' h</span></h3><ol>'+rows.map(function(r){var it=r.it;var task=it.id.indexOf('task-')===0||it.kind==='build'||it.kind==='challenge';var dim=S.sub&&it.sub!==S.sub;
-   var title=it.href?'<a href="'+esc(it.href)+'"'+(it.ext?' target="_blank" rel="noopener"':'')+'>'+esc(it.title)+'</a>':'<span class="plain">'+esc(it.title)+'</span>';
-   var sub='<span class="sub">'+esc(SUBN[it.sub]||'')+'</span>';
-   if(r.cont)return'<li class="cp-row cont'+(dim?' dim':'')+(done[it.id]?' done':'')+'" data-sub="'+it.sub+'"><span class="tick"></span><span class="tag">Continue</span><div class="what">'+title+sub+'</div><span class="hrs">'+Math.round(it.h/(it.w1-it.w0+1))+' h</span></li>';
-   return'<li class="cp-row kind-'+it.kind+(task?' task':'')+(done[it.id]?' done':'')+(dim?' dim':'')+'" data-id="'+it.id+'" data-sub="'+it.sub+'"><label class="tick"><input type="checkbox"'+(done[it.id]?' checked':'')+' aria-label="Done"></label><span class="tag">'+esc(KL[it.kind]||it.kind)+'</span><div class="what">'+title+(it.by?'<span class="by">'+esc(it.by)+'</span>':'')+sub+'<p>'+esc(it.note)+'</p></div><span class="hrs">'+(it.w1>it.w0?Math.round(it.h/(it.w1-it.w0+1))+' h/wk':it.h+' h')+'</span></li>'}).join('')+'</ol></section>'}
- $('[data-weeks]').innerHTML=out||'<p class="cp-empty">Nothing at this level yet.</p>';progress();dirty(false)}
-function progress(){if(!C)return;var ids=C.plan.map(function(x){return x.id}),n=ids.filter(function(i){return done[i]}).length;$('[data-done]').textContent=n;$('[data-total]').textContent=ids.length;$('[data-bar]').style.width=(ids.length?Math.round(100*n/ids.length):0)+'%';
- document.querySelectorAll('.cp-row[data-id]').forEach(function(li){var d=!!done[li.getAttribute('data-id')];li.classList.toggle('done',d);var i=li.querySelector('input');if(i)i.checked=d});
- var t=track();LV.forEach(function(l){var el=$('[data-lv-done="'+l+'"]');if(!el)return;var all=t.steps.filter(function(s){return s.level===l}).concat(t.tasks.filter(function(x){return x.level===l}));el.textContent=all.filter(function(x){return done[x.id]}).length+'/'+all.length})}
-function focus(){document.querySelectorAll('.cp-row').forEach(function(li){li.classList.toggle('dim',!!S.sub&&li.getAttribute('data-sub')!==S.sub)});document.querySelectorAll('.cp-sub').forEach(function(li){li.classList.toggle('active',li.getAttribute('data-sub')===S.sub)})}
-document.addEventListener('click',function(e){var a=e.target.closest('[data-track],[data-level],[data-style],[data-reset],[data-sub],[data-compile]');if(!a)return;if(a.tagName==='A')e.preventDefault();
- if(a.hasAttribute('data-track')){S.track=a.getAttribute('data-track');S.sub='';controls();plan();return}
+function item(it){var title=it.href?'<a href="'+esc(it.href)+'"'+(it.ext?' target="_blank" rel="noopener"':'')+'>'+esc(it.title)+'</a>':'<span class="plain">'+esc(it.title)+'</span>';
+ return'<li class="cp-it kind-'+it.kind+(isTask(it)?' task':'')+(done[it.id]?' done':'')+'" data-id="'+it.id+'"><label class="tick"><input type="checkbox"'+(done[it.id]?' checked':'')+' aria-label="Done"></label><span class="tag">'+esc(KL[it.kind]||it.kind)+'</span><span class="t">'+title+(it.by?'<span class="by">'+esc(it.by)+'</span>':'')+(isTask(it)&&it.note?'<span class="note">'+esc(it.note)+'</span>':'')+'</span><span class="hrs">'+it.h+' h</span></li>'}
+function plan(){C=compile();var out='<div class="cp-head"><span>Week</span><span>Topic</span><span>Materials</span></div>';
+ C.rows.forEach(function(r,i){var u=r.u;var wk=r.w1>r.w0?r.w0+'–'+r.w1:String(r.w0);
+  out+='<section class="cp-unit'+(i%2?' alt':'')+'"><div class="wk"><b>'+wk+'</b><i>'+Math.round(r.hrs)+' h</i></div>'+
+   '<div class="topic"><p class="sec">'+esc(u.section)+'</p><h3>'+esc(u.title)+'</h3><p class="cp-desc">'+esc(u.desc)+'</p>'+(r.learn.length?'<ul class="its">'+r.learn.map(item).join('')+'</ul>':'')+'</div>'+
+   '<div class="mat">'+(r.reads.length?'<p class="lab">Readings</p><ul class="its">'+r.reads.map(item).join('')+'</ul>':'')+(r.tasks.length?'<p class="lab">Do</p><ul class="its">'+r.tasks.map(item).join('')+'</ul>':'')+(!r.reads.length&&!r.tasks.length?'<p class="lab none">Nothing to read or make here; the next topic has the work.</p>':'')+'</div></section>'});
+ $('[data-table]').innerHTML=C.rows.length?out:'<p class="cp-empty">Nothing at this level yet.</p>';progress();dirty(false)}
+function progress(){if(!C)return;var ids=[];C.rows.forEach(function(r){ids=ids.concat(r.ids)});var n=ids.filter(function(i){return done[i]}).length;$('[data-done]').textContent=n;$('[data-total]').textContent=ids.length;$('[data-bar]').style.width=(ids.length?Math.round(100*n/ids.length):0)+'%';
+ document.querySelectorAll('.cp-it[data-id]').forEach(function(li){var d=!!done[li.getAttribute('data-id')];li.classList.toggle('done',d);var i=li.querySelector('input');if(i)i.checked=d});levels()}
+document.addEventListener('click',function(e){var a=e.target.closest('[data-track],[data-level],[data-style],[data-reset],[data-compile]');if(!a)return;if(a.tagName==='A')e.preventDefault();
+ if(a.hasAttribute('data-track')){S.track=a.getAttribute('data-track');controls();plan();return}
  if(a.hasAttribute('data-level')){S.level=a.getAttribute('data-level');controls();dirty(true);return}
  if(a.hasAttribute('data-style')){S.style=a.getAttribute('data-style');controls();dirty(true);return}
  if(a.hasAttribute('data-reset')){done={};save();progress();return}
- if(a.hasAttribute('data-sub')){S.sub=S.sub===a.getAttribute('data-sub')?'':a.getAttribute('data-sub');focus();return}
- if(a.hasAttribute('data-compile')){a.textContent='Compiling…';setTimeout(function(){plan();a.textContent='Compile';var top=$('.cp-grid');if(top&&top.getBoundingClientRect().top>innerHeight*0.7)top.scrollIntoView({behavior:'smooth',block:'start'})},180);return}});
-document.addEventListener('change',function(e){if(e.target.matches('[data-hours]')){S.hours=+e.target.value;save();dirty(true)}if(e.target.matches('.cp-row input')){var id=e.target.closest('.cp-row').getAttribute('data-id');if(e.target.checked)done[id]=1;else delete done[id];save();progress()}});
+ if(a.hasAttribute('data-compile')){a.textContent='Compiling…';setTimeout(function(){plan();a.textContent='Compile';var top=$('.cp-table');if(top&&top.getBoundingClientRect().top>innerHeight*0.7)top.scrollIntoView({behavior:'smooth',block:'start'})},180);return}});
+document.addEventListener('change',function(e){if(e.target.matches('[data-hours]')){S.hours=+e.target.value;save();dirty(true)}if(e.target.matches('.cp-it input')){var id=e.target.closest('.cp-it').getAttribute('data-id');if(e.target.checked)done[id]=1;else delete done[id];save();progress()}});
 document.addEventListener('input',function(e){if(e.target.matches('[data-hours]'))$('[data-hours-out]').textContent=e.target.value});
 controls();plan()})();</script>"""
 
@@ -328,10 +358,7 @@ def compiler_page(field, tracks_payload):
       </div>
       <div class="cp-sum"><button type="button" class="cp-compile" data-compile>Compile</button><span class="cp-progress"><b data-done>0</b>/<span data-total>0</span> done · <button type="button" data-reset>reset</button></span></div>
       <div class="cur-bar" aria-hidden="true"><i data-bar></i></div>
-      <div class="cp-grid">
-        <aside class="cp-topics"><p class="cp-h">Topics <span>click to focus</span></p><ul data-subs></ul></aside>
-        <div class="cp-weeks" data-weeks></div>
-      </div>
+      <div class="cp-table" data-table></div>
       <script>window.FC_COMPILER = {payload};</script>
     """
 
@@ -346,6 +373,8 @@ def main():
         lib = {}
     curricula = load_curriculum()
     tasks = load_tasks()
+    global UNITS
+    UNITS = load_units()
     fields = [d for d in videos["directions"] if d["slug"] in FIELD_BY_SLUG]
     by_score = lambda xs: sorted(xs, key=lambda i: -i.get("score", 0))
     urls, llms = [], []
@@ -364,7 +393,7 @@ def main():
         title = f"{field_q} · {NAME}"
         desc = g["intro"][:155].rsplit(" ", 1)[0] + "…"
         payload = [track_payload(t, videos, progs, lib, curricula, tasks) for t in tracks]
-        cur_total = sum(len(t["steps"]) + len(t["tasks"]) for t in payload)
+        cur_total = sum(len(u["items"]) for t in payload for us in t["units"].values() for u in us)
         n_videos = sum(1 for v in videos['videos'] if slug in v['directions'])
         lib_n = lambda key: sum(1 for i in lib.get(key, []) if slug in i.get("fields", [i.get("field")]))  # noqa: E731
         n_expl, n_res, n_ppl = lib_n("explainers"), lib_n("research"), lib_n("people")

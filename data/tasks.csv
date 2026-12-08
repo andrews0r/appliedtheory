@@ -30,7 +30,7 @@ quantum,beginner,4,writeup,qubits-and-circuits,Explain superposition without the
 quantum,intermediate,5,project,algorithms,Grover with an oracle you design,6,A 4-qubit search for a chosen marked state; plot success probability against iterations.
 quantum,intermediate,6,exercise,noise-and-error-correction,Mitigate it,3,Run a circuit with and without zero-noise extrapolation on real hardware; report the difference.
 quantum,intermediate,7,challenge,algorithms,VQE for H2 end to end,10,"Hamiltonian, ansatz, optimiser, and the dissociation curve against the exact answer."
-quantum,intermediate,8,teach,hardware,Compare two qubit platforms,4,"Superconducting against trapped ion: coherence, gate time, connectivity, with sources."
+quantum,intermediate,8,teach,programming-and-tools,Compare two qubit platforms,4,"Superconducting against trapped ion: coherence, gate time, connectivity, with sources."
 quantum,advanced,9,project,noise-and-error-correction,A surface-code decoder,12,Minimum-weight matching on a distance-3 code; logical error against physical error.
 quantum,advanced,10,challenge,algorithms,Shor for 15 and 21,10,"Modular exponentiation circuits, the QFT, and a note on why 21 is harder."
 quantum,advanced,11,writeup,hardware,Read a hardware paper properly,4,"One recent result: what was measured, with what error bars, and what it does not show."
@@ -66,7 +66,7 @@ neurotech,beginner,4,writeup,brain-computer-interfaces,"How a BCI works, in one 
 neurotech,intermediate,5,project,brain-computer-interfaces,Motor imagery classifier,6,"A public dataset, a CSP plus LDA pipeline, cross-validated accuracy."
 neurotech,intermediate,6,project,computational-neuroscience,A spiking network that learns,6,STDP on a small network; show what it learns from a patterned input.
 neurotech,intermediate,7,challenge,recording-and-stimulation,Record yourself,8,OpenBCI or any consumer EEG; a clean 10-minute recording and an analysis of what you saw.
-neurotech,intermediate,8,teach,neuroscience-foundations,Teach one circuit,3,"Pick a circuit; its anatomy, its function, one experiment that proved it."
+neurotech,intermediate,8,teach,computational-neuroscience,Teach one circuit,3,"Pick a circuit; its anatomy, its function, one experiment that proved it."
 neurotech,advanced,9,project,brain-computer-interfaces,A speech or cursor decoder,12,On a public intracortical dataset; decoding accuracy and the latency budget.
 neurotech,advanced,10,challenge,brain-computer-interfaces,Close the loop,12,Real-time feedback from a live signal; measure latency and show learning across sessions.
 neurotech,advanced,11,writeup,devices-and-translation,Compare three implant programmes,4,"Channels, bandwidth, surgery, patients, published results; with sources."
@@ -78,7 +78,7 @@ semiconductors,beginner,4,writeup,manufacturing,"How a chip is made, in one page
 semiconductors,intermediate,5,project,computer-architecture,A five-stage pipeline,8,In Verilog; hazards handled; a benchmark program running.
 semiconductors,intermediate,6,project,physical-design-and-eda,RTL to GDS,6,Run OpenLane on your design; read the timing and area reports and improve one number.
 semiconductors,intermediate,7,challenge,physical-design-and-eda,Submit to Tiny Tapeout,10,"A design, its tests, and the submission; write up what you expect to measure."
-semiconductors,intermediate,8,teach,circuits,Explain setup and hold,3,With a diagram and a case where a real design failed.
+semiconductors,intermediate,8,teach,digital-design,Explain setup and hold,3,With a diagram and a case where a real design failed.
 semiconductors,advanced,9,project,computer-architecture,A cache simulator,10,Trace-driven; hit rates for three policies on two benchmarks.
 semiconductors,advanced,10,challenge,circuits,An analog block,12,"An op-amp or a bandgap in a simulator; gain, bandwidth, PVT corners."
 semiconductors,advanced,11,writeup,manufacturing,"EUV, with the numbers",4,"Wavelength, source power, throughput, cost per wafer, and why High-NA."
@@ -106,4 +106,4 @@ nanotech,intermediate,8,teach,characterisation,Teach one microscope,3,"AFM, STM 
 nanotech,advanced,9,project,nanoelectronics-and-devices,A MEMS cantilever model,10,Resonance against geometry; compare with a published device.
 nanotech,advanced,10,challenge,applications,From paper to product,12,Trace one nanomaterial from first paper to shipping product; what made the difference.
 nanotech,advanced,11,writeup,fabrication,"Self-assembly, with limits",4,"Three systems: what assembles, what fails, yield."
-nanotech,advanced,12,teach,nanomaterials,Present 2D materials,4,"Beyond graphene: three materials, their properties, their status."
+nanotech,advanced,12,teach,applications,Present 2D materials,4,"Beyond graphene: three materials, their properties, their status."
