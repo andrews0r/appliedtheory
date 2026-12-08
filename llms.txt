@@ -10,33 +10,27 @@ Frontier Concepts (https://frontierconcepts.org) is a curated guide, not a searc
 - [Robotics](https://frontierconcepts.org/p/robotics/): Robot learning, humanoids, manipulation, ROS and autonomous systems. (363 videos)
 - [Quantum computing](https://frontierconcepts.org/p/quantum/): Quantum computing, qubits, error correction and quantum algorithms. (209 videos)
 - [Space exploration](https://frontierconcepts.org/p/space/): Spacecraft engineering, orbital mechanics, propulsion and space missions explained. (191 videos)
-- [Biotechnology](https://frontierconcepts.org/p/biotech/): Synthetic biology, genomics, CRISPR, protein design and bioengineering. (220 videos)
-- [Neurotechnology](https://frontierconcepts.org/p/neurotech/): Brain-computer interfaces, neuroscience and neural engineering. (175 videos)
-- [Semiconductors](https://frontierconcepts.org/p/semiconductors/): Chip design, fabrication, lithography and computer architecture. (191 videos)
-- [Advanced energy](https://frontierconcepts.org/p/energy/): Fusion, nuclear, batteries, grids and the engineering of clean energy. (209 videos)
+- [Biotechnology and neurotechnology](https://frontierconcepts.org/p/biotech/): Synthetic biology, genomics, CRISPR, protein design and bioengineering. (394 videos)
+- [Semiconductors and energy](https://frontierconcepts.org/p/semiconductors/): Chip design, fabrication, lithography and computer architecture. (399 videos)
 - [Nanotechnology](https://frontierconcepts.org/p/nanotech/): Nanofabrication, nanomaterials, microscopy and nanoscale science. (167 videos)
 - [Start a Company](https://frontierconcepts.org/p/startup/): Founder stories, podcasts and interviews where company building meets the frontier. (100 videos)
 - [Advanced Theory](https://frontierconcepts.org/p/theory/): The hard stuff: curated lectures and explainers of the deep theory behind each field. (68 videos)
 
 ## Start here: how to learn each field
 
-- [How do I learn AI and machine learning?](https://frontierconcepts.org/learn/ai/): where to start, a three-level curriculum of 49 steps with tasks and challenges, and the questions people ask
+- [How do I learn AI and machine learning?](https://frontierconcepts.org/learn/ai/): where to start, a curriculum compiler over 61 steps and tasks in three levels, and the questions people ask
 - [Artificial intelligence courses and programs](https://frontierconcepts.org/programs/ai/): 346 entries, ranked
-- [How do I get into robotics?](https://frontierconcepts.org/learn/robotics/): where to start, a three-level curriculum of 45 steps with tasks and challenges, and the questions people ask
+- [How do I get into robotics?](https://frontierconcepts.org/learn/robotics/): where to start, a curriculum compiler over 57 steps and tasks in three levels, and the questions people ask
 - [Robotics courses and programs](https://frontierconcepts.org/programs/robotics/): 283 entries, ranked
-- [How do I learn quantum computing?](https://frontierconcepts.org/learn/quantum/): where to start, a three-level curriculum of 42 steps with tasks and challenges, and the questions people ask
+- [How do I learn quantum computing?](https://frontierconcepts.org/learn/quantum/): where to start, a curriculum compiler over 54 steps and tasks in three levels, and the questions people ask
 - [Quantum computing courses and programs](https://frontierconcepts.org/programs/quantum/): 255 entries, ranked
-- [How do I get into space exploration and aerospace?](https://frontierconcepts.org/learn/space/): where to start, a three-level curriculum of 39 steps with tasks and challenges, and the questions people ask
+- [How do I get into space exploration and aerospace?](https://frontierconcepts.org/learn/space/): where to start, a curriculum compiler over 51 steps and tasks in three levels, and the questions people ask
 - [Space exploration courses and programs](https://frontierconcepts.org/programs/space/): 265 entries, ranked
-- [How do I learn biotechnology and synthetic biology?](https://frontierconcepts.org/learn/biotech/): where to start, a three-level curriculum of 40 steps with tasks and challenges, and the questions people ask
-- [Biotechnology courses and programs](https://frontierconcepts.org/programs/biotech/): 270 entries, ranked
-- [How do I get into neurotechnology and brain-computer interfaces?](https://frontierconcepts.org/learn/neurotech/): where to start, a three-level curriculum of 40 steps with tasks and challenges, and the questions people ask
-- [Neurotechnology courses and programs](https://frontierconcepts.org/programs/neurotech/): 223 entries, ranked
-- [How do I learn chip design and semiconductors?](https://frontierconcepts.org/learn/semiconductors/): where to start, a three-level curriculum of 42 steps with tasks and challenges, and the questions people ask
-- [Semiconductors courses and programs](https://frontierconcepts.org/programs/semiconductors/): 276 entries, ranked
-- [How do I get into advanced energy and fusion?](https://frontierconcepts.org/learn/energy/): where to start, a three-level curriculum of 39 steps with tasks and challenges, and the questions people ask
-- [Advanced energy courses and programs](https://frontierconcepts.org/programs/energy/): 286 entries, ranked
-- [How do I learn nanotechnology and nanofabrication?](https://frontierconcepts.org/learn/nanotech/): where to start, a three-level curriculum of 40 steps with tasks and challenges, and the questions people ask
+- [How do I learn biotechnology and neurotechnology?](https://frontierconcepts.org/learn/biotech/): where to start, a curriculum compiler over 104 steps and tasks in three levels, and the questions people ask
+- [Biotechnology and neurotechnology courses and programs](https://frontierconcepts.org/programs/biotech/): 474 entries, ranked
+- [How do I learn semiconductors and energy?](https://frontierconcepts.org/learn/semiconductors/): where to start, a curriculum compiler over 105 steps and tasks in three levels, and the questions people ask
+- [Semiconductors and energy courses and programs](https://frontierconcepts.org/programs/semiconductors/): 553 entries, ranked
+- [How do I learn nanotechnology and nanofabrication?](https://frontierconcepts.org/learn/nanotech/): where to start, a curriculum compiler over 52 steps and tasks in three levels, and the questions people ask
 - [Nanotechnology courses and programs](https://frontierconcepts.org/programs/nanotech/): 223 entries, ranked
 - [About](https://frontierconcepts.org/about/): what the site is for, what is in it in numbers, how the pages are made, how it compares to YouTube search, Coursera, Class Central and awesome lists, and how to contribute
 

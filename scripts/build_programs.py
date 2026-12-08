@@ -26,18 +26,15 @@ SITE = pathlib.Path(__file__).resolve().parent.parent
 DATA = SITE / "data"
 BASE = "https://frontierconcepts.org"
 
-FIELDS = [
-    ("Artificial intelligence", "ai", "AI"),
-    ("Robotics", "robotics", "Robotics"),
-    ("Quantum computing", "quantum", "Quantum"),
-    ("Space exploration", "space", "Space"),
-    ("Biotechnology", "biotech", "Biotech"),
-    ("Neurotechnology", "neurotech", "Neurotech"),
-    ("Semiconductors", "semiconductors", "Semiconductors"),
-    ("Advanced energy", "energy", "Energy"),
-    ("Nanotechnology", "nanotech", "Nanotech"),
-]
-FIELD_SLUG = {name: slug for name, slug, _ in FIELDS}
+import sys as _sys
+_sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from fields import FIELDS as _FIELDS, MERGE, field_of  # noqa: E402
+
+# CSV direction names -> track slugs (the nine original fields); tracks fold into fields via the taxonomy.
+TRACK_SLUG = {"Artificial intelligence": "ai", "Robotics": "robotics", "Quantum computing": "quantum", "Space exploration": "space",
+              "Biotechnology": "biotech", "Neurotechnology": "neurotech", "Semiconductors": "semiconductors", "Advanced energy": "energy", "Nanotechnology": "nanotech"}
+FIELDS = [(n, s, l) for s, n, l in _FIELDS]
+FIELD_SLUG = {name: field_of(slug) for name, slug in TRACK_SLUG.items()}
 
 # Which of the 25 formats belong to Courses (things you take) vs Programs (things you join).
 COURSE_FORMATS = [
@@ -318,7 +315,7 @@ def load_top20():
     by_name, by_dom = load_logos()
     items = []
     for r in rows:
-        if r["direction"] not in FIELD_SLUG:
+        if r["direction"] not in TRACK_SLUG:
             continue
         fmt = r["program_format"]
         section = "courses" if fmt in COURSE_FORMATS else "programs" if fmt in PROGRAM_FORMATS else None
@@ -329,7 +326,7 @@ def load_top20():
             "id": f"{FIELD_SLUG[r['direction']]}-{re.sub(r'[^a-z0-9]+', '-', (fmt + '-' + r['program']).lower()).strip('-')[:80]}",
             "name": r["program"].strip(),
             "provider": r["provider"].strip(),
-            "field": FIELD_SLUG[r["direction"]],
+            "field": FIELD_SLUG[r["direction"]], "track": TRACK_SLUG[r["direction"]],
             "format": fmt,
             "fmt": FORMAT_SHORT.get(fmt, fmt),
             "section": section,
@@ -365,6 +362,7 @@ def merge_duplicates(items: list[dict]) -> list[dict]:
         rows.sort(key=lambda r: (-r["score"], r["rank"]))
         best = dict(rows[0])
         best["fields"] = list(dict.fromkeys(r["field"] for r in rows))
+        best["tracks"] = list(dict.fromkeys(r.get("track", r["field"]) for r in rows))
         best["fmts"] = list(dict.fromkeys(r["fmt"] for r in rows))
         best["kinds"] = list(dict.fromkeys(r["kind"] for r in rows))
         strength = {"text": 4, "page": 3, "domain": 2, "format": 1, "guess": 0.5, "": 0}
@@ -471,6 +469,7 @@ PAGE = """<!doctype html>
 </footer>
 <script src="/data/programs.js"></script>
 <script src="/js/catalog.js"></script>
+<script src="/js/forms.js"></script>
 </body>
 </html>
 """
@@ -502,7 +501,7 @@ def main():
     courses = [i for i in items if i["section"] == "courses"]
     programs = [i for i in items if i["section"] == "programs"]
     out = {
-        "fields": [{"slug": s, "name": n, "label": l} for n, s, l in FIELDS],
+        "fields": [{"slug": s, "name": n, "label": l} for n, s, l in FIELDS], "merge": MERGE,
         "formats": {"programs": GROUP_ORDER, "courses": GROUP_ORDER, "kinds": FORMAT_ORDER["courses"] + FORMAT_ORDER["programs"], "group": FORMAT_GROUP, "short": FORMAT_SHORT},
         "courses": courses,
         "programs": programs,

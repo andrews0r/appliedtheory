@@ -22,23 +22,13 @@
 },
 {
 "slug": "biotech",
-"name": "Biotechnology",
-"label": "Biotech"
-},
-{
-"slug": "neurotech",
-"name": "Neurotechnology",
-"label": "Neurotech"
+"name": "Biotechnology and neurotechnology",
+"label": "Biotech + Neurotech"
 },
 {
 "slug": "semiconductors",
-"name": "Semiconductors",
-"label": "Semiconductors"
-},
-{
-"slug": "energy",
-"name": "Advanced energy",
-"label": "Energy"
+"name": "Semiconductors and energy",
+"label": "Semiconductors + Energy"
 },
 {
 "slug": "nanotech",
@@ -83,6 +73,10 @@
 }
 ]
 },
+"merge": {
+"neurotech": "biotech",
+"energy": "semiconductors"
+},
 "sources": {
 "editorial": "Editorial picks",
 "hn": "Hacker News"
@@ -99,6 +93,10 @@
 "org": "Eureka Labs",
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "site": "https://karpathy.ai",
@@ -123,6 +121,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "site": "https://colah.github.io",
 "x": "ch402",
 "youtube": "",
@@ -143,6 +145,10 @@
 "org": "Thinking Machines Lab",
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "site": "https://lilianweng.github.io",
@@ -167,6 +173,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "site": "https://sebastianraschka.com",
 "x": "rasbt",
 "youtube": "",
@@ -187,6 +197,10 @@
 "org": "DeepLearning.AI and Stanford",
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "site": "https://www.andrewng.org",
@@ -211,6 +225,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "site": "http://yann.lecun.com",
 "x": "ylecun",
 "youtube": "",
@@ -231,6 +249,10 @@
 "org": "Google DeepMind",
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "site": "https://deepmind.google/about/",
@@ -255,6 +277,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "site": "https://yoshuabengio.org",
 "x": "",
 "youtube": "",
@@ -275,6 +301,10 @@
 "org": "Discovery Loop",
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "site": "https://research.google/people/jeff/",
@@ -299,6 +329,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "site": "https://www.cs.toronto.edu/~hinton/",
 "x": "geoffreyhinton",
 "youtube": "",
@@ -319,6 +353,10 @@
 "org": "Safe Superintelligence",
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "site": "https://ssi.inc",
@@ -343,6 +381,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "site": "https://fchollet.com",
 "x": "fchollet",
 "youtube": "",
@@ -363,6 +405,10 @@
 "org": "Ai2",
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "site": "https://www.interconnects.ai",
@@ -387,6 +433,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "site": "https://www.fast.ai",
 "x": "jeremyphoward",
 "youtube": "",
@@ -407,6 +457,10 @@
 "org": "Stanford",
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "site": "https://nlp.stanford.edu/~manning/",
@@ -431,6 +485,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "site": "https://cs.stanford.edu/~pliang/",
 "x": "percyliang",
 "youtube": "",
@@ -451,6 +509,10 @@
 "org": "Stanford and World Labs",
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "site": "https://profiles.stanford.edu/fei-fei-li",
@@ -475,6 +537,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "site": "https://noambrown.github.io",
 "x": "polynoamial",
 "youtube": "",
@@ -495,6 +561,10 @@
 "org": "Sakana AI",
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "site": "https://sakana.ai",
@@ -519,6 +589,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "site": "https://aligned.substack.com",
 "x": "janleike",
 "youtube": "",
@@ -539,6 +613,10 @@
 "org": "Meta",
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "site": "https://soumith.ch",
@@ -563,6 +641,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "site": "https://tridao.me",
 "x": "tri_dao",
 "youtube": "",
@@ -583,6 +665,10 @@
 "org": "Cornell Tech",
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "site": "https://rush-nlp.com",
@@ -607,6 +693,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "site": "https://simonwillison.net",
 "x": "simonw",
 "youtube": "",
@@ -627,6 +717,10 @@
 "org": "Wharton",
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "site": "https://www.oneusefulthing.org",
@@ -651,6 +745,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "site": "https://www.latent.space",
 "x": "swyx",
 "youtube": "",
@@ -671,6 +769,10 @@
 "org": "UC Berkeley and Physical Intelligence",
 "field": "robotics",
 "fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
 "robotics"
 ],
 "site": "https://people.eecs.berkeley.edu/~svlevine/",
@@ -695,6 +797,10 @@
 "fields": [
 "robotics"
 ],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
 "site": "https://ai.stanford.edu/~cbfinn/",
 "x": "chelseabfinn",
 "youtube": "",
@@ -715,6 +821,10 @@
 "org": "UC Berkeley",
 "field": "robotics",
 "fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
 "robotics"
 ],
 "site": "https://people.eecs.berkeley.edu/~pabbeel/",
@@ -739,6 +849,10 @@
 "fields": [
 "robotics"
 ],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
 "site": "https://locomotion.csail.mit.edu/russt.html",
 "x": "RussTedrake",
 "youtube": "",
@@ -759,6 +873,10 @@
 "org": "MIT",
 "field": "robotics",
 "fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
 "robotics"
 ],
 "site": "https://danielarus.csail.mit.edu",
@@ -783,6 +901,10 @@
 "fields": [
 "robotics"
 ],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
 "site": "https://rai-inst.com",
 "x": "",
 "youtube": "https://www.youtube.com/@BostonDynamics",
@@ -803,6 +925,10 @@
 "org": "NVIDIA",
 "field": "robotics",
 "fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
 "robotics"
 ],
 "site": "https://jimfan.me",
@@ -827,6 +953,10 @@
 "fields": [
 "robotics"
 ],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
 "site": "https://goldberg.berkeley.edu",
 "x": "Ken_Goldberg",
 "youtube": "",
@@ -847,6 +977,10 @@
 "org": "Stanford",
 "field": "robotics",
 "fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
 "robotics"
 ],
 "site": "https://shuransong.github.io",
@@ -871,6 +1005,10 @@
 "fields": [
 "robotics"
 ],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
 "site": "https://www.cs.utexas.edu/~yukez/",
 "x": "yukez",
 "youtube": "",
@@ -891,6 +1029,10 @@
 "org": "UC San Diego and Meta Superintelligence Labs",
 "field": "robotics",
 "fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
 "robotics"
 ],
 "site": "https://xiaolonw.github.io",
@@ -915,6 +1057,10 @@
 "fields": [
 "robotics"
 ],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
 "site": "https://karolhausman.github.io",
 "x": "hausman_k",
 "youtube": "",
@@ -935,6 +1081,10 @@
 "org": "Agility Robotics",
 "field": "robotics",
 "fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
 "robotics"
 ],
 "site": "https://cpaxton.github.io",
@@ -959,6 +1109,10 @@
 "fields": [
 "robotics"
 ],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
 "site": "",
 "x": "RemiCadene",
 "youtube": "",
@@ -979,6 +1133,10 @@
 "org": "Figure AI",
 "field": "robotics",
 "fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
 "robotics"
 ],
 "site": "https://www.figure.ai",
@@ -1003,6 +1161,10 @@
 "fields": [
 "robotics"
 ],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
 "site": "https://www.1x.tech",
 "x": "BerntBornich",
 "youtube": "",
@@ -1023,6 +1185,10 @@
 "org": "Caltech",
 "field": "quantum",
 "fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
 "quantum"
 ],
 "site": "https://preskill.caltech.edu",
@@ -1047,6 +1213,10 @@
 "fields": [
 "quantum"
 ],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
 "site": "https://scottaaronson.blog",
 "x": "",
 "youtube": "",
@@ -1067,6 +1237,10 @@
 "org": "Astera Institute",
 "field": "quantum",
 "fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
 "quantum"
 ],
 "site": "https://michaelnielsen.org",
@@ -1091,6 +1265,10 @@
 "fields": [
 "quantum"
 ],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
 "site": "https://math.mit.edu/~shor/",
 "x": "",
 "youtube": "",
@@ -1111,6 +1289,10 @@
 "org": "IBM",
 "field": "quantum",
 "fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
 "quantum"
 ],
 "site": "https://research.ibm.com/people/jay-gambetta",
@@ -1135,6 +1317,10 @@
 "fields": [
 "quantum"
 ],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
 "site": "https://andymatuschak.org",
 "x": "andy_matuschak",
 "youtube": "",
@@ -1155,6 +1341,10 @@
 "org": "Google Quantum AI",
 "field": "quantum",
 "fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
 "quantum"
 ],
 "site": "https://algassert.com",
@@ -1179,6 +1369,10 @@
 "fields": [
 "quantum"
 ],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
 "site": "https://www.boazbarak.org",
 "x": "boazbaraktcs",
 "youtube": "",
@@ -1199,6 +1393,10 @@
 "org": "UC Berkeley",
 "field": "quantum",
 "fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
 "quantum"
 ],
 "site": "https://ewintang.com",
@@ -1223,6 +1421,10 @@
 "fields": [
 "space"
 ],
+"track": "space",
+"tracks": [
+"space"
+],
 "site": "https://www.youtube.com/@scottmanley",
 "x": "DJSnM",
 "youtube": "https://www.youtube.com/@scottmanley",
@@ -1243,6 +1445,10 @@
 "org": "Everyday Astronaut",
 "field": "space",
 "fields": [
+"space"
+],
+"track": "space",
+"tracks": [
 "space"
 ],
 "site": "https://everydayastronaut.com",
@@ -1267,6 +1473,10 @@
 "fields": [
 "space"
 ],
+"track": "space",
+"tracks": [
+"space"
+],
 "site": "https://caseyhandmer.wordpress.com",
 "x": "CJHandmer",
 "youtube": "",
@@ -1287,6 +1497,10 @@
 "org": "Jonathan's Space Report",
 "field": "space",
 "fields": [
+"space"
+],
+"track": "space",
+"tracks": [
 "space"
 ],
 "site": "https://planet4589.org",
@@ -1311,6 +1525,10 @@
 "fields": [
 "space"
 ],
+"track": "space",
+"tracks": [
+"space"
+],
 "site": "https://www.saraseager.com",
 "x": "ProfSaraSeager",
 "youtube": "",
@@ -1331,6 +1549,10 @@
 "org": "Ars Technica",
 "field": "space",
 "fields": [
+"space"
+],
+"track": "space",
+"tracks": [
 "space"
 ],
 "site": "https://arstechnica.com/author/ericberger/",
@@ -1355,6 +1577,10 @@
 "fields": [
 "space"
 ],
+"track": "space",
+"tracks": [
+"space"
+],
 "site": "https://spacenews.com/author/jeff-foust/",
 "x": "jeff_foust",
 "youtube": "",
@@ -1375,6 +1601,10 @@
 "org": "Rocket Lab",
 "field": "space",
 "fields": [
+"space"
+],
+"track": "space",
+"tracks": [
 "space"
 ],
 "site": "https://www.rocketlabcorp.com",
@@ -1399,6 +1629,10 @@
 "fields": [
 "space"
 ],
+"track": "space",
+"tracks": [
+"space"
+],
 "site": "",
 "x": "torybruno",
 "youtube": "",
@@ -1419,6 +1653,10 @@
 "org": "",
 "field": "space",
 "fields": [
+"space"
+],
+"track": "space",
+"tracks": [
 "space"
 ],
 "site": "",
@@ -1443,6 +1681,10 @@
 "fields": [
 "space"
 ],
+"track": "space",
+"tracks": [
+"space"
+],
 "site": "https://lightsinthedark.com",
 "x": "JPMajor",
 "youtube": "",
@@ -1463,6 +1705,10 @@
 "org": "UC Berkeley and the Innovative Genomics Institute",
 "field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
 "biotech"
 ],
 "site": "https://doudnalab.org",
@@ -1487,6 +1733,10 @@
 "fields": [
 "biotech"
 ],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
 "site": "https://www.ipd.uw.edu/david-baker/",
 "x": "",
 "youtube": "",
@@ -1507,6 +1757,10 @@
 "org": "Harvard Medical School and MIT",
 "field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
 "biotech"
 ],
 "site": "https://arep.med.harvard.edu/gmc/",
@@ -1531,6 +1785,10 @@
 "fields": [
 "biotech"
 ],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
 "site": "https://www.science.org/blogs/pipeline",
 "x": "Dereklowe",
 "youtube": "",
@@ -1551,6 +1809,10 @@
 "org": "Scripps Research Translational Institute",
 "field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
 "biotech"
 ],
 "site": "https://erictopol.substack.com",
@@ -1575,6 +1837,10 @@
 "fields": [
 "biotech"
 ],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
 "site": "https://www.asimov.press",
 "x": "NikoMcCarty",
 "youtube": "",
@@ -1595,6 +1861,10 @@
 "org": "Arc Institute and UC Berkeley",
 "field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
 "biotech"
 ],
 "site": "https://arcinstitute.org",
@@ -1619,6 +1889,10 @@
 "fields": [
 "biotech"
 ],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
 "site": "https://brianhie.com",
 "x": "BrianHie",
 "youtube": "",
@@ -1639,6 +1913,10 @@
 "org": "MIT",
 "field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
 "biotech"
 ],
 "site": "",
@@ -1663,6 +1941,10 @@
 "fields": [
 "biotech"
 ],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
 "site": "https://www.aqlab.io",
 "x": "MoAlQuraishi",
 "youtube": "",
@@ -1683,6 +1965,10 @@
 "org": "Caltech",
 "field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
 "biotech"
 ],
 "site": "https://pachterlab.github.io",
@@ -1707,6 +1993,10 @@
 "fields": [
 "biotech"
 ],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
 "site": "https://kundajelab.stanford.edu",
 "x": "anshulkundaje",
 "youtube": "",
@@ -1729,6 +2019,10 @@
 "fields": [
 "biotech"
 ],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
 "site": "https://centuryofbio.com",
 "x": "ElliotHershberg",
 "youtube": "",
@@ -1739,7 +2033,7 @@
 "rank": 13
 },
 {
-"id": "neurotech-karl-deisseroth",
+"id": "biotech-karl-deisseroth",
 "name": "Karl Deisseroth",
 "kind": "Researcher",
 "kinds": [
@@ -1747,8 +2041,12 @@
 ],
 "role": "Professor",
 "org": "Stanford",
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "site": "https://dlab.stanford.edu",
@@ -1756,12 +2054,12 @@
 "youtube": "",
 "url": "https://dlab.stanford.edu",
 "domain": "dlab.stanford.edu",
-"logo": "/logos/people/neurotech-karl-deisseroth.jpg",
+"logo": "",
 "note": "Optogenetics and CLARITY: the tools that let you control and see circuits in a living brain",
-"rank": 1
+"rank": 14
 },
 {
-"id": "neurotech-ed-boyden",
+"id": "biotech-ed-boyden",
 "name": "Ed Boyden",
 "kind": "Researcher",
 "kinds": [
@@ -1769,8 +2067,12 @@
 ],
 "role": "Professor",
 "org": "MIT McGovern Institute",
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "site": "https://synthneuro.org",
@@ -1778,12 +2080,12 @@
 "youtube": "",
 "url": "https://synthneuro.org",
 "domain": "synthneuro.org",
-"logo": "/logos/people/neurotech-ed-boyden.jpg",
+"logo": "",
 "note": "Co-invented optogenetics and expansion microscopy; builds the tools the rest of neuroscience uses",
-"rank": 2
+"rank": 15
 },
 {
-"id": "neurotech-edward-chang",
+"id": "biotech-edward-chang",
 "name": "Edward Chang",
 "kind": "Researcher",
 "kinds": [
@@ -1791,8 +2093,12 @@
 ],
 "role": "Chair of neurological surgery",
 "org": "UCSF",
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "site": "https://changlab.ucsf.edu",
@@ -1802,10 +2108,10 @@
 "domain": "changlab.ucsf.edu",
 "logo": "",
 "note": "Decoded speech from brain activity; the clinical lab closest to a working speech neuroprosthesis",
-"rank": 3
+"rank": 16
 },
 {
-"id": "neurotech-tom-oxley",
+"id": "biotech-tom-oxley",
 "name": "Tom Oxley",
 "kind": "Builder",
 "kinds": [
@@ -1813,8 +2119,12 @@
 ],
 "role": "Founder and CEO",
 "org": "Synchron",
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "site": "https://synchron.com",
@@ -1822,12 +2132,12 @@
 "youtube": "",
 "url": "https://synchron.com",
 "domain": "synchron.com",
-"logo": "/logos/people/neurotech-tom-oxley.jpg",
+"logo": "",
 "note": "Stentrode: a brain-computer interface implanted through blood vessels; furthest along in human trials",
-"rank": 4
+"rank": 17
 },
 {
-"id": "neurotech-matt-angle",
+"id": "biotech-matt-angle",
 "name": "Matt Angle",
 "kind": "Builder",
 "kinds": [
@@ -1835,8 +2145,12 @@
 ],
 "role": "Founder and CEO",
 "org": "Paradromics",
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "site": "https://paradromics.com",
@@ -1844,12 +2158,12 @@
 "youtube": "",
 "url": "https://paradromics.com",
 "domain": "paradromics.com",
-"logo": "/logos/people/neurotech-matt-angle.jpg",
+"logo": "",
 "note": "High-channel-count implants aimed at speech; the engineering-heavy end of the BCI field",
-"rank": 5
+"rank": 18
 },
 {
-"id": "neurotech-max-hodak",
+"id": "biotech-max-hodak",
 "name": "Max Hodak",
 "kind": "Builder",
 "kinds": [
@@ -1857,8 +2171,12 @@
 ],
 "role": "Founder and CEO; co-founded Neuralink",
 "org": "Science Corp",
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "site": "https://science.xyz",
@@ -1866,12 +2184,12 @@
 "youtube": "",
 "url": "https://science.xyz",
 "domain": "science.xyz",
-"logo": "/logos/people/neurotech-max-hodak.jpg",
+"logo": "",
 "note": "Retinal and cortical implants; the most technical founder writing about brain interfaces",
-"rank": 6
+"rank": 19
 },
 {
-"id": "neurotech-sergey-stavisky",
+"id": "biotech-sergey-stavisky",
 "name": "Sergey Stavisky",
 "kind": "Researcher",
 "kinds": [
@@ -1879,8 +2197,12 @@
 ],
 "role": "Assistant professor",
 "org": "UC Davis",
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "site": "",
@@ -1890,10 +2212,10 @@
 "domain": "x.com",
 "logo": "",
 "note": "Speech neuroprostheses; the UC Davis trial that decoded speech at conversational speed",
-"rank": 7
+"rank": 20
 },
 {
-"id": "neurotech-konrad-kording",
+"id": "biotech-konrad-kording",
 "name": "Konrad Kording",
 "kind": "Researcher",
 "kinds": [
@@ -1901,8 +2223,12 @@
 ],
 "role": "Professor",
 "org": "University of Pennsylvania",
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "site": "https://kordinglab.com",
@@ -1912,10 +2238,10 @@
 "domain": "kordinglab.com",
 "logo": "",
 "note": "Neuroscience meets machine learning; co-founded Neuromatch, the free summer school",
-"rank": 8
+"rank": 21
 },
 {
-"id": "neurotech-blake-richards",
+"id": "biotech-blake-richards",
 "name": "Blake Richards",
 "kind": "Researcher",
 "kinds": [
@@ -1923,8 +2249,12 @@
 ],
 "role": "Associate professor",
 "org": "McGill and Mila",
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "site": "https://linclab.org",
@@ -1934,10 +2264,10 @@
 "domain": "linclab.org",
 "logo": "",
 "note": "NeuroAI: what the brain can teach deep learning and the reverse",
-"rank": 9
+"rank": 22
 },
 {
-"id": "neurotech-patrick-mineault",
+"id": "biotech-patrick-mineault",
 "name": "Patrick Mineault",
 "kind": "Researcher",
 "kinds": [
@@ -1945,8 +2275,12 @@
 ],
 "role": "NeuroAI researcher",
 "org": "Amaranth Foundation",
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "site": "https://xcorr.net",
@@ -1956,10 +2290,10 @@
 "domain": "xcorr.net",
 "logo": "",
 "note": "Writes the field's best explainers on brain-inspired models and the tools to build them",
-"rank": 10
+"rank": 23
 },
 {
-"id": "neurotech-david-sussillo",
+"id": "biotech-david-sussillo",
 "name": "David Sussillo",
 "kind": "Researcher",
 "kinds": [
@@ -1967,8 +2301,12 @@
 ],
 "role": "Adjunct professor",
 "org": "Stanford",
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "site": "",
@@ -1978,10 +2316,10 @@
 "domain": "x.com",
 "logo": "",
 "note": "Reverse-engineering neural networks and brains with the same tools",
-"rank": 11
+"rank": 24
 },
 {
-"id": "neurotech-dileep-george",
+"id": "biotech-dileep-george",
 "name": "Dileep George",
 "kind": "Researcher",
 "kinds": [
@@ -1989,8 +2327,12 @@
 ],
 "role": "Head of AI; co-founded Vicarious",
 "org": "Astera Institute",
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "site": "https://www.astera.org",
@@ -2000,10 +2342,10 @@
 "domain": "astera.org",
 "logo": "",
 "note": "Brain-inspired AI from cortical circuits; the long-running alternative to scaling",
-"rank": 12
+"rank": 25
 },
 {
-"id": "neurotech-adam-marblestone",
+"id": "biotech-adam-marblestone",
 "name": "Adam Marblestone",
 "kind": "Builder",
 "kinds": [
@@ -2011,8 +2353,12 @@
 ],
 "role": "CEO",
 "org": "Convergent Research",
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "site": "https://www.convergentresearch.org",
@@ -2022,10 +2368,10 @@
 "domain": "convergentresearch.org",
 "logo": "",
 "note": "Roadmaps for neurotech and the focused research organizations that execute them",
-"rank": 13
+"rank": 26
 },
 {
-"id": "neurotech-dan-goodman",
+"id": "biotech-dan-goodman",
 "name": "Dan Goodman",
 "kind": "Builder",
 "kinds": [
@@ -2033,8 +2379,12 @@
 ],
 "role": "Professor",
 "org": "Imperial College London",
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "site": "https://neural-reckoning.org",
@@ -2044,7 +2394,7 @@
 "domain": "neural-reckoning.org",
 "logo": "",
 "note": "Computational neuroscience with open courses and code; co-created Brian, the simulator",
-"rank": 14
+"rank": 27
 },
 {
 "id": "semiconductors-jim-keller",
@@ -2057,6 +2407,10 @@
 "org": "Tenstorrent",
 "field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
 "semiconductors"
 ],
 "site": "https://tenstorrent.com",
@@ -2081,6 +2435,10 @@
 "fields": [
 "semiconductors"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
 "site": "https://semianalysis.com",
 "x": "dylan522p",
 "youtube": "",
@@ -2101,6 +2459,10 @@
 "org": "Ben Eater on YouTube",
 "field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
 "semiconductors"
 ],
 "site": "https://eater.net",
@@ -2125,6 +2487,10 @@
 "fields": [
 "semiconductors"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
 "site": "https://www.asianometry.com",
 "x": "asianometry",
 "youtube": "https://www.youtube.com/@Asianometry",
@@ -2145,6 +2511,10 @@
 "org": "Tiny Tapeout and Zero to ASIC",
 "field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
 "semiconductors"
 ],
 "site": "https://www.zerotoasiccourse.com",
@@ -2169,6 +2539,10 @@
 "fields": [
 "semiconductors"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
 "site": "https://people.inf.ethz.ch/omutlu/",
 "x": "",
 "youtube": "https://www.youtube.com/@OnurMutluLectures",
@@ -2189,6 +2563,10 @@
 "org": "AMD",
 "field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
 "semiconductors"
 ],
 "site": "https://www.amd.com/en/corporate/leadership/lisa-su.html",
@@ -2213,6 +2591,10 @@
 "fields": [
 "semiconductors"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
 "site": "https://morethanmoore.substack.com",
 "x": "IanCutress",
 "youtube": "",
@@ -2233,6 +2615,10 @@
 "org": "Playground Global",
 "field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
 "semiconductors"
 ],
 "site": "",
@@ -2257,6 +2643,10 @@
 "fields": [
 "semiconductors"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
 "site": "https://www.fabricatedknowledge.com",
 "x": "FoolAllTheTime",
 "youtube": "",
@@ -2277,6 +2667,10 @@
 "org": "",
 "field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
 "semiconductors"
 ],
 "site": "",
@@ -2301,6 +2695,10 @@
 "fields": [
 "semiconductors"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
 "site": "https://moorinsightsstrategy.com",
 "x": "anshelsag",
 "youtube": "",
@@ -2311,7 +2709,7 @@
 "rank": 12
 },
 {
-"id": "energy-dennis-whyte",
+"id": "semiconductors-dennis-whyte",
 "name": "Dennis Whyte",
 "kind": "Researcher",
 "kinds": [
@@ -2319,8 +2717,12 @@
 ],
 "role": "Professor; former director of the Plasma Science and Fusion Center",
 "org": "MIT",
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "site": "https://nse.mit.edu/people/dennis-whyte/",
@@ -2330,10 +2732,10 @@
 "domain": "nse.mit.edu",
 "logo": "",
 "note": "Led the high-field path to fusion that became SPARC; his MIT lectures explain why it can work now",
-"rank": 1
+"rank": 13
 },
 {
-"id": "energy-bob-mumgaard",
+"id": "semiconductors-bob-mumgaard",
 "name": "Bob Mumgaard",
 "kind": "Builder",
 "kinds": [
@@ -2341,8 +2743,12 @@
 ],
 "role": "Co-founder and CEO",
 "org": "Commonwealth Fusion Systems",
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "site": "https://cfs.energy",
@@ -2352,10 +2758,10 @@
 "domain": "cfs.energy",
 "logo": "",
 "note": "Building SPARC and ARC; the company most likely to put fusion power on the grid first",
-"rank": 2
+"rank": 14
 },
 {
-"id": "energy-jesse-jenkins",
+"id": "semiconductors-jesse-jenkins",
 "name": "Jesse Jenkins",
 "kind": "Researcher",
 "kinds": [
@@ -2363,8 +2769,12 @@
 ],
 "role": "Professor; leads the ZERO Lab",
 "org": "Princeton",
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "site": "https://zero.lab.princeton.edu/people/jesse-jenkins",
@@ -2374,10 +2784,10 @@
 "domain": "zero.lab.princeton.edu",
 "logo": "",
 "note": "Models how the grid gets to zero carbon; Net-Zero America and the REPEAT project come from his lab",
-"rank": 3
+"rank": 15
 },
 {
-"id": "energy-hannah-ritchie",
+"id": "semiconductors-hannah-ritchie",
 "name": "Hannah Ritchie",
 "kind": "Writer",
 "kinds": [
@@ -2385,8 +2795,12 @@
 ],
 "role": "Deputy editor; author of Not the End of the World",
 "org": "Our World in Data",
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "site": "https://hannahritchie.com",
@@ -2396,10 +2810,10 @@
 "domain": "hannahritchie.com",
 "logo": "",
 "note": "Energy and climate by the numbers; the charts the rest of the field quotes",
-"rank": 4
+"rank": 16
 },
 {
-"id": "energy-simon-evans",
+"id": "semiconductors-simon-evans",
 "name": "Simon Evans",
 "kind": "Writer",
 "kinds": [
@@ -2407,8 +2821,12 @@
 ],
 "role": "Deputy editor and policy editor",
 "org": "Carbon Brief",
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "site": "https://www.carbonbrief.org",
@@ -2418,10 +2836,10 @@
 "domain": "carbonbrief.org",
 "logo": "",
 "note": "Energy and emissions data for the UK and the world, checked against the sources",
-"rank": 5
+"rank": 17
 },
 {
-"id": "energy-zeke-hausfather",
+"id": "semiconductors-zeke-hausfather",
 "name": "Zeke Hausfather",
 "kind": "Researcher",
 "kinds": [
@@ -2429,8 +2847,12 @@
 ],
 "role": "Climate scientist; research lead",
 "org": "Berkeley Earth and Stripe",
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "site": "https://www.theclimatebrink.com",
@@ -2440,10 +2862,10 @@
 "domain": "theclimatebrink.com",
 "logo": "",
 "note": "Climate science and carbon removal by the numbers; writes The Climate Brink",
-"rank": 6
+"rank": 18
 },
 {
-"id": "energy-michael-liebreich",
+"id": "semiconductors-michael-liebreich",
 "name": "Michael Liebreich",
 "kind": "Writer",
 "kinds": [
@@ -2451,8 +2873,12 @@
 ],
 "role": "Founder of BloombergNEF; host of Cleaning Up",
 "org": "Liebreich Associates",
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "site": "https://www.liebreich.com",
@@ -2460,12 +2886,12 @@
 "youtube": "",
 "url": "https://www.liebreich.com",
 "domain": "liebreich.com",
-"logo": "/logos/people/energy-michael-liebreich.jpg",
+"logo": "",
 "note": "The economics of the energy transition and the hydrogen ladder",
-"rank": 7
+"rank": 19
 },
 {
-"id": "energy-ramez-naam",
+"id": "semiconductors-ramez-naam",
 "name": "Ramez Naam",
 "kind": "Writer",
 "kinds": [
@@ -2473,8 +2899,12 @@
 ],
 "role": "Author; climate and clean energy investor",
 "org": "",
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "site": "https://rameznaam.com",
@@ -2482,12 +2912,12 @@
 "youtube": "",
 "url": "https://rameznaam.com",
 "domain": "rameznaam.com",
-"logo": "/logos/people/energy-ramez-naam.jpg",
+"logo": "",
 "note": "Forecast the solar cost collapse before it happened; writes the learning-curve analysis",
-"rank": 8
+"rank": 20
 },
 {
-"id": "energy-david-roberts",
+"id": "semiconductors-david-roberts",
 "name": "David Roberts",
 "kind": "Writer",
 "kinds": [
@@ -2495,8 +2925,12 @@
 ],
 "role": "Author of Volts",
 "org": "Volts",
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "site": "https://www.volts.wtf",
@@ -2506,10 +2940,10 @@
 "domain": "volts.wtf",
 "logo": "",
 "note": "Long interviews with the people decarbonizing each sector",
-"rank": 9
+"rank": 21
 },
 {
-"id": "energy-brian-potter",
+"id": "semiconductors-brian-potter",
 "name": "Brian Potter",
 "kind": "Writer",
 "kinds": [
@@ -2517,8 +2951,12 @@
 ],
 "role": "Author of Construction Physics",
 "org": "Institute for Progress",
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "site": "https://www.construction-physics.com",
@@ -2528,10 +2966,10 @@
 "domain": "construction-physics.com",
 "logo": "",
 "note": "Why building things is hard, from transmission lines to fabs to reactors",
-"rank": 10
+"rank": 22
 },
 {
-"id": "energy-fatih-birol",
+"id": "semiconductors-fatih-birol",
 "name": "Fatih Birol",
 "kind": "Builder",
 "kinds": [
@@ -2539,8 +2977,12 @@
 ],
 "role": "Executive director",
 "org": "International Energy Agency",
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "site": "https://www.iea.org",
@@ -2548,12 +2990,12 @@
 "youtube": "",
 "url": "https://www.iea.org",
 "domain": "iea.org",
-"logo": "/logos/people/energy-fatih-birol.jpg",
+"logo": "",
 "note": "The World Energy Outlook; the official numbers on supply and demand",
-"rank": 11
+"rank": 23
 },
 {
-"id": "energy-auke-hoekstra",
+"id": "semiconductors-auke-hoekstra",
 "name": "Auke Hoekstra",
 "kind": "Researcher",
 "kinds": [
@@ -2561,8 +3003,12 @@
 ],
 "role": "Energy transition researcher",
 "org": "Eindhoven University of Technology",
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "site": "",
@@ -2572,10 +3018,10 @@
 "domain": "x.com",
 "logo": "",
 "note": "Models electric vehicles and the grid; corrects the bad studies in public",
-"rank": 12
+"rank": 24
 },
 {
-"id": "energy-david-kirtley",
+"id": "semiconductors-david-kirtley",
 "name": "David Kirtley",
 "kind": "Builder",
 "kinds": [
@@ -2583,8 +3029,12 @@
 ],
 "role": "Founder and CEO",
 "org": "Helion Energy",
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "site": "https://www.helionenergy.com",
@@ -2592,9 +3042,9 @@
 "youtube": "",
 "url": "https://www.helionenergy.com",
 "domain": "helionenergy.com",
-"logo": "/logos/people/energy-david-kirtley.jpg",
+"logo": "",
 "note": "Pulsed fusion with direct electricity recovery; the first fusion power purchase agreement",
-"rank": 13
+"rank": 25
 },
 {
 "id": "nanotech-eric-drexler",
@@ -2607,6 +3057,10 @@
 "org": "",
 "field": "nanotech",
 "fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
 "nanotech"
 ],
 "site": "https://en.wikipedia.org/wiki/K._Eric_Drexler",
@@ -2631,6 +3085,10 @@
 "fields": [
 "nanotech"
 ],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
 "site": "https://mirkin-group.northwestern.edu",
 "x": "",
 "youtube": "",
@@ -2651,6 +3109,10 @@
 "org": "MIT",
 "field": "nanotech",
 "fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
 "nanotech"
 ],
 "site": "https://belcherlab.mit.edu",
@@ -2675,6 +3137,10 @@
 "fields": [
 "nanotech"
 ],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
 "site": "https://alivisatoslab.uchicago.edu",
 "x": "",
 "youtube": "",
@@ -2697,6 +3163,10 @@
 "fields": [
 "nanotech"
 ],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
 "site": "https://www.jmtour.com",
 "x": "DrJamesTour",
 "youtube": "",
@@ -2717,6 +3187,10 @@
 "org": "University of Glasgow",
 "field": "nanotech",
 "fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
 "nanotech"
 ],
 "site": "https://www.chem.gla.ac.uk/cronin/",
@@ -2743,6 +3217,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "url": "https://arxiv.org/abs/1706.03762",
 "domain": "arxiv.org",
 "note": "The transformer; every modern language and vision model descends from this architecture",
@@ -2760,6 +3238,10 @@
 ],
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "url": "https://proceedings.neurips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html",
@@ -2781,6 +3263,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "url": "https://arxiv.org/abs/2001.08361",
 "domain": "arxiv.org",
 "note": "Loss falls as a power law in model size and data and compute; why bigger keeps working",
@@ -2798,6 +3284,10 @@
 ],
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "url": "https://arxiv.org/abs/2006.11239",
@@ -2819,6 +3309,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "url": "https://arxiv.org/abs/2203.02155",
 "domain": "arxiv.org",
 "note": "RLHF as used in InstructGPT; how a base model becomes an assistant",
@@ -2836,6 +3330,10 @@
 ],
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "url": "https://www.deeplearningbook.org",
@@ -2857,6 +3355,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "url": "http://incompleteideas.net/book/the-book-2nd.html",
 "domain": "incompleteideas.net",
 "note": "The RL textbook; free; still the right place to learn the foundations",
@@ -2874,6 +3376,10 @@
 ],
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "url": "http://incompleteideas.net/IncIdeas/BitterLesson.html",
@@ -2895,6 +3401,10 @@
 "fields": [
 "robotics"
 ],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
 "url": "https://underactuated.mit.edu",
 "domain": "underactuated.mit.edu",
 "note": "MIT's free course on the control theory of walking and flying and manipulating; notes and code and videos",
@@ -2912,6 +3422,10 @@
 ],
 "field": "robotics",
 "fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
 "robotics"
 ],
 "url": "https://modernrobotics.org",
@@ -2933,6 +3447,10 @@
 "fields": [
 "robotics"
 ],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
 "url": "https://mitpress.mit.edu/9780262201629/probabilistic-robotics/",
 "domain": "mitpress.mit.edu",
 "note": "Localization and mapping and planning under uncertainty; the textbook behind every autonomous vehicle stack",
@@ -2950,6 +3468,10 @@
 ],
 "field": "robotics",
 "fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
 "robotics"
 ],
 "url": "https://arxiv.org/abs/1504.00702",
@@ -2971,6 +3493,10 @@
 "fields": [
 "robotics"
 ],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
 "url": "https://arxiv.org/abs/2307.15818",
 "domain": "arxiv.org",
 "note": "A vision-language model fine-tuned to output robot actions; the template for robot foundation models",
@@ -2988,6 +3514,10 @@
 ],
 "field": "quantum",
 "fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
 "quantum"
 ],
 "url": "https://doi.org/10.1017/CBO9780511976667",
@@ -3009,6 +3539,10 @@
 "fields": [
 "quantum"
 ],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
 "url": "https://arxiv.org/abs/quant-ph/9508027",
 "domain": "arxiv.org",
 "note": "Shor's algorithm; the result that made quantum computing a goal rather than a curiosity",
@@ -3026,6 +3560,10 @@
 ],
 "field": "quantum",
 "fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
 "quantum"
 ],
 "url": "https://arxiv.org/abs/1801.00862",
@@ -3047,6 +3585,10 @@
 "fields": [
 "quantum"
 ],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
 "url": "https://arxiv.org/abs/1208.0928",
 "domain": "arxiv.org",
 "note": "The error-correcting code most hardware roadmaps are built on; long but readable",
@@ -3064,6 +3606,10 @@
 ],
 "field": "quantum",
 "fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
 "quantum"
 ],
 "url": "https://doi.org/10.1038/s41586-019-1666-5",
@@ -3085,6 +3631,10 @@
 "fields": [
 "quantum"
 ],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
 "url": "https://preskill.caltech.edu/ph219/",
 "domain": "preskill.caltech.edu",
 "note": "The free graduate course; the notes most quantum information researchers learned from",
@@ -3102,6 +3652,10 @@
 ],
 "field": "space",
 "fields": [
+"space"
+],
+"track": "space",
+"tracks": [
 "space"
 ],
 "url": "https://www.nasa.gov/reference/systems-engineering-handbook/",
@@ -3123,6 +3677,10 @@
 "fields": [
 "space"
 ],
+"track": "space",
+"tracks": [
+"space"
+],
 "url": "https://www.wiley.com/en-us/Rocket+Propulsion+Elements%2C+9th+Edition-p-9781118753651",
 "domain": "wiley.com",
 "note": "The propulsion textbook since 1949; what every engine designer learned from",
@@ -3140,6 +3698,10 @@
 ],
 "field": "space",
 "fields": [
+"space"
+],
+"track": "space",
+"tracks": [
 "space"
 ],
 "url": "https://store.doverpublications.com/products/9780486497044",
@@ -3161,6 +3723,10 @@
 "fields": [
 "space"
 ],
+"track": "space",
+"tracks": [
+"space"
+],
 "url": "https://caseyhandmer.wordpress.com/2021/10/28/starship-is-still-not-understood/",
 "domain": "caseyhandmer.wordpress.com",
 "note": "What a hundredfold drop in launch cost does to everything else; the essay the industry argued about",
@@ -3178,6 +3744,10 @@
 ],
 "field": "space",
 "fields": [
+"space"
+],
+"track": "space",
+"tracks": [
 "space"
 ],
 "url": "https://planet4589.org/space/gcat/",
@@ -3199,6 +3769,10 @@
 "fields": [
 "biotech"
 ],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
 "url": "https://doi.org/10.1126/science.1225829",
 "domain": "doi.org",
 "note": "The CRISPR-Cas9 paper; showed the system could be programmed to cut any DNA sequence",
@@ -3216,6 +3790,10 @@
 ],
 "field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
 "biotech"
 ],
 "url": "https://doi.org/10.1038/s41586-021-03819-2",
@@ -3237,6 +3815,10 @@
 "fields": [
 "biotech"
 ],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
 "url": "https://doi.org/10.1038/35002125",
 "domain": "doi.org",
 "note": "The repressilator; the first engineered genetic circuit and the founding paper of synthetic biology",
@@ -3254,6 +3836,10 @@
 ],
 "field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
 "biotech"
 ],
 "url": "https://doi.org/10.1038/s41586-023-06415-8",
@@ -3275,6 +3861,10 @@
 "fields": [
 "biotech"
 ],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
 "url": "https://www.ncbi.nlm.nih.gov/books/NBK21054/",
 "domain": "ncbi.nlm.nih.gov",
 "note": "The cell biology textbook; the fourth edition is free to read on the NCBI Bookshelf",
@@ -3282,7 +3872,7 @@
 "source": "editorial"
 },
 {
-"id": "neurotech-a-quantitative-description-of-membrane-current-and-its-appli",
+"id": "biotech-a-quantitative-description-of-membrane-current-and-its-appli",
 "name": "A Quantitative Description of Membrane Current and Its Application to Conduction and Excitation in Nerve",
 "authors": "Hodgkin and Huxley",
 "year": 1952,
@@ -3290,18 +3880,22 @@
 "kinds": [
 "Paper"
 ],
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "url": "https://doi.org/10.1113/jphysiol.1952.sp004764",
 "domain": "doi.org",
 "note": "The model of the action potential; the founding paper of computational neuroscience",
-"rank": 1,
+"rank": 6,
 "source": "editorial"
 },
 {
-"id": "neurotech-principles-of-neural-science",
+"id": "biotech-principles-of-neural-science",
 "name": "Principles of Neural Science",
 "authors": "Kandel et al.",
 "year": 2021,
@@ -3309,18 +3903,22 @@
 "kinds": [
 "Textbook"
 ],
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "url": "https://en.wikipedia.org/wiki/Principles_of_Neural_Science",
 "domain": "en.wikipedia.org",
 "note": "The neuroscience textbook; sixth edition; what medical and graduate students learn from",
-"rank": 2,
+"rank": 7,
 "source": "editorial"
 },
 {
-"id": "neurotech-millisecond-timescale-genetically-targeted-optical-control-o",
+"id": "biotech-millisecond-timescale-genetically-targeted-optical-control-o",
 "name": "Millisecond-Timescale Genetically Targeted Optical Control of Neural Activity",
 "authors": "Boyden et al.",
 "year": 2005,
@@ -3328,18 +3926,22 @@
 "kinds": [
 "Paper"
 ],
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "url": "https://doi.org/10.1038/nn1525",
 "domain": "doi.org",
 "note": "The optogenetics paper; light-controlled neurons changed how circuits are studied",
-"rank": 3,
+"rank": 8,
 "source": "editorial"
 },
 {
-"id": "neurotech-an-integrated-brain-machine-interface-platform-with-thousand",
+"id": "biotech-an-integrated-brain-machine-interface-platform-with-thousand",
 "name": "An Integrated Brain-Machine Interface Platform with Thousands of Channels",
 "authors": "Musk and Neuralink",
 "year": 2019,
@@ -3347,18 +3949,22 @@
 "kinds": [
 "Paper"
 ],
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "url": "https://doi.org/10.2196/16194",
 "domain": "doi.org",
 "note": "Neuralink's first paper; threads and a sewing robot and a chip with over a thousand channels",
-"rank": 4,
+"rank": 9,
 "source": "editorial"
 },
 {
-"id": "neurotech-a-high-performance-speech-neuroprosthesis",
+"id": "biotech-a-high-performance-speech-neuroprosthesis",
 "name": "A High-Performance Speech Neuroprosthesis",
 "authors": "Willett et al.",
 "year": 2023,
@@ -3366,14 +3972,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "url": "https://doi.org/10.1038/s41586-023-06377-x",
 "domain": "doi.org",
 "note": "Decoding attempted speech at 62 words per minute from intracortical arrays; the state of the art",
-"rank": 5,
+"rank": 10,
 "source": "editorial"
 },
 {
@@ -3387,6 +3997,10 @@
 ],
 "field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
 "semiconductors"
 ],
 "url": "https://doi.org/10.1109/N-SSC.2006.4785860",
@@ -3408,6 +4022,10 @@
 "fields": [
 "semiconductors"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
 "url": "https://doi.org/10.1103/PhysRev.74.230",
 "domain": "doi.org",
 "note": "The transistor announced in a page and a half; everything in this section follows from it",
@@ -3425,6 +4043,10 @@
 ],
 "field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
 "semiconductors"
 ],
 "url": "https://doi.org/10.1109/JSSC.1974.1050511",
@@ -3446,6 +4068,10 @@
 "fields": [
 "semiconductors"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
 "url": "https://shop.elsevier.com/books/computer-architecture/hennessy/978-0-12-811905-1",
 "domain": "shop.elsevier.com",
 "note": "The architecture textbook; how to reason about performance and what the numbers mean",
@@ -3465,6 +4091,10 @@
 "fields": [
 "semiconductors"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
 "url": "https://ai.eecs.umich.edu/people/conway/VLSI/VLSIText/VLSIText.html",
 "domain": "ai.eecs.umich.edu",
 "note": "The book that let people outside the fabs design chips; free online from Lynn Conway's archive",
@@ -3472,7 +4102,7 @@
 "source": "editorial"
 },
 {
-"id": "energy-sustainable-energy-without-the-hot-air",
+"id": "semiconductors-sustainable-energy-without-the-hot-air",
 "name": "Sustainable Energy Without the Hot Air",
 "authors": "MacKay",
 "year": 2008,
@@ -3480,18 +4110,22 @@
 "kinds": [
 "Textbook"
 ],
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "url": "https://www.withouthotair.com",
 "domain": "withouthotair.com",
 "note": "Energy arithmetic for a whole country; free; the book that teaches you to check the numbers",
-"rank": 1,
+"rank": 6,
 "source": "editorial"
 },
 {
-"id": "energy-detailed-balance-limit-of-efficiency-of-p-n-junction-solar-c",
+"id": "semiconductors-detailed-balance-limit-of-efficiency-of-p-n-junction-solar-c",
 "name": "Detailed Balance Limit of Efficiency of p-n Junction Solar Cells",
 "authors": "Shockley and Queisser",
 "year": 1961,
@@ -3499,18 +4133,22 @@
 "kinds": [
 "Paper"
 ],
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "url": "https://doi.org/10.1063/1.1736034",
 "domain": "doi.org",
 "note": "The Shockley-Queisser limit; why a single-junction solar cell tops out near a third and how to beat it",
-"rank": 2,
+"rank": 7,
 "source": "editorial"
 },
 {
-"id": "energy-some-criteria-for-a-power-producing-thermonuclear-reactor",
+"id": "semiconductors-some-criteria-for-a-power-producing-thermonuclear-reactor",
 "name": "Some Criteria for a Power Producing Thermonuclear Reactor",
 "authors": "Lawson",
 "year": 1957,
@@ -3518,18 +4156,22 @@
 "kinds": [
 "Paper"
 ],
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "url": "https://doi.org/10.1088/0370-1301/70/1/303",
 "domain": "doi.org",
 "note": "The Lawson criterion; what density and temperature and confinement time a fusion reactor needs",
-"rank": 3,
+"rank": 8,
 "source": "editorial"
 },
 {
-"id": "energy-overview-of-the-sparc-tokamak",
+"id": "semiconductors-overview-of-the-sparc-tokamak",
 "name": "Overview of the SPARC Tokamak",
 "authors": "Creely et al.",
 "year": 2020,
@@ -3537,18 +4179,22 @@
 "kinds": [
 "Paper"
 ],
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "url": "https://doi.org/10.1017/S0022377820001257",
 "domain": "doi.org",
 "note": "The physics basis for a compact high-field tokamak; the plan Commonwealth Fusion is executing",
-"rank": 4,
+"rank": 9,
 "source": "editorial"
 },
 {
-"id": "energy-achievement-of-target-gain-larger-than-unity-in-an-inertial-",
+"id": "semiconductors-achievement-of-target-gain-larger-than-unity-in-an-inertial-",
 "name": "Achievement of Target Gain Larger than Unity in an Inertial Fusion Experiment",
 "authors": "Abu-Shawareb et al.",
 "year": 2024,
@@ -3556,14 +4202,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "url": "https://doi.org/10.1103/PhysRevLett.132.065102",
 "domain": "doi.org",
 "note": "Ignition at the National Ignition Facility; more fusion energy out than laser energy in",
-"rank": 5,
+"rank": 10,
 "source": "editorial"
 },
 {
@@ -3577,6 +4227,10 @@
 ],
 "field": "nanotech",
 "fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
 "nanotech"
 ],
 "url": "https://www.zyvex.com/nanotech/feynman.html",
@@ -3598,6 +4252,10 @@
 "fields": [
 "nanotech"
 ],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
 "url": "https://doi.org/10.1103/PhysRevLett.49.57",
 "domain": "doi.org",
 "note": "The scanning tunneling microscope; the first instrument to see and later move single atoms",
@@ -3615,6 +4273,10 @@
 ],
 "field": "nanotech",
 "fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
 "nanotech"
 ],
 "url": "https://gwern.net/d/06/00/EOC/EOC_Cover.html",
@@ -3636,6 +4298,10 @@
 "fields": [
 "nanotech"
 ],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
 "url": "https://doi.org/10.1038/354056a0",
 "domain": "doi.org",
 "note": "Carbon nanotubes; the paper that started nanomaterials as a discipline",
@@ -3653,6 +4319,10 @@
 ],
 "field": "nanotech",
 "fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
 "nanotech"
 ],
 "url": "https://doi.org/10.1126/science.1102896",
@@ -3674,6 +4344,10 @@
 "fields": [
 "nanotech"
 ],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
 "url": "https://doi.org/10.1038/nature04586",
 "domain": "doi.org",
 "note": "DNA origami; programmable self-assembly of arbitrary shapes at the nanometre scale",
@@ -3691,6 +4365,10 @@
 ],
 "field": "robotics",
 "fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
 "robotics"
 ],
 "url": "https://arxiv.org/abs/2303.04137",
@@ -3712,6 +4390,10 @@
 "fields": [
 "robotics"
 ],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
 "url": "https://arxiv.org/abs/2304.13705",
 "domain": "arxiv.org",
 "note": "ACT and ALOHA: action chunking with transformers on a cheap bimanual rig; the template for low-cost robot learning",
@@ -3729,6 +4411,10 @@
 ],
 "field": "robotics",
 "fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
 "robotics"
 ],
 "url": "https://arxiv.org/abs/2410.24164",
@@ -3750,6 +4436,10 @@
 "fields": [
 "robotics"
 ],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
 "url": "https://arxiv.org/abs/2503.14734",
 "domain": "arxiv.org",
 "note": "A dual-system humanoid foundation model trained on real, synthetic and human video data; open weights",
@@ -3767,6 +4457,10 @@
 ],
 "field": "robotics",
 "fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
 "robotics"
 ],
 "url": "https://arxiv.org/abs/2406.09246",
@@ -3788,6 +4482,10 @@
 "fields": [
 "robotics"
 ],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
 "url": "https://arxiv.org/abs/2212.06817",
 "domain": "arxiv.org",
 "note": "Google's first transformer policy on 130k real episodes; where scaling real robot data began",
@@ -3805,6 +4503,10 @@
 ],
 "field": "robotics",
 "fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
 "robotics"
 ],
 "url": "https://arxiv.org/abs/2204.01691",
@@ -3826,6 +4528,10 @@
 "fields": [
 "robotics"
 ],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
 "url": "https://arxiv.org/abs/2310.08864",
 "domain": "arxiv.org",
 "note": "Twenty-two robots and a million episodes pooled across 21 institutions; cross-embodiment training works",
@@ -3843,6 +4549,10 @@
 ],
 "field": "robotics",
 "fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
 "robotics"
 ],
 "url": "https://arxiv.org/abs/2109.11978",
@@ -3864,6 +4574,10 @@
 "fields": [
 "robotics"
 ],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
 "url": "https://arxiv.org/abs/1910.07113",
 "domain": "arxiv.org",
 "note": "Automatic domain randomization and sim-to-real on a dexterous hand; the sim-to-real result that set expectations",
@@ -3883,6 +4597,10 @@
 "fields": [
 "robotics"
 ],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
 "url": "https://asrl.utias.utoronto.ca/~tdb/bib/barfoot_ser24.pdf",
 "domain": "asrl.utias.utoronto.ca",
 "note": "The estimation and SLAM mathematics, second edition, free: probability on rotations, Kalman filters, batch estimation",
@@ -3900,6 +4618,10 @@
 ],
 "field": "robotics",
 "fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
 "robotics"
 ],
 "url": "https://fbswiki.org",
@@ -3922,6 +4644,11 @@
 "robotics",
 "ai"
 ],
+"track": "robotics",
+"tracks": [
+"robotics",
+"ai"
+],
 "url": "https://web.stanford.edu/~boyd/vmls",
 "domain": "web.stanford.edu",
 "note": "Free; least squares all the way to control and estimation, with the ENGR108 lectures alongside",
@@ -3939,6 +4666,10 @@
 ],
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "url": "https://probml.github.io/pml-book/book1.html",
@@ -3960,6 +4691,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "url": "https://visionbook.mit.edu",
 "domain": "visionbook.mit.edu",
 "note": "MIT's vision textbook, free online, from image formation to learned representations",
@@ -3977,6 +4712,10 @@
 ],
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "url": "https://algorithmsbook.com",
@@ -3998,6 +4737,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "url": "https://courses.csail.mit.edu/6.042/spring18/mcs.pdf",
 "domain": "courses.csail.mit.edu",
 "note": "The MIT discrete mathematics text behind 6.1200J: proofs, graphs, counting, probability",
@@ -4015,6 +4758,10 @@
 ],
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
@@ -4036,6 +4783,10 @@
 "fields": [
 "quantum"
 ],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
 "url": "https://linqs.stanford.edu/EducationalModules/2026_QuantumHardware/",
 "domain": "linqs.stanford.edu",
 "note": "Stanford's applied physics sequence as 47 web modules: quantum states and harmonic oscillators to circuit QED, photonics, noise and measurement",
@@ -4055,6 +4806,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "url": "https://github.com/google-deepmind/formal-papers",
 "domain": "github.com",
 "note": "Open collection of machine-checked mathematics and computer science formalizations in Lean 4; what verified AI mathematics looks like in practice",
@@ -4072,6 +4827,13 @@
 ],
 "field": "ai",
 "fields": [
+"ai",
+"quantum",
+"biotech",
+"semiconductors"
+],
+"track": "ai",
+"tracks": [
 "ai",
 "quantum",
 "biotech",
@@ -4097,6 +4859,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "url": "https://arxiv.org/abs/2203.15556",
 "domain": "arxiv.org",
 "note": "Chinchilla: for a fixed compute budget, model size and data should scale together; reset how labs size training runs",
@@ -4114,6 +4880,10 @@
 ],
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "url": "https://arxiv.org/abs/1707.06347",
@@ -4135,6 +4905,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "url": "https://arxiv.org/abs/1312.5602",
 "domain": "arxiv.org",
 "note": "DQN: the first deep network to learn control from pixels; the start of deep RL",
@@ -4152,6 +4926,10 @@
 ],
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "url": "https://www.nature.com/articles/nature16961",
@@ -4173,6 +4951,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "url": "https://arxiv.org/abs/2010.11929",
 "domain": "arxiv.org",
 "note": "The Vision Transformer: patches as tokens, and the end of convolution as a default",
@@ -4190,6 +4972,10 @@
 ],
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "url": "https://transformer-circuits.pub/2022/toy_model/index.html",
@@ -4211,6 +4997,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "url": "https://distill.pub/2020/circuits/zoom-in/",
 "domain": "distill.pub",
 "note": "Features and circuits as the units of understanding a network; the manifesto of interpretability",
@@ -4228,6 +5018,10 @@
 ],
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "url": "https://arxiv.org/abs/2501.12948",
@@ -4253,6 +5047,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "url": "https://arxiv.org/abs/2402.17764",
 "domain": "arxiv.org",
 "note": "",
@@ -4274,6 +5072,10 @@
 ],
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "url": "https://arxiv.org/abs/2506.17298",
@@ -4299,6 +5101,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "url": "https://arxiv.org/abs/2410.05258",
 "domain": "arxiv.org",
 "note": "",
@@ -4320,6 +5126,10 @@
 ],
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "url": "https://arxiv.org/abs/1712.01815",
@@ -4345,6 +5155,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "url": "https://arxiv.org/abs/2610.18861",
 "domain": "arxiv.org",
 "note": "",
@@ -4366,6 +5180,10 @@
 ],
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "url": "https://www.nature.com/articles/s41586-022-05172-4",
@@ -4391,6 +5209,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "url": "https://arxiv.org/abs/2611.21885",
 "domain": "arxiv.org",
 "note": "",
@@ -4412,6 +5234,10 @@
 ],
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "url": "https://arxiv.org/abs/2503.02113",
@@ -4437,6 +5263,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "url": "https://arxiv.org/abs/2604.15597",
 "domain": "arxiv.org",
 "note": "",
@@ -4458,6 +5288,10 @@
 ],
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "url": "https://arxiv.org/abs/2205.01068",
@@ -4483,6 +5317,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "url": "https://arxiv.org/abs/2502.18394",
 "domain": "arxiv.org",
 "note": "",
@@ -4504,6 +5342,10 @@
 ],
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "url": "https://arxiv.org/abs/2310.20360",
@@ -4529,6 +5371,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "url": "https://arxiv.org/abs/2005.14165",
 "domain": "arxiv.org",
 "note": "",
@@ -4550,6 +5396,10 @@
 ],
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "url": "https://www.arxiv.org/pdf/2508.06471",
@@ -4575,6 +5425,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "url": "https://arxiv.org/abs/2206.13446",
 "domain": "arxiv.org",
 "note": "",
@@ -4596,6 +5450,10 @@
 ],
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "url": "https://arxiv.org/abs/2504.11651",
@@ -4621,6 +5479,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "url": "https://arxiv.org/abs/2012.00152",
 "domain": "arxiv.org",
 "note": "",
@@ -4642,6 +5504,10 @@
 ],
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "url": "https://arxiv.org/abs/2605.29713",
@@ -4667,6 +5533,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "url": "https://arxiv.org/abs/2609.03344",
 "domain": "arxiv.org",
 "note": "",
@@ -4688,6 +5558,10 @@
 ],
 "field": "robotics",
 "fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
 "robotics"
 ],
 "url": "https://arxiv.org/abs/1707.07217",
@@ -4713,6 +5587,10 @@
 "fields": [
 "robotics"
 ],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
 "url": "https://www.science.org/doi/10.1126/sciadv.adx0465",
 "domain": "science.org",
 "note": "",
@@ -4734,6 +5612,10 @@
 ],
 "field": "robotics",
 "fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
 "robotics"
 ],
 "url": "https://arxiv.org/abs/2602.06811",
@@ -4759,6 +5641,10 @@
 "fields": [
 "robotics"
 ],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
 "url": "http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0049786",
 "domain": "journals.plos.org",
 "note": "",
@@ -4780,6 +5666,10 @@
 ],
 "field": "robotics",
 "fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
 "robotics"
 ],
 "url": "https://arxiv.org/abs/1806.08756",
@@ -4805,6 +5695,10 @@
 "fields": [
 "robotics"
 ],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
 "url": "https://arxiv.org/abs/2308.08401",
 "domain": "arxiv.org",
 "note": "",
@@ -4826,6 +5720,10 @@
 ],
 "field": "robotics",
 "fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
 "robotics"
 ],
 "url": "https://www.science.org/doi/10.1126/sciadv.adu6897",
@@ -4851,6 +5749,10 @@
 "fields": [
 "robotics"
 ],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
 "url": "https://www.pnas.org/doi/full/10.1073/pnas.2200924119",
 "domain": "pnas.org",
 "note": "",
@@ -4872,6 +5774,10 @@
 ],
 "field": "robotics",
 "fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
 "robotics"
 ],
 "url": "https://www.science.org/doi/10.1126/scirobotics.adu8009",
@@ -4897,6 +5803,10 @@
 "fields": [
 "robotics"
 ],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
 "url": "https://arxiv.org/abs/2307.07162",
 "domain": "arxiv.org",
 "note": "",
@@ -4918,6 +5828,10 @@
 ],
 "field": "robotics",
 "fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
 "robotics"
 ],
 "url": "https://arxiv.org/abs/2106.02040",
@@ -4943,6 +5857,10 @@
 "fields": [
 "robotics"
 ],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
 "url": "https://arxiv.org/abs/1709.00084",
 "domain": "arxiv.org",
 "note": "",
@@ -4964,6 +5882,10 @@
 ],
 "field": "robotics",
 "fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
 "robotics"
 ],
 "url": "http://arxiv.org/abs/1507.05946",
@@ -4989,6 +5911,10 @@
 "fields": [
 "robotics"
 ],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
 "url": "https://www.nature.com/articles/s41928-018-0024-1",
 "domain": "nature.com",
 "note": "",
@@ -5010,6 +5936,10 @@
 ],
 "field": "robotics",
 "fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
 "robotics"
 ],
 "url": "https://arxiv.org/abs/2509.20362",
@@ -5035,6 +5965,10 @@
 "fields": [
 "robotics"
 ],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
 "url": "https://www.science.org/doi/10.1126/scirobotics.abm6010",
 "domain": "science.org",
 "note": "",
@@ -5056,6 +5990,10 @@
 ],
 "field": "robotics",
 "fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
 "robotics"
 ],
 "url": "https://arxiv.org/abs/2607.13444",
@@ -5081,6 +6019,10 @@
 "fields": [
 "quantum"
 ],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
 "url": "https://arxiv.org/abs/2103.06159",
 "domain": "arxiv.org",
 "note": "",
@@ -5102,6 +6044,10 @@
 ],
 "field": "quantum",
 "fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
 "quantum"
 ],
 "url": "http://arxiv.org/abs/1501.00011",
@@ -5127,6 +6073,10 @@
 "fields": [
 "quantum"
 ],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
 "url": "https://arxiv.org/abs/1804.03719",
 "domain": "arxiv.org",
 "note": "",
@@ -5148,6 +6098,10 @@
 ],
 "field": "quantum",
 "fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
 "quantum"
 ],
 "url": "https://arxiv.org/abs/2107.13023",
@@ -5173,6 +6127,10 @@
 "fields": [
 "quantum"
 ],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
 "url": "https://arxiv.org/abs/2112.07978",
 "domain": "arxiv.org",
 "note": "",
@@ -5194,6 +6152,10 @@
 ],
 "field": "quantum",
 "fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
 "quantum"
 ],
 "url": "https://arxiv.org/abs/1708.03684",
@@ -5219,6 +6181,10 @@
 "fields": [
 "quantum"
 ],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
 "url": "http://arxiv.org/abs/1507.05061",
 "domain": "arxiv.org",
 "note": "",
@@ -5240,6 +6206,10 @@
 ],
 "field": "quantum",
 "fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
 "quantum"
 ],
 "url": "https://arxiv.org/abs/1712.10057",
@@ -5265,6 +6235,10 @@
 "fields": [
 "quantum"
 ],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
 "url": "https://arxiv.org/abs/2405.15838",
 "domain": "arxiv.org",
 "note": "",
@@ -5286,6 +6260,10 @@
 ],
 "field": "quantum",
 "fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
 "quantum"
 ],
 "url": "https://arxiv.org/abs/1606.09225",
@@ -5311,6 +6289,10 @@
 "fields": [
 "quantum"
 ],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
 "url": "https://www.science.org/doi/10.1126/sciadv.abn5130",
 "domain": "science.org",
 "note": "",
@@ -5332,6 +6314,10 @@
 ],
 "field": "quantum",
 "fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
 "quantum"
 ],
 "url": "https://www.nature.com/articles/s41586-023-05782-6",
@@ -5357,6 +6343,10 @@
 "fields": [
 "quantum"
 ],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
 "url": "https://www.nature.com/articles/s41586-025-09827-w",
 "domain": "nature.com",
 "note": "",
@@ -5378,6 +6368,10 @@
 ],
 "field": "quantum",
 "fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
 "quantum"
 ],
 "url": "https://www.nature.com/articles/s41467-017-00378-x",
@@ -5403,6 +6397,10 @@
 "fields": [
 "quantum"
 ],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
 "url": "http://arxiv.org/pdf/quant-ph/9809016v2.pdf",
 "domain": "arxiv.org",
 "note": "",
@@ -5424,6 +6422,10 @@
 ],
 "field": "quantum",
 "fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
 "quantum"
 ],
 "url": "https://arxiv.org/abs/2307.09444",
@@ -5449,6 +6451,10 @@
 "fields": [
 "quantum"
 ],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
 "url": "https://arxiv.org/abs/2411.09131",
 "domain": "arxiv.org",
 "note": "",
@@ -5470,6 +6476,10 @@
 ],
 "field": "quantum",
 "fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
 "quantum"
 ],
 "url": "https://arxiv.org/abs/1705.06206",
@@ -5495,6 +6505,10 @@
 "fields": [
 "quantum"
 ],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
 "url": "https://arxiv.org/abs/1705.04103",
 "domain": "arxiv.org",
 "note": "",
@@ -5516,6 +6530,10 @@
 ],
 "field": "quantum",
 "fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
 "quantum"
 ],
 "url": "https://www.nature.com/articles/s41598-019-40765-6",
@@ -5541,6 +6559,10 @@
 "fields": [
 "space"
 ],
+"track": "space",
+"tracks": [
+"space"
+],
 "url": "https://arxiv.org/abs/2608.21590",
 "domain": "arxiv.org",
 "note": "",
@@ -5562,6 +6584,10 @@
 ],
 "field": "space",
 "fields": [
+"space"
+],
+"track": "space",
+"tracks": [
 "space"
 ],
 "url": "https://arxiv.org/abs/1909.11090v1",
@@ -5587,6 +6613,10 @@
 "fields": [
 "space"
 ],
+"track": "space",
+"tracks": [
+"space"
+],
 "url": "https://arxiv.org/abs/1711.03155",
 "domain": "arxiv.org",
 "note": "",
@@ -5608,6 +6638,10 @@
 ],
 "field": "space",
 "fields": [
+"space"
+],
+"track": "space",
+"tracks": [
 "space"
 ],
 "url": "https://arxiv.org/abs/2106.15181",
@@ -5633,6 +6667,10 @@
 "fields": [
 "space"
 ],
+"track": "space",
+"tracks": [
+"space"
+],
 "url": "https://arxiv.org/abs/2201.11633",
 "domain": "arxiv.org",
 "note": "",
@@ -5654,6 +6692,10 @@
 ],
 "field": "space",
 "fields": [
+"space"
+],
+"track": "space",
+"tracks": [
 "space"
 ],
 "url": "https://arxiv.org/abs/2506.17732",
@@ -5679,6 +6721,10 @@
 "fields": [
 "space"
 ],
+"track": "space",
+"tracks": [
+"space"
+],
 "url": "https://www.science.org/doi/10.1126/sciadv.adh2458",
 "domain": "science.org",
 "note": "",
@@ -5700,6 +6746,10 @@
 ],
 "field": "space",
 "fields": [
+"space"
+],
+"track": "space",
+"tracks": [
 "space"
 ],
 "url": "https://arxiv.org/abs/1604.01356",
@@ -5725,6 +6775,10 @@
 "fields": [
 "space"
 ],
+"track": "space",
+"tracks": [
+"space"
+],
 "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2024GL109280",
 "domain": "agupubs.onlinelibrary.wiley.com",
 "note": "",
@@ -5746,6 +6800,10 @@
 ],
 "field": "space",
 "fields": [
+"space"
+],
+"track": "space",
+"tracks": [
 "space"
 ],
 "url": "https://pubs.acs.org/doi/10.1021/acs.est.2c02765",
@@ -5771,6 +6829,10 @@
 "fields": [
 "space"
 ],
+"track": "space",
+"tracks": [
+"space"
+],
 "url": "https://www.nature.com/articles/s42003-022-03334-8",
 "domain": "nature.com",
 "note": "",
@@ -5792,6 +6854,10 @@
 ],
 "field": "space",
 "fields": [
+"space"
+],
+"track": "space",
+"tracks": [
 "space"
 ],
 "url": "https://arxiv.org/abs/2208.11692",
@@ -5817,6 +6883,10 @@
 "fields": [
 "space"
 ],
+"track": "space",
+"tracks": [
+"space"
+],
 "url": "https://www.science.org/doi/10.1126/sciadv.abn9683",
 "domain": "science.org",
 "note": "",
@@ -5838,6 +6908,10 @@
 ],
 "field": "space",
 "fields": [
+"space"
+],
+"track": "space",
+"tracks": [
 "space"
 ],
 "url": "https://arxiv.org/abs/2312.00841",
@@ -5863,6 +6937,10 @@
 "fields": [
 "space"
 ],
+"track": "space",
+"tracks": [
+"space"
+],
 "url": "https://www.nature.com/articles/s41550-021-01550-6",
 "domain": "nature.com",
 "note": "",
@@ -5884,6 +6962,10 @@
 ],
 "field": "space",
 "fields": [
+"space"
+],
+"track": "space",
+"tracks": [
 "space"
 ],
 "url": "https://www.nature.com/articles/s41586-021-04015-y",
@@ -5909,6 +6991,10 @@
 "fields": [
 "space"
 ],
+"track": "space",
+"tracks": [
+"space"
+],
 "url": "https://arxiv.org/abs/2302.12353",
 "domain": "arxiv.org",
 "note": "",
@@ -5930,6 +7016,10 @@
 ],
 "field": "space",
 "fields": [
+"space"
+],
+"track": "space",
+"tracks": [
 "space"
 ],
 "url": "https://www.nature.com/articles/s41586-025-09413-0",
@@ -5955,6 +7045,10 @@
 "fields": [
 "space"
 ],
+"track": "space",
+"tracks": [
+"space"
+],
 "url": "https://www.nature.com/articles/s41550-024-02279-8",
 "domain": "nature.com",
 "note": "",
@@ -5976,6 +7070,10 @@
 ],
 "field": "space",
 "fields": [
+"space"
+],
+"track": "space",
+"tracks": [
 "space"
 ],
 "url": "https://arxiv.org/abs/2504.19394",
@@ -6001,10 +7099,14 @@
 "fields": [
 "biotech"
 ],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
 "url": "https://www.nature.com/articles/s41586-022-05028-x",
 "domain": "nature.com",
 "note": "",
-"rank": 6,
+"rank": 11,
 "source": "hn",
 "hn_points": 342,
 "hn_comments": 49,
@@ -6024,10 +7126,14 @@
 "fields": [
 "biotech"
 ],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
 "url": "https://www.science.org/doi/10.1126/scitranslmed.abm2504",
 "domain": "science.org",
 "note": "",
-"rank": 7,
+"rank": 12,
 "source": "hn",
 "hn_points": 320,
 "hn_comments": 103,
@@ -6047,10 +7153,14 @@
 "fields": [
 "biotech"
 ],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
 "url": "https://www.nature.com/articles/s41467-026-71264-8",
 "domain": "nature.com",
 "note": "",
-"rank": 8,
+"rank": 13,
 "source": "hn",
 "hn_points": 276,
 "hn_comments": 273,
@@ -6070,10 +7180,14 @@
 "fields": [
 "biotech"
 ],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
 "url": "https://www.pnas.org/doi/10.1073/pnas.2416433122",
 "domain": "pnas.org",
 "note": "",
-"rank": 9,
+"rank": 14,
 "source": "hn",
 "hn_points": 276,
 "hn_comments": 150,
@@ -6093,10 +7207,14 @@
 "fields": [
 "biotech"
 ],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
 "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0006439",
 "domain": "journals.plos.org",
 "note": "",
-"rank": 10,
+"rank": 15,
 "source": "hn",
 "hn_points": 259,
 "hn_comments": 229,
@@ -6116,10 +7234,14 @@
 "fields": [
 "biotech"
 ],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
 "url": "http://www.nature.com/articles/srep22555",
 "domain": "nature.com",
 "note": "",
-"rank": 11,
+"rank": 16,
 "source": "hn",
 "hn_points": 255,
 "hn_comments": 79,
@@ -6139,10 +7261,14 @@
 "fields": [
 "biotech"
 ],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
 "url": "https://www.nature.com/articles/s41423-021-00779-5",
 "domain": "nature.com",
 "note": "",
-"rank": 12,
+"rank": 17,
 "source": "hn",
 "hn_points": 253,
 "hn_comments": 262,
@@ -6162,10 +7288,14 @@
 "fields": [
 "biotech"
 ],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
 "url": "https://www.nature.com/articles/s41598-023-46151-7",
 "domain": "nature.com",
 "note": "",
-"rank": 13,
+"rank": 18,
 "source": "hn",
 "hn_points": 248,
 "hn_comments": 93,
@@ -6185,10 +7315,14 @@
 "fields": [
 "biotech"
 ],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
 "url": "https://www.nature.com/articles/s41434-023-00410-4",
 "domain": "nature.com",
 "note": "",
-"rank": 14,
+"rank": 19,
 "source": "hn",
 "hn_points": 233,
 "hn_comments": 37,
@@ -6208,10 +7342,14 @@
 "fields": [
 "biotech"
 ],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
 "url": "https://www.nature.com/articles/s41571-022-00672-8",
 "domain": "nature.com",
 "note": "",
-"rank": 15,
+"rank": 20,
 "source": "hn",
 "hn_points": 227,
 "hn_comments": 255,
@@ -6231,10 +7369,14 @@
 "fields": [
 "biotech"
 ],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
 "url": "https://www.nature.com/articles/nature.2013.12219",
 "domain": "nature.com",
 "note": "",
-"rank": 16,
+"rank": 21,
 "source": "hn",
 "hn_points": 226,
 "hn_comments": 216,
@@ -6254,10 +7396,14 @@
 "fields": [
 "biotech"
 ],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
 "url": "https://www.nature.com/articles/s41586-021-03738-2",
 "domain": "nature.com",
 "note": "",
-"rank": 17,
+"rank": 22,
 "source": "hn",
 "hn_points": 223,
 "hn_comments": 343,
@@ -6277,10 +7423,14 @@
 "fields": [
 "biotech"
 ],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
 "url": "https://www.nature.com/articles/s41564-023-01426-7",
 "domain": "nature.com",
 "note": "",
-"rank": 18,
+"rank": 23,
 "source": "hn",
 "hn_points": 217,
 "hn_comments": 90,
@@ -6300,10 +7450,14 @@
 "fields": [
 "biotech"
 ],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
 "url": "https://www.nature.com/articles/nrd.2017.243",
 "domain": "nature.com",
 "note": "",
-"rank": 19,
+"rank": 24,
 "source": "hn",
 "hn_points": 211,
 "hn_comments": 212,
@@ -6323,10 +7477,14 @@
 "fields": [
 "biotech"
 ],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
 "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/oby.22065",
 "domain": "onlinelibrary.wiley.com",
 "note": "",
-"rank": 20,
+"rank": 25,
 "source": "hn",
 "hn_points": 200,
 "hn_comments": 169,
@@ -6346,10 +7504,14 @@
 "fields": [
 "biotech"
 ],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
 "url": "https://www.nature.com/articles/s41467-023-38876-w",
 "domain": "nature.com",
 "note": "",
-"rank": 21,
+"rank": 26,
 "source": "hn",
 "hn_points": 191,
 "hn_comments": 119,
@@ -6369,10 +7531,14 @@
 "fields": [
 "biotech"
 ],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
 "url": "https://www.nature.com/articles/s41587-021-00982-9",
 "domain": "nature.com",
 "note": "",
-"rank": 22,
+"rank": 27,
 "source": "hn",
 "hn_points": 190,
 "hn_comments": 167,
@@ -6392,10 +7558,14 @@
 "fields": [
 "biotech"
 ],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
 "url": "https://pubs.acs.org/doi/10.1021/acsmedchemlett.1c00274",
 "domain": "pubs.acs.org",
 "note": "",
-"rank": 23,
+"rank": 28,
 "source": "hn",
 "hn_points": 190,
 "hn_comments": 118,
@@ -6415,10 +7585,14 @@
 "fields": [
 "biotech"
 ],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
 "url": "https://arxiv.org/abs/1912.11027",
 "domain": "arxiv.org",
 "note": "",
-"rank": 24,
+"rank": 29,
 "source": "hn",
 "hn_points": 190,
 "hn_comments": 116,
@@ -6438,10 +7612,14 @@
 "fields": [
 "biotech"
 ],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
 "url": "https://www.nature.com/articles/s41563-022-01360-9",
 "domain": "nature.com",
 "note": "",
-"rank": 25,
+"rank": 30,
 "source": "hn",
 "hn_points": 177,
 "hn_comments": 69,
@@ -6449,7 +7627,7 @@
 "mentions": 1
 },
 {
-"id": "neurotech-hn-neural-correlates-of-the-dmt-experience-assessed-with-multiv",
+"id": "biotech-hn-neural-correlates-of-the-dmt-experience-assessed-with-multiv",
 "name": "Neural correlates of the DMT experience assessed with multivariate EEG",
 "authors": "Timmermann et al.",
 "year": 2019,
@@ -6457,14 +7635,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "url": "https://www.nature.com/articles/s41598-019-51974-4",
 "domain": "nature.com",
 "note": "",
-"rank": 6,
+"rank": 31,
 "source": "hn",
 "hn_points": 346,
 "hn_comments": 197,
@@ -6472,7 +7654,7 @@
 "mentions": 1
 },
 {
-"id": "neurotech-hn-different-brain-regions-are-infected-with-fungi-in-alzheimer",
+"id": "biotech-hn-different-brain-regions-are-infected-with-fungi-in-alzheimer",
 "name": "Different Brain Regions are Infected with Fungi in Alzheimer’s Disease",
 "authors": "Pisa et al.",
 "year": 2015,
@@ -6480,14 +7662,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "url": "http://www.nature.com/articles/srep15015",
 "domain": "nature.com",
 "note": "",
-"rank": 7,
+"rank": 32,
 "source": "hn",
 "hn_points": 338,
 "hn_comments": 155,
@@ -6495,7 +7681,7 @@
 "mentions": 1
 },
 {
-"id": "neurotech-hn-walking-naturally-after-spinal-cord-injury-using-a-brain-spi",
+"id": "biotech-hn-walking-naturally-after-spinal-cord-injury-using-a-brain-spi",
 "name": "Walking naturally after spinal cord injury using a brain–spine interface",
 "authors": "Lorach et al.",
 "year": 2023,
@@ -6503,14 +7689,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "url": "https://www.nature.com/articles/s41586-023-06094-5",
 "domain": "nature.com",
 "note": "",
-"rank": 8,
+"rank": 33,
 "source": "hn",
 "hn_points": 338,
 "hn_comments": 44,
@@ -6518,7 +7708,7 @@
 "mentions": 1
 },
 {
-"id": "neurotech-hn-reading-on-a-smartphone-affects-sigh-generation-brain-activi",
+"id": "biotech-hn-reading-on-a-smartphone-affects-sigh-generation-brain-activi",
 "name": "Reading on a smartphone affects sigh generation, brain activity, and comprehension",
 "authors": "Honma et al.",
 "year": 2022,
@@ -6526,14 +7716,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "url": "https://www.nature.com/articles/s41598-022-05605-0",
 "domain": "nature.com",
 "note": "",
-"rank": 9,
+"rank": 34,
 "source": "hn",
 "hn_points": 320,
 "hn_comments": 124,
@@ -6541,7 +7735,7 @@
 "mentions": 1
 },
 {
-"id": "neurotech-hn-n-n-dimethyltryptamine-compound-found-in-the-hallucinogenic-",
+"id": "biotech-hn-n-n-dimethyltryptamine-compound-found-in-the-hallucinogenic-",
 "name": "N,N-dimethyltryptamine compound found in the hallucinogenic tea ayahuasca, regulates adult neurogenesis in vitro and in vivo",
 "authors": "Morales-Garcia et al.",
 "year": 2020,
@@ -6549,14 +7743,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "url": "https://www.nature.com/articles/s41398-020-01011-0",
 "domain": "nature.com",
 "note": "",
-"rank": 10,
+"rank": 35,
 "source": "hn",
 "hn_points": 279,
 "hn_comments": 145,
@@ -6564,7 +7762,7 @@
 "mentions": 1
 },
 {
-"id": "neurotech-hn-competing-speech-streams-are-simultaneously-represented-in-t",
+"id": "biotech-hn-competing-speech-streams-are-simultaneously-represented-in-t",
 "name": "Competing speech streams are simultaneously represented in the human cortex during attention switching",
 "authors": "Carta et al.",
 "year": 2026,
@@ -6572,14 +7770,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003876",
 "domain": "journals.plos.org",
 "note": "",
-"rank": 11,
+"rank": 36,
 "source": "hn",
 "hn_points": 258,
 "hn_comments": 180,
@@ -6587,7 +7789,7 @@
 "mentions": 1
 },
 {
-"id": "neurotech-hn-could-a-neuroscientist-understand-a-microprocessor",
+"id": "biotech-hn-could-a-neuroscientist-understand-a-microprocessor",
 "name": "Could a Neuroscientist Understand a Microprocessor?",
 "authors": "Jonas and Kording",
 "year": 2017,
@@ -6595,14 +7797,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "url": "http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005268",
 "domain": "journals.plos.org",
 "note": "",
-"rank": 12,
+"rank": 37,
 "source": "hn",
 "hn_points": 249,
 "hn_comments": 92,
@@ -6610,7 +7816,7 @@
 "mentions": 3
 },
 {
-"id": "neurotech-hn-psilocybin-for-treatment-resistant-depression-fmri-measured-",
+"id": "biotech-hn-psilocybin-for-treatment-resistant-depression-fmri-measured-",
 "name": "Psilocybin for treatment-resistant depression: fMRI-measured brain mechanisms",
 "authors": "Carhart-Harris et al.",
 "year": 2017,
@@ -6618,14 +7824,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "url": "https://www.nature.com/articles/s41598-017-13282-7.pdf",
 "domain": "nature.com",
 "note": "",
-"rank": 13,
+"rank": 38,
 "source": "hn",
 "hn_points": 227,
 "hn_comments": 108,
@@ -6633,7 +7843,7 @@
 "mentions": 1
 },
 {
-"id": "neurotech-hn-vitamin-d-a-potent-regulator-of-dopaminergic-neuron-differen",
+"id": "biotech-hn-vitamin-d-a-potent-regulator-of-dopaminergic-neuron-differen",
 "name": "Vitamin D: A potent regulator of dopaminergic neuron differentiation and function",
 "authors": "Pertile et al.",
 "year": 2023,
@@ -6641,14 +7851,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "url": "https://onlinelibrary.wiley.com/doi/10.1111/jnc.15829",
 "domain": "onlinelibrary.wiley.com",
 "note": "",
-"rank": 14,
+"rank": 39,
 "source": "hn",
 "hn_points": 188,
 "hn_comments": 239,
@@ -6656,7 +7870,7 @@
 "mentions": 1
 },
 {
-"id": "neurotech-hn-natural-language-instructions-induce-compositional-generaliz",
+"id": "biotech-hn-natural-language-instructions-induce-compositional-generaliz",
 "name": "Natural language instructions induce compositional generalization in networks of neurons",
 "authors": "Riveland and Pouget",
 "year": 2024,
@@ -6664,14 +7878,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "url": "https://www.nature.com/articles/s41593-024-01607-5",
 "domain": "nature.com",
 "note": "",
-"rank": 15,
+"rank": 40,
 "source": "hn",
 "hn_points": 186,
 "hn_comments": 89,
@@ -6679,7 +7897,7 @@
 "mentions": 1
 },
 {
-"id": "neurotech-hn-stress-disrupts-hippocampal-integration-of-overlapping-event",
+"id": "biotech-hn-stress-disrupts-hippocampal-integration-of-overlapping-event",
 "name": "Stress disrupts hippocampal integration of overlapping events and memory inference in humans",
 "authors": "Schüren et al.",
 "year": 2026,
@@ -6687,14 +7905,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "url": "https://www.science.org/doi/10.1126/sciadv.aea5496?user_id=66c4bf745d78644b3aa57b08",
 "domain": "science.org",
 "note": "",
-"rank": 16,
+"rank": 41,
 "source": "hn",
 "hn_points": 173,
 "hn_comments": 24,
@@ -6702,7 +7924,7 @@
 "mentions": 1
 },
 {
-"id": "neurotech-hn-playing-atari-with-six-neurons",
+"id": "biotech-hn-playing-atari-with-six-neurons",
 "name": "Playing Atari with Six Neurons",
 "authors": "Cuccu et al.",
 "year": 2018,
@@ -6710,14 +7932,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "url": "https://arxiv.org/abs/1806.01363",
 "domain": "arxiv.org",
 "note": "",
-"rank": 17,
+"rank": 42,
 "source": "hn",
 "hn_points": 169,
 "hn_comments": 30,
@@ -6725,7 +7951,7 @@
 "mentions": 1
 },
 {
-"id": "neurotech-hn-space-is-a-latent-sequence-a-theory-of-the-hippocampus",
+"id": "biotech-hn-space-is-a-latent-sequence-a-theory-of-the-hippocampus",
 "name": "Space is a latent sequence: A theory of the hippocampus",
 "authors": "Raju et al.",
 "year": 2024,
@@ -6733,14 +7959,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "url": "https://www.science.org/doi/10.1126/sciadv.adm8470",
 "domain": "science.org",
 "note": "",
-"rank": 18,
+"rank": 43,
 "source": "hn",
 "hn_points": 162,
 "hn_comments": 39,
@@ -6748,7 +7978,7 @@
 "mentions": 1
 },
 {
-"id": "neurotech-hn-inferring-neural-activity-before-plasticity-as-a-foundation-",
+"id": "biotech-hn-inferring-neural-activity-before-plasticity-as-a-foundation-",
 "name": "Inferring neural activity before plasticity as a foundation for learning beyond backpropagation",
 "authors": "Song et al.",
 "year": 2024,
@@ -6756,14 +7986,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "url": "https://www.nature.com/articles/s41593-023-01514-1",
 "domain": "nature.com",
 "note": "",
-"rank": 19,
+"rank": 44,
 "source": "hn",
 "hn_points": 145,
 "hn_comments": 48,
@@ -6771,7 +8005,7 @@
 "mentions": 1
 },
 {
-"id": "neurotech-hn-dishbrain-plays-pong-and-promises-more",
+"id": "biotech-hn-dishbrain-plays-pong-and-promises-more",
 "name": "DishBrain plays Pong and promises more",
 "authors": "Goldwag and Wang",
 "year": 2023,
@@ -6779,14 +8013,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "url": "https://www.nature.com/articles/s42256-023-00666-w",
 "domain": "nature.com",
 "note": "",
-"rank": 20,
+"rank": 45,
 "source": "hn",
 "hn_points": 144,
 "hn_comments": 109,
@@ -6794,7 +8032,7 @@
 "mentions": 1
 },
 {
-"id": "neurotech-hn-how-brains-are-built-principles-of-computational-neuroscienc",
+"id": "biotech-hn-how-brains-are-built-principles-of-computational-neuroscienc",
 "name": "How brains are built: Principles of computational neuroscience",
 "authors": "Granger",
 "year": 2017,
@@ -6802,14 +8040,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "url": "https://arxiv.org/abs/1704.03855",
 "domain": "arxiv.org",
 "note": "",
-"rank": 21,
+"rank": 46,
 "source": "hn",
 "hn_points": 144,
 "hn_comments": 31,
@@ -6817,7 +8059,7 @@
 "mentions": 1
 },
 {
-"id": "neurotech-hn-neurons-in-large-language-models-dead-n-gram-positional",
+"id": "biotech-hn-neurons-in-large-language-models-dead-n-gram-positional",
 "name": "Neurons in Large Language Models: Dead, N-gram, Positional",
 "authors": "Voita et al.",
 "year": 2023,
@@ -6825,14 +8067,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "url": "https://arxiv.org/abs/2309.04827",
 "domain": "arxiv.org",
 "note": "",
-"rank": 22,
+"rank": 47,
 "source": "hn",
 "hn_points": 106,
 "hn_comments": 52,
@@ -6840,7 +8086,7 @@
 "mentions": 1
 },
 {
-"id": "neurotech-hn-deep-language-algorithms-predict-semantic-comprehension-from",
+"id": "biotech-hn-deep-language-algorithms-predict-semantic-comprehension-from",
 "name": "Deep language algorithms predict semantic comprehension from brain activity",
 "authors": "Caucheteux et al.",
 "year": 2022,
@@ -6848,14 +8094,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "url": "https://www.nature.com/articles/s41598-022-20460-9",
 "domain": "nature.com",
 "note": "",
-"rank": 23,
+"rank": 48,
 "source": "hn",
 "hn_points": 95,
 "hn_comments": 46,
@@ -6863,7 +8113,7 @@
 "mentions": 1
 },
 {
-"id": "neurotech-hn-a-connectome-based-hexagonal-lattice-convolutional-network-m",
+"id": "biotech-hn-a-connectome-based-hexagonal-lattice-convolutional-network-m",
 "name": "A Connectome Based Hexagonal Lattice Convolutional Network Model of the Drosophila Visual System",
 "authors": "Tschopp et al.",
 "year": 2018,
@@ -6871,14 +8121,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "url": "https://arxiv.org/abs/1806.04793",
 "domain": "arxiv.org",
 "note": "",
-"rank": 24,
+"rank": 49,
 "source": "hn",
 "hn_points": 88,
 "hn_comments": 26,
@@ -6886,7 +8140,7 @@
 "mentions": 1
 },
 {
-"id": "neurotech-hn-natural-brain-information-interfaces-recommending-informatio",
+"id": "biotech-hn-natural-brain-information-interfaces-recommending-informatio",
 "name": "Natural brain-information interfaces: Recommending information by relevance inferred from human brain signals",
 "authors": "Eugster et al.",
 "year": 2016,
@@ -6894,14 +8148,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "url": "http://www.nature.com/articles/srep38580",
 "domain": "nature.com",
 "note": "",
-"rank": 25,
+"rank": 50,
 "source": "hn",
 "hn_points": 87,
 "hn_comments": 9,
@@ -6921,10 +8179,14 @@
 "fields": [
 "semiconductors"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
 "url": "https://arxiv.org/abs/2505.21411",
 "domain": "arxiv.org",
 "note": "",
-"rank": 6,
+"rank": 11,
 "source": "hn",
 "hn_points": 321,
 "hn_comments": 333,
@@ -6944,10 +8206,14 @@
 "fields": [
 "semiconductors"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
 "url": "https://arxiv.org/abs/2608.13759",
 "domain": "arxiv.org",
 "note": "",
-"rank": 7,
+"rank": 12,
 "source": "hn",
 "hn_points": 245,
 "hn_comments": 65,
@@ -6967,10 +8233,14 @@
 "fields": [
 "semiconductors"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
 "url": "https://arxiv.org/abs/2002.11054",
 "domain": "arxiv.org",
 "note": "",
-"rank": 8,
+"rank": 13,
 "source": "hn",
 "hn_points": 211,
 "hn_comments": 68,
@@ -6990,10 +8260,14 @@
 "fields": [
 "semiconductors"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
 "url": "https://arxiv.org/abs/2403.00045",
 "domain": "arxiv.org",
 "note": "",
-"rank": 9,
+"rank": 14,
 "source": "hn",
 "hn_points": 197,
 "hn_comments": 103,
@@ -7013,10 +8287,14 @@
 "fields": [
 "semiconductors"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
 "url": "https://arxiv.org/abs/2103.03443",
 "domain": "arxiv.org",
 "note": "",
-"rank": 10,
+"rank": 15,
 "source": "hn",
 "hn_points": 188,
 "hn_comments": 55,
@@ -7036,10 +8314,14 @@
 "fields": [
 "semiconductors"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
 "url": "https://arxiv.org/abs/1906.00478",
 "domain": "arxiv.org",
 "note": "",
-"rank": 11,
+"rank": 16,
 "source": "hn",
 "hn_points": 187,
 "hn_comments": 56,
@@ -7059,10 +8341,14 @@
 "fields": [
 "semiconductors"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
 "url": "https://arxiv.org/abs/2405.00127",
 "domain": "arxiv.org",
 "note": "",
-"rank": 12,
+"rank": 17,
 "source": "hn",
 "hn_points": 180,
 "hn_comments": 39,
@@ -7082,10 +8368,14 @@
 "fields": [
 "semiconductors"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
 "url": "https://arxiv.org/abs/2503.20481",
 "domain": "arxiv.org",
 "note": "",
-"rank": 13,
+"rank": 18,
 "source": "hn",
 "hn_points": 178,
 "hn_comments": 37,
@@ -7105,10 +8395,14 @@
 "fields": [
 "semiconductors"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
 "url": "https://dl.acm.org/doi/pdf/10.1145/3570638",
 "domain": "dl.acm.org",
 "note": "",
-"rank": 14,
+"rank": 19,
 "source": "hn",
 "hn_points": 159,
 "hn_comments": 34,
@@ -7128,10 +8422,14 @@
 "fields": [
 "semiconductors"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
 "url": "https://arxiv.org/abs/1709.02520",
 "domain": "arxiv.org",
 "note": "",
-"rank": 15,
+"rank": 20,
 "source": "hn",
 "hn_points": 148,
 "hn_comments": 50,
@@ -7151,10 +8449,14 @@
 "fields": [
 "semiconductors"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
 "url": "https://arxiv.org/abs/2307.08378",
 "domain": "arxiv.org",
 "note": "",
-"rank": 16,
+"rank": 21,
 "source": "hn",
 "hn_points": 137,
 "hn_comments": 39,
@@ -7174,10 +8476,14 @@
 "fields": [
 "semiconductors"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
 "url": "https://arxiv.org/abs/1903.06697",
 "domain": "arxiv.org",
 "note": "",
-"rank": 17,
+"rank": 22,
 "source": "hn",
 "hn_points": 127,
 "hn_comments": 21,
@@ -7197,10 +8503,14 @@
 "fields": [
 "semiconductors"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
 "url": "https://arxiv.org/abs/2311.02206",
 "domain": "arxiv.org",
 "note": "",
-"rank": 18,
+"rank": 23,
 "source": "hn",
 "hn_points": 127,
 "hn_comments": 13,
@@ -7220,10 +8530,14 @@
 "fields": [
 "semiconductors"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
 "url": "https://arxiv.org/abs/2101.11049",
 "domain": "arxiv.org",
 "note": "",
-"rank": 19,
+"rank": 24,
 "source": "hn",
 "hn_points": 126,
 "hn_comments": 49,
@@ -7243,10 +8557,14 @@
 "fields": [
 "semiconductors"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
 "url": "https://arxiv.org/abs/1911.05289",
 "domain": "arxiv.org",
 "note": "",
-"rank": 20,
+"rank": 25,
 "source": "hn",
 "hn_points": 126,
 "hn_comments": 24,
@@ -7266,10 +8584,14 @@
 "fields": [
 "semiconductors"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
 "url": "https://arxiv.org/abs/2409.11424",
 "domain": "arxiv.org",
 "note": "",
-"rank": 21,
+"rank": 26,
 "source": "hn",
 "hn_points": 124,
 "hn_comments": 29,
@@ -7289,10 +8611,14 @@
 "fields": [
 "semiconductors"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
 "url": "https://arxiv.org/abs/2002.12151",
 "domain": "arxiv.org",
 "note": "",
-"rank": 22,
+"rank": 27,
 "source": "hn",
 "hn_points": 115,
 "hn_comments": 27,
@@ -7312,10 +8638,14 @@
 "fields": [
 "semiconductors"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
 "url": "https://arxiv.org/abs/2506.14272",
 "domain": "arxiv.org",
 "note": "",
-"rank": 23,
+"rank": 28,
 "source": "hn",
 "hn_points": 115,
 "hn_comments": 18,
@@ -7335,10 +8665,14 @@
 "fields": [
 "semiconductors"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
 "url": "https://dl.acm.org/doi/10.1145/359024.359031",
 "domain": "dl.acm.org",
 "note": "",
-"rank": 24,
+"rank": 29,
 "source": "hn",
 "hn_points": 114,
 "hn_comments": 48,
@@ -7358,10 +8692,14 @@
 "fields": [
 "semiconductors"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
 "url": "https://arxiv.org/abs/2304.06835",
 "domain": "arxiv.org",
 "note": "",
-"rank": 25,
+"rank": 30,
 "source": "hn",
 "hn_points": 112,
 "hn_comments": 32,
@@ -7369,7 +8707,7 @@
 "mentions": 1
 },
 {
-"id": "energy-hn-confirmation-of-the-topology-of-the-wendelstein-7-x-magnetic",
+"id": "semiconductors-hn-confirmation-of-the-topology-of-the-wendelstein-7-x-magnetic",
 "name": "Confirmation of the topology of the Wendelstein 7-X magnetic field to better than 1:100,000",
 "authors": "Pedersen et al.",
 "year": 2016,
@@ -7377,14 +8715,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "url": "http://www.nature.com/articles/ncomms13493",
 "domain": "nature.com",
 "note": "",
-"rank": 6,
+"rank": 31,
 "source": "hn",
 "hn_points": 340,
 "hn_comments": 113,
@@ -7392,7 +8734,7 @@
 "mentions": 1
 },
 {
-"id": "energy-hn-high-frequency-intraday-trading-for-battery-storages",
+"id": "semiconductors-hn-high-frequency-intraday-trading-for-battery-storages",
 "name": "High-frequency intraday trading for battery storages",
 "authors": "Schaurecker et al.",
 "year": 2025,
@@ -7400,14 +8742,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "url": "https://arxiv.org/abs/2504.06932",
 "domain": "arxiv.org",
 "note": "",
-"rank": 7,
+"rank": 32,
 "source": "hn",
 "hn_points": 283,
 "hn_comments": 269,
@@ -7415,7 +8761,7 @@
 "mentions": 1
 },
 {
-"id": "energy-hn-electric-vehicle-batteries-alone-could-satisfy-short-term-gr",
+"id": "semiconductors-hn-electric-vehicle-batteries-alone-could-satisfy-short-term-gr",
 "name": "Electric vehicle batteries alone could satisfy short-term grid storage demand by as early as 2030",
 "authors": "Xu et al.",
 "year": 2023,
@@ -7423,14 +8769,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "url": "https://www.nature.com/articles/s41467-022-35393-0",
 "domain": "nature.com",
 "note": "",
-"rank": 8,
+"rank": 33,
 "source": "hn",
 "hn_points": 264,
 "hn_comments": 268,
@@ -7438,7 +8788,7 @@
 "mentions": 1
 },
 {
-"id": "energy-hn-tinted-semi-transparent-solar-panels-allow-concurrent-produc",
+"id": "semiconductors-hn-tinted-semi-transparent-solar-panels-allow-concurrent-produc",
 "name": "Tinted Semi‐Transparent Solar Panels Allow Concurrent Production of Crops and Electricity on the Same Cropland",
 "authors": "Thompson et al.",
 "year": 2020,
@@ -7446,14 +8796,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/aenm.202001189",
 "domain": "onlinelibrary.wiley.com",
 "note": "",
-"rank": 9,
+"rank": 34,
 "source": "hn",
 "hn_points": 218,
 "hn_comments": 223,
@@ -7461,7 +8815,7 @@
 "mentions": 1
 },
 {
-"id": "energy-hn-paint-it-black-efficacy-of-increased-wind-turbine-rotor-blad",
+"id": "semiconductors-hn-paint-it-black-efficacy-of-increased-wind-turbine-rotor-blad",
 "name": "Paint it black: Efficacy of increased wind turbine rotor blade visibility to reduce avian fatalities",
 "authors": "May et al.",
 "year": 2020,
@@ -7469,14 +8823,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "url": "https://onlinelibrary.wiley.com/doi/10.1002/ece3.6592",
 "domain": "onlinelibrary.wiley.com",
 "note": "",
-"rank": 10,
+"rank": 35,
 "source": "hn",
 "hn_points": 209,
 "hn_comments": 238,
@@ -7484,7 +8842,7 @@
 "mentions": 2
 },
 {
-"id": "energy-hn-highly-efficient-recovery-and-recycling-of-cobalt-from-spent",
+"id": "semiconductors-hn-highly-efficient-recovery-and-recycling-of-cobalt-from-spent",
 "name": "Highly Efficient Recovery and Recycling of Cobalt from Spent Lithium-Ion Batteries Using an <i>N</i> -Methylurea–Acetamide Nonionic Deep Eutectic Solvent",
 "authors": "Suriyanarayanan et al.",
 "year": 2023,
@@ -7492,14 +8850,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "url": "https://pubs.acs.org/doi/10.1021/acsomega.2c07780",
 "domain": "pubs.acs.org",
 "note": "",
-"rank": 11,
+"rank": 36,
 "source": "hn",
 "hn_points": 187,
 "hn_comments": 85,
@@ -7507,7 +8869,7 @@
 "mentions": 1
 },
 {
-"id": "energy-hn-stabilization-of-gamma-sulfur-at-room-temperature-to-enable-",
+"id": "semiconductors-hn-stabilization-of-gamma-sulfur-at-room-temperature-to-enable-",
 "name": "Stabilization of gamma sulfur at room temperature to enable the use of carbonate electrolyte in Li-S batteries",
 "authors": "Pai et al.",
 "year": 2022,
@@ -7515,14 +8877,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "url": "https://www.nature.com/articles/s42004-022-00626-2.pdf",
 "domain": "nature.com",
 "note": "",
-"rank": 12,
+"rank": 37,
 "source": "hn",
 "hn_points": 183,
 "hn_comments": 128,
@@ -7530,7 +8896,7 @@
 "mentions": 2
 },
 {
-"id": "energy-hn-direct-seawater-electrolysis-by-adjusting-the-local-reaction",
+"id": "semiconductors-hn-direct-seawater-electrolysis-by-adjusting-the-local-reaction",
 "name": "Direct seawater electrolysis by adjusting the local reaction environment of a catalyst",
 "authors": "Guo et al.",
 "year": 2023,
@@ -7538,14 +8904,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "url": "https://www.nature.com/articles/s41560-023-01195-x",
 "domain": "nature.com",
 "note": "",
-"rank": 13,
+"rank": 38,
 "source": "hn",
 "hn_points": 181,
 "hn_comments": 87,
@@ -7553,7 +8923,7 @@
 "mentions": 1
 },
 {
-"id": "energy-hn-the-first-demonstration-of-entirely-roll-to-roll-fabricated-",
+"id": "semiconductors-hn-the-first-demonstration-of-entirely-roll-to-roll-fabricated-",
 "name": "The first demonstration of entirely roll-to-roll fabricated perovskite solar cell modules under ambient room conditions",
 "authors": "Weerasinghe et al.",
 "year": 2024,
@@ -7561,14 +8931,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "url": "https://www.nature.com/articles/s41467-024-46016-1",
 "domain": "nature.com",
 "note": "",
-"rank": 14,
+"rank": 39,
 "source": "hn",
 "hn_points": 153,
 "hn_comments": 107,
@@ -7576,7 +8950,7 @@
 "mentions": 1
 },
 {
-"id": "energy-hn-rapid-battery-cost-declines-accelerate-the-prospects-of-all-",
+"id": "semiconductors-hn-rapid-battery-cost-declines-accelerate-the-prospects-of-all-",
 "name": "Rapid battery cost declines accelerate the prospects of all-electric interregional container shipping",
 "authors": "Kersey et al.",
 "year": 2022,
@@ -7584,14 +8958,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "url": "https://www.nature.com/articles/s41560-022-01065-y",
 "domain": "nature.com",
 "note": "",
-"rank": 15,
+"rank": 40,
 "source": "hn",
 "hn_points": 123,
 "hn_comments": 245,
@@ -7599,7 +8977,7 @@
 "mentions": 1
 },
 {
-"id": "energy-hn-perovskite-neural-trees",
+"id": "semiconductors-hn-perovskite-neural-trees",
 "name": "Perovskite neural trees",
 "authors": "Zhang et al.",
 "year": 2020,
@@ -7607,14 +8985,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "url": "https://www.nature.com/articles/s41467-020-16105-y",
 "domain": "nature.com",
 "note": "",
-"rank": 16,
+"rank": 41,
 "source": "hn",
 "hn_points": 122,
 "hn_comments": 27,
@@ -7622,7 +9004,7 @@
 "mentions": 1
 },
 {
-"id": "energy-hn-photovoltaic-retinal-prosthesis-restores-high-resolution-res",
+"id": "semiconductors-hn-photovoltaic-retinal-prosthesis-restores-high-resolution-res",
 "name": "Photovoltaic retinal prosthesis restores high-resolution responses to single-pixel stimulation in blind retinas",
 "authors": "Chenais et al.",
 "year": 2021,
@@ -7630,14 +9012,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "url": "https://www.nature.com/articles/s43246-021-00133-2",
 "domain": "nature.com",
 "note": "",
-"rank": 17,
+"rank": 42,
 "source": "hn",
 "hn_points": 113,
 "hn_comments": 21,
@@ -7645,7 +9031,7 @@
 "mentions": 1
 },
 {
-"id": "energy-hn-hydrogen-production-from-the-air",
+"id": "semiconductors-hn-hydrogen-production-from-the-air",
 "name": "Hydrogen production from the air",
 "authors": "Guo et al.",
 "year": 2022,
@@ -7653,14 +9039,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "url": "https://www.nature.com/articles/s41467-022-32652-y",
 "domain": "nature.com",
 "note": "",
-"rank": 18,
+"rank": 43,
 "source": "hn",
 "hn_points": 102,
 "hn_comments": 118,
@@ -7668,7 +9058,7 @@
 "mentions": 1
 },
 {
-"id": "energy-hn-lithium-chloride-effectively-kills-the-honey-bee-parasite-va",
+"id": "semiconductors-hn-lithium-chloride-effectively-kills-the-honey-bee-parasite-va",
 "name": "Lithium chloride effectively kills the honey bee parasite Varroa destructor by a systemic mode of action",
 "authors": "Ziegelmann et al.",
 "year": 2018,
@@ -7676,14 +9066,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "url": "https://www.nature.com/articles/s41598-017-19137-5",
 "domain": "nature.com",
 "note": "",
-"rank": 19,
+"rank": 44,
 "source": "hn",
 "hn_points": 91,
 "hn_comments": 29,
@@ -7691,7 +9085,7 @@
 "mentions": 1
 },
 {
-"id": "energy-hn-avoiding-fusion-plasma-tearing-instability-with-deep-reinfor",
+"id": "semiconductors-hn-avoiding-fusion-plasma-tearing-instability-with-deep-reinfor",
 "name": "Avoiding fusion plasma tearing instability with deep reinforcement learning",
 "authors": "Seo et al.",
 "year": 2024,
@@ -7699,14 +9093,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "url": "https://www.nature.com/articles/s41586-024-07024-9",
 "domain": "nature.com",
 "note": "",
-"rank": 20,
+"rank": 45,
 "source": "hn",
 "hn_points": 86,
 "hn_comments": 124,
@@ -7714,7 +9112,7 @@
 "mentions": 1
 },
 {
-"id": "energy-hn-unfounded-concerns-about-photovoltaic-module-toxicity-and-wa",
+"id": "semiconductors-hn-unfounded-concerns-about-photovoltaic-module-toxicity-and-wa",
 "name": "Unfounded concerns about photovoltaic module toxicity and waste are slowing decarbonization",
 "authors": "Mirletz et al.",
 "year": 2023,
@@ -7722,14 +9120,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "url": "https://www.nature.com/articles/s41567-023-02230-0",
 "domain": "nature.com",
 "note": "",
-"rank": 21,
+"rank": 46,
 "source": "hn",
 "hn_points": 81,
 "hn_comments": 153,
@@ -7737,7 +9139,7 @@
 "mentions": 1
 },
 {
-"id": "energy-hn-how-weaponizing-disinformation-can-bring-down-a-city-s-power",
+"id": "semiconductors-hn-how-weaponizing-disinformation-can-bring-down-a-city-s-power",
 "name": "How weaponizing disinformation can bring down a city’s power grid",
 "authors": "Raman et al.",
 "year": 2020,
@@ -7745,14 +9147,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0236517",
 "domain": "journals.plos.org",
 "note": "",
-"rank": 22,
+"rank": 47,
 "source": "hn",
 "hn_points": 77,
 "hn_comments": 46,
@@ -7760,7 +9166,7 @@
 "mentions": 1
 },
 {
-"id": "energy-hn-magnetic-control-of-tokamak-plasmas-through-deep-reinforceme",
+"id": "semiconductors-hn-magnetic-control-of-tokamak-plasmas-through-deep-reinforceme",
 "name": "Magnetic control of tokamak plasmas through deep reinforcement learning",
 "authors": "Degrave et al.",
 "year": 2022,
@@ -7768,14 +9174,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "url": "https://www.nature.com/articles/s41586-021-04301-9",
 "domain": "nature.com",
 "note": "",
-"rank": 23,
+"rank": 48,
 "source": "hn",
 "hn_points": 71,
 "hn_comments": 3,
@@ -7783,7 +9193,7 @@
 "mentions": 1
 },
 {
-"id": "energy-hn-solar-cell-efficiency-tables-version-63",
+"id": "semiconductors-hn-solar-cell-efficiency-tables-version-63",
 "name": "Solar cell efficiency tables (Version 63)",
 "authors": "Green et al.",
 "year": 2024,
@@ -7791,14 +9201,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "url": "https://onlinelibrary.wiley.com/doi/10.1002/pip.3750",
 "domain": "onlinelibrary.wiley.com",
 "note": "",
-"rank": 24,
+"rank": 49,
 "source": "hn",
 "hn_points": 67,
 "hn_comments": 18,
@@ -7806,7 +9220,7 @@
 "mentions": 1
 },
 {
-"id": "energy-hn-on-chip-batteries-for-dust-sized-computers",
+"id": "semiconductors-hn-on-chip-batteries-for-dust-sized-computers",
 "name": "On‐Chip Batteries for Dust‐Sized Computers",
 "authors": "Li et al.",
 "year": 2022,
@@ -7814,14 +9228,18 @@
 "kinds": [
 "Paper"
 ],
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "url": "https://onlinelibrary.wiley.com/doi/10.1002/aenm.202103641",
 "domain": "onlinelibrary.wiley.com",
 "note": "",
-"rank": 25,
+"rank": 50,
 "source": "hn",
 "hn_points": 61,
 "hn_comments": 15,
@@ -7839,6 +9257,10 @@
 ],
 "field": "nanotech",
 "fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
 "nanotech"
 ],
 "url": "https://pubs.acs.org/doi/full/10.1021/acs.nanolett.2c05099",
@@ -7864,6 +9286,10 @@
 "fields": [
 "nanotech"
 ],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
 "url": "https://pubs.acs.org/doi/pdf/10.1021/acsnano.9b00184",
 "domain": "pubs.acs.org",
 "note": "",
@@ -7885,6 +9311,10 @@
 ],
 "field": "nanotech",
 "fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
 "nanotech"
 ],
 "url": "https://www.nature.com/articles/s41467-017-01466-8",
@@ -7910,6 +9340,10 @@
 "fields": [
 "nanotech"
 ],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
 "url": "https://www.science.org/doi/10.1126/scirobotics.adi2746",
 "domain": "science.org",
 "note": "",
@@ -7931,6 +9365,10 @@
 ],
 "field": "nanotech",
 "fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
 "nanotech"
 ],
 "url": "https://onlinelibrary.wiley.com/doi/10.1002/smll.202311546",
@@ -7956,6 +9394,10 @@
 "fields": [
 "nanotech"
 ],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
 "url": "https://www.nature.com/articles/s43587-023-00516-9",
 "domain": "nature.com",
 "note": "",
@@ -7977,6 +9419,10 @@
 ],
 "field": "nanotech",
 "fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
 "nanotech"
 ],
 "url": "https://pubs.acs.org/doi/10.1021/acsami.9b08290",
@@ -8002,6 +9448,10 @@
 "fields": [
 "nanotech"
 ],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
 "url": "https://pubs.acs.org/doi/10.1021/acs.nanolett.1c00904#",
 "domain": "pubs.acs.org",
 "note": "",
@@ -8023,6 +9473,10 @@
 ],
 "field": "nanotech",
 "fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
 "nanotech"
 ],
 "url": "https://www.nature.com/articles/s41565-023-01527-8",
@@ -8048,6 +9502,10 @@
 "fields": [
 "nanotech"
 ],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
 "url": "https://www.science.org/doi/10.1126/sciadv.adg3289",
 "domain": "science.org",
 "note": "",
@@ -8069,6 +9527,10 @@
 ],
 "field": "nanotech",
 "fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
 "nanotech"
 ],
 "url": "https://arxiv.org/abs/1610.02365",
@@ -8094,6 +9556,10 @@
 "fields": [
 "nanotech"
 ],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
 "url": "https://www.nature.com/articles/s41586-026-10857-1",
 "domain": "nature.com",
 "note": "",
@@ -8115,6 +9581,10 @@
 ],
 "field": "nanotech",
 "fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
 "nanotech"
 ],
 "url": "https://onlinelibrary.wiley.com/doi/10.1002/adma.202310642",
@@ -8140,6 +9610,10 @@
 "fields": [
 "nanotech"
 ],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
 "url": "https://www.science.org/doi/10.1126/science.1211694",
 "domain": "science.org",
 "note": "",
@@ -8161,6 +9635,10 @@
 ],
 "field": "nanotech",
 "fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
 "nanotech"
 ],
 "url": "https://www.nature.com/articles/s41467-018-03212-0",
@@ -8186,6 +9664,10 @@
 "fields": [
 "nanotech"
 ],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
 "url": "https://arxiv.org/abs/2307.08197",
 "domain": "arxiv.org",
 "note": "",
@@ -8207,6 +9689,10 @@
 ],
 "field": "nanotech",
 "fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
 "nanotech"
 ],
 "url": "https://www.nature.com/articles/s41586-020-2010-9",
@@ -8232,6 +9718,10 @@
 "fields": [
 "nanotech"
 ],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
 "url": "https://www.nature.com/articles/s41565-023-01363-w",
 "domain": "nature.com",
 "note": "",
@@ -8255,6 +9745,10 @@
 "fields": [
 "nanotech"
 ],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
 "url": "https://arxiv.org/abs/2605.27250",
 "domain": "arxiv.org",
 "note": "",
@@ -8276,6 +9770,10 @@
 ],
 "field": "nanotech",
 "fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
 "nanotech"
 ],
 "url": "https://www.nature.com/articles/s41566-022-01011-0",
@@ -8302,6 +9800,10 @@
 "fields": [
 "foundations"
 ],
+"track": "foundations",
+"tracks": [
+"foundations"
+],
 "url": "https://algebrica.org/",
 "domain": "algebrica.org",
 "logo": "/logos/explainers/algebrica.org.png",
@@ -8318,6 +9820,10 @@
 ],
 "field": "foundations",
 "fields": [
+"foundations"
+],
+"track": "foundations",
+"tracks": [
 "foundations"
 ],
 "url": "https://ciechanow.ski/",
@@ -8338,6 +9844,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "url": "https://distill.pub/",
 "domain": "distill.pub",
 "logo": "/logos/explainers/distill.pub.png",
@@ -8354,6 +9864,10 @@
 ],
 "field": "foundations",
 "fields": [
+"foundations"
+],
+"track": "foundations",
+"tracks": [
 "foundations"
 ],
 "url": "https://www.3blue1brown.com/",
@@ -8374,6 +9888,10 @@
 "fields": [
 "foundations"
 ],
+"track": "foundations",
+"tracks": [
+"foundations"
+],
 "url": "https://ncase.me/",
 "domain": "ncase.me",
 "logo": "/logos/explainers/ncase.me.png",
@@ -8390,6 +9908,10 @@
 ],
 "field": "foundations",
 "fields": [
+"foundations"
+],
+"track": "foundations",
+"tracks": [
 "foundations"
 ],
 "url": "https://worrydream.com/ExplorableExplanations/",
@@ -8410,6 +9932,10 @@
 "fields": [
 "foundations"
 ],
+"track": "foundations",
+"tracks": [
+"foundations"
+],
 "url": "https://setosa.io/ev/",
 "domain": "setosa.io",
 "logo": "",
@@ -8426,6 +9952,10 @@
 ],
 "field": "foundations",
 "fields": [
+"foundations"
+],
+"track": "foundations",
+"tracks": [
 "foundations"
 ],
 "url": "https://phet.colorado.edu/",
@@ -8446,6 +9976,10 @@
 "fields": [
 "foundations"
 ],
+"track": "foundations",
+"tracks": [
+"foundations"
+],
 "url": "https://exploresims.com/",
 "domain": "exploresims.com",
 "logo": "/logos/explainers/exploresims.com.svg",
@@ -8462,6 +9996,10 @@
 ],
 "field": "foundations",
 "fields": [
+"foundations"
+],
+"track": "foundations",
+"tracks": [
 "foundations"
 ],
 "url": "https://sims.so/",
@@ -8482,6 +10020,10 @@
 "fields": [
 "foundations"
 ],
+"track": "foundations",
+"tracks": [
+"foundations"
+],
 "url": "https://guillem.github.io/how-things-work/",
 "domain": "guillem.github.io",
 "logo": "/logos/explainers/guillem.github.io__how-things-work.svg",
@@ -8498,6 +10040,10 @@
 ],
 "field": "foundations",
 "fields": [
+"foundations"
+],
+"track": "foundations",
+"tracks": [
 "foundations"
 ],
 "url": "https://demonstrations.wolfram.com/",
@@ -8518,6 +10064,10 @@
 "fields": [
 "foundations"
 ],
+"track": "foundations",
+"tracks": [
+"foundations"
+],
 "url": "https://academo.org/",
 "domain": "academo.org",
 "logo": "/logos/explainers/academo.org.png",
@@ -8534,6 +10084,10 @@
 ],
 "field": "foundations",
 "fields": [
+"foundations"
+],
+"track": "foundations",
+"tracks": [
 "foundations"
 ],
 "url": "https://javalab.org/en/",
@@ -8554,6 +10108,10 @@
 "fields": [
 "foundations"
 ],
+"track": "foundations",
+"tracks": [
+"foundations"
+],
 "url": "https://labs.minutelabs.io/",
 "domain": "labs.minutelabs.io",
 "logo": "/logos/explainers/labs.minutelabs.io.png",
@@ -8570,6 +10128,10 @@
 ],
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "url": "https://bbycroft.net/llm",
@@ -8590,6 +10152,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "url": "https://poloclub.github.io/transformer-explainer/",
 "domain": "poloclub.github.io",
 "logo": "/logos/explainers/poloclub.github.io__transformer-explainer.png",
@@ -8606,6 +10172,10 @@
 ],
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "url": "https://www.neuronpedia.org/",
@@ -8626,6 +10196,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "url": "https://pair.withgoogle.com/explorables/",
 "domain": "pair.withgoogle.com",
 "logo": "/logos/explainers/pair.withgoogle.com__explorables.png",
@@ -8642,6 +10216,10 @@
 ],
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "url": "https://mlu-explain.github.io/",
@@ -8662,6 +10240,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "url": "https://playground.tensorflow.org/",
 "domain": "playground.tensorflow.org",
 "logo": "/logos/explainers/playground.tensorflow.org.png",
@@ -8678,6 +10260,10 @@
 ],
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "url": "https://poloclub.github.io/diffusion-explainer/",
@@ -8698,6 +10284,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "url": "https://poloclub.github.io/cnn-explainer/",
 "domain": "poloclub.github.io",
 "logo": "/logos/explainers/poloclub.github.io__cnn-explainer.png",
@@ -8714,6 +10304,10 @@
 ],
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "url": "https://poloclub.github.io/ganlab/",
@@ -8734,6 +10328,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "url": "https://jalammar.github.io/",
 "domain": "jalammar.github.io",
 "logo": "",
@@ -8750,6 +10348,10 @@
 ],
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "url": "https://github.com/jessevig/bertviz",
@@ -8770,6 +10372,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "url": "https://transformer-circuits.pub/",
 "domain": "transformer-circuits.pub",
 "logo": "/logos/explainers/transformer-circuits.pub.png",
@@ -8786,6 +10392,10 @@
 ],
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "url": "https://projector.tensorflow.org/",
@@ -8806,6 +10416,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "url": "https://apple.github.io/embedding-atlas/",
 "domain": "apple.github.io",
 "logo": "/logos/explainers/apple.github.io__embedding-atlas.png",
@@ -8822,6 +10436,10 @@
 ],
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "url": "https://netron.app/",
@@ -8842,6 +10460,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "url": "https://www.r2d3.us/visual-intro-to-machine-learning-part-1/",
 "domain": "r2d3.us",
 "logo": "/logos/explainers/www.r2d3.us__visual-intro-to-machine-learning-part-1.png",
@@ -8858,6 +10480,10 @@
 ],
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "url": "https://www.abhik.xyz/",
@@ -8878,6 +10504,10 @@
 "fields": [
 "quantum"
 ],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
 "url": "https://quantumflytrap.com/",
 "domain": "quantumflytrap.com",
 "logo": "/logos/explainers/quantumflytrap.com.png",
@@ -8894,6 +10524,10 @@
 ],
 "field": "quantum",
 "fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
 "quantum"
 ],
 "url": "https://quantumatlas.umd.edu/",
@@ -8914,6 +10548,10 @@
 "fields": [
 "quantum"
 ],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
 "url": "https://algassert.com/quirk",
 "domain": "algassert.com",
 "logo": "/logos/explainers/algassert.com__quirk.png",
@@ -8930,6 +10568,10 @@
 ],
 "field": "quantum",
 "fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
 "quantum"
 ],
 "url": "https://www.st-andrews.ac.uk/physics/quvis/",
@@ -8950,6 +10592,10 @@
 "fields": [
 "quantum"
 ],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
 "url": "https://quantum.country/",
 "domain": "quantum.country",
 "logo": "/logos/explainers/quantum.country.png",
@@ -8966,6 +10612,10 @@
 ],
 "field": "quantum",
 "fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
 "quantum"
 ],
 "url": "https://quantumgame.io/",
@@ -8986,6 +10636,10 @@
 "fields": [
 "quantum"
 ],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
 "url": "https://github.com/CD-LC/quantum-lab",
 "domain": "github.com",
 "logo": "/logos/explainers/github.com__CD-LC__quantum-lab.png",
@@ -9002,6 +10656,10 @@
 ],
 "field": "quantum",
 "fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
 "quantum"
 ],
 "url": "https://quantum.dii.unipi.it/playground/",
@@ -9022,6 +10680,10 @@
 "fields": [
 "quantum"
 ],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
 "url": "https://quantumvibecoding.org/gallery",
 "domain": "quantumvibecoding.org",
 "logo": "/logos/explainers/quantumvibecoding.org__gallery.svg",
@@ -9040,6 +10702,10 @@
 "fields": [
 "quantum"
 ],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
 "url": "https://quantum.ibm.com/composer",
 "domain": "quantum.ibm.com",
 "logo": "/logos/explainers/quantum.ibm.com__composer.png",
@@ -9056,6 +10722,10 @@
 ],
 "field": "quantum",
 "fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
 "quantum"
 ],
 "url": "https://pennylane.ai/qml/demonstrations/",
@@ -9077,6 +10747,11 @@
 "foundations",
 "quantum"
 ],
+"track": "foundations",
+"tracks": [
+"foundations",
+"quantum"
+],
 "url": "https://www.falstad.com/mathphysics.html",
 "domain": "falstad.com",
 "logo": "/logos/explainers/www.falstad.com__mathphysics.html.png",
@@ -9093,6 +10768,10 @@
 ],
 "field": "quantum",
 "fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
 "quantum"
 ],
 "url": "https://github.com/IQC-Scientific-Outreach/quantum-circuit-visualizer",
@@ -9113,6 +10792,10 @@
 "fields": [
 "robotics"
 ],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
 "url": "https://ferrolho.github.io/projects/robot-explorer/",
 "domain": "ferrolho.github.io",
 "logo": "/logos/explainers/ferrolho.github.io__projects__robot-explorer.png",
@@ -9129,6 +10812,10 @@
 ],
 "field": "robotics",
 "fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
 "robotics"
 ],
 "url": "https://github.com/JoJoFence/KinematicsLab",
@@ -9149,6 +10836,10 @@
 "fields": [
 "robotics"
 ],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
 "url": "https://www.robotforge.org/",
 "domain": "robotforge.org",
 "logo": "/logos/explainers/www.robotforge.org.png",
@@ -9165,6 +10856,10 @@
 ],
 "field": "robotics",
 "fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
 "robotics"
 ],
 "url": "https://modernrobotics.northwestern.edu/",
@@ -9185,6 +10880,10 @@
 "fields": [
 "robotics"
 ],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
 "url": "https://underactuated.mit.edu/",
 "domain": "underactuated.mit.edu",
 "logo": "",
@@ -9201,6 +10900,10 @@
 ],
 "field": "robotics",
 "fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
 "robotics"
 ],
 "url": "https://manipulation.mit.edu/",
@@ -9221,6 +10924,10 @@
 "fields": [
 "robotics"
 ],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
 "url": "https://petercorke.com/toolboxes/robotics-toolbox/",
 "domain": "petercorke.com",
 "logo": "/logos/explainers/petercorke.com.png",
@@ -9237,6 +10944,10 @@
 ],
 "field": "robotics",
 "fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
 "robotics"
 ],
 "url": "https://github.com/jhavl/swift",
@@ -9257,6 +10968,10 @@
 "fields": [
 "robotics"
 ],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
 "url": "https://whiteplusms.github.io/IndustrialRobot-Lab/",
 "domain": "whiteplusms.github.io",
 "logo": "",
@@ -9273,6 +10988,10 @@
 ],
 "field": "robotics",
 "fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
 "robotics"
 ],
 "url": "https://ctms.engin.umich.edu/CTMS/",
@@ -9293,6 +11012,10 @@
 "fields": [
 "robotics"
 ],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
 "url": "https://mujoco.org/",
 "domain": "mujoco.org",
 "logo": "/logos/explainers/mujoco.org.png",
@@ -9309,6 +11032,10 @@
 ],
 "field": "robotics",
 "fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
 "robotics"
 ],
 "url": "https://cyberbotics.com/",
@@ -9329,6 +11056,10 @@
 "fields": [
 "robotics"
 ],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
 "url": "https://drake.mit.edu/",
 "domain": "drake.mit.edu",
 "logo": "/logos/explainers/drake.mit.edu.png",
@@ -9347,6 +11078,10 @@
 "fields": [
 "robotics"
 ],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
 "url": "https://developer.nvidia.com/isaac/sim",
 "domain": "developer.nvidia.com",
 "logo": "/logos/explainers/developer.nvidia.com__isaac__sim.png",
@@ -9363,6 +11098,11 @@
 ],
 "field": "robotics",
 "fields": [
+"robotics",
+"semiconductors"
+],
+"track": "robotics",
+"tracks": [
 "robotics",
 "energy"
 ],
@@ -9384,6 +11124,10 @@
 "fields": [
 "semiconductors"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
 "url": "https://semiconlearn.com/",
 "domain": "semiconlearn.com",
 "logo": "/logos/explainers/semiconlearn.com.svg",
@@ -9400,6 +11144,10 @@
 ],
 "field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
 "semiconductors"
 ],
 "url": "https://isd.engineering/",
@@ -9420,6 +11168,10 @@
 "fields": [
 "semiconductors"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
 "url": "https://gds-explorer.tinytapeout.com/",
 "domain": "gds-explorer.tinytapeout.com",
 "logo": "/logos/explainers/gds-explorer.tinytapeout.com.jpg",
@@ -9436,6 +11188,10 @@
 ],
 "field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
 "semiconductors"
 ],
 "url": "https://github.com/AhmadSaeed4345/inside-the-microchip",
@@ -9457,6 +11213,11 @@
 "semiconductors",
 "foundations"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors",
+"foundations"
+],
 "url": "https://www.falstad.com/circuit/",
 "domain": "falstad.com",
 "logo": "/logos/explainers/www.falstad.com__circuit.png",
@@ -9473,6 +11234,10 @@
 ],
 "field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
 "semiconductors"
 ],
 "url": "http://visual6502.org/",
@@ -9493,6 +11258,10 @@
 "fields": [
 "semiconductors"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
 "url": "https://www.nand2tetris.org/",
 "domain": "nand2tetris.org",
 "logo": "/logos/explainers/www.nand2tetris.org.png",
@@ -9509,6 +11278,10 @@
 ],
 "field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
 "semiconductors"
 ],
 "url": "https://cpulator.01xz.net/",
@@ -9529,6 +11302,10 @@
 "fields": [
 "semiconductors"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
 "url": "https://circuitverse.org/",
 "domain": "circuitverse.org",
 "logo": "/logos/explainers/circuitverse.org.png",
@@ -9545,6 +11322,11 @@
 ],
 "field": "ai",
 "fields": [
+"ai",
+"semiconductors"
+],
+"track": "ai",
+"tracks": [
 "ai",
 "semiconductors"
 ],
@@ -9567,6 +11349,11 @@
 "semiconductors",
 "robotics"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors",
+"robotics"
+],
 "url": "https://learn-arduino-red.vercel.app/",
 "domain": "learn-arduino-red.vercel.app",
 "logo": "/logos/explainers/learn-arduino-red.vercel.app.svg",
@@ -9583,6 +11370,10 @@
 ],
 "field": "foundations",
 "fields": [
+"foundations"
+],
+"track": "foundations",
+"tracks": [
 "foundations"
 ],
 "url": "https://immersivemath.com/ila/index.html",
@@ -9603,6 +11394,10 @@
 "fields": [
 "foundations"
 ],
+"track": "foundations",
+"tracks": [
+"foundations"
+],
 "url": "https://seeing-theory.brown.edu/",
 "domain": "seeing-theory.brown.edu",
 "logo": "/logos/explainers/seeing-theory.brown.edu.png",
@@ -9619,6 +11414,10 @@
 ],
 "field": "foundations",
 "fields": [
+"foundations"
+],
+"track": "foundations",
+"tracks": [
 "foundations"
 ],
 "url": "https://mathigon.org/",
@@ -9639,6 +11438,10 @@
 "fields": [
 "foundations"
 ],
+"track": "foundations",
+"tracks": [
+"foundations"
+],
 "url": "https://www.math3ma.com/",
 "domain": "math3ma.com",
 "logo": "/logos/explainers/www.math3ma.com.png",
@@ -9655,6 +11458,10 @@
 ],
 "field": "foundations",
 "fields": [
+"foundations"
+],
+"track": "foundations",
+"tracks": [
 "foundations"
 ],
 "url": "https://mathinsight.org/",
@@ -9675,6 +11482,10 @@
 "fields": [
 "foundations"
 ],
+"track": "foundations",
+"tracks": [
+"foundations"
+],
 "url": "https://secantlabs.org/",
 "domain": "secantlabs.org",
 "logo": "/logos/explainers/secantlabs.org.svg",
@@ -9691,6 +11502,10 @@
 ],
 "field": "foundations",
 "fields": [
+"foundations"
+],
+"track": "foundations",
+"tracks": [
 "foundations"
 ],
 "url": "https://betterexplained.com/",
@@ -9711,6 +11526,10 @@
 "fields": [
 "foundations"
 ],
+"track": "foundations",
+"tracks": [
+"foundations"
+],
 "url": "https://www.desmos.com/",
 "domain": "desmos.com",
 "logo": "/logos/explainers/www.desmos.com.png",
@@ -9727,6 +11546,10 @@
 ],
 "field": "foundations",
 "fields": [
+"foundations"
+],
+"track": "foundations",
+"tracks": [
 "foundations"
 ],
 "url": "https://www.geogebra.org/",
@@ -9747,6 +11570,10 @@
 "fields": [
 "foundations"
 ],
+"track": "foundations",
+"tracks": [
+"foundations"
+],
 "url": "https://pomax.github.io/bezierinfo/",
 "domain": "pomax.github.io",
 "logo": "/logos/explainers/pomax.github.io__bezierinfo.png",
@@ -9763,6 +11590,10 @@
 ],
 "field": "foundations",
 "fields": [
+"foundations"
+],
+"track": "foundations",
+"tracks": [
 "foundations"
 ],
 "url": "https://www.redblobgames.com/",
@@ -9783,6 +11614,10 @@
 "fields": [
 "foundations"
 ],
+"track": "foundations",
+"tracks": [
+"foundations"
+],
 "url": "https://visualgo.net/en/",
 "domain": "visualgo.net",
 "logo": "/logos/explainers/visualgo.net__en.png",
@@ -9799,6 +11634,10 @@
 ],
 "field": "foundations",
 "fields": [
+"foundations"
+],
+"track": "foundations",
+"tracks": [
 "foundations"
 ],
 "url": "https://samwho.dev/",
@@ -9819,6 +11658,10 @@
 "fields": [
 "foundations"
 ],
+"track": "foundations",
+"tracks": [
+"foundations"
+],
 "url": "https://thebookofshaders.com/",
 "domain": "thebookofshaders.com",
 "logo": "/logos/explainers/thebookofshaders.com.gif",
@@ -9835,6 +11678,10 @@
 ],
 "field": "foundations",
 "fields": [
+"foundations"
+],
+"track": "foundations",
+"tracks": [
 "foundations"
 ],
 "url": "https://natureofcode.com/",
@@ -9855,6 +11702,10 @@
 "fields": [
 "foundations"
 ],
+"track": "foundations",
+"tracks": [
+"foundations"
+],
 "url": "https://entcs.org/",
 "domain": "entcs.org",
 "logo": "/logos/explainers/entcs.org.svg",
@@ -9871,6 +11722,10 @@
 ],
 "field": "foundations",
 "fields": [
+"foundations"
+],
+"track": "foundations",
+"tracks": [
 "foundations"
 ],
 "url": "https://alg0.dev/",
@@ -9891,6 +11746,10 @@
 "fields": [
 "foundations"
 ],
+"track": "foundations",
+"tracks": [
+"foundations"
+],
 "url": "https://www.myphysicslab.com/",
 "domain": "myphysicslab.com",
 "logo": "/logos/explainers/www.myphysicslab.com.png",
@@ -9907,6 +11766,10 @@
 ],
 "field": "foundations",
 "fields": [
+"foundations"
+],
+"track": "foundations",
+"tracks": [
 "foundations"
 ],
 "url": "https://interactphysics.com/",
@@ -9927,6 +11790,10 @@
 "fields": [
 "foundations"
 ],
+"track": "foundations",
+"tracks": [
+"foundations"
+],
 "url": "https://www.walter-fendt.de/html5/phen/",
 "domain": "walter-fendt.de",
 "logo": "/logos/explainers/www.walter-fendt.de__html5__phen.gif",
@@ -9943,6 +11810,10 @@
 ],
 "field": "foundations",
 "fields": [
+"foundations"
+],
+"track": "foundations",
+"tracks": [
 "foundations"
 ],
 "url": "https://ophysics.com/",
@@ -9963,6 +11834,10 @@
 "fields": [
 "space"
 ],
+"track": "space",
+"tracks": [
+"space"
+],
 "url": "https://eyes.nasa.gov/",
 "domain": "eyes.nasa.gov",
 "logo": "/logos/explainers/eyes.nasa.gov.png",
@@ -9979,6 +11854,10 @@
 ],
 "field": "space",
 "fields": [
+"space"
+],
+"track": "space",
+"tracks": [
 "space"
 ],
 "url": "https://orbital-mechanics.space/",
@@ -9999,6 +11878,10 @@
 "fields": [
 "space"
 ],
+"track": "space",
+"tracks": [
+"space"
+],
 "url": "https://stellarium-web.org/",
 "domain": "stellarium-web.org",
 "logo": "/logos/explainers/stellarium-web.org.png",
@@ -10015,6 +11898,10 @@
 ],
 "field": "space",
 "fields": [
+"space"
+],
+"track": "space",
+"tracks": [
 "space"
 ],
 "url": "https://worldwidetelescope.org/",
@@ -10035,6 +11922,10 @@
 "fields": [
 "space"
 ],
+"track": "space",
+"tracks": [
+"space"
+],
 "url": "https://spaceengine.org/",
 "domain": "spaceengine.org",
 "logo": "/logos/explainers/spaceengine.org.webp",
@@ -10051,6 +11942,10 @@
 ],
 "field": "space",
 "fields": [
+"space"
+],
+"track": "space",
+"tracks": [
 "space"
 ],
 "url": "https://universesandbox.com/",
@@ -10071,6 +11966,10 @@
 "fields": [
 "biotech"
 ],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
 "url": "https://pdb101.rcsb.org/",
 "domain": "pdb101.rcsb.org",
 "logo": "/logos/explainers/pdb101.rcsb.org.png",
@@ -10087,6 +11986,10 @@
 ],
 "field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
 "biotech"
 ],
 "url": "https://molstar.org/",
@@ -10107,6 +12010,10 @@
 "fields": [
 "biotech"
 ],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
 "url": "https://fold.it/",
 "domain": "fold.it",
 "logo": "/logos/explainers/fold.it.svg",
@@ -10123,6 +12030,10 @@
 ],
 "field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
 "biotech"
 ],
 "url": "https://www.biointeractive.org/",
@@ -10143,6 +12054,10 @@
 "fields": [
 "biotech"
 ],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
 "url": "https://alphafold.ebi.ac.uk/",
 "domain": "alphafold.ebi.ac.uk",
 "logo": "/logos/explainers/alphafold.ebi.ac.uk.png",
@@ -10159,6 +12074,10 @@
 ],
 "field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
 "biotech"
 ],
 "url": "https://learn.genetics.utah.edu/",
@@ -10179,6 +12098,10 @@
 "fields": [
 "biotech"
 ],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
 "url": "https://www.labxchange.org/",
 "domain": "labxchange.org",
 "logo": "/logos/explainers/www.labxchange.org.jpg",
@@ -10195,6 +12118,10 @@
 ],
 "field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
 "biotech"
 ],
 "url": "https://ccsb.scripps.edu/cellpaint/",
@@ -10215,6 +12142,10 @@
 "fields": [
 "biotech"
 ],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
 "url": "https://eternagame.org/",
 "domain": "eternagame.org",
 "logo": "/logos/explainers/eternagame.org.png",
@@ -10222,220 +12153,268 @@
 "rank": 9
 },
 {
-"id": "neurotech-openworm",
+"id": "biotech-openworm",
 "name": "OpenWorm",
 "by": "OpenWorm Foundation",
 "kind": "Simulation",
 "kinds": [
 "Simulation"
 ],
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "url": "https://openworm.org/",
 "domain": "openworm.org",
 "logo": "/logos/explainers/openworm.org.png",
 "note": "An open simulation of C. elegans; nervous system and body; in the browser",
-"rank": 1
+"rank": 10
 },
 {
-"id": "neurotech-allen-brain-map",
+"id": "biotech-allen-brain-map",
 "name": "Allen Brain Map",
 "by": "Allen Institute",
 "kind": "Visualizer",
 "kinds": [
 "Visualizer"
 ],
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "url": "https://portal.brain-map.org/",
 "domain": "portal.brain-map.org",
 "logo": "/logos/explainers/portal.brain-map.org.png",
 "note": "Atlases; cell types and connectivity data for mouse and human brain; with viewers",
-"rank": 2
+"rank": 11
 },
 {
-"id": "neurotech-neuroglancer",
+"id": "biotech-neuroglancer",
 "name": "Neuroglancer",
 "by": "Google",
 "kind": "Visualizer",
 "kinds": [
 "Visualizer"
 ],
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "url": "https://github.com/google/neuroglancer",
 "domain": "github.com",
 "logo": "/logos/explainers/github.com__google__neuroglancer.png",
 "note": "The browser viewer for volumetric brain data; used for connectomics at petabyte scale",
-"rank": 3
+"rank": 12
 },
 {
-"id": "neurotech-neurosims",
+"id": "biotech-neurosims",
 "name": "NeuroSims",
 "by": "nelurad",
 "kind": "Simulation",
 "kinds": [
 "Simulation"
 ],
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "url": "https://nelurad.github.io/neurosims/",
 "domain": "nelurad.github.io",
 "logo": "/logos/explainers/nelurad.github.io__neurosims.png",
 "note": "Interactive neuron and network simulations",
-"rank": 4
+"rank": 13
 },
 {
-"id": "neurotech-neurosimulator",
+"id": "biotech-neurosimulator",
 "name": "Neurosimulator",
 "by": "Neurosimulator",
 "kind": "Simulation",
 "kinds": [
 "Simulation"
 ],
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "url": "https://neurosimulator.ai/brain/",
 "domain": "neurosimulator.ai",
 "logo": "/logos/explainers/neurosimulator.ai__brain.svg",
 "note": "A brain simulation you can explore in the browser",
-"rank": 5
+"rank": 14
 },
 {
-"id": "neurotech-neuronify",
+"id": "biotech-neuronify",
 "name": "Neuronify",
 "by": "CINPLA (University of Oslo)",
 "kind": "Simulation",
 "kinds": [
 "Simulation"
 ],
-"field": "neurotech",
+"field": "biotech",
 "fields": [
+"biotech"
+],
+"track": "neurotech",
+"tracks": [
 "neurotech"
 ],
 "url": "https://github.com/CINPLA/neuronify",
 "domain": "github.com",
 "logo": "/logos/explainers/github.com__CINPLA__neuronify.png",
 "note": "Build networks of neurons and watch them spike; an educational simulator",
-"rank": 6
+"rank": 15
 },
 {
-"id": "energy-fusion-simulator",
+"id": "semiconductors-fusion-simulator",
 "name": "Fusion Simulator",
 "by": "fusionsimulator.io",
 "kind": "Simulation",
 "kinds": [
 "Simulation"
 ],
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "url": "https://fusionsimulator.io/",
 "domain": "fusionsimulator.io",
 "logo": "/logos/explainers/fusionsimulator.io.png",
 "note": "Confine a plasma and reach ignition; the physics of a tokamak as a game",
-"rank": 1
+"rank": 11
 },
 {
-"id": "energy-fusion-sim",
+"id": "semiconductors-fusion-sim",
 "name": "Fusion Sim",
 "by": "d-burg",
 "kind": "Simulation",
 "kinds": [
 "Simulation"
 ],
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "url": "https://github.com/d-burg/fusion-sim",
 "domain": "github.com",
 "logo": "/logos/explainers/github.com__d-burg__fusion-sim.jpg",
 "note": "An open-source fusion reactor simulation",
-"rank": 2
+"rank": 12
 },
 {
-"id": "energy-fusenergy",
+"id": "semiconductors-fusenergy",
 "name": "FUSEnergy",
 "by": "FUSEnergy",
 "kind": "Explainer",
 "kinds": [
 "Explainer"
 ],
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "url": "https://fusenergy.tech/",
 "domain": "fusenergy.tech",
 "logo": "",
 "note": "Explainers on fusion energy",
-"rank": 3
+"rank": 13
 },
 {
-"id": "energy-ippex",
+"id": "semiconductors-ippex",
 "name": "IPPEX",
 "by": "Princeton Plasma Physics Laboratory",
 "kind": "Simulation",
 "kinds": [
 "Simulation"
 ],
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "url": "https://ippex.pppl.gov/",
 "domain": "ippex.pppl.gov",
 "logo": "",
 "note": "The Internet Plasma Physics Experience: interactive lessons on matter; electricity; fusion and the tokamak",
-"rank": 4
+"rank": 14
 },
 {
-"id": "energy-en-roads",
+"id": "semiconductors-en-roads",
 "name": "En-ROADS",
 "by": "Climate Interactive and MIT Sloan",
 "kind": "Simulation",
 "kinds": [
 "Simulation"
 ],
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "url": "https://www.climateinteractive.org/en-roads/",
 "domain": "climateinteractive.org",
 "logo": "/logos/explainers/www.climateinteractive.org__en-roads.png",
 "note": "A climate and energy policy simulator: move the levers and watch the temperature curve",
-"rank": 5
+"rank": 15
 },
 {
-"id": "energy-kronos-fusion-energy-commons",
+"id": "semiconductors-kronos-fusion-energy-commons",
 "name": "Kronos Fusion Energy commons",
 "by": "Kronos Fusion Energy",
 "kind": "Explainer",
 "kinds": [
 "Explainer"
 ],
-"field": "energy",
+"field": "semiconductors",
 "fields": [
+"semiconductors"
+],
+"track": "energy",
+"tracks": [
 "energy"
 ],
 "url": "https://commons.kronosfusionenergy.com/",
 "domain": "commons.kronosfusionenergy.com",
 "logo": "",
 "note": "Fusion concepts explained by a fusion company",
-"rank": 6
+"rank": 16
 },
 {
 "id": "nanotech-doitpoms",
@@ -10447,6 +12426,10 @@
 ],
 "field": "nanotech",
 "fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
 "nanotech"
 ],
 "url": "https://www.doitpoms.ac.uk/tlplib/index.php",
@@ -10468,6 +12451,11 @@
 "nanotech",
 "semiconductors"
 ],
+"track": "nanotech",
+"tracks": [
+"nanotech",
+"semiconductors"
+],
 "url": "https://nanohub.org/",
 "domain": "nanohub.org",
 "logo": "/logos/explainers/nanohub.org.png",
@@ -10484,6 +12472,10 @@
 ],
 "field": "nanotech",
 "fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
 "nanotech"
 ],
 "url": "https://materialsproject.org/",
@@ -10504,6 +12496,10 @@
 "fields": [
 "nanotech"
 ],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
 "url": "https://matterviz.janosh.dev/",
 "domain": "matterviz.janosh.dev",
 "logo": "/logos/explainers/matterviz.janosh.dev.svg",
@@ -10520,6 +12516,10 @@
 ],
 "field": "nanotech",
 "fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
 "nanotech"
 ],
 "url": "https://nanocrystallography.research.pdx.edu/",
@@ -10540,6 +12540,10 @@
 "fields": [
 "foundations"
 ],
+"track": "foundations",
+"tracks": [
+"foundations"
+],
 "url": "https://withmarble.com/curriculum/",
 "domain": "withmarble.com",
 "logo": "/logos/explainers/withmarble.com__curriculum.svg",
@@ -10556,6 +12560,10 @@
 ],
 "field": "tools",
 "fields": [
+"tools"
+],
+"track": "tools",
+"tracks": [
 "tools"
 ],
 "url": "https://github.com/petergyang/video-explainer",
@@ -10576,6 +12584,10 @@
 "fields": [
 "tools"
 ],
+"track": "tools",
+"tracks": [
+"tools"
+],
 "url": "https://www.manim.community/",
 "domain": "manim.community",
 "logo": "/logos/explainers/www.manim.community.png",
@@ -10592,6 +12604,10 @@
 ],
 "field": "tools",
 "fields": [
+"tools"
+],
+"track": "tools",
+"tracks": [
 "tools"
 ],
 "url": "https://github.com/unconed/mathbox",
@@ -10612,6 +12628,10 @@
 "fields": [
 "tools"
 ],
+"track": "tools",
+"tracks": [
+"tools"
+],
 "url": "https://jsxgraph.org/",
 "domain": "jsxgraph.org",
 "logo": "/logos/explainers/jsxgraph.org.png",
@@ -10628,6 +12648,10 @@
 ],
 "field": "tools",
 "fields": [
+"tools"
+],
+"track": "tools",
+"tracks": [
 "tools"
 ],
 "url": "https://motioncanvas.io/",
@@ -10648,6 +12672,10 @@
 "fields": [
 "tools"
 ],
+"track": "tools",
+"tracks": [
+"tools"
+],
 "url": "https://p5js.org/",
 "domain": "p5js.org",
 "logo": "/logos/explainers/p5js.org.png",
@@ -10664,6 +12692,10 @@
 ],
 "field": "tools",
 "fields": [
+"tools"
+],
+"track": "tools",
+"tracks": [
 "tools"
 ],
 "url": "https://threejs.org/",
@@ -10684,6 +12716,10 @@
 "fields": [
 "tools"
 ],
+"track": "tools",
+"tracks": [
+"tools"
+],
 "url": "https://r3f.docs.pmnd.rs/",
 "domain": "r3f.docs.pmnd.rs",
 "logo": "/logos/explainers/r3f.docs.pmnd.rs.svg",
@@ -10700,6 +12736,10 @@
 ],
 "field": "tools",
 "fields": [
+"tools"
+],
+"track": "tools",
+"tracks": [
 "tools"
 ],
 "url": "https://pyvista.org/",
@@ -10720,6 +12760,10 @@
 "fields": [
 "tools"
 ],
+"track": "tools",
+"tracks": [
+"tools"
+],
 "url": "https://kitware.github.io/vtk-js/",
 "domain": "kitware.github.io",
 "logo": "/logos/explainers/kitware.github.io__vtk-js.svg",
@@ -10736,6 +12780,10 @@
 ],
 "field": "tools",
 "fields": [
+"tools"
+],
+"track": "tools",
+"tracks": [
 "tools"
 ],
 "url": "https://d3js.org/",
@@ -10756,6 +12804,10 @@
 "fields": [
 "tools"
 ],
+"track": "tools",
+"tracks": [
+"tools"
+],
 "url": "https://plotly.com/",
 "domain": "plotly.com",
 "logo": "/logos/explainers/plotly.com.png",
@@ -10772,6 +12824,10 @@
 ],
 "field": "tools",
 "fields": [
+"tools"
+],
+"track": "tools",
+"tracks": [
 "tools"
 ],
 "url": "https://observablehq.com/",
@@ -10792,6 +12848,10 @@
 "fields": [
 "tools"
 ],
+"track": "tools",
+"tracks": [
+"tools"
+],
 "url": "https://rapier.rs/",
 "domain": "rapier.rs",
 "logo": "/logos/explainers/rapier.rs.png",
@@ -10808,6 +12868,10 @@
 ],
 "field": "tools",
 "fields": [
+"tools"
+],
+"track": "tools",
+"tracks": [
 "tools"
 ],
 "url": "https://www.taichi-lang.org/",
@@ -10828,6 +12892,10 @@
 "fields": [
 "tools"
 ],
+"track": "tools",
+"tracks": [
+"tools"
+],
 "url": "https://github.com/NVIDIA/warp",
 "domain": "github.com",
 "logo": "/logos/explainers/github.com__NVIDIA__warp.png",
@@ -10844,6 +12912,10 @@
 ],
 "field": "tools",
 "fields": [
+"tools"
+],
+"track": "tools",
+"tracks": [
 "tools"
 ],
 "url": "https://ccl.northwestern.edu/netlogo/",
@@ -10864,6 +12936,10 @@
 "fields": [
 "tools"
 ],
+"track": "tools",
+"tracks": [
+"tools"
+],
 "url": "https://modelica.org/",
 "domain": "modelica.org",
 "logo": "/logos/explainers/modelica.org.svg",
@@ -10880,6 +12956,10 @@
 ],
 "field": "tools",
 "fields": [
+"tools"
+],
+"track": "tools",
+"tracks": [
 "tools"
 ],
 "url": "https://jupyterlite.readthedocs.io/",
@@ -10900,6 +12980,10 @@
 "fields": [
 "tools"
 ],
+"track": "tools",
+"tracks": [
+"tools"
+],
 "url": "https://marimo.io/",
 "domain": "marimo.io",
 "logo": "/logos/explainers/marimo.io.png",
@@ -10916,6 +13000,10 @@
 ],
 "field": "tools",
 "fields": [
+"tools"
+],
+"track": "tools",
+"tracks": [
 "tools"
 ],
 "url": "https://quarto.org/",
@@ -10936,6 +13024,10 @@
 "fields": [
 "tools"
 ],
+"track": "tools",
+"tracks": [
+"tools"
+],
 "url": "https://mystmd.org/",
 "domain": "mystmd.org",
 "logo": "/logos/explainers/mystmd.org.svg",
@@ -10952,6 +13044,10 @@
 ],
 "field": "tools",
 "fields": [
+"tools"
+],
+"track": "tools",
+"tracks": [
 "tools"
 ],
 "url": "https://pyodide.org/",
@@ -10972,6 +13068,10 @@
 "fields": [
 "foundations"
 ],
+"track": "foundations",
+"tracks": [
+"foundations"
+],
 "url": "https://explorabl.es/",
 "domain": "explorabl.es",
 "logo": "/logos/explainers/explorabl.es.png",
@@ -10988,6 +13088,10 @@
 ],
 "field": "foundations",
 "fields": [
+"foundations"
+],
+"track": "foundations",
+"tracks": [
 "foundations"
 ],
 "url": "https://github.com/blob42/awesome-explorables",
@@ -11008,6 +13112,10 @@
 "fields": [
 "foundations"
 ],
+"track": "foundations",
+"tracks": [
+"foundations"
+],
 "url": "https://github.com/BHSPitMonkey/awesome-explanations",
 "domain": "github.com",
 "logo": "/logos/explainers/github.com__BHSPitMonkey__awesome-explanations.jpg",
@@ -11024,6 +13132,10 @@
 ],
 "field": "foundations",
 "fields": [
+"foundations"
+],
+"track": "foundations",
+"tracks": [
 "foundations"
 ],
 "url": "https://3blue1brown.substack.com/p/some3-results",
@@ -11044,6 +13156,10 @@
 "fields": [
 "foundations"
 ],
+"track": "foundations",
+"tracks": [
+"foundations"
+],
 "url": "https://observablehq.com/explore",
 "domain": "observablehq.com",
 "logo": "/logos/explainers/observablehq.com__explore.png",
@@ -11060,6 +13176,10 @@
 ],
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "url": "https://huggingface.co/spaces",
@@ -11080,6 +13200,10 @@
 "fields": [
 "foundations"
 ],
+"track": "foundations",
+"tracks": [
+"foundations"
+],
 "url": "https://www.compadre.org/",
 "domain": "compadre.org",
 "logo": "/logos/explainers/www.compadre.org.png",
@@ -11096,6 +13220,10 @@
 ],
 "field": "robotics",
 "fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
 "robotics"
 ],
 "url": "https://zalo.github.io/blog/inverse-kinematics",
@@ -11116,6 +13244,10 @@
 "fields": [
 "robotics"
 ],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
 "url": "https://janismac.github.io/ControlChallenges",
 "domain": "janismac.github.io",
 "logo": "",
@@ -11132,6 +13264,10 @@
 ],
 "field": "robotics",
 "fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
 "robotics"
 ],
 "url": "https://www.bzarg.com/p/how-a-kalman-filter-works-in-pictures",
@@ -11153,6 +13289,11 @@
 "robotics",
 "foundations"
 ],
+"track": "robotics",
+"tracks": [
+"robotics",
+"foundations"
+],
 "url": "https://www.redblobgames.com/pathfinding/a-star/introduction.html",
 "domain": "redblobgames.com",
 "logo": "/logos/explainers/www.redblobgames.com.png",
@@ -11169,6 +13310,10 @@
 ],
 "field": "robotics",
 "fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
 "robotics"
 ],
 "url": "https://qiao.github.io/PathFinding.js/visual",
@@ -11189,6 +13334,10 @@
 "fields": [
 "robotics"
 ],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
 "url": "https://zalo.github.io/mujoco_wasm",
 "domain": "zalo.github.io",
 "logo": "",
@@ -11205,6 +13354,10 @@
 ],
 "field": "robotics",
 "fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
 "robotics"
 ],
 "url": "https://live.mujoco.org/?model=github:google-deepmind/mujoco_menagerie/main/unitree_g1/scene.xml",
@@ -11225,6 +13378,10 @@
 "fields": [
 "robotics"
 ],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
 "url": "https://colab.research.google.com/github/google-deepmind/mujoco/blob/main/python/tutorial.ipynb",
 "domain": "colab.research.google.com",
 "logo": "/logos/explainers/colab.research.google.com.png",
@@ -11241,6 +13398,10 @@
 ],
 "field": "robotics",
 "fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
 "robotics"
 ],
 "url": "https://huggingface.co/spaces/lerobot/visualize_dataset",
@@ -11261,6 +13422,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "url": "https://cs.stanford.edu/people/karpathy/convnetjs/demo/rldemo.html",
 "domain": "cs.stanford.edu",
 "logo": "/logos/explainers/cs.stanford.edu.png",
@@ -11277,6 +13442,10 @@
 ],
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "url": "https://cs.stanford.edu/people/karpathy/reinforcejs",
@@ -11297,6 +13466,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "url": "https://distill.pub/2017/feature-visualization",
 "domain": "distill.pub",
 "logo": "/logos/explainers/distill.pub.png",
@@ -11315,6 +13488,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "url": "https://distill.pub/2019/activation-atlas",
 "domain": "distill.pub",
 "logo": "/logos/explainers/distill.pub.png",
@@ -11331,6 +13508,10 @@
 ],
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "url": "https://distill.pub/2017/momentum",
@@ -11352,6 +13533,11 @@
 "ai",
 "robotics"
 ],
+"track": "ai",
+"tracks": [
+"ai",
+"robotics"
+],
 "url": "https://worldmodels.github.io",
 "domain": "worldmodels.github.io",
 "logo": "/logos/explainers/worldmodels.github.io.png",
@@ -11370,6 +13556,10 @@
 "fields": [
 "ai"
 ],
+"track": "ai",
+"tracks": [
+"ai"
+],
 "url": "https://ezyang.github.io/convolution-visualizer",
 "domain": "ezyang.github.io",
 "logo": "",
@@ -11386,6 +13576,10 @@
 ],
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "url": "https://adamharley.com/nn_vis",
@@ -11407,6 +13601,11 @@
 "foundations",
 "robotics"
 ],
+"track": "foundations",
+"tracks": [
+"foundations",
+"robotics"
+],
 "url": "https://eater.net/quaternions",
 "domain": "eater.net",
 "logo": "/logos/explainers/eater.net.png",
@@ -11423,6 +13622,10 @@
 ],
 "field": "foundations",
 "fields": [
+"foundations"
+],
+"track": "foundations",
+"tracks": [
 "foundations"
 ],
 "url": "https://www.jezzamon.com/fourier",
@@ -11443,6 +13646,10 @@
 "fields": [
 "foundations"
 ],
+"track": "foundations",
+"tracks": [
+"foundations"
+],
 "url": "https://jackschaedler.github.io/circles-sines-signals",
 "domain": "jackschaedler.github.io",
 "logo": "/logos/explainers/jackschaedler.github.io.png",
@@ -11459,6 +13666,11 @@
 ],
 "field": "foundations",
 "fields": [
+"foundations",
+"robotics"
+],
+"track": "foundations",
+"tracks": [
 "foundations",
 "robotics"
 ],
@@ -11481,6 +13693,11 @@
 "foundations",
 "robotics"
 ],
+"track": "foundations",
+"tracks": [
+"foundations",
+"robotics"
+],
 "url": "https://ciechanow.ski/cameras-and-lenses",
 "domain": "ciechanow.ski",
 "logo": "/logos/explainers/ciechanow.ski.png",
@@ -11497,6 +13714,11 @@
 ],
 "field": "foundations",
 "fields": [
+"foundations",
+"space"
+],
+"track": "foundations",
+"tracks": [
 "foundations",
 "space"
 ],
@@ -11518,6 +13740,10 @@
 "fields": [
 "foundations"
 ],
+"track": "foundations",
+"tracks": [
+"foundations"
+],
 "url": "https://ciechanow.ski/mechanical-watch",
 "domain": "ciechanow.ski",
 "logo": "/logos/explainers/ciechanow.ski.png",
@@ -11534,6 +13760,11 @@
 ],
 "field": "foundations",
 "fields": [
+"foundations",
+"space"
+],
+"track": "foundations",
+"tracks": [
 "foundations",
 "space"
 ],
@@ -11556,6 +13787,11 @@
 "foundations",
 "robotics"
 ],
+"track": "foundations",
+"tracks": [
+"foundations",
+"robotics"
+],
 "url": "https://ciechanow.ski/bicycle",
 "domain": "ciechanow.ski",
 "logo": "/logos/explainers/ciechanow.ski.png",
@@ -11572,6 +13808,11 @@
 ],
 "field": "foundations",
 "fields": [
+"foundations",
+"robotics"
+],
+"track": "foundations",
+"tracks": [
 "foundations",
 "robotics"
 ],
@@ -11594,6 +13835,11 @@
 "foundations",
 "robotics"
 ],
+"track": "foundations",
+"tracks": [
+"foundations",
+"robotics"
+],
 "url": "https://507movements.com",
 "domain": "507movements.com",
 "logo": "/logos/explainers/507movements.com.png",
@@ -11610,6 +13856,10 @@
 ],
 "field": "foundations",
 "fields": [
+"foundations"
+],
+"track": "foundations",
+"tracks": [
 "foundations"
 ],
 "url": "https://origamisimulator.org",
@@ -11630,6 +13880,10 @@
 "fields": [
 "foundations"
 ],
+"track": "foundations",
+"tracks": [
+"foundations"
+],
 "url": "https://paveldogreat.github.io/WebGL-Fluid-Simulation",
 "domain": "paveldogreat.github.io",
 "logo": "",
@@ -11646,6 +13900,10 @@
 ],
 "field": "foundations",
 "fields": [
+"foundations"
+],
+"track": "foundations",
+"tracks": [
 "foundations"
 ],
 "url": "https://geargenerator.com",
@@ -11666,11 +13924,15 @@
 "fields": [
 "semiconductors"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
 "url": "https://eater.net/8bit",
 "domain": "eater.net",
 "logo": "/logos/explainers/eater.net.png",
 "note": "A breadboard CPU built wire by wire over 44 videos; the course that explains a computer from the clock up",
-"rank": 11
+"rank": 17
 },
 {
 "id": "semiconductors-nandgame",
@@ -11684,11 +13946,15 @@
 "fields": [
 "semiconductors"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
 "url": "https://nandgame.com",
 "domain": "nandgame.com",
 "logo": "/logos/explainers/nandgame.com.png",
 "note": "Build a computer from a NAND gate up, as a puzzle game",
-"rank": 12
+"rank": 18
 },
 {
 "id": "semiconductors-wokwi",
@@ -11703,11 +13969,16 @@
 "semiconductors",
 "robotics"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors",
+"robotics"
+],
 "url": "https://wokwi.com",
 "domain": "wokwi.com",
 "logo": "/logos/explainers/wokwi.com.png",
 "note": "Arduino, ESP32 and Raspberry Pi Pico simulated in the browser with real code",
-"rank": 13
+"rank": 19
 },
 {
 "id": "semiconductors-tinkercad-circuits",
@@ -11722,11 +13993,16 @@
 "semiconductors",
 "robotics"
 ],
+"track": "semiconductors",
+"tracks": [
+"semiconductors",
+"robotics"
+],
 "url": "https://www.tinkercad.com/circuits",
 "domain": "tinkercad.com",
 "logo": "/logos/explainers/tinkercad.com.png",
 "note": "Breadboard circuits and Arduino sketches simulated with a live oscilloscope",
-"rank": 14
+"rank": 20
 },
 {
 "id": "ai-cited-by-agi",
@@ -11738,6 +14014,10 @@
 ],
 "field": "ai",
 "fields": [
+"ai"
+],
+"track": "ai",
+"tracks": [
 "ai"
 ],
 "url": "https://citedbyagi.com/",
@@ -11758,6 +14038,10 @@
 "fields": [
 "foundations"
 ],
+"track": "foundations",
+"tracks": [
+"foundations"
+],
 "url": "https://well-kept-secrets.vercel.app/",
 "domain": "well-kept-secrets.vercel.app",
 "logo": "",
@@ -11774,6 +14058,10 @@
 ],
 "field": "foundations",
 "fields": [
+"foundations"
+],
+"track": "foundations",
+"tracks": [
 "foundations"
 ],
 "url": "https://csverse.alttab.live/",

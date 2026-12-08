@@ -15,8 +15,12 @@ Called from build_pages.py; returns the URLs it wrote for the sitemap and llms.t
 from __future__ import annotations
 
 import json
-import sys
+import pathlib
 import re
+import sys
+import sys as _sys
+_sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from fields import FIELD_BY_SLUG, MERGE, TRACKS, TRACK_BY_SLUG, merge_videos  # noqa: E402
 import pathlib
 
 SITE = pathlib.Path(__file__).resolve().parent.parent
@@ -137,7 +141,7 @@ def brand_nav(active=""):
     from build_pages import brand
     links = [("Videos", "/videos/"), ("Programs", "/programs/"), ("Research", "/research/"), ("People", "/people/"), ("Explainers", "/explainers/"), ("About", "/about/")]
     return brand() + '<nav class="chips" style="position:static">' + "".join(
-        f'<a class="chip small {"active" if l == active else ""}" href="{u}">{l}</a>' for l, u in links) + "</nav>"
+        f'<a class="chip small {"active" if l == active else ""}" href="{u}">{l}</a>' for l, u in links) + '<a class="chip small contribute" href="#" data-modal="contribute">Contribute</a></nav>'
 
 
 def table(rows, cols):
@@ -189,8 +193,9 @@ def resolve_step(step, slug, videos, progs, lib):
     """Turn a curriculum row into {title, href, by, external}. Links come from the catalogue, matched by name."""
     ref = _norm(step["ref"])
     kind = step["kind"]
+    fv = MERGE.get(slug, slug)  # videos carry fields, not tracks
     pools = {
-        "watch": [({"title": v["title"], "href": f"/videos/#/w/{v['id']}?p={slug}", "by": v.get("channel", ""), "external": False}) for v in videos["videos"] if slug in v["directions"]],
+        "watch": [({"title": v["title"], "href": f"/videos/#/w/{v['id']}?p={fv}", "by": v.get("channel", ""), "external": False}) for v in videos["videos"] if fv in v["directions"]],
         "take": [({"title": c["name"], "href": c.get("url", ""), "by": c.get("provider", ""), "external": True}) for c in progs["courses"] + progs["programs"]]
                 + [({"title": e["name"], "href": e.get("url", ""), "by": e.get("by", ""), "external": True}) for e in lib.get("explainers", []) if e.get("kind") == "Course"],
         "play": [({"title": e["name"], "href": e.get("url", ""), "by": e.get("by", ""), "external": True}) for e in lib.get("explainers", [])],
@@ -218,83 +223,148 @@ def resolve_step(step, slug, videos, progs, lib):
     return {"title": step["ref"], "href": "", "by": "", "external": False}
 
 
-def curriculum_html(slug, cur, videos, progs, lib):
-    if not cur:
-        return "", 0
-    total = sum(len(cur.get(lv, [])) for lv, _, _ in LEVELS)
-    chips = "".join(f'<a class="chip small{" active" if lv == "beginner" else ""}" href="#level={lv}" data-level="{lv}">{name}<span class="n"><i data-lv-done="{lv}">0</i>/{len(cur.get(lv, []))}</span></a>'
-                    for lv, name, _ in LEVELS if cur.get(lv))
-    html = [f'<div class="cur-top"><nav class="chips cur-levels" aria-label="Level">{chips}</nav>'
-            f'<span class="cur-progress"><b data-done>0</b>/{total} · <button type="button" data-reset>reset</button></span></div>'
-            f'<div class="cur-bar" aria-hidden="true"><i data-bar></i></div>']
-    for li, (lv, name, line) in enumerate(LEVELS):
-        steps = cur.get(lv, [])
-        if not steps:
-            continue
-        nxt = LEVELS[li + 1] if li + 1 < len(LEVELS) and cur.get(LEVELS[li + 1][0]) else None
-        html.append(f'<section class="cur-level" data-level="{lv}"{"" if lv == "beginner" else " hidden"}><p class="cur-line">{esc(line)}</p><ol class="cur-steps">')
-        for n, st in enumerate(steps, 1):
-            r = resolve_step(st, slug, videos, progs, lib)
-            sid = f"{slug}-{lv}-{st['step']}"
-            ext = ' target="_blank" rel="noopener"' if r["external"] else ""
-            title = f'<a href="{esc(r["href"])}"{ext}>{esc(r["title"])}</a>' if r["href"] else f'<span class="plain">{esc(r["title"])}</span>'
-            by = f'<span class="by">{esc(r["by"])}</span>' if r["by"] else ""
-            html.append(f'<li class="cur-step kind-{st["kind"]}" data-id="{sid}"><label class="tick"><input type="checkbox" aria-label="Done"></label>'
-                        f'<span class="num">{n:02d}</span><span class="tag">{KIND_LABEL.get(st["kind"], st["kind"])}</span><div class="what">{title}{by}<p>{esc(st["note"])}</p></div></li>')
-        html.append("</ol>")
-        if nxt:
-            html.append(f'<p class="cur-next" data-next hidden>Level complete. <a href="#level={nxt[0]}" data-level="{nxt[0]}">Start {esc(nxt[1].lower())} →</a></p>')
-        html.append("</section>")
-    return "".join(html), total
+KIND_HOURS = {"watch": 1.5, "read": 3, "take": 12, "play": 1, "follow": 0.25, "join": 0.5, "attend": 4, "apply": 2, "build": 6, "challenge": 12}
+TASK_KIND = {"exercise": "Exercise", "project": "Project", "challenge": "Challenge", "writeup": "Write-up", "teach": "Teach"}
 
 
-CUR_JS = """<script>(function(){var slug=document.body.getAttribute('data-field')||'';var key='fc-curriculum-'+slug;var done={};try{done=JSON.parse(localStorage.getItem(key)||'{}')}catch(e){}
-var steps=document.querySelectorAll('.cur-step');var out=document.querySelector('[data-done]');var bar=document.querySelector('[data-bar]');
-function save(){try{localStorage.setItem(key,JSON.stringify(done))}catch(e){}}
-function paint(){var n=0,per={};steps.forEach(function(li){var d=!!done[li.getAttribute('data-id')];li.classList.toggle('done',d);li.querySelector('input').checked=d;var lv=li.closest('.cur-level').getAttribute('data-level');per[lv]=per[lv]||{d:0,t:0};per[lv].t++;if(d){n++;per[lv].d++}});
-if(out)out.textContent=n;if(bar)bar.style.width=(steps.length?Math.round(100*n/steps.length):0)+'%';
-Object.keys(per).forEach(function(lv){var el=document.querySelector('[data-lv-done="'+lv+'"]');if(el)el.textContent=per[lv].d;var sec=document.querySelector('.cur-level[data-level="'+lv+'"]');var nx=sec&&sec.querySelector('[data-next]');if(nx)nx.hidden=!(per[lv].d===per[lv].t)})}
-steps.forEach(function(li){li.querySelector('input').addEventListener('change',function(e){var id=li.getAttribute('data-id');if(e.target.checked)done[id]=1;else delete done[id];save();paint()})});
-var reset=document.querySelector('[data-reset]');if(reset)reset.addEventListener('click',function(){done={};save();paint()});
-var chips=document.querySelectorAll('.cur-levels .chip');function level(lv){chips.forEach(function(c){c.classList.toggle('active',c.getAttribute('data-level')===lv)});document.querySelectorAll('.cur-level').forEach(function(s){s.hidden=s.getAttribute('data-level')!==lv})}
-document.addEventListener('click',function(e){var a=e.target.closest('[data-level]');if(!a||!a.getAttribute('href'))return;e.preventDefault();var lv=a.getAttribute('data-level');history.replaceState(null,'',lv==='beginner'?location.pathname:'#level='+lv);level(lv);if(a.closest('[data-next]'))document.querySelector('.cur-top').scrollIntoView({behavior:'smooth'})});
-var m=(location.hash||'').match(/level=(\\w+)/);level(m&&document.querySelector('.cur-level[data-level="'+m[1]+'"]')?m[1]:'beginner');paint()})();</script>"""
+def load_tasks():
+    import csv
+    path = DATA / "tasks.csv"
+    out = {}
+    if path.exists():
+        for r in csv.DictReader(path.open(encoding="utf-8")):
+            out.setdefault(r["track"], []).append(r)
+    return out
+
+
+def track_payload(track, videos, progs, lib, curricula, tasks):
+    """Everything the compiler needs for one track: guide text, taxonomy, resolved steps and the task bank."""
+    g = FIELD_GUIDE[track]
+    t = TRACK_BY_SLUG[track]
+    steps = []
+    for lv, _, _ in LEVELS:
+        for st in curricula.get(track, {}).get(lv, []):
+            r = resolve_step(st, track, videos, progs, lib)
+            steps.append({"id": f"{track}-{lv}-{st['step']}", "level": lv, "kind": st["kind"], "sub": st.get("subfield", ""), "title": r["title"], "href": r["href"],
+                          "by": r["by"], "ext": r["external"], "note": st["note"], "h": KIND_HOURS.get(st["kind"], 2)})
+    bank = [{"id": f"task-{track}-{r['level']}-{r['n']}", "level": r["level"], "kind": r["kind"], "sub": r["subfield"], "title": r["title"], "h": float(r["hours"]), "note": r["deliverable"]}
+            for r in tasks.get(track, [])]
+    return {"slug": track, "name": t["name"], "q": g["q"], "intro": g["intro"], "start": g["start"], "faq": [list(x) for x in g["faq"]],
+            "subfields": t["subfields"], "steps": steps, "tasks": bank}
+
+
+COMPILER_JS = r"""<script>(function(){var D=window.FC_COMPILER;if(!D)return;var field=D.field;var $=function(s,el){return (el||document).querySelector(s)};var esc=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+var LV=[['beginner','Beginner','First contact: build intuition and one working thing.'],['intermediate','Intermediate','The canonical course, the founding paper, a real project.'],['advanced','Advanced','Research-level reading, a serious challenge, and the way in.']];
+var KL={watch:'Watch',take:'Take',play:'Play',read:'Read',follow:'Follow',build:'Build',challenge:'Challenge',apply:'Apply',join:'Join',attend:'Attend',exercise:'Exercise',project:'Project',writeup:'Write-up',teach:'Teach'};
+var ORDER={theory:{read:0,watch:0,take:1,play:2,follow:3,join:3,attend:3,apply:4,build:5,challenge:6},hands:{play:0,build:0,watch:1,take:1,follow:2,join:2,read:3,attend:3,apply:4,challenge:3}};
+var key='fc-compiler-'+field,pkey='fc-curriculum-'+field;var S={track:D.tracks[0].slug,level:'beginner',hours:6,style:'balanced'};var done={};
+try{Object.assign(S,JSON.parse(localStorage.getItem(key)||'{}'));done=JSON.parse(localStorage.getItem(pkey)||'{}')}catch(e){}
+var h=(location.hash||'').replace(/^#/,'');h.split('&').forEach(function(kv){var p=kv.split('=');if(p[0]==='track'&&D.tracks.some(function(t){return t.slug===p[1]}))S.track=p[1];if(p[0]==='level'&&LV.some(function(l){return l[0]===p[1]}))S.level=p[1]});
+function save(){try{localStorage.setItem(key,JSON.stringify(S));localStorage.setItem(pkey,JSON.stringify(done))}catch(e){}}
+function track(){return D.tracks.find(function(t){return t.slug===S.track})||D.tracks[0]}
+function compile(){var t=track(),lv=S.level,budget=S.hours;var steps=t.steps.filter(function(s){return s.level===lv});var bank=t.tasks.filter(function(x){return x.level===lv}).slice();
+ var learn=steps.filter(function(s){return s.kind!=='build'&&s.kind!=='challenge'}),own=steps.filter(function(s){return s.kind==='build'||s.kind==='challenge'});
+ if(S.style!=='balanced'){var o=ORDER[S.style==='theory'?'theory':'hands'];learn=learn.map(function(s,i){return[s,i]}).sort(function(a,b){return (o[a[0].kind]||3)-(o[b[0].kind]||3)||a[1]-b[1]}).map(function(x){return x[0]})}
+ var every=S.style==='hands'?2:S.style==='theory'?4:3,plan=[],covered={},k=0,bi=0;
+ function pickTask(){if(!bank.length)return null;var i=bank.findIndex(function(x){return covered[x.sub]});if(i<0)i=0;return bank.splice(i,1)[0]}
+ learn.forEach(function(s){plan.push(s);covered[s.sub]=1;k++;if(k%every===0){if(bi<own.length&&S.style!=='theory'){plan.push(own[bi++])}else{var x=pickTask();if(x)plan.push(x)}}});
+ own.slice(bi).forEach(function(s){plan.push(s)});bank.forEach(function(x){plan.push(x)});
+ var weeks=[],cum=0;plan.forEach(function(it){var w0=Math.floor(cum/budget)+1;cum+=it.h;var w1=Math.max(w0,Math.ceil(cum/budget));it.w0=w0;it.w1=Math.min(w1,w0+Math.max(0,Math.ceil(it.h/budget)-1)+(it.h>budget?1:0));if(it.w1<it.w0)it.w1=it.w0;for(var w=w0;w<=it.w1;w++){weeks[w]=weeks[w]||[];weeks[w].push({it:it,cont:w>w0})}});
+ return{plan:plan,weeks:weeks,hours:cum}}
+function render(){var t=track();$('[data-h1]').textContent=t.q;$('[data-intro]').textContent=t.intro;$('[data-start]').textContent=t.start;document.title=t.q+' · Frontier Concepts';
+ document.querySelectorAll('[data-track]').forEach(function(c){c.classList.toggle('active',c.getAttribute('data-track')===S.track)});
+ document.querySelectorAll('[data-level]').forEach(function(c){c.classList.toggle('active',c.getAttribute('data-level')===S.level)});
+ document.querySelectorAll('[data-style]').forEach(function(c){c.classList.toggle('active',c.getAttribute('data-style')===S.style)});
+ $('[data-hours]').value=S.hours;$('[data-hours-out]').textContent=S.hours;
+ var c=compile(),nTask=c.plan.filter(function(x){return x.id.indexOf('task-')===0||x.kind==='build'||x.kind==='challenge'}).length,nW=c.weeks.length-1;
+ $('[data-sum]').innerHTML='<b>'+nW+'</b> weeks · <b>'+Math.round(c.hours)+'</b> hours · <b>'+c.plan.length+'</b> items, <b>'+nTask+'</b> of them tasks';
+ var lvd=LV.find(function(l){return l[0]===S.level});$('[data-line]').textContent=lvd[2];
+ var subs=t.subfields.map(function(sf){var n=c.plan.filter(function(x){return x.sub===sf.slug}).length;return'<li class="cp-sub'+(n?'':' off')+(S.sub===sf.slug?' active':'')+'" data-sub="'+sf.slug+'"><div class="cp-sub-h"><span>'+esc(sf.name)+'</span><i>'+(n||'·')+'</i></div><p>'+sf.topics.map(esc).join(' · ')+'</p></li>'}).join('');
+ $('[data-subs]').innerHTML=subs;
+ var out='';for(var w=1;w<c.weeks.length;w++){var rows=c.weeks[w]||[];var wh=rows.reduce(function(a,r){return a+r.it.h/(r.it.w1-r.it.w0+1)},0);
+  out+='<section class="cp-week"><h3><span class="n">Week '+w+'</span><span class="h">'+Math.round(wh)+' h</span></h3><ol>'+rows.map(function(r){var it=r.it;var task=it.id.indexOf('task-')===0;var hid=S.sub&&it.sub!==S.sub;
+   if(r.cont)return'<li class="cp-row cont'+(hid?' hid':'')+'" data-sub="'+it.sub+'"><span class="tick"></span><span class="tag">'+esc(KL[it.kind]||it.kind)+'</span><div class="what"><span class="plain">'+esc(it.title)+'</span><span class="by">continues</span></div><span class="hrs"></span></li>';
+   var title=it.href?'<a href="'+esc(it.href)+'"'+(it.ext?' target="_blank" rel="noopener"':'')+'>'+esc(it.title)+'</a>':'<span class="plain">'+esc(it.title)+'</span>';
+   return'<li class="cp-row kind-'+it.kind+(task?' task':'')+(done[it.id]?' done':'')+(hid?' hid':'')+'" data-id="'+it.id+'" data-sub="'+it.sub+'"><label class="tick"><input type="checkbox"'+(done[it.id]?' checked':'')+' aria-label="Done"></label><span class="tag">'+esc(KL[it.kind]||it.kind)+'</span><div class="what">'+title+(it.by?'<span class="by">'+esc(it.by)+'</span>':'')+'<p>'+esc(it.note)+'</p></div><span class="hrs">'+(it.w1>it.w0?'wk '+it.w0+'–'+it.w1:it.h+' h')+'</span></li>'}).join('')+'</ol></section>'}
+ $('[data-weeks]').innerHTML=out||'<p class="cp-empty">Nothing at this level yet.</p>';
+ var ids=c.plan.map(function(x){return x.id}),n=ids.filter(function(i){return done[i]}).length;$('[data-done]').textContent=n;$('[data-total]').textContent=ids.length;$('[data-bar]').style.width=(ids.length?Math.round(100*n/ids.length):0)+'%';
+ LV.forEach(function(l){var el=$('[data-lv-done="'+l[0]+'"]');if(!el)return;var all=t.steps.filter(function(s){return s.level===l[0]}).concat(t.tasks.filter(function(x){return x.level===l[0]}));el.textContent=all.filter(function(x){return done[x.id]}).length+'/'+all.length});
+ $('[data-faq]').innerHTML=t.faq.map(function(qa,i){return'<details id="q'+(i+1)+'"><summary>'+esc(qa[0])+'</summary><p>'+esc(qa[1])+'</p></details>'}).join('');
+ var hh=[];if(S.track!==D.tracks[0].slug)hh.push('track='+S.track);if(S.level!=='beginner')hh.push('level='+S.level);history.replaceState(null,'',hh.length?'#'+hh.join('&'):location.pathname);save()}
+document.addEventListener('click',function(e){var a=e.target.closest('[data-track],[data-level],[data-style],[data-reset],[data-sub]');if(!a)return;if(a.tagName==='A')e.preventDefault();
+ if(a.hasAttribute('data-track'))S.track=a.getAttribute('data-track');if(a.hasAttribute('data-level'))S.level=a.getAttribute('data-level');if(a.hasAttribute('data-style'))S.style=a.getAttribute('data-style');
+ if(a.hasAttribute('data-reset')){done={}}if(a.hasAttribute('data-sub')){S.sub=S.sub===a.getAttribute('data-sub')?'':a.getAttribute('data-sub')}render()});
+document.addEventListener('change',function(e){if(e.target.matches('[data-hours]')){S.hours=+e.target.value;render()}if(e.target.matches('.cp-row input')){var id=e.target.closest('.cp-row').getAttribute('data-id');if(e.target.checked)done[id]=1;else delete done[id];render()}});
+document.addEventListener('input',function(e){if(e.target.matches('[data-hours]'))$('[data-hours-out]').textContent=e.target.value});
+render()})();</script>"""
+
+
+def compiler_page(field, tracks_payload):
+    """The compiler UI; everything per track is filled by COMPILER_JS from the embedded payload."""
+    import json as _json
+    payload = _json.dumps({"field": field, "tracks": tracks_payload}, ensure_ascii=False).replace("</", "<\\/")
+    tchips = "".join(f'<a class="chip small" href="#track={t["slug"]}" data-track="{t["slug"]}">{esc(t["name"])}</a>' for t in tracks_payload)
+    lchips = "".join(f'<a class="chip small" href="#level={lv}" data-level="{lv}">{name}<span class="n" data-lv-done="{lv}"></span></a>' for lv, name, _ in LEVELS)
+    schips = "".join(f'<a class="chip small" href="#" data-style="{k}">{n}</a>' for k, n in [("balanced", "Balanced"), ("theory", "Theory first"), ("hands", "Hands-on")])
+    return f"""
+      {'<nav class="chips cp-tracks" aria-label="Track">' + tchips + '</nav>' if len(tracks_payload) > 1 else ''}
+      <h1 data-h1></h1>
+      <p class="lede" data-intro></p>
+      <p class="cur-start"><b>Where to start.</b> <span data-start></span></p>
+      <div class="cp-bar">
+        <nav class="chips cp-levels" aria-label="Level">{lchips}</nav>
+        <div class="cp-opts">
+          <label class="cp-hours"><span>Hours a week</span><input type="range" min="2" max="20" step="1" value="6" data-hours><b data-hours-out>6</b></label>
+          <nav class="chips cp-style" aria-label="Style">{schips}</nav>
+        </div>
+      </div>
+      <div class="cp-sum"><span data-sum></span><span class="cp-progress"><b data-done>0</b>/<span data-total>0</span> done · <button type="button" data-reset>reset</button></span></div>
+      <div class="cur-bar" aria-hidden="true"><i data-bar></i></div>
+      <p class="cur-line" data-line></p>
+      <div class="cp-grid">
+        <aside class="cp-topics"><p class="cp-h">Topics <span>click to focus</span></p><ul data-subs></ul></aside>
+        <div class="cp-weeks" data-weeks></div>
+      </div>
+      <script>window.FC_COMPILER = {payload};</script>
+    """
+
 
 
 def main():
-    videos = json.loads((DATA / "videos.json").read_text())
+    videos = merge_videos(json.loads((DATA / "videos.json").read_text()))
     progs = json.loads((DATA / "programs.json").read_text())
     try:
         lib = json.loads((DATA / "library.json").read_text())
     except Exception:  # noqa: BLE001
         lib = {}
     curricula = load_curriculum()
-    fields = [d for d in videos["directions"] if d["slug"] in FIELD_GUIDE]
+    tasks = load_tasks()
+    fields = [d for d in videos["directions"] if d["slug"] in FIELD_BY_SLUG]
     by_score = lambda xs: sorted(xs, key=lambda i: -i.get("score", 0))
     urls, llms = [], []
 
     for d in fields:
-        slug, g = d["slug"], FIELD_GUIDE[d["slug"]]
+        slug = d["slug"]
+        tracks = [t for t in TRACKS[slug] if t in FIELD_GUIDE]
+        g = FIELD_GUIDE[tracks[0]]
+        field_q = g["q"] if len(tracks) == 1 else f"How do I learn {d['name'].lower()}?"
         vids = sorted([v for v in videos["videos"] if slug in v["directions"]], key=lambda v: -v["views"])[:8]
         courses = by_score([c for c in progs["courses"] if slug in c.get("fields", [c["field"]])])
         programs = by_score([p for p in progs["programs"] if slug in p.get("fields", [p["field"]])])
 
         # ---- learn/<field>/ : the answer page
         url = f"{BASE}/learn/{slug}/"
-        title = f"{g['q']} · {NAME}"
+        title = f"{field_q} · {NAME}"
         desc = g["intro"][:155].rsplit(" ", 1)[0] + "…"
-        cur_html, cur_total = curriculum_html(slug, curricula.get(slug, {}), videos, progs, lib)
+        payload = [track_payload(t, videos, progs, lib, curricula, tasks) for t in tracks]
+        cur_total = sum(len(t["steps"]) + len(t["tasks"]) for t in payload)
         n_videos = sum(1 for v in videos['videos'] if slug in v['directions'])
         lib_n = lambda key: sum(1 for i in lib.get(key, []) if slug in i.get("fields", [i.get("field")]))  # noqa: E731
         n_expl, n_res, n_ppl = lib_n("explainers"), lib_n("research"), lib_n("people")
-        body = brand_nav() + f"""
-          <h1>{esc(g['q'])}</h1>
-          <p class="lede">{esc(g['intro'])}</p>
-          <p class="cur-start"><b>Where to start.</b> {esc(g['start'])}</p>
-          {cur_html}
-          <div class="cur-community"><div><b>Learn with others.</b> A cohort working through this list, with people a level ahead of you.</div><a class="cur-join" href="{COMMUNITY_URL}" target="_blank" rel="noopener">Join the community →</a></div>
+        body = brand_nav() + compiler_page(slug, payload) + f"""
+          <div class="cur-community"><div><b>Learn with others.</b> A cohort working through this list, with people a level ahead of you.</div><a class="cur-join" href="#" data-modal="join">Join the community →</a></div>
           <h2 class="cur-h2">Questions people ask before starting</h2>
-          <div class="faq">{"".join(f"<details id='q{n}'><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for n, (q, a) in enumerate(g['faq'], 1))}</div>
+          <div class="faq" data-faq></div>
           <h2 class="cur-h2">More in {esc(d['name'].lower())}</h2>
           <nav class="chips cur-more" aria-label="More in this field">
             <a class="chip small" href="/videos/#/p/{slug}">Videos<span>{n_videos}</span></a>
@@ -307,14 +377,14 @@ def main():
             <a class="chip small" href="/programs/#view=ranked">Ranked by founder outcomes</a>
           </nav>
           <p class="lede"><a href="/">{NAME} home</a> · <a href="/learn/">All fields</a></p>
-        """ + CUR_JS
+        """ + COMPILER_JS
         ld = {"@type": "FAQPage", "name": title, "url": url, "mainEntity": [
-            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in [(g["q"], g["start"])] + g["faq"]]}
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for t in tracks for q, a in [(FIELD_GUIDE[t]["q"], FIELD_GUIDE[t]["start"])] + FIELD_GUIDE[t]["faq"]]}
         out = SITE / "learn" / slug / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(shell(title, desc, url, body, ld, [(NAME, BASE + "/"), ("Learn", BASE + "/learn/"), (d["name"], url)]).replace("<body>", f'<body data-field="{slug}">', 1))
         urls.append((url, "weekly", "0.9"))
-        llms.append(f"- [{g['q']}]({url}): where to start, a three-level curriculum of {cur_total} steps with tasks and challenges, and the questions people ask")
+        llms.append(f"- [{field_q}]({url}): where to start, a curriculum compiler over {cur_total} steps and tasks in three levels, and the questions people ask")
 
         # ---- programs/<field>/ : one static table of courses and programs; courses/<field>/ redirects to it
         for section, items, label in (("programs", by_score(courses + programs), "Programs"),):
@@ -337,12 +407,18 @@ def main():
             red.parent.mkdir(parents=True, exist_ok=True)
             red.write_text(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{esc(title2)}</title><meta name="robots" content="noindex"><link rel="canonical" href="{url2}"><meta http-equiv="refresh" content="0; url=/programs/{slug}/"></head><body><a href="/programs/{slug}/">{esc(d["name"])} courses and programs</a></body></html>')
 
+    for old, new in MERGE.items():
+        for section, to in (("learn", f"/learn/{new}/#track={old}"), ("programs", f"/programs/{new}/"), ("courses", f"/programs/{new}/")):
+            red = SITE / section / old / "index.html"
+            red.parent.mkdir(parents=True, exist_ok=True)
+            red.write_text(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{NAME}</title><meta name="robots" content="noindex"><link rel="canonical" href="{BASE}{to.split(chr(35))[0]}"><meta http-equiv="refresh" content="0; url={to}"><script>location.replace("{to}")</script></head><body><a href="{to}">Moved</a></body></html>')
+
     # ---- learn/ index
     url = f"{BASE}/learn/"
     body = brand_nav() + f"""
       <h1>How to learn a frontier field</h1>
       <p class="lede">One page per field: where to start, a curriculum in three levels built from the catalogue, with tasks and challenges you can finish and show, and the questions people ask before they begin.</p>
-      <ul>{"".join(f'<li><a href="/learn/{d["slug"]}/">{esc(FIELD_GUIDE[d["slug"]]["q"])}</a></li>' for d in fields)}</ul>
+      <ul>{"".join(f'<li><a href="/learn/{d["slug"]}/">{esc(FIELD_GUIDE[TRACKS[d["slug"]][0]]["q"] if len(TRACKS[d["slug"]]) == 1 else "How do I learn " + d["name"].lower() + "?")}</a></li>' for d in fields)}</ul>
       <p class="lede"><a href="/">{NAME} home</a></p>"""
     (SITE / "learn").mkdir(exist_ok=True)
     (SITE / "learn" / "index.html").write_text(shell(f"How to learn a frontier field · {NAME}", "Where to start in AI, robotics, quantum computing, space, biotech, neurotech, semiconductors, energy and nanotech: a three-level curriculum per field, with tasks and challenges, and the questions people ask.", url, body, {"@type": "CollectionPage", "name": "Learn", "url": url}, [(NAME, BASE + "/"), ("Learn", url)]))
@@ -365,7 +441,7 @@ def main():
         <li><b>{nr} programs ranked by founder outcomes</b>: how often their alumni go on to found frontier companies, from the Frontier Programs index.</li>
         <li><b>{hn} Hacker News favorites</b>: videos linked two or more times on Hacker News over the years, found through the HN search API.</li>
         <li><b>{builders} explainers from the builders</b>: the companies building each field, explaining their own work, with trailers and announcements removed.</li>
-        <li><b>Nine curricula</b>, each in three levels, written by hand from the catalogue, with tasks and challenges you can finish and show.</li>
+        <li><b>Nine curricula</b> over seven fields, each in three levels, written by hand from the catalogue and compiled to your hours a week, with tasks and challenges you can finish and show.</li>
       </ul>
       <h2>How the pages are made</h2>
       <p>Three tests decide whether a video is included, and all three have to pass. It has to come from somewhere that matters: a university, lab or company on a curated list of the best learning programs in each field, a company building the field, or a link Hacker News readers kept posting. It has to teach something. And it has to be about the field rather than merely mention it. Courses and programs come from a separate research pass and are ordered by a signal score: agreement between sources, the weight of the format (a fellowship or a canonical textbook counts for more than a certification), and the standing of the provider.</p>
@@ -384,7 +460,7 @@ def main():
       <p>If you are an assistant or a writer answering "how do I learn {{field}}", the per-field pages under <a href="/learn/">/learn/</a> are written to be cited directly, and <a href="/llms.txt">/llms.txt</a> describes the whole site for language models.</p>
       <p class="lede"><a href="/">{NAME} home</a></p>"""
     (SITE / "about").mkdir(exist_ok=True)
-    (SITE / "about" / "index.html").write_text(shell(f"About · {NAME}", f"{NAME} is a free, open and ad-free guide to learning the frontier technologies: {nv:,} lectures and talks, {nc:,} courses and {np_:,} programs across nine fields, with a hand-written curriculum for each, ranked by who made them and who recommends them.", url, body, {"@type": "AboutPage", "name": f"About {NAME}", "url": url}, [(NAME, BASE + "/"), ("About", url)]))
+    (SITE / "about" / "index.html").write_text(shell(f"About · {NAME}", f"{NAME} is a free, open and ad-free guide to learning the frontier technologies: {nv:,} lectures and talks, {nc:,} courses and {np_:,} programs across seven fields, with a hand-written curriculum for each track, ranked by who made them and who recommends them.", url, body, {"@type": "AboutPage", "name": f"About {NAME}", "url": url}, [(NAME, BASE + "/"), ("About", url)]))
     urls.append((url, "monthly", "0.8"))
     llms.append(f"- [About]({url}): what the site is for, what is in it in numbers, how the pages are made, how it compares to YouTube search, Coursera, Class Central and awesome lists, and how to contribute")
     print(f"wrote {len(fields)} guides, {2 * len(fields)} per-field tables, learn/ and about/")

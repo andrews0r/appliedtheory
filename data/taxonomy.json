@@ -1,0 +1,692 @@
+{
+ "fields": [
+  {
+   "slug": "ai",
+   "name": "Artificial intelligence",
+   "label": "AI",
+   "tracks": [
+    {
+     "slug": "ai",
+     "name": "Artificial intelligence",
+     "subfields": [
+      {
+       "slug": "mathematical-foundations",
+       "name": "Mathematical foundations",
+       "topics": [
+        "Linear algebra for ML",
+        "Probability and statistics",
+        "Calculus and optimisation",
+        "Information theory"
+       ]
+      },
+      {
+       "slug": "classical-machine-learning",
+       "name": "Classical machine learning",
+       "topics": [
+        "Supervised learning",
+        "Unsupervised learning",
+        "Model evaluation and validation",
+        "Feature engineering",
+        "Bias, variance and regularisation"
+       ]
+      },
+      {
+       "slug": "deep-learning",
+       "name": "Deep learning",
+       "topics": [
+        "Neural networks and backpropagation",
+        "Convolutional networks",
+        "Recurrent networks",
+        "Training dynamics and optimisers",
+        "Regularisation and normalisation"
+       ]
+      },
+      {
+       "slug": "transformers-and-language-models",
+       "name": "Transformers and language models",
+       "topics": [
+        "Attention",
+        "Tokenisation",
+        "Pretraining and scaling laws",
+        "Fine-tuning and RLHF",
+        "Inference, serving and cost"
+       ]
+      },
+      {
+       "slug": "computer-vision-and-generative-models",
+       "name": "Computer vision and generative models",
+       "topics": [
+        "Image classification and detection",
+        "Vision transformers",
+        "Diffusion models",
+        "Multimodal models"
+       ]
+      },
+      {
+       "slug": "reinforcement-learning",
+       "name": "Reinforcement learning",
+       "topics": [
+        "Markov decision processes",
+        "Value and policy methods",
+        "Deep RL",
+        "RL in practice"
+       ]
+      },
+      {
+       "slug": "interpretability-and-safety",
+       "name": "Interpretability and safety",
+       "topics": [
+        "Features and circuits",
+        "Superposition and sparse autoencoders",
+        "Evaluations",
+        "Alignment methods"
+       ]
+      },
+      {
+       "slug": "ml-systems-and-engineering",
+       "name": "ML systems and engineering",
+       "topics": [
+        "Data pipelines",
+        "Experiment tracking and reproducibility",
+        "Distributed training",
+        "Deployment and MLOps"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "robotics",
+   "name": "Robotics",
+   "label": "Robotics",
+   "tracks": [
+    {
+     "slug": "robotics",
+     "name": "Robotics",
+     "subfields": [
+      {
+       "slug": "mathematics-of-motion",
+       "name": "Mathematics of motion",
+       "topics": [
+        "Rigid-body transforms",
+        "Forward and inverse kinematics",
+        "Jacobians and velocity",
+        "Dynamics and Lagrangian mechanics"
+       ]
+      },
+      {
+       "slug": "control",
+       "name": "Control",
+       "topics": [
+        "PID and feedback",
+        "State-space and LQR",
+        "Optimal control and MPC",
+        "Underactuated systems"
+       ]
+      },
+      {
+       "slug": "perception-and-estimation",
+       "name": "Perception and estimation",
+       "topics": [
+        "Sensors and calibration",
+        "Kalman and particle filters",
+        "Localisation and SLAM",
+        "3D vision and point clouds"
+       ]
+      },
+      {
+       "slug": "planning",
+       "name": "Planning",
+       "topics": [
+        "Configuration space",
+        "Sampling-based planning",
+        "Trajectory optimisation",
+        "Task and motion planning"
+       ]
+      },
+      {
+       "slug": "manipulation-and-locomotion",
+       "name": "Manipulation and locomotion",
+       "topics": [
+        "Grasping",
+        "Contact and compliance",
+        "Legged locomotion",
+        "Whole-body control"
+       ]
+      },
+      {
+       "slug": "robot-learning",
+       "name": "Robot learning",
+       "topics": [
+        "Imitation learning",
+        "Reinforcement learning for control",
+        "Vision-language-action models",
+        "Sim-to-real and datasets"
+       ]
+      },
+      {
+       "slug": "software-and-hardware",
+       "name": "Software and hardware",
+       "topics": [
+        "ROS 2",
+        "Simulators: MuJoCo, Gazebo, Isaac",
+        "Actuators and sensors",
+        "Building a robot"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "quantum",
+   "name": "Quantum computing",
+   "label": "Quantum",
+   "tracks": [
+    {
+     "slug": "quantum",
+     "name": "Quantum computing",
+     "subfields": [
+      {
+       "slug": "mathematics",
+       "name": "Mathematics",
+       "topics": [
+        "Complex vector spaces",
+        "Unitary operators and measurement",
+        "Tensor products",
+        "Density matrices"
+       ]
+      },
+      {
+       "slug": "qubits-and-circuits",
+       "name": "Qubits and circuits",
+       "topics": [
+        "Superposition and entanglement",
+        "Single- and two-qubit gates",
+        "Circuit model and universality",
+        "Measurement and the Born rule"
+       ]
+      },
+      {
+       "slug": "algorithms",
+       "name": "Algorithms",
+       "topics": [
+        "Deutsch-Jozsa and Simon",
+        "Grover's search",
+        "Quantum Fourier transform and Shor",
+        "Variational algorithms",
+        "Quantum simulation"
+       ]
+      },
+      {
+       "slug": "noise-and-error-correction",
+       "name": "Noise and error correction",
+       "topics": [
+        "Decoherence and noise models",
+        "Error mitigation",
+        "Stabiliser codes",
+        "Surface codes and fault tolerance"
+       ]
+      },
+      {
+       "slug": "hardware",
+       "name": "Hardware",
+       "topics": [
+        "Superconducting qubits",
+        "Trapped ions",
+        "Neutral atoms and photonics",
+        "Control electronics and cryogenics"
+       ]
+      },
+      {
+       "slug": "programming-and-tools",
+       "name": "Programming and tools",
+       "topics": [
+        "Qiskit",
+        "Cirq and PennyLane",
+        "Running on real hardware",
+        "Benchmarks and NISQ limits"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "space",
+   "name": "Space exploration",
+   "label": "Space",
+   "tracks": [
+    {
+     "slug": "space",
+     "name": "Space exploration",
+     "subfields": [
+      {
+       "slug": "orbital-mechanics",
+       "name": "Orbital mechanics",
+       "topics": [
+        "Two-body problem",
+        "Orbital elements",
+        "Transfers and manoeuvres",
+        "Perturbations and station keeping",
+        "Interplanetary trajectories"
+       ]
+      },
+      {
+       "slug": "propulsion",
+       "name": "Propulsion",
+       "topics": [
+        "Rocket equation",
+        "Chemical engines",
+        "Electric propulsion",
+        "Launch vehicles and reuse"
+       ]
+      },
+      {
+       "slug": "spacecraft-systems",
+       "name": "Spacecraft systems",
+       "topics": [
+        "Power and thermal",
+        "Attitude determination and control",
+        "Communications and link budgets",
+        "Structures and environment"
+       ]
+      },
+      {
+       "slug": "mission-design-and-operations",
+       "name": "Mission design and operations",
+       "topics": [
+        "Requirements and concept of operations",
+        "Systems engineering",
+        "Flight software",
+        "Entry, descent and landing"
+       ]
+      },
+      {
+       "slug": "science-and-observation",
+       "name": "Science and observation",
+       "topics": [
+        "Telescopes and instruments",
+        "Planetary science",
+        "Remote sensing",
+        "Astrodynamics tools"
+       ]
+      },
+      {
+       "slug": "building-and-launching",
+       "name": "Building and launching",
+       "topics": [
+        "CubeSats",
+        "Testing and qualification",
+        "Regulation and licensing",
+        "Space industry and economics"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "biotech",
+   "name": "Biotechnology and neurotechnology",
+   "label": "Biotech + Neurotech",
+   "tracks": [
+    {
+     "slug": "biotech",
+     "name": "Biotechnology",
+     "subfields": [
+      {
+       "slug": "molecular-and-cell-biology",
+       "name": "Molecular and cell biology",
+       "topics": [
+        "DNA, RNA and proteins",
+        "Gene expression and regulation",
+        "Cell structure and signalling",
+        "Metabolism"
+       ]
+      },
+      {
+       "slug": "genetics-and-genomics",
+       "name": "Genetics and genomics",
+       "topics": [
+        "Inheritance and variation",
+        "Sequencing",
+        "Genome assembly and annotation",
+        "Population and statistical genetics"
+       ]
+      },
+      {
+       "slug": "lab-methods",
+       "name": "Lab methods",
+       "topics": [
+        "Cloning and plasmids",
+        "PCR and qPCR",
+        "Protein expression and purification",
+        "Microscopy",
+        "Experimental design and controls"
+       ]
+      },
+      {
+       "slug": "gene-editing-and-synthetic-biology",
+       "name": "Gene editing and synthetic biology",
+       "topics": [
+        "CRISPR-Cas systems",
+        "Guide design and off-targets",
+        "Genetic circuits",
+        "Metabolic engineering"
+       ]
+      },
+      {
+       "slug": "protein-science",
+       "name": "Protein science",
+       "topics": [
+        "Structure and folding",
+        "Structure prediction",
+        "Protein design",
+        "Enzymes and binding"
+       ]
+      },
+      {
+       "slug": "computational-biology",
+       "name": "Computational biology",
+       "topics": [
+        "Sequence analysis",
+        "Bioinformatics pipelines",
+        "Single-cell data",
+        "Machine learning in biology"
+       ]
+      },
+      {
+       "slug": "translation",
+       "name": "Translation",
+       "topics": [
+        "Drug discovery",
+        "Clinical trials and regulation",
+        "Biomanufacturing",
+        "Biosecurity and ethics"
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "neurotech",
+     "name": "Neurotechnology",
+     "subfields": [
+      {
+       "slug": "neuroscience-foundations",
+       "name": "Neuroscience foundations",
+       "topics": [
+        "Neurons and action potentials",
+        "Synapses and plasticity",
+        "Circuits and systems",
+        "Brain anatomy"
+       ]
+      },
+      {
+       "slug": "computational-neuroscience",
+       "name": "Computational neuroscience",
+       "topics": [
+        "Neuron models",
+        "Neural coding",
+        "Network dynamics",
+        "Learning in the brain"
+       ]
+      },
+      {
+       "slug": "recording-and-stimulation",
+       "name": "Recording and stimulation",
+       "topics": [
+        "EEG and MEG",
+        "Electrodes and implants",
+        "Optogenetics",
+        "Imaging methods"
+       ]
+      },
+      {
+       "slug": "brain-computer-interfaces",
+       "name": "Brain-computer interfaces",
+       "topics": [
+        "Signal processing",
+        "Decoding",
+        "Closed-loop systems",
+        "Clinical BCIs"
+       ]
+      },
+      {
+       "slug": "connectomics-and-data",
+       "name": "Connectomics and data",
+       "topics": [
+        "Electron microscopy connectomics",
+        "Atlases and databases",
+        "Analysis at scale"
+       ]
+      },
+      {
+       "slug": "devices-and-translation",
+       "name": "Devices and translation",
+       "topics": [
+        "Implant hardware",
+        "Surgery and safety",
+        "Regulation and ethics",
+        "Industry landscape"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "semiconductors",
+   "name": "Semiconductors and energy",
+   "label": "Semiconductors + Energy",
+   "tracks": [
+    {
+     "slug": "semiconductors",
+     "name": "Semiconductors",
+     "subfields": [
+      {
+       "slug": "device-physics",
+       "name": "Device physics",
+       "topics": [
+        "Band structure and carriers",
+        "p-n junctions",
+        "MOSFET operation",
+        "Scaling and short-channel effects"
+       ]
+      },
+      {
+       "slug": "digital-design",
+       "name": "Digital design",
+       "topics": [
+        "Boolean logic and gates",
+        "Combinational and sequential logic",
+        "Hardware description languages",
+        "Verification"
+       ]
+      },
+      {
+       "slug": "computer-architecture",
+       "name": "Computer architecture",
+       "topics": [
+        "Instruction sets",
+        "Pipelining and hazards",
+        "Memory hierarchy and caches",
+        "Parallelism and accelerators"
+       ]
+      },
+      {
+       "slug": "circuits",
+       "name": "Circuits",
+       "topics": [
+        "CMOS logic",
+        "Analog and mixed signal",
+        "Timing, power and signal integrity",
+        "Memory circuits"
+       ]
+      },
+      {
+       "slug": "physical-design-and-eda",
+       "name": "Physical design and EDA",
+       "topics": [
+        "Synthesis and place-and-route",
+        "Timing closure",
+        "Open-source flows",
+        "Tape-out"
+       ]
+      },
+      {
+       "slug": "manufacturing",
+       "name": "Manufacturing",
+       "topics": [
+        "Lithography",
+        "Deposition, etch and doping",
+        "Packaging",
+        "Yield and the industry"
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "energy",
+     "name": "Advanced energy",
+     "subfields": [
+      {
+       "slug": "energy-fundamentals",
+       "name": "Energy fundamentals",
+       "topics": [
+        "Units, scale and budgets",
+        "Thermodynamics",
+        "Efficiency limits",
+        "Energy systems and demand"
+       ]
+      },
+      {
+       "slug": "solar-and-wind",
+       "name": "Solar and wind",
+       "topics": [
+        "Photovoltaics",
+        "Solar resource and siting",
+        "Wind turbines",
+        "Levelised cost"
+       ]
+      },
+      {
+       "slug": "storage-and-grids",
+       "name": "Storage and grids",
+       "topics": [
+        "Batteries",
+        "Long-duration storage",
+        "Grid operation and transmission",
+        "Dispatch and markets"
+       ]
+      },
+      {
+       "slug": "nuclear-fission",
+       "name": "Nuclear fission",
+       "topics": [
+        "Reactor physics",
+        "Reactor types",
+        "Fuel cycle and waste",
+        "Safety and economics"
+       ]
+      },
+      {
+       "slug": "fusion",
+       "name": "Fusion",
+       "topics": [
+        "Plasma physics",
+        "Confinement: tokamaks and stellarators",
+        "Inertial confinement",
+        "Materials and engineering"
+       ]
+      },
+      {
+       "slug": "systems-and-policy",
+       "name": "Systems and policy",
+       "topics": [
+        "Decarbonisation pathways",
+        "Energy modelling",
+        "Policy and finance",
+        "Industrial heat and fuels"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "nanotech",
+   "name": "Nanotechnology",
+   "label": "Nanotech",
+   "tracks": [
+    {
+     "slug": "nanotech",
+     "name": "Nanotechnology",
+     "subfields": [
+      {
+       "slug": "foundations",
+       "name": "Foundations",
+       "topics": [
+        "Scale and surface effects",
+        "Solid-state chemistry",
+        "Quantum confinement",
+        "Thermodynamics of small systems"
+       ]
+      },
+      {
+       "slug": "nanomaterials",
+       "name": "Nanomaterials",
+       "topics": [
+        "Nanoparticles and quantum dots",
+        "Carbon nanotubes and graphene",
+        "2D materials",
+        "Metamaterials"
+       ]
+      },
+      {
+       "slug": "characterisation",
+       "name": "Characterisation",
+       "topics": [
+        "Electron microscopy",
+        "Scanning probe microscopy",
+        "Spectroscopy",
+        "Diffraction"
+       ]
+      },
+      {
+       "slug": "fabrication",
+       "name": "Fabrication",
+       "topics": [
+        "Lithography",
+        "Self-assembly",
+        "DNA nanotechnology",
+        "Thin films and growth"
+       ]
+      },
+      {
+       "slug": "nanoelectronics-and-devices",
+       "name": "Nanoelectronics and devices",
+       "topics": [
+        "Nanotransistors",
+        "MEMS and NEMS",
+        "Memristors and emerging memory",
+        "Sensors"
+       ]
+      },
+      {
+       "slug": "applications",
+       "name": "Applications",
+       "topics": [
+        "Nanomedicine",
+        "Energy materials",
+        "Catalysis",
+        "Industry and safety"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

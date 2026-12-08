@@ -25,15 +25,16 @@ SITE = pathlib.Path(__file__).resolve().parent.parent
 DATA = SITE / "data"
 BASE = "https://frontierconcepts.org"
 
-FIELDS = [("ai", "Artificial intelligence", "AI"), ("robotics", "Robotics", "Robotics"), ("quantum", "Quantum computing", "Quantum"),
-          ("space", "Space exploration", "Space"), ("biotech", "Biotechnology", "Biotech"), ("neurotech", "Neurotechnology", "Neurotech"),
-          ("semiconductors", "Semiconductors", "Semiconductors"), ("energy", "Advanced energy", "Energy"), ("nanotech", "Nanotechnology", "Nanotech")]
+import sys as _sys
+_sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from fields import FIELDS, MERGE, field_of, merge_fields  # noqa: E402
+
 LABEL = {s: l for s, _, l in FIELDS}
 PEOPLE_KINDS = ["Researcher", "Builder", "Writer"]
 PEOPLE_KIND_MERGE = {"Educator": "Builder"}  # educators build the courses; one kind for people who make things
 RESEARCH_KINDS = ["Paper", "Textbook", "Lecture notes", "Essay", "Reading list", "Reference"]
 EXPLAINER_KINDS = ["Explainer", "Simulation", "Course", "Visualizer", "Collection", "Tool"]
-# Extra tabs on the Explainers page beside the nine fields.
+# Extra tabs on the Explainers page beside the fields.
 EXPLAINER_FIELDS = [("foundations", "Foundations: maths, physics, computing", "Foundations"), ("tools", "Tools for building explainers", "Tools")]
 
 META = {
@@ -67,14 +68,15 @@ def read(name: str) -> list[dict]:
 def people() -> list[dict]:
     out, rank = [], {}
     for r in read("people.csv"):
-        fields = [x for x in r["field"].split("|") if x]
+        tracks = [x for x in r["field"].split("|") if x]
+        fields = merge_fields(tracks)
         rank[fields[0]] = rank.get(fields[0], 0) + 1
         url = r["site"] or (f"https://x.com/{r['x']}" if r["x"] else r["youtube"])
         pid = f"{fields[0]}-{slug(r['name'])}"
         avatar = f"/logos/people/{pid}.jpg" if (SITE / "logos" / "people" / f"{pid}.jpg").exists() else ""
         kind = PEOPLE_KIND_MERGE.get(r["kind"], r["kind"])
         out.append({"id": pid, "name": r["name"], "kind": kind, "kinds": [kind], "role": r["role"], "org": r["org"],
-                    "field": fields[0], "fields": fields, "site": r["site"], "x": r["x"], "youtube": r["youtube"], "url": url, "domain": domain(url),
+                    "field": fields[0], "fields": fields, "track": tracks[0], "tracks": tracks, "site": r["site"], "x": r["x"], "youtube": r["youtube"], "url": url, "domain": domain(url),
                     "logo": avatar, "note": r["note"], "rank": rank[fields[0]]})
     return out
 
@@ -103,11 +105,12 @@ def explainers() -> list[dict]:
     out, rank = [], {}
     by_url, by_dom = explainer_logos()
     for r in read("explainers.csv"):
-        fields = [x for x in r["field"].split("|") if x]
+        tracks = [x for x in r["field"].split("|") if x]
+        fields = merge_fields(tracks)
         rank[fields[0]] = rank.get(fields[0], 0) + 1
         logo = by_url.get(norm_url(r["url"])) or by_dom.get(domain(r["url"]), "")
         out.append({"id": f"{fields[0]}-{slug(r['name'])[:60]}", "name": r["name"], "by": r["by"], "kind": r["kind"], "kinds": [r["kind"]],
-                    "field": fields[0], "fields": fields, "url": r["url"], "domain": domain(r["url"]), "logo": logo, "note": r["note"], "rank": rank[fields[0]]})
+                    "field": fields[0], "fields": fields, "track": tracks[0], "tracks": tracks, "url": r["url"], "domain": domain(r["url"]), "logo": logo, "note": r["note"], "rank": rank[fields[0]]})
     return out
 
 
@@ -125,10 +128,11 @@ def research() -> list[dict]:
     A mined paper that is also an editorial pick just lends it its HN numbers."""
     out, rank, seen = [], {}, {}
     for r in read("research.csv"):
-        fields = [x for x in r["field"].split("|") if x]
+        tracks = [x for x in r["field"].split("|") if x]
+        fields = merge_fields(tracks)
         rank[fields[0]] = rank.get(fields[0], 0) + 1
         item = {"id": f"{fields[0]}-{slug(r['title'])[:60]}", "name": r["title"], "authors": r["authors"], "year": int(r["year"]), "kind": r["kind"], "kinds": [r["kind"]],
-                "field": fields[0], "fields": fields, "url": r["url"], "domain": domain(r["url"]), "note": r["note"], "rank": rank[fields[0]], "source": "editorial"}
+                "field": fields[0], "fields": fields, "track": tracks[0], "tracks": tracks, "url": r["url"], "domain": domain(r["url"]), "note": r["note"], "rank": rank[fields[0]], "source": "editorial"}
         out.append(item); seen[paper_key(r["url"])] = item
     hn_path = DATA / "research_hn.csv"
     if hn_path.exists():
@@ -137,10 +141,11 @@ def research() -> list[dict]:
             k = paper_key(r["url"])
             if k in seen:
                 seen[k].update(hn); continue
-            fields = [x for x in r["field"].split("|") if x]
+            tracks = [x for x in r["field"].split("|") if x]
+            fields = merge_fields(tracks)
             rank[fields[0]] = rank.get(fields[0], 0) + 1
             item = {"id": f"{fields[0]}-hn-{slug(r['title'])[:60]}", "name": r["title"], "authors": r["authors"], "year": int(r["year"] or 0), "kind": r["kind"], "kinds": [r["kind"]],
-                    "field": fields[0], "fields": fields, "url": r["url"], "domain": domain(r["url"]), "note": r["note"], "rank": rank[fields[0]], "source": "hn", **hn}
+                    "field": fields[0], "fields": fields, "track": tracks[0], "tracks": tracks, "url": r["url"], "domain": domain(r["url"]), "note": r["note"], "rank": rank[fields[0]], "source": "hn", **hn}
             out.append(item); seen[k] = item
     return out
 
@@ -184,7 +189,7 @@ def page(section: str, items: list[dict], description: str) -> str:
 def main():
     P, R, X = people(), research(), explainers()
     lib = {"fields": [{"slug": s, "name": n, "label": l} for s, n, l in FIELDS], "kinds": {"people": PEOPLE_KINDS, "research": RESEARCH_KINDS, "explainers": EXPLAINER_KINDS},
-           "sectionFields": {"explainers": [{"slug": s, "name": n, "label": l} for s, n, l in EXPLAINER_FIELDS]},
+           "sectionFields": {"explainers": [{"slug": s, "name": n, "label": l} for s, n, l in EXPLAINER_FIELDS]}, "merge": MERGE,
            "sources": {"editorial": "Editorial picks", "hn": "Hacker News"}, "people": P, "research": R, "explainers": X}
     (DATA / "library.json").write_text(json.dumps(lib, ensure_ascii=False, indent=0))
     (DATA / "library.js").write_text("window.FC_LIBRARY = " + json.dumps(lib, ensure_ascii=False) + ";\n")

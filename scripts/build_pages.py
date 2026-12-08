@@ -107,6 +107,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, jsonld: 
 <div class="page">
 {body}
 </div>
+<script src="/js/forms.js"></script>
 </body>
 </html>
 """
@@ -175,7 +176,12 @@ def playlist_page(d: dict, videos: list[dict], all_dirs: list[dict]) -> str:
 
 
 def main():
-    data = json.loads((DATA / "videos.json").read_text())
+    import sys as _sys
+    _sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+    from fields import MERGE, merge_videos
+    data = merge_videos(json.loads((DATA / "videos.json").read_text()))
+    data["merge"] = MERGE
+    (DATA / "videos.js").write_text("window.FA_DATA = " + json.dumps(data, ensure_ascii=False) + ";\n")  # the app sees fields, not tracks
     dirs = data["directions"]
     videos = data["videos"]
     today = dt.date.today().isoformat()
@@ -257,6 +263,10 @@ def main():
     except Exception as e:  # noqa: BLE001
         print(f"guides skipped: {e}")
 
+    for old, new in MERGE.items():  # folded tracks keep their old playlist address
+        red = SITE / "p" / old / "index.html"
+        red.parent.mkdir(parents=True, exist_ok=True)
+        red.write_text(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{NAME}</title><meta name="robots" content="noindex"><link rel="canonical" href="{BASE}/p/{new}/"><meta http-equiv="refresh" content="0; url=/p/{new}/"><script>location.replace("/p/{new}/")</script></head><body><a href="/p/{new}/">Moved</a></body></html>')
     (SITE / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"  <url><loc>{u}</loc><lastmod>{today}</lastmod><changefreq>{f}</changefreq><priority>{p}</priority></url>\n" for u, f, p in urls)

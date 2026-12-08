@@ -6,9 +6,10 @@ A curated catalogue, not a search engine: the lectures and talks, interactive ex
 
 ## Status
 
-- [x] Nine fields, each with videos, explainers, programs, research and people
+- [x] Seven fields with nine tracks (energy inside semiconductors, neurotech inside biotech), each with videos, explainers, programs, research and people, and a taxonomy of subfields and topics
 - [x] Programs merged from four research passes, with delivery mode and founder-outcome ranking
-- [x] A curriculum per field in three levels, with tasks, challenges and progress kept in the browser
+- [x] A curriculum compiler per field: pick a track, level, hours a week and a style, get topics on the left and a week-by-week list of sources and tasks on the right, with progress kept in the browser
+- [x] Contribute and Join pop-ups on every page, posting to an endpoint when one is configured and opening a prefilled GitHub issue until then
 - [ ] Opportunities: jobs, paid gigs and model evals from the labs and companies at the frontier
 - [ ] A community for people working through the curricula together
 - [ ] A license and a contributing guide, so the data can be reused and corrected by others
@@ -42,9 +43,17 @@ Section pages share one navigation pattern: a `‹ Home` chip, the field tabs, a
 
 Two feeders: `scripts/mine_papers.py` pulls every Hacker News story that links to a paper host (arXiv, Nature, Science, DOI, bioRxiv, IEEE, ACM, APS and PDFs) above a points floor, assigns each to a field by title pattern, keeps the top 20 per field by points, fills authors and years from the arXiv API and Crossref, and writes `data/research_hn.csv`; the library build appends those after the editorial picks (an HN paper that is also an editorial pick just lends it its points), and the Research page gets a Source filter and an HN column linking to the discussion. `scripts/merge_x_accounts.py <export.csv>` folds an X accounts export (field, account_type, handle, name, why) into `data/people.csv`: it fills handles for people already listed and adds the rest using the hand-written profiles in the script. Both only touch the CSVs; re-run `build_library.py` after.
 
-## Field pages (curricula)
+## Fields, tracks and the taxonomy
 
-`/learn/<field>/` is a curriculum: three levels (beginner, intermediate, advanced) of five to seven steps each, written by hand in `data/curriculum.csv` (field, level, step, kind, ref, note). Kinds are watch, take, play, read, follow, apply, join and attend (each `ref` names an entry already in the catalogue, matched by name at build time, exact name first, so the link is the catalogue's) and build or challenge (a task with a deliverable; linked only when it names a catalogue entry outright, such as Tiny Tapeout or a competition). Each level runs twelve to twenty steps on one template: orientation, prerequisites, the core course, an interactive, the founding reading, someone to follow, two builds, a challenge, and for the advanced level the papers, a replication, a competition and the programs to apply to. `STEP_URLS` in the builder covers the few catalogue entries with no URL. Every curriculum ends with a Join the community button (`COMMUNITY_URL`). A level filter sits on top, and ticks are kept in the browser's localStorage per field. `scripts/build_guides.py` prints any `ref` it cannot match. The home page is a table of fields by section; each field name opens its curriculum.
+`data/taxonomy.json` is the source of truth for fields: seven top-level fields, each with one or two tracks (the original nine fields; energy now lives inside semiconductors and neurotech inside biotech), each track with subfields and topics (58 subfields, 237 topics). `scripts/fields.py` reads it and every builder imports it: catalogue tabs, playlists and the home table are per field; guides, curricula and tasks are per track. Items keep both (`field`, `fields` and `track`, `tracks`). `scripts/build_pages.py` writes `data/videos.js` as the merged view of `data/videos.json`, so run it after `fetch_videos.py`. Old addresses redirect: `/learn/energy/` to `/learn/semiconductors/#track=energy`, `/p/energy/` to `/p/semiconductors/`, and `#f=energy` or `#/p/energy` in the apps fold to the field.
+
+## Field pages (the compiler)
+
+`/learn/<field>/` compiles a plan from the catalogue. Inputs: track (where a field has two), level, hours a week and a style (balanced, theory first, hands-on); they persist per field in localStorage and in the hash. Left column: the track's subfields and topics, with how many plan items touch each; click one to focus the plan on it. Right column: the plan by week. The compiler takes the hand-written steps for that level from `data/curriculum.csv` (field is the track; `subfield` ties a step to the taxonomy; kinds: watch, take, play, read, follow, apply, join, attend, build, challenge), orders learning steps by style, interleaves tasks from `data/tasks.csv` (per track and level: exercise, project, challenge, write-up, teach, each with hours and a deliverable) every two to four items, choosing tasks whose subfield has been covered, and fills weeks greedily from `KIND_HOURS` in the builder (a 12-hour course spans weeks). Ticks are kept per field. `STEP_URLS` covers the few catalogue entries with no URL; the builder prints any `ref` it cannot match. Every page ends with the FAQ and a Join the community button; the pop-ups are `js/forms.js`.
+
+## Contribute and Join pop-ups
+
+`js/forms.js` renders both forms in the site's style from any element with `data-modal="contribute"` or `data-modal="join"`. Set `window.FC_FORMS = { endpoint: "https://..." }` before the script to POST submissions as JSON (`form`, `page` and the fields); without an endpoint a contribution opens a prefilled GitHub issue in a new tab and a join request is kept in the visitor's browser (or mailed, if `mail` is set). The Contribute chip sits in every page's navigation.
 
 ## Learn with AI (demo)
 
@@ -59,7 +68,7 @@ Responses are cached in `cache/`, so re-runs are nearly free. The default run st
 
 ## Routes
 
-- `/` site home: a node map of the nine fields and six sections drawn from `data/home.js` (counts, written by the page builder) with an expandable index · `/programs/` (`#f=<field>&fmt=<format group>&cost=free|funded|paid&q=&sort=<column>&dir=asc|desc`; `#view=ranked` for the founder-outcomes list; `/courses/` redirects here) · `/research/`, `/people/` and `/explainers/` (`#f=<field>&fmt=<kind>&q=&sort=<column>&dir=`) · `/videos/#/` videos home · `/videos/#/p/<slug>` playlist · `#/w/<id>` watch · `#/search?q=` · `#/builders` · `#/hn` · `#/history` · `#/about` · `/learnwithai/` demo (`#/home` · `#/discover` · `#/new` · `#/p/<id>` · `#/p/<id>/i/<item>` · `#/calendar` · `#/library` · `#/tasks`)
+- `/` site home: a table of the seven fields by section drawn from `data/home.js` (counts, written by the page builder) with an expandable index · `/programs/` (`#f=<field>&fmt=<format group>&cost=free|funded|paid&q=&sort=<column>&dir=asc|desc`; `#view=ranked` for the founder-outcomes list; `/courses/` redirects here) · `/research/`, `/people/` and `/explainers/` (`#f=<field>&fmt=<kind>&q=&sort=<column>&dir=`) · `/videos/#/` videos home · `/videos/#/p/<slug>` playlist · `#/w/<id>` watch · `#/search?q=` · `#/builders` · `#/hn` · `#/history` · `#/about` · `/learnwithai/` demo (`#/home` · `#/discover` · `#/new` · `#/p/<id>` · `#/p/<id>/i/<item>` · `#/calendar` · `#/library` · `#/tasks`)
 - `/videos/#/tv?p=<slug>` TV mode: arrows next/previous, Space pause, S shuffle, F full screen, M mute, 0–9 switch playlist, Esc exit.
 
 ## Deploying

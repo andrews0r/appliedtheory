@@ -1,0 +1,109 @@
+track,level,n,kind,subfield,title,hours,deliverable
+ai,beginner,1,exercise,mathematical-foundations,Gradient by hand,2,"Differentiate a two-layer network's loss by hand, then check it numerically."
+ai,beginner,2,exercise,classical-machine-learning,Overfit on purpose,2,Fit a polynomial of rising degree to 20 points; plot train and test error and mark where it turns.
+ai,beginner,3,project,deep-learning,A classifier for something you care about,6,"A dataset you collect or pick, a trained model, and a one-page write-up with a confusion matrix."
+ai,beginner,4,writeup,transformers-and-language-models,Explain attention to a friend,2,One page with one diagram; no equations until the last paragraph.
+ai,intermediate,5,exercise,deep-learning,Reproduce a training curve,3,Match a published small-model result to within 5%; log every run.
+ai,intermediate,6,project,transformers-and-language-models,A retrieval-augmented assistant over your own notes,8,"Embeddings, retrieval, generation; an eval set of 30 questions with scores."
+ai,intermediate,7,challenge,computer-vision-and-generative-models,Train a tiny diffusion model,10,On MNIST or CIFAR-10; show samples at each epoch and the loss curve.
+ai,intermediate,8,teach,ml-systems-and-engineering,Run your model as a service,4,An endpoint with latency and cost per request measured; a README someone else can follow.
+ai,advanced,9,project,reinforcement-learning,PPO from scratch,12,Solve two Gym environments; match the Spinning Up reference curves.
+ai,advanced,10,challenge,interpretability-and-safety,Find and ablate a feature,10,"Train a sparse autoencoder on a small model; show one feature, ablate it, and report the behaviour change."
+ai,advanced,11,writeup,transformers-and-language-models,Scaling-law estimate for a budget,4,"Given 10^19 FLOPs, size the model and data per Chinchilla; defend the choice in two pages."
+ai,advanced,12,teach,deep-learning,Give a reading-group talk on one paper,4,"Twenty minutes, slides, and the questions you could not answer written down."
+robotics,beginner,1,exercise,mathematics-of-motion,Rotation matrices by hand,2,Compose three rotations; verify orthogonality and show the gimbal-lock case numerically.
+robotics,beginner,2,project,control,Balance a cart-pole in simulation,5,A PID or LQR controller in Gym or MuJoCo; a plot of angle against time.
+robotics,beginner,3,exercise,perception-and-estimation,"Noise in, estimate out",2,"Add Gaussian noise to a synthetic trajectory and recover it with a moving average, then a Kalman filter; compare errors."
+robotics,beginner,4,writeup,software-and-hardware,Spec a $300 robot,2,"Parts list, what each part limits, and what you would learn building it."
+robotics,intermediate,5,project,planning,RRT* in a maze,6,"Implement it, animate the tree, and compare path length with A* on a grid."
+robotics,intermediate,6,project,perception-and-estimation,EKF-SLAM on a public dataset,8,Landmarks and pose over time; error against ground truth.
+robotics,intermediate,7,challenge,manipulation-and-locomotion,Grasp ten objects in simulation,10,A grasp planner in MuJoCo or Drake; success rate per object and the failure modes.
+robotics,intermediate,8,teach,software-and-hardware,A ROS 2 package someone else can run,4,"Publisher, subscriber, launch file, README; tested on a clean machine."
+robotics,advanced,9,project,robot-learning,Behaviour cloning on ALOHA sim,12,Train on the provided demos; report success rate and the effect of demo count.
+robotics,advanced,10,challenge,robot-learning,Sim-to-real on one task,15,"Train in simulation, run on any real hardware you can reach, and document the gap."
+robotics,advanced,11,writeup,robot-learning,Review three VLA papers,4,"What each claims, what each measured, and what you would test next."
+robotics,advanced,12,teach,control,Teach MPC in 20 minutes,4,"One worked example, one live demo, one failure case."
+quantum,beginner,1,exercise,mathematics,Matrix mechanics,2,Show the Pauli matrices anticommute; compute the eigenstates of Hadamard.
+quantum,beginner,2,exercise,qubits-and-circuits,Entanglement by measurement,2,Measure a Bell pair in three bases on a simulator; tabulate correlations.
+quantum,beginner,3,project,programming-and-tools,Your first ten circuits,4,"Ten circuits from one gate to teleportation, each with a one-line explanation of the state."
+quantum,beginner,4,writeup,qubits-and-circuits,Explain superposition without the word,2,"One page, one diagram, no mysticism."
+quantum,intermediate,5,project,algorithms,Grover with an oracle you design,6,A 4-qubit search for a chosen marked state; plot success probability against iterations.
+quantum,intermediate,6,exercise,noise-and-error-correction,Mitigate it,3,Run a circuit with and without zero-noise extrapolation on real hardware; report the difference.
+quantum,intermediate,7,challenge,algorithms,VQE for H2 end to end,10,"Hamiltonian, ansatz, optimiser, and the dissociation curve against the exact answer."
+quantum,intermediate,8,teach,hardware,Compare two qubit platforms,4,"Superconducting against trapped ion: coherence, gate time, connectivity, with sources."
+quantum,advanced,9,project,noise-and-error-correction,A surface-code decoder,12,Minimum-weight matching on a distance-3 code; logical error against physical error.
+quantum,advanced,10,challenge,algorithms,Shor for 15 and 21,10,"Modular exponentiation circuits, the QFT, and a note on why 21 is harder."
+quantum,advanced,11,writeup,hardware,Read a hardware paper properly,4,"One recent result: what was measured, with what error bars, and what it does not show."
+quantum,advanced,12,teach,algorithms,Present an algorithm to non-physicists,4,Fifteen minutes; the audience should be able to say what the speedup is and is not.
+space,beginner,1,exercise,orbital-mechanics,Orbital period from first principles,2,"Derive it, compute it for the ISS and GEO, and check against published values."
+space,beginner,2,project,orbital-mechanics,Launch window to Mars,4,Hohmann delta-v and synodic period; a plot of the next five windows.
+space,beginner,3,exercise,propulsion,Stage a rocket,2,Use the rocket equation to show why two stages beat one for a given payload.
+space,beginner,4,writeup,mission-design-and-operations,Mission in one page,2,Pick a real mission; write its concept of operations from launch to end of life.
+space,intermediate,5,project,orbital-mechanics,Propagate and plot,6,A numerical propagator with J2; ground tracks for three satellites over a day.
+space,intermediate,6,project,spacecraft-systems,A power budget that closes,5,"Solar array, battery and loads for a 3U CubeSat over one orbit, eclipse included."
+space,intermediate,7,challenge,spacecraft-systems,A link budget for your CubeSat,8,"Frequency, antennas, path loss, margin; what data rate you actually get."
+space,intermediate,8,teach,propulsion,Explain how an engine starts,3,Pick one engine; the ignition sequence and what can go wrong at each step.
+space,advanced,9,project,mission-design-and-operations,Flight software for attitude control,12,Detumble and pointing in simulation; test cases and telemetry plots.
+space,advanced,10,challenge,building-and-launching,A full CubeSat proposal,15,"Science goal, requirements, budgets, schedule and risk register, as if applying for a launch slot."
+space,advanced,11,writeup,building-and-launching,What full reuse changes,4,Cost per kilogram today and in a reusable world; which missions become possible.
+space,advanced,12,teach,science-and-observation,Teach one instrument,4,"How it works, what it measures, one published result it produced."
+biotech,beginner,1,exercise,molecular-and-cell-biology,"Central dogma, with numbers",2,"How many bases, how fast, how many errors; sourced estimates."
+biotech,beginner,2,project,protein-science,Explore one protein,4,"Structure, function, mutations, diseases; a two-page profile with figures from Mol*."
+biotech,beginner,3,exercise,computational-biology,"Rosalind, twenty problems",4,Clean Python solutions with tests.
+biotech,beginner,4,writeup,gene-editing-and-synthetic-biology,CRISPR in plain words,2,"One page: what it cuts, how it finds the place, what repairs it."
+biotech,intermediate,5,project,gene-editing-and-synthetic-biology,Design an edit,5,"Target, guide, off-target check, repair template, and the experiment that would confirm it."
+biotech,intermediate,6,project,computational-biology,A variant-calling pipeline,8,From reads to variants on a public sample; a README and the known-truth comparison.
+biotech,intermediate,7,challenge,gene-editing-and-synthetic-biology,Model and tune a genetic circuit,8,The repressilator or a toggle switch; parameter sweeps and the regime where it works.
+biotech,intermediate,8,teach,lab-methods,Write a protocol someone can follow,3,"One wet-lab method, step by step, with the controls and the common failures."
+biotech,advanced,9,project,protein-science,Design a binder,12,RFdiffusion plus AlphaFold scoring; a ranked list and the filters used.
+biotech,advanced,10,challenge,computational-biology,Single-cell analysis end to end,12,"A public dataset: QC, clustering, annotation, one biological claim with evidence."
+biotech,advanced,11,writeup,translation,Tear down a therapy,4,"Mechanism, trial data, failure risks, for one approved or late-stage product."
+biotech,advanced,12,teach,protein-science,Present AlphaFold to biologists,4,"What it predicts well, where it fails, how to read a pLDDT."
+neurotech,beginner,1,exercise,neuroscience-foundations,Count the brain,2,"Neurons, synapses, energy, speed; sourced orders of magnitude."
+neurotech,beginner,2,project,computational-neuroscience,Hodgkin-Huxley you can poke,4,A simulator with sliders for conductances; show what each one does to the spike.
+neurotech,beginner,3,exercise,recording-and-stimulation,Read an EEG,2,"A public recording: find alpha, blink artefacts and line noise."
+neurotech,beginner,4,writeup,brain-computer-interfaces,"How a BCI works, in one page",2,"Signal, features, decoder, feedback; one diagram."
+neurotech,intermediate,5,project,brain-computer-interfaces,Motor imagery classifier,6,"A public dataset, a CSP plus LDA pipeline, cross-validated accuracy."
+neurotech,intermediate,6,project,computational-neuroscience,A spiking network that learns,6,STDP on a small network; show what it learns from a patterned input.
+neurotech,intermediate,7,challenge,recording-and-stimulation,Record yourself,8,OpenBCI or any consumer EEG; a clean 10-minute recording and an analysis of what you saw.
+neurotech,intermediate,8,teach,neuroscience-foundations,Teach one circuit,3,"Pick a circuit; its anatomy, its function, one experiment that proved it."
+neurotech,advanced,9,project,brain-computer-interfaces,A speech or cursor decoder,12,On a public intracortical dataset; decoding accuracy and the latency budget.
+neurotech,advanced,10,challenge,brain-computer-interfaces,Close the loop,12,Real-time feedback from a live signal; measure latency and show learning across sessions.
+neurotech,advanced,11,writeup,devices-and-translation,Compare three implant programmes,4,"Channels, bandwidth, surgery, patients, published results; with sources."
+neurotech,advanced,12,teach,connectomics-and-data,Explain a connectome,4,"What was mapped, at what resolution, and what we now know that we did not."
+semiconductors,beginner,1,exercise,digital-design,Minimise a circuit,2,Karnaugh maps on four functions; verify in a simulator.
+semiconductors,beginner,2,project,digital-design,A working ALU,5,"Add, subtract, AND, OR, compare; tested with a truth table."
+semiconductors,beginner,3,exercise,device-physics,Plot a transistor,2,I-V curves from the square-law model; show where the model breaks.
+semiconductors,beginner,4,writeup,manufacturing,"How a chip is made, in one page",2,"From sand to packaged part, with one number per step."
+semiconductors,intermediate,5,project,computer-architecture,A five-stage pipeline,8,In Verilog; hazards handled; a benchmark program running.
+semiconductors,intermediate,6,project,physical-design-and-eda,RTL to GDS,6,Run OpenLane on your design; read the timing and area reports and improve one number.
+semiconductors,intermediate,7,challenge,physical-design-and-eda,Submit to Tiny Tapeout,10,"A design, its tests, and the submission; write up what you expect to measure."
+semiconductors,intermediate,8,teach,circuits,Explain setup and hold,3,With a diagram and a case where a real design failed.
+semiconductors,advanced,9,project,computer-architecture,A cache simulator,10,Trace-driven; hit rates for three policies on two benchmarks.
+semiconductors,advanced,10,challenge,circuits,An analog block,12,"An op-amp or a bandgap in a simulator; gain, bandwidth, PVT corners."
+semiconductors,advanced,11,writeup,manufacturing,"EUV, with the numbers",4,"Wavelength, source power, throughput, cost per wafer, and why High-NA."
+semiconductors,advanced,12,teach,computer-architecture,Teach one microarchitecture,4,"Pick a real core; its pipeline, its branch predictor, its known weaknesses."
+energy,beginner,1,exercise,energy-fundamentals,A day in kilowatt-hours,2,"Your own use, by category, with one measured number."
+energy,beginner,2,project,solar-and-wind,Size a rooftop array,4,"Irradiance data, panel efficiency, roof area; annual output and payback."
+energy,beginner,3,exercise,storage-and-grids,A week of grid data,3,Download real demand and generation; plot it and find the hardest hour.
+energy,beginner,4,writeup,systems-and-policy,Two pages on one country,2,"Its energy mix, its trend, its hardest problem."
+energy,intermediate,5,project,storage-and-grids,Dispatch a small grid,8,"Hourly, one year, solar, wind, gas and storage; the cheapest mix that keeps the lights on."
+energy,intermediate,6,project,solar-and-wind,Shockley-Queisser from the spectrum,4,Numerical integration over AM1.5; efficiency against band gap.
+energy,intermediate,7,challenge,fusion,Confine a plasma,6,In a simulator; find the operating point and explain each instability you hit.
+energy,intermediate,8,teach,nuclear-fission,Explain a reactor type,3,"PWR, SMR or molten salt: how it works, what it costs, what limits it."
+energy,advanced,9,project,fusion,The triple product chart,8,Historical machines plotted; SPARC and ITER placed with sources.
+energy,advanced,10,challenge,systems-and-policy,A firm clean gigawatt,12,"For your region: portfolio, cost, reliability, with an open model."
+energy,advanced,11,writeup,storage-and-grids,"Long-duration storage, honestly",4,"Three technologies: cost per kWh, round-trip efficiency, readiness."
+energy,advanced,12,teach,fusion,Teach Lawson in 20 minutes,4,Derive the criterion; show where today's machines sit.
+nanotech,beginner,1,exercise,foundations,Where the surface wins,2,Surface-to-volume from a metre to a nanometre; name three consequences.
+nanotech,beginner,2,project,nanomaterials,A material profile,4,"One nanomaterial: structure, properties, synthesis, a product that uses it."
+nanotech,beginner,3,exercise,characterisation,Read a micrograph,2,Three published images; identify the technique and what each shows.
+nanotech,beginner,4,writeup,foundations,"Quantum confinement, plainly",2,"Why a smaller quantum dot is bluer, in one page."
+nanotech,intermediate,5,project,nanoelectronics-and-devices,Simulate a nanotransistor,6,On nanoHUB; I-V curves against gate length.
+nanotech,intermediate,6,project,fabrication,Design a DNA origami,6,"In caDNAno; the shape, the staples, the folding conditions."
+nanotech,intermediate,7,challenge,nanomaterials,Make and image graphene,8,"Scotch tape and a microscope, or a documented attempt with what went wrong."
+nanotech,intermediate,8,teach,characterisation,Teach one microscope,3,"AFM, STM or TEM: how it works, resolution, one famous image."
+nanotech,advanced,9,project,nanoelectronics-and-devices,A MEMS cantilever model,10,Resonance against geometry; compare with a published device.
+nanotech,advanced,10,challenge,applications,From paper to product,12,Trace one nanomaterial from first paper to shipping product; what made the difference.
+nanotech,advanced,11,writeup,fabrication,"Self-assembly, with limits",4,"Three systems: what assembles, what fails, yield."
+nanotech,advanced,12,teach,nanomaterials,Present 2D materials,4,"Beyond graphene: three materials, their properties, their status."

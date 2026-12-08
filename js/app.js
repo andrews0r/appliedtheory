@@ -6,7 +6,7 @@
 
   const DATA = window.FA_DATA || { directions: [], videos: [], generated: null };
   // Label for the videos taken from the leading companies' own channels.
-  // Playlists that are tabs of their own rather than one of the nine directions.
+  // Playlists that are tabs of their own rather than one of the fields.
   const SPECIAL = new Set(['startup', 'theory']);
   const BUILDERS = { nav: 'Builders', title: 'From the builders', chip: 'Builders', unit: 'builder explainers' };
   const PROV = window.FA_PROVIDERS || {};
@@ -34,7 +34,8 @@
   const ICON_INFO = 'M11 17h2v-6h-2v6zm1-15a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16zM11 9h2V7h-2v2z';
   const ICON_HISTORY = 'M13 3a9 9 0 0 0-9 9H1l3.9 3.9L8.8 12H6a7 7 0 1 1 7 7 7 7 0 0 1-4.9-2l-1.4 1.4A9 9 0 1 0 13 3zm-1 5v5l4.3 2.5.7-1.2-3.5-2.1V8H12z';
   const svg = (d, size = 22) => `<svg viewBox="0 0 24 24" width="${size}" height="${size}" aria-hidden="true"><path d="${d}" fill="currentColor"/></svg>`;
-  const dirOf = (slug) => DATA.directions.find((d) => d.slug === slug);
+  const MERGE = DATA.merge || {};
+  const dirOf = (slug) => DATA.directions.find((d) => d.slug === (MERGE[slug] || slug));
   const dirColor = (slug) => (DIR[slug] || {}).color || '#e53935';
   const dirIcon = (slug, size) => svg((DIR[slug] || {}).icon || ICON_HOME, size);
 
@@ -109,6 +110,7 @@
     html += '</div><div class="tabs-row secondary"><span class="tabs-label">Playlists</span>';
     for (const d of DATA.directions) if (SPECIAL.has(d.slug)) html += tab(`#/p/${d.slug}`, d.label, d.slug);
     html += tab('#/hn', 'HN favorites', 'hn') + tab('#/builders', BUILDERS.nav, 'leaders') + tab('#/history', 'History', 'history');
+    html += '<a class="chip contribute" href="#" data-modal="contribute">Contribute</a>';
     html += '</div>';
     tabsEl.innerHTML = html;
   }
@@ -393,7 +395,7 @@
       </table>
       <h2>Tabs</h2>
       <ul>
-        <li><b>Playlists</b> for each of the nine directions, sortable by views or date and filterable by organization.</li>
+        <li><b>Playlists</b> for each of the seven fields, sortable by views or date and filterable by organization.</li>
         <li><b>${esc(BUILDERS.nav)}</b>: explainers and technical updates from the leading companies' own channels.</li>
         <li><b>HN favorites</b>: videos Hacker News has linked again and again over the years.</li>
         <li><b>Start a Company</b>: hand-picked founder stories, podcasts and interviews where company building meets the frontier.</li>
@@ -603,6 +605,8 @@
       return;
     }
     tvExit();
+    if (parts[1] && MERGE[parts[1]]) { location.replace('#/' + head + '/' + MERGE[parts[1]] + (location.hash.includes('?') ? location.hash.slice(location.hash.indexOf('?')) : '')); return; }
+    if (params.get('p') && MERGE[params.get('p')]) { params.set('p', MERGE[params.get('p')]); location.replace(location.hash.split('?')[0] + '?' + params.toString()); return; }
     let html = '';
     let active = 'home';
     document.title = 'Frontier Concepts';
