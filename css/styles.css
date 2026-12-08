@@ -512,6 +512,9 @@ body.fm-open { overflow: hidden; }
 
 /* --------------------------------------------------------------- compiler */
 .cp-tracks { padding: 0 0 14px; gap: 2px; }
+.cp-intro { background: var(--bg-elev); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 20px; margin: 6px 0 18px; }
+.cp-intro .lab { margin: 0 0 6px; font-family: var(--mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+.cp-intro p:last-child { margin: 0; font-size: 15px; line-height: 1.6; color: var(--ink); max-width: 72ch; }
 .cp-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px 20px; flex-wrap: wrap; padding: 6px 0; margin: 10px 0 0; border-top: 1px solid var(--ink); }
 .cp-levels, .cp-style { padding: 0; gap: 2px; overflow: visible; }
 .cp-levels .chip.small, .cp-style .chip.small { height: 30px; font-size: 12px; }

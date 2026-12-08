@@ -33,7 +33,7 @@ NAME = "Frontier Concepts"
 FIELD_GUIDE = {
     "ai": {
         "q": "How do I learn AI and machine learning?",
-        "intro": "AI is the most crowded field to learn and the easiest one to waste time in. The plan below cuts it to the sources that teach: one canonical text, one code-first course that has you training models in the first week, the founding papers, and the talks from the labs building frontier models.",
+        "intro": "AI is machine learning at scale: models that learn from data instead of being programmed. The fundamentals are linear algebra and probability, neural networks and how they are trained, and the transformer that today's language models are built on. Everything else in the field is built from those.",
         "start": "Pick a level and the hours you have, then compile. Beginner builds a network by hand with Karpathy and ships one classifier; intermediate is fast.ai, the transformer paper and a fine-tuned model of your own; advanced is reinforcement learning, scaling laws and interpretability, ending in a replication and an application to a research programme.",
         "faq": [
             ("Do I need a degree to work in AI?", "No for engineering roles, usually yes for research roles at frontier labs, where a PhD or a research fellowship (Anthropic Fellows, Google PhD Fellowship, NVIDIA Graduate Fellowship) is the common route."),
@@ -43,7 +43,7 @@ FIELD_GUIDE = {
     },
     "robotics": {
         "q": "How do I get into robotics?",
-        "intro": "Robotics rewards people who can do both the mathematics of motion and the engineering of real hardware. The field still runs on a few canonical university courses, and the best of them are free, so the plan below is built around them.",
+        "intro": "Robotics is making machines move and act in the physical world. The fundamentals are the mathematics of motion, feedback control, sensing under noise, and planning. Learning is now entering the loop, but it sits on top of those, not in place of them.",
         "start": "Pick a level and the hours you have, then compile. Beginner is kinematics, feedback and a simulated robot you drive; intermediate is Tedrake's courses, SLAM, planning and a pick-and-place that works; advanced is robot learning from ACT to π0, a policy you train yourself, and the research summers that lead into the field.",
         "faq": [
             ("Should I learn ROS first?", "Learn the fundamentals (kinematics, dynamics, control) first; ROS is tooling and is fastest to pick up once you have a robot or simulator to point it at."),
@@ -53,7 +53,7 @@ FIELD_GUIDE = {
     },
     "quantum": {
         "q": "How do I learn quantum computing?",
-        "intro": "Quantum computing has an unusually clear curriculum: linear algebra, the qubit and gate model, a few canonical algorithms, then error correction and hardware. Most of the best material comes from the companies building the machines, and it is free.",
+        "intro": "Quantum computing uses qubits, which can be in superposition and entangled, to run algorithms that classical computers cannot run efficiently. The fundamentals are linear algebra, the gate model, a handful of algorithms, and error correction. The machines are real but small; the field is about making them larger.",
         "start": "Pick a level and the hours you have, then compile. Beginner is qubits, Bell states and a first algorithm on a simulator; intermediate is Qiskit on real hardware, Nielsen and Chuang, and a VQE you run; advanced is Preskill's notes, surface codes with a decoder you write, and the way into a lab.",
         "faq": [
             ("Do I need a physics degree?", "Not to start: linear algebra and a willingness to work in the Dirac notation are enough for the gate model. Hardware research is where the physics PhD becomes necessary."),
@@ -63,7 +63,7 @@ FIELD_GUIDE = {
     },
     "space": {
         "q": "How do I get into space exploration and aerospace?",
-        "intro": "Spaceflight is engineering under constraints: orbital mechanics, propulsion, structures and systems. The field has unusually good public lectures because NASA, ESA and the universities publish nearly everything, and the plan below leans on them.",
+        "intro": "Spaceflight is engineering under the hardest constraints: mass, heat, radiation and no second chances. The fundamentals are orbital mechanics, propulsion, spacecraft systems and the discipline of mission design. Nearly all of it is public, because the agencies and universities publish.",
         "start": "Pick a level and the hours you have, then compile. Beginner is orbits by intuition, a Hohmann transfer by hand and a launch to orbit in Kerbal; intermediate is astrodynamics, propulsion and budgets that close; advanced is systems engineering, a CubeSat proposal and the internships and fellowships that take you in.",
         "faq": [
             ("What degree do space companies hire from?", "Aerospace, mechanical and electrical engineering, plus computer science for flight software; Stanford Aero/Astro, Purdue, Michigan, Colorado Boulder and Caltech appear most often."),
@@ -73,7 +73,7 @@ FIELD_GUIDE = {
     },
     "biotech": {
         "q": "How do I learn biotechnology and synthetic biology?",
-        "intro": "Biotechnology is the field where the textbooks are thick and the tools move fast. The plan below pairs the cell and the molecule with the methods that changed them, CRISPR and protein design, and puts real sequences and structures in your hands early.",
+        "intro": "Biotechnology is engineering with living systems. The fundamentals are the cell and the molecule, the lab methods that read and write DNA, and the computation that makes sense of the data. Gene editing and protein design are where the field is moving fastest.",
         "start": "Pick a level and the hours you have, then compile. Beginner is the cell, CRISPR explained, a protein annotated and twenty Rosalind problems; intermediate is bioinformatics, wet-lab methods, an edit designed and a circuit modelled; advanced is protein design from the papers, single-cell data end to end, and the research summer.",
         "faq": [
             ("Can I work in biotech without a PhD?", "Yes in engineering, data and manufacturing roles; discovery research still expects a PhD, which is why fellowships and research training programs matter here."),
@@ -83,7 +83,7 @@ FIELD_GUIDE = {
     },
     "neurotech": {
         "q": "How do I get into neurotechnology and brain-computer interfaces?",
-        "intro": "Neurotech sits between neuroscience, electrical engineering and machine learning. A foundation in neural computation plus hands-on signal work gets you further than any one of them alone, and the plan below alternates the two.",
+        "intro": "Neurotechnology is reading from and writing to the nervous system. The fundamentals are how neurons compute, how their signals are recorded and stimulated, and how those signals are decoded. Brain-computer interfaces are the field's frontier, and they now work in people.",
         "start": "Pick a level and the hours you have, then compile. Beginner is the brain, neurons you simulate and an EEG you read; intermediate is neural computation, recording methods and a decoder you build; advanced is implants in people, a closed loop on live signal, and the way into a lab or a company.",
         "faq": [
             ("What background do BCI companies want?", "Electrical or biomedical engineering, neuroscience with programming, or machine learning with signal processing; Neuralink, Synchron and Paradromics hire across all three."),
@@ -93,7 +93,7 @@ FIELD_GUIDE = {
     },
     "semiconductors": {
         "q": "How do I learn chip design and semiconductors?",
-        "intro": "Semiconductors reward patience: device physics, digital design, then the tools. The open-source toolchain has made it possible to tape out a real chip from a laptop, which was not true five years ago, and the plan below ends there.",
+        "intro": "Semiconductors are the devices and circuits that every computer is made of. The fundamentals are the transistor and its physics, digital design, computer architecture, and the tools that turn a design into silicon. With open-source tools you can now tape out a real chip.",
         "start": "Pick a level and the hours you have, then compile. Beginner is gates to a CPU you build and the transistor from its inventors; intermediate is device physics, Verilog until fluent, a pipelined core and a Tiny Tapeout submission; advanced is architecture, scaling, fabs and analog, with the REU and the industry route at the end.",
         "faq": [
             ("Can I really make my own chip?", "Yes: Tiny Tapeout puts your design on a shared wafer for a few hundred dollars using the open SkyWater process and the OpenROAD tools."),
@@ -103,7 +103,7 @@ FIELD_GUIDE = {
     },
     "energy": {
         "q": "How do I get into advanced energy and fusion?",
-        "intro": "Advanced energy covers fusion, fission, storage and the grid, and it is unusual in how much of the serious material comes from national labs and a handful of companies. The field is hiring engineers faster than it can train them, and the plan below starts with numbers.",
+        "intro": "Advanced energy is the engineering of generation, storage and the grid, from solar and batteries to fission and fusion. The fundamentals are the numbers: units, efficiency limits, costs and the behaviour of a grid over a year. Fusion is the long bet; storage and the grid are the near one.",
         "start": "Pick a level and the hours you have, then compile. Beginner is MacKay's numbers, a rooftop array sized and a week of grid data; intermediate is sustainable energy and fission from MIT, the Shockley-Queisser limit computed and a grid dispatched for a year; advanced is fusion engineering, storage at scale, a firm clean portfolio and the fellowships.",
         "faq": [
             ("Is fusion a realistic career now?", "Yes: Commonwealth Fusion Systems, Helion, TAE and the public ITER and SPARC programs are hiring across plasma physics, magnets, materials and controls."),
@@ -113,7 +113,7 @@ FIELD_GUIDE = {
     },
     "nanotech": {
         "q": "How do I learn nanotechnology and nanofabrication?",
-        "intro": "Nanotechnology is materials science at the scale where surfaces win and quantum effects appear. The plan below moves from Feynman's talk to the microscopes that see atoms and the fabrication that builds with them.",
+        "intro": "Nanotechnology is materials and devices at the scale where surfaces dominate and quantum effects appear. The fundamentals are solid-state chemistry, the microscopes that see atoms, and the fabrication that builds with them. Graphene, quantum dots and DNA origami are its signature results.",
         "start": "Pick a level and the hours you have, then compile. Beginner is Feynman, solid-state chemistry and a crystal you build; intermediate is nanoelectronics, microscopy, carbon and a DNA origami designed; advanced is DNA nanotechnology, devices modelled, one material traced from paper to product, and the research summer.",
         "faq": [
             ("How do I get access to a cleanroom?", "Through university user facilities in the NNCI network, which take external users, and through programs like Penn State's NACK network and MIT.nano."),
@@ -317,7 +317,7 @@ function compile(){var t=track(),units=(t.units[S.level]||[]),budget=S.hours,cum
   var all=learn.concat(reads,tasks),hrs=all.reduce(function(a,i){return a+i.h},0);var w0=Math.floor(cum/budget)+1;cum+=hrs;var w1=Math.max(w0,Math.ceil(cum/budget));
   out.push({u:u,learn:learn,reads:reads,tasks:tasks,hrs:hrs,w0:w0,w1:w1,ids:all.map(function(i){return i.id})})});
  return{rows:out,hours:cum}}
-function controls(){var t=track();$('[data-h1]').textContent=t.q;$('[data-intro]').textContent=t.intro;$('[data-start]').textContent=t.start;document.title=t.q+' · Frontier Concepts';
+function controls(){var t=track();$('[data-h1]').textContent=t.name;$('[data-intro]').textContent=t.intro;document.title=t.q+' · Frontier Concepts';
  document.querySelectorAll('[data-track]').forEach(function(c){c.classList.toggle('active',c.getAttribute('data-track')===S.track)});
  document.querySelectorAll('[data-level]').forEach(function(c){c.classList.toggle('active',c.getAttribute('data-level')===S.level)});
  document.querySelectorAll('[data-style]').forEach(function(c){c.classList.toggle('active',c.getAttribute('data-style')===S.style)});
@@ -357,8 +357,7 @@ def compiler_page(field, tracks_payload):
     return f"""
       {'<nav class="chips cp-tracks" aria-label="Track">' + tchips + '</nav>' if len(tracks_payload) > 1 else ''}
       <h1 data-h1></h1>
-      <p class="lede" data-intro></p>
-      <p class="cur-start"><b>How this works.</b> <span data-start></span></p>
+      <div class="cp-intro"><p class="lab">Introduction</p><p data-intro></p></div>
       <div class="cp-bar">
         <nav class="chips cp-levels" aria-label="Level">{lchips}</nav>
         <div class="cp-opts">
