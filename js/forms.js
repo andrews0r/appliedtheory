@@ -1,4 +1,4 @@
-/* Contribute and Join pop-ups. Any element with data-modal="contribute" or data-modal="join" opens one.
+/* Contribute, Join and Waitlist pop-ups. Any element with data-modal="contribute", "join" or "waitlist" opens one.
    Submission: POST JSON to window.FC_FORMS.endpoint when set; until then a prefilled GitHub issue opens
    in a new tab (contribute) or the message goes by mail (join), so nothing is lost before a backend exists. */
 (function () {
@@ -45,6 +45,25 @@
       fallback: function (d) {
         if (!CFG.mail) { try { var all = JSON.parse(localStorage.getItem('fc-join') || '[]'); all.push(Object.assign({ at: new Date().toISOString() }, d)); localStorage.setItem('fc-join', JSON.stringify(all)); } catch (e) {} return 'Thank you. Your details are saved in this browser until sign-ups open; the community link on X has the news.'; }
         location.href = 'mailto:' + CFG.mail + '?subject=' + encodeURIComponent('Join: ' + (d.field || '') + ' ' + (d.level || '')) + '&body=' + encodeURIComponent(Object.keys(d).map(function (k) { return k + ': ' + d[k]; }).join('\n'));
+        return 'Thank you. Your mail app opened with the details.';
+      }
+    },
+    waitlist: {
+      title: 'Opportunities',
+      lede: 'Jobs, paid challenges and model evals from the labs and companies at the frontier, matched to what you have learned here. It is in the works. Leave your details and you will be first to try it.',
+      body: function () {
+        return '<div class="fm-row"><label>What you are after<span class="fm-chips" data-pick="want">' +
+          [['jobs', 'Jobs'], ['challenges', 'Paid challenges'], ['evals', 'Evals'], ['all', 'All of it']].map(function (o, i) { return '<a class="chip small' + (i === 3 ? ' active' : '') + '" href="#" data-v="' + o[0] + '">' + o[1] + '</a>'; }).join('') + '</span><input type="hidden" name="want" value="all"></label></div>' +
+          '<div class="fm-row fm-2"><label>Field' + sel('field', FIELDS, pageField) + '</label>' +
+          '<label>Level' + sel('level', [['beginner', 'Beginner'], ['intermediate', 'Intermediate'], ['advanced', 'Advanced']], 'intermediate') + '</label></div>' +
+          '<div class="fm-row fm-2"><label>Your name<input type="text" name="name" autocomplete="name" required></label><label>Email<input type="email" name="email" autocomplete="email" required></label></div>' +
+          '<div class="fm-row fm-2"><label>X or LinkedIn<input type="text" name="handle" placeholder="Optional" autocomplete="off"></label><label>Portfolio or GitHub<input type="url" name="url" placeholder="Optional, https://" autocomplete="off"></label></div>';
+      },
+      submit: 'Join the waitlist',
+      done: 'Thank you. You are on the list; you will hear from me when the first opportunities go out.',
+      fallback: function (d) {
+        if (!CFG.mail) { try { var all = JSON.parse(localStorage.getItem('fc-waitlist') || '[]'); all.push(Object.assign({ at: new Date().toISOString() }, d)); localStorage.setItem('fc-waitlist', JSON.stringify(all)); } catch (e) {} return 'Thank you. Your details are saved in this browser until the list opens; the community link on X has the news.'; }
+        location.href = 'mailto:' + CFG.mail + '?subject=' + encodeURIComponent('Waitlist: ' + (d.want || '') + ' ' + (d.field || '')) + '&body=' + encodeURIComponent(Object.keys(d).map(function (k) { return k + ': ' + d[k]; }).join('\n'));
         return 'Thank you. Your mail app opened with the details.';
       }
     }
