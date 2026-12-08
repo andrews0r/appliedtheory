@@ -484,6 +484,21 @@ REDIRECT = """<!doctype html><html lang="en"><head><meta charset="utf-8"><title>
 
 
 
+def load_excluded():
+    """data/programs_exclude.csv (name, provider, reason): entries dropped from every list at build time."""
+    import csv as _csv
+    path = DATA / "programs_exclude.csv"
+    out = set()
+    if path.exists():
+        for r in _csv.DictReader(path.open(encoding="utf-8")):
+            out.add((r["name"].strip().lower(), (r["provider"] or "").strip().lower()))
+    return out
+
+
+def is_excluded(it, excluded):
+    return (it["name"].strip().lower(), (it.get("provider") or "").strip().lower()) in excluded
+
+
 def load_url_overrides(name="url_overrides.csv"):
     """(kind, name, provider) -> URL. url_overrides.csv is written by scripts/fix_links.py (search-resolved, applied
     only where an entry's own URL is missing, a bare domain or dead); url_manual.csv is hand-checked and always applied."""
@@ -512,6 +527,8 @@ def is_generic_url(u: str, name: str = "") -> bool:
 
 def main():
     items = load_top20()
+    _ex = load_excluded()
+    items = [i for i in items if not is_excluded(i, _ex)]
     _ov = load_url_overrides()
     _man = load_url_overrides("url_manual.csv")
     _dead = set()
@@ -539,7 +556,7 @@ def main():
     for i in items:
         if not i["mode"] and GUESS_BY_FORMAT.get(i["format"]):
             i["mode"], i["mode_src"] = GUESS_BY_FORMAT[i["format"]], "guess"
-    ranked = load_ranked()
+    ranked = [r for r in load_ranked() if not is_excluded(r, _ex)]
     for it in ranked:
         k = ("ranked", it["name"].strip().lower(), (it.get("provider") or "").strip().lower())
         u = _man.get(k)

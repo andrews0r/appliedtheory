@@ -4339,42 +4339,6 @@
    ]
   },
   {
-   "id": "ai-1-1-tutoring-coaching-ai-tutors-study-mode-learning-mode-guided-learning",
-   "name": "AI tutors (Study Mode / Learning Mode / Guided Learning)",
-   "provider": "OpenAI / Anthropic / Google",
-   "field": "ai",
-   "track": "ai",
-   "format": "1:1 tutoring / coaching",
-   "fmt": "Live course",
-   "section": "courses",
-   "url": "",
-   "domain": "",
-   "logo": "/logos/openai-anthropic-google.png",
-   "rank": 12,
-   "sources": 1,
-   "cost": "",
-   "score": 13.4,
-   "level": "",
-   "access": "",
-   "selectivity": "",
-   "note": "Socratic AI tutoring at zero marginal cost",
-   "mode": "online",
-   "mode_src": "format",
-   "kind": "Coaching",
-   "fields": [
-    "ai"
-   ],
-   "tracks": [
-    "ai"
-   ],
-   "fmts": [
-    "Live course"
-   ],
-   "kinds": [
-    "Coaching"
-   ]
-  },
-  {
    "id": "ai-1-1-tutoring-coaching-ai-native-teaching-assistant-llm101n",
    "name": "AI-native teaching assistant (LLM101n)",
    "provider": "Eureka Labs (Karpathy)",
@@ -5752,78 +5716,6 @@
    ]
   },
   {
-   "id": "ai-guided-independent-study-independent-project-cs-399",
-   "name": "Independent Project (CS 399)",
-   "provider": "Stanford CS",
-   "field": "ai",
-   "track": "ai",
-   "format": "Guided independent study",
-   "fmt": "Course",
-   "section": "courses",
-   "url": "",
-   "domain": "",
-   "logo": "/logos/stanford-cs.png",
-   "rank": 3,
-   "sources": 1,
-   "cost": "",
-   "score": 28.8,
-   "level": "",
-   "access": "",
-   "selectivity": "",
-   "note": "Faculty-supervised independent study",
-   "mode": "online",
-   "mode_src": "format",
-   "kind": "Self-study",
-   "fields": [
-    "ai"
-   ],
-   "tracks": [
-    "ai"
-   ],
-   "fmts": [
-    "Course"
-   ],
-   "kinds": [
-    "Self-study"
-   ]
-  },
-  {
-   "id": "ai-guided-independent-study-tutorial-based-dphil",
-   "name": "Tutorial-based DPhil",
-   "provider": "University of Oxford",
-   "field": "ai",
-   "track": "ai",
-   "format": "Guided independent study",
-   "fmt": "Course",
-   "section": "courses",
-   "url": "",
-   "domain": "",
-   "logo": "/logos/university-of-oxford.png",
-   "rank": 4,
-   "sources": 1,
-   "cost": "",
-   "score": 28.2,
-   "level": "",
-   "access": "",
-   "selectivity": "",
-   "note": "Supervision-led research degree",
-   "mode": "online",
-   "mode_src": "format",
-   "kind": "Self-study",
-   "fields": [
-    "ai"
-   ],
-   "tracks": [
-    "ai"
-   ],
-   "fmts": [
-    "Course"
-   ],
-   "kinds": [
-    "Self-study"
-   ]
-  },
-  {
    "id": "ai-guided-independent-study-mats-extension-phase",
    "name": "MATS extension phase",
    "provider": "MATS",
@@ -6853,42 +6745,6 @@
    "note": "Six-course sequence matching the textbook",
    "mode": "online",
    "mode_src": "text",
-   "kind": "Online course",
-   "fields": [
-    "robotics"
-   ],
-   "tracks": [
-    "robotics"
-   ],
-   "fmts": [
-    "Course"
-   ],
-   "kinds": [
-    "Online course"
-   ]
-  },
-  {
-   "id": "robotics-open-online-course-mooc-robotics-specialization",
-   "name": "Robotics Specialization",
-   "provider": "University of Pennsylvania (Coursera)",
-   "field": "robotics",
-   "track": "robotics",
-   "format": "Open online course / MOOC",
-   "fmt": "Course",
-   "section": "courses",
-   "url": "https://coursera.org/specializations/robotics",
-   "domain": "coursera.org",
-   "logo": "/logos/university-of-pennsylvania-coursera.png",
-   "rank": 2,
-   "sources": 3,
-   "cost": "",
-   "score": 22.4,
-   "level": "Intermediate",
-   "access": "Paid certificates; audit options vary",
-   "selectivity": "",
-   "note": "Aerial robotics, planning, perception",
-   "mode": "online",
-   "mode_src": "format",
    "kind": "Online course",
    "fields": [
     "robotics"
@@ -9914,42 +9770,6 @@
    "sources": 1,
    "cost": "",
    "score": 30.0,
-   "level": "",
-   "access": "",
-   "selectivity": "",
-   "note": "Faculty-supervised",
-   "mode": "online",
-   "mode_src": "format",
-   "kind": "Self-study",
-   "fields": [
-    "robotics"
-   ],
-   "tracks": [
-    "robotics"
-   ],
-   "fmts": [
-    "Course"
-   ],
-   "kinds": [
-    "Self-study"
-   ]
-  },
-  {
-   "id": "robotics-guided-independent-study-independent-study",
-   "name": "Independent study",
-   "provider": "Carnegie Mellon Robotics Institute",
-   "field": "robotics",
-   "track": "robotics",
-   "format": "Guided independent study",
-   "fmt": "Course",
-   "section": "courses",
-   "url": "",
-   "domain": "",
-   "logo": "/logos/carnegie-mellon-robotics-institute.svg",
-   "rank": 2,
-   "sources": 1,
-   "cost": "",
-   "score": 29.4,
    "level": "",
    "access": "",
    "selectivity": "",
@@ -16351,42 +16171,6 @@
    ]
   },
   {
-   "id": "space-studio-project-based-program-cubesat-programs",
-   "name": "CubeSat programs",
-   "provider": "University-run (e.g. Cal Poly, CU Boulder)",
-   "field": "space",
-   "track": "space",
-   "format": "Studio / project-based program",
-   "fmt": "Live course",
-   "section": "courses",
-   "url": "",
-   "domain": "",
-   "logo": "",
-   "rank": 9,
-   "sources": 1,
-   "cost": "",
-   "score": 10.2,
-   "level": "",
-   "access": "",
-   "selectivity": "",
-   "note": "Build real satellites",
-   "mode": "online",
-   "mode_src": "guess",
-   "kind": "Project-based",
-   "fields": [
-    "space"
-   ],
-   "tracks": [
-    "space"
-   ],
-   "fmts": [
-    "Live course"
-   ],
-   "kinds": [
-    "Project-based"
-   ]
-  },
-  {
    "id": "space-studio-project-based-program-rocket-team",
    "name": "Rocket Team",
    "provider": "MIT",
@@ -21465,42 +21249,6 @@
    ]
   },
   {
-   "id": "biotech-open-online-course-mooc-neuroscience-and-neuroimaging-specialization",
-   "name": "Neuroscience and Neuroimaging Specialization",
-   "provider": "Johns Hopkins (Coursera)",
-   "field": "biotech",
-   "track": "neurotech",
-   "format": "Open online course / MOOC",
-   "fmt": "Course",
-   "section": "courses",
-   "url": "https://coursera.org/specializations/neuroscience-neuroimaging",
-   "domain": "coursera.org",
-   "logo": "/logos/johns-hopkins-coursera.png",
-   "rank": 8,
-   "sources": 1,
-   "cost": "",
-   "score": 2.8,
-   "level": "",
-   "access": "",
-   "selectivity": "",
-   "note": "fMRI methods",
-   "mode": "online",
-   "mode_src": "format",
-   "kind": "Online course",
-   "fields": [
-    "biotech"
-   ],
-   "tracks": [
-    "neurotech"
-   ],
-   "fmts": [
-    "Course"
-   ],
-   "kinds": [
-    "Online course"
-   ]
-  },
-  {
    "id": "biotech-open-online-course-mooc-simulation-neuroscience",
    "name": "Simulation Neuroscience",
    "provider": "EPFL (edX)",
@@ -22528,42 +22276,6 @@
    "access": "",
    "selectivity": "",
    "note": "Month-long school in Cape Town",
-   "mode": "in person",
-   "mode_src": "guess",
-   "kind": "Workshop",
-   "fields": [
-    "biotech"
-   ],
-   "tracks": [
-    "neurotech"
-   ],
-   "fmts": [
-    "Live course"
-   ],
-   "kinds": [
-    "Workshop"
-   ]
-  },
-  {
-   "id": "biotech-workshop-masterclass-short-courses",
-   "name": "Short courses",
-   "provider": "Society for Neuroscience",
-   "field": "biotech",
-   "track": "neurotech",
-   "format": "Workshop / masterclass",
-   "fmt": "Live course",
-   "section": "courses",
-   "url": "",
-   "domain": "",
-   "logo": "/logos/society-for-neuroscience.png",
-   "rank": 10,
-   "sources": 1,
-   "cost": "",
-   "score": 9.6,
-   "level": "",
-   "access": "",
-   "selectivity": "",
-   "note": "Largest neuroscience venue",
    "mode": "in person",
    "mode_src": "guess",
    "kind": "Workshop",
@@ -27181,78 +26893,6 @@
    "note": "Virtual fabrication training",
    "mode": "online",
    "mode_src": "text",
-   "kind": "Corporate",
-   "fields": [
-    "semiconductors"
-   ],
-   "tracks": [
-    "semiconductors"
-   ],
-   "fmts": [
-    "Live course"
-   ],
-   "kinds": [
-    "Corporate"
-   ]
-  },
-  {
-   "id": "semiconductors-corporate-training-program-training",
-   "name": "Training",
-   "provider": "Applied Materials",
-   "field": "semiconductors",
-   "track": "semiconductors",
-   "format": "Corporate training program",
-   "fmt": "Live course",
-   "section": "courses",
-   "url": "",
-   "domain": "",
-   "logo": "/logos/applied-materials.png",
-   "rank": 9,
-   "sources": 1,
-   "cost": "",
-   "score": 5.2,
-   "level": "",
-   "access": "",
-   "selectivity": "",
-   "note": "Equipment training",
-   "mode": "online",
-   "mode_src": "guess",
-   "kind": "Corporate",
-   "fields": [
-    "semiconductors"
-   ],
-   "tracks": [
-    "semiconductors"
-   ],
-   "fmts": [
-    "Live course"
-   ],
-   "kinds": [
-    "Corporate"
-   ]
-  },
-  {
-   "id": "semiconductors-corporate-training-program-training",
-   "name": "Training",
-   "provider": "Lam Research",
-   "field": "semiconductors",
-   "track": "semiconductors",
-   "format": "Corporate training program",
-   "fmt": "Live course",
-   "section": "courses",
-   "url": "",
-   "domain": "",
-   "logo": "/logos/lam-research.png",
-   "rank": 10,
-   "sources": 1,
-   "cost": "",
-   "score": 4.6,
-   "level": "",
-   "access": "",
-   "selectivity": "",
-   "note": "Equipment training",
-   "mode": "online",
-   "mode_src": "guess",
    "kind": "Corporate",
    "fields": [
     "semiconductors"
@@ -44338,42 +43978,6 @@
    ]
   },
   {
-   "id": "robotics-mentorship-program-mentoring-programs",
-   "name": "Mentoring programs",
-   "provider": "IEEE Robotics & Automation Society",
-   "field": "robotics",
-   "track": "robotics",
-   "format": "Mentorship program",
-   "fmt": "Community",
-   "section": "programs",
-   "url": "",
-   "domain": "",
-   "logo": "/logos/ieee-robotics-automation-society.png",
-   "rank": 4,
-   "sources": 1,
-   "cost": "",
-   "score": 12.2,
-   "level": "",
-   "access": "",
-   "selectivity": "",
-   "note": "Professional society",
-   "mode": "online",
-   "mode_src": "format",
-   "kind": "Mentorship",
-   "fields": [
-    "robotics"
-   ],
-   "tracks": [
-    "robotics"
-   ],
-   "fmts": [
-    "Community"
-   ],
-   "kinds": [
-    "Mentorship"
-   ]
-  },
-  {
    "id": "robotics-mentorship-program-first-mentors",
    "name": "FIRST mentors",
    "provider": "FIRST",
@@ -48540,42 +48144,6 @@
    ]
   },
   {
-   "id": "quantum-apprenticeship-no-established-apprenticeships-yet",
-   "name": "(No established apprenticeships yet)",
-   "provider": "—",
-   "field": "quantum",
-   "track": "quantum",
-   "format": "Apprenticeship",
-   "fmt": "Internship",
-   "section": "programs",
-   "url": "",
-   "domain": "",
-   "logo": "",
-   "rank": 2,
-   "sources": 1,
-   "cost": "",
-   "score": 15.4,
-   "level": "",
-   "access": "",
-   "selectivity": "",
-   "note": "Field too young; technician tracks emerging",
-   "mode": "in person",
-   "mode_src": "format",
-   "kind": "Apprenticeship",
-   "fields": [
-    "quantum"
-   ],
-   "tracks": [
-    "quantum"
-   ],
-   "fmts": [
-    "Internship"
-   ],
-   "kinds": [
-    "Apprenticeship"
-   ]
-  },
-  {
    "id": "quantum-apprenticeship-suli-quantum-science-research-placement",
    "name": "SULI Quantum Science Research Placement",
    "provider": "DOE Office of Science",
@@ -49931,42 +49499,6 @@
    "access": "",
    "selectivity": "application",
    "note": "Mentored open-source projects, selective",
-   "mode": "online",
-   "mode_src": "format",
-   "kind": "Mentorship",
-   "fields": [
-    "quantum"
-   ],
-   "tracks": [
-    "quantum"
-   ],
-   "fmts": [
-    "Community"
-   ],
-   "kinds": [
-    "Mentorship"
-   ]
-  },
-  {
-   "id": "quantum-mentorship-program-qiskit-advocate-mentorship-program",
-   "name": "Qiskit Advocate Mentorship Program",
-   "provider": "IBM Quantum",
-   "field": "quantum",
-   "track": "quantum",
-   "format": "Mentorship program",
-   "fmt": "Community",
-   "section": "programs",
-   "url": "",
-   "domain": "",
-   "logo": "/logos/ibm-quantum.png",
-   "rank": 2,
-   "sources": 1,
-   "cost": "",
-   "score": 23.4,
-   "level": "",
-   "access": "",
-   "selectivity": "",
-   "note": "Mentored projects for Qiskit advocates",
    "mode": "online",
    "mode_src": "format",
    "kind": "Mentorship",
@@ -56965,42 +56497,6 @@
    ]
   },
   {
-   "id": "space-field-school-expedition-concordia-winterover",
-   "name": "Concordia winterover",
-   "provider": "ESA with IPEV and PNRA",
-   "field": "space",
-   "track": "space",
-   "format": "Field school / expedition",
-   "fmt": "Community",
-   "section": "programs",
-   "url": "https://esa.int/Science_Exploration",
-   "domain": "esa.int",
-   "logo": "/logos/esa.png",
-   "rank": 10,
-   "sources": 1,
-   "cost": "",
-   "score": 19.6,
-   "level": "",
-   "access": "",
-   "selectivity": "",
-   "note": "Antarctic isolation research posting",
-   "mode": "in person",
-   "mode_src": "format",
-   "kind": "Field school",
-   "fields": [
-    "space"
-   ],
-   "tracks": [
-    "space"
-   ],
-   "fmts": [
-    "Community"
-   ],
-   "kinds": [
-    "Field school"
-   ]
-  },
-  {
    "id": "space-community-of-practice-space-generation-advisory-council",
    "name": "Space Generation Advisory Council",
    "provider": "SGAC",
@@ -60754,42 +60250,6 @@
    ]
   },
   {
-   "id": "biotech-mentorship-program-mentoring",
-   "name": "Mentoring",
-   "provider": "MassBio",
-   "field": "biotech",
-   "track": "biotech",
-   "format": "Mentorship program",
-   "fmt": "Community",
-   "section": "programs",
-   "url": "",
-   "domain": "",
-   "logo": "/logos/massbio.png",
-   "rank": 5,
-   "sources": 1,
-   "cost": "",
-   "score": 11.6,
-   "level": "",
-   "access": "",
-   "selectivity": "",
-   "note": "Industry association",
-   "mode": "online",
-   "mode_src": "format",
-   "kind": "Mentorship",
-   "fields": [
-    "biotech"
-   ],
-   "tracks": [
-    "biotech"
-   ],
-   "fmts": [
-    "Community"
-   ],
-   "kinds": [
-    "Mentorship"
-   ]
-  },
-  {
    "id": "biotech-mentorship-program-activate-fellowship-in-biotechnology",
    "name": "Activate Fellowship in Biotechnology",
    "provider": "Activate",
@@ -61208,42 +60668,6 @@
    "access": "",
    "selectivity": "",
    "note": "Industry postdoc that publishes",
-   "mode": "in person",
-   "mode_src": "format",
-   "kind": "Research training",
-   "fields": [
-    "biotech"
-   ],
-   "tracks": [
-    "biotech"
-   ],
-   "fmts": [
-    "Research"
-   ],
-   "kinds": [
-    "Research training"
-   ]
-  },
-  {
-   "id": "biotech-research-training-program-exrop",
-   "name": "EXROP",
-   "provider": "HHMI",
-   "field": "biotech",
-   "track": "biotech",
-   "format": "Research training program",
-   "fmt": "Research",
-   "section": "programs",
-   "url": "",
-   "domain": "",
-   "logo": "/logos/hhmi.png",
-   "rank": 11,
-   "sources": 1,
-   "cost": "",
-   "score": 24.0,
-   "level": "",
-   "access": "",
-   "selectivity": "",
-   "note": "Selective undergrad research",
    "mode": "in person",
    "mode_src": "format",
    "kind": "Research training",
@@ -69045,78 +68469,6 @@
    ]
   },
   {
-   "id": "semiconductors-apprenticeship-apprenticeships",
-   "name": "Apprenticeships",
-   "provider": "Micron",
-   "field": "semiconductors",
-   "track": "semiconductors",
-   "format": "Apprenticeship",
-   "fmt": "Internship",
-   "section": "programs",
-   "url": "",
-   "domain": "",
-   "logo": "/logos/micron.png",
-   "rank": 8,
-   "sources": 1,
-   "cost": "",
-   "score": 11.8,
-   "level": "",
-   "access": "",
-   "selectivity": "",
-   "note": "US fab workforce",
-   "mode": "in person",
-   "mode_src": "format",
-   "kind": "Apprenticeship",
-   "fields": [
-    "semiconductors"
-   ],
-   "tracks": [
-    "semiconductors"
-   ],
-   "fmts": [
-    "Internship"
-   ],
-   "kinds": [
-    "Apprenticeship"
-   ]
-  },
-  {
-   "id": "semiconductors-apprenticeship-mbo-technician-programs",
-   "name": "MBO technician programs",
-   "provider": "ASML (Netherlands)",
-   "field": "semiconductors",
-   "track": "semiconductors",
-   "format": "Apprenticeship",
-   "fmt": "Internship",
-   "section": "programs",
-   "url": "",
-   "domain": "",
-   "logo": "/logos/asml-netherlands.png",
-   "rank": 9,
-   "sources": 1,
-   "cost": "",
-   "score": 21.2,
-   "level": "",
-   "access": "",
-   "selectivity": "",
-   "note": "Lithography leader",
-   "mode": "in person",
-   "mode_src": "format",
-   "kind": "Apprenticeship",
-   "fields": [
-    "semiconductors"
-   ],
-   "tracks": [
-    "semiconductors"
-   ],
-   "fmts": [
-    "Internship"
-   ],
-   "kinds": [
-    "Apprenticeship"
-   ]
-  },
-  {
    "id": "semiconductors-apprenticeship-globalfoundries-technician-apprenticeships",
    "name": "GlobalFoundries Technician Apprenticeships",
    "provider": "GlobalFoundries",
@@ -69538,78 +68890,6 @@
    "access": "",
    "selectivity": "",
    "note": "Custom silicon",
-   "mode": "in person",
-   "mode_src": "format",
-   "kind": "Internship",
-   "fields": [
-    "semiconductors"
-   ],
-   "tracks": [
-    "semiconductors"
-   ],
-   "fmts": [
-    "Internship"
-   ],
-   "kinds": [
-    "Internship"
-   ]
-  },
-  {
-   "id": "semiconductors-internship-work-placement-internships",
-   "name": "Internships",
-   "provider": "Applied Materials",
-   "field": "semiconductors",
-   "track": "semiconductors",
-   "format": "Internship / work placement",
-   "fmt": "Internship",
-   "section": "programs",
-   "url": "",
-   "domain": "",
-   "logo": "/logos/applied-materials.png",
-   "rank": 12,
-   "sources": 1,
-   "cost": "",
-   "score": 10.4,
-   "level": "",
-   "access": "",
-   "selectivity": "",
-   "note": "Equipment leader",
-   "mode": "in person",
-   "mode_src": "format",
-   "kind": "Internship",
-   "fields": [
-    "semiconductors"
-   ],
-   "tracks": [
-    "semiconductors"
-   ],
-   "fmts": [
-    "Internship"
-   ],
-   "kinds": [
-    "Internship"
-   ]
-  },
-  {
-   "id": "semiconductors-internship-work-placement-internships-tpu",
-   "name": "Internships (TPU)",
-   "provider": "Google",
-   "field": "semiconductors",
-   "track": "semiconductors",
-   "format": "Internship / work placement",
-   "fmt": "Internship",
-   "section": "programs",
-   "url": "",
-   "domain": "",
-   "logo": "/logos/google.png",
-   "rank": 13,
-   "sources": 1,
-   "cost": "",
-   "score": 19.8,
-   "level": "",
-   "access": "",
-   "selectivity": "",
-   "note": "Custom AI silicon",
    "mode": "in person",
    "mode_src": "format",
    "kind": "Internship",
@@ -70555,80 +69835,6 @@
    ],
    "tracks": [
     "nanotech",
-    "semiconductors"
-   ],
-   "fmts": [
-    "Research"
-   ],
-   "kinds": [
-    "Research training"
-   ]
-  },
-  {
-   "id": "semiconductors-research-training-program-reu-sites",
-   "name": "REU sites",
-   "provider": "NNCI (NSF)",
-   "field": "semiconductors",
-   "track": "semiconductors",
-   "format": "Research training program",
-   "fmt": "Research",
-   "section": "programs",
-   "url": "",
-   "domain": "",
-   "logo": "/logos/nnci-nsf.png",
-   "rank": 7,
-   "sources": 1,
-   "cost": "",
-   "score": 27.9,
-   "level": "",
-   "access": "",
-   "selectivity": "",
-   "note": "Nanofab research",
-   "mode": "in person",
-   "mode_src": "format",
-   "kind": "Research training",
-   "fields": [
-    "semiconductors",
-    "nanotech"
-   ],
-   "tracks": [
-    "semiconductors",
-    "nanotech"
-   ],
-   "fmts": [
-    "Research"
-   ],
-   "kinds": [
-    "Research training"
-   ]
-  },
-  {
-   "id": "semiconductors-research-training-program-summer-research",
-   "name": "Summer research",
-   "provider": "Stanford Nanofabrication Facility",
-   "field": "semiconductors",
-   "track": "semiconductors",
-   "format": "Research training program",
-   "fmt": "Research",
-   "section": "programs",
-   "url": "",
-   "domain": "",
-   "logo": "/logos/stanford-nanofabrication-facility.png",
-   "rank": 8,
-   "sources": 1,
-   "cost": "",
-   "score": 25.8,
-   "level": "",
-   "access": "",
-   "selectivity": "",
-   "note": "Fab experience",
-   "mode": "in person",
-   "mode_src": "format",
-   "kind": "Research training",
-   "fields": [
-    "semiconductors"
-   ],
-   "tracks": [
     "semiconductors"
    ],
    "fmts": [
@@ -73067,42 +72273,6 @@
    ]
   },
   {
-   "id": "semiconductors-academic-degree-program-energy-programs",
-   "name": "Energy programs",
-   "provider": "Imperial College London",
-   "field": "semiconductors",
-   "track": "energy",
-   "format": "Academic degree program",
-   "fmt": "Degree",
-   "section": "programs",
-   "url": "",
-   "domain": "",
-   "logo": "/logos/imperial-college-london.svg",
-   "rank": 12,
-   "sources": 1,
-   "cost": "",
-   "score": 23.4,
-   "level": "",
-   "access": "",
-   "selectivity": "",
-   "note": "Top UK",
-   "mode": "in person",
-   "mode_src": "format",
-   "kind": "Degree",
-   "fields": [
-    "semiconductors"
-   ],
-   "tracks": [
-    "energy"
-   ],
-   "fmts": [
-    "Degree"
-   ],
-   "kinds": [
-    "Degree"
-   ]
-  },
-  {
    "id": "semiconductors-academic-degree-program-mphil-engineering-for-sustainable-development",
    "name": "MPhil Engineering for Sustainable Development",
    "provider": "University of Cambridge",
@@ -74437,42 +73607,6 @@
    ]
   },
   {
-   "id": "semiconductors-apprenticeship-wind-technician-apprenticeships",
-   "name": "Wind technician apprenticeships",
-   "provider": "Vestas / Siemens Gamesa",
-   "field": "semiconductors",
-   "track": "energy",
-   "format": "Apprenticeship",
-   "fmt": "Internship",
-   "section": "programs",
-   "url": "",
-   "domain": "",
-   "logo": "/logos/vestas-siemens-gamesa.png",
-   "rank": 9,
-   "sources": 1,
-   "cost": "",
-   "score": 21.2,
-   "level": "",
-   "access": "",
-   "selectivity": "",
-   "note": "OEM programs",
-   "mode": "in person",
-   "mode_src": "format",
-   "kind": "Apprenticeship",
-   "fields": [
-    "semiconductors"
-   ],
-   "tracks": [
-    "energy"
-   ],
-   "fmts": [
-    "Internship"
-   ],
-   "kinds": [
-    "Apprenticeship"
-   ]
-  },
-  {
    "id": "semiconductors-internship-work-placement-science-undergraduate-laboratory-internships-suli",
    "name": "Science Undergraduate Laboratory Internships (SULI)",
    "provider": "U.S. DOE Office of Science",
@@ -74888,78 +74022,6 @@
    "access": "",
    "selectivity": "",
    "note": "Fusion leader",
-   "mode": "in person",
-   "mode_src": "format",
-   "kind": "Internship",
-   "fields": [
-    "semiconductors"
-   ],
-   "tracks": [
-    "energy"
-   ],
-   "fmts": [
-    "Internship"
-   ],
-   "kinds": [
-    "Internship"
-   ]
-  },
-  {
-   "id": "semiconductors-internship-work-placement-internships",
-   "name": "Internships",
-   "provider": "TAE Technologies",
-   "field": "semiconductors",
-   "track": "energy",
-   "format": "Internship / work placement",
-   "fmt": "Internship",
-   "section": "programs",
-   "url": "",
-   "domain": "",
-   "logo": "/logos/tae-technologies.svg",
-   "rank": 13,
-   "sources": 1,
-   "cost": "",
-   "score": 9.8,
-   "level": "",
-   "access": "",
-   "selectivity": "",
-   "note": "Fusion",
-   "mode": "in person",
-   "mode_src": "format",
-   "kind": "Internship",
-   "fields": [
-    "semiconductors"
-   ],
-   "tracks": [
-    "energy"
-   ],
-   "fmts": [
-    "Internship"
-   ],
-   "kinds": [
-    "Internship"
-   ]
-  },
-  {
-   "id": "semiconductors-internship-work-placement-internships",
-   "name": "Internships",
-   "provider": "Form Energy",
-   "field": "semiconductors",
-   "track": "energy",
-   "format": "Internship / work placement",
-   "fmt": "Internship",
-   "section": "programs",
-   "url": "",
-   "domain": "",
-   "logo": "/logos/form-energy.png",
-   "rank": 14,
-   "sources": 1,
-   "cost": "",
-   "score": 9.2,
-   "level": "",
-   "access": "",
-   "selectivity": "",
-   "note": "Long-duration storage",
    "mode": "in person",
    "mode_src": "format",
    "kind": "Internship",
@@ -78272,42 +77334,6 @@
    "access": "",
    "selectivity": "",
    "note": "Plasma immersion",
-   "mode": "in person",
-   "mode_src": "text",
-   "kind": "Retreat",
-   "fields": [
-    "semiconductors"
-   ],
-   "tracks": [
-    "energy"
-   ],
-   "fmts": [
-    "Community"
-   ],
-   "kinds": [
-    "Retreat"
-   ]
-  },
-  {
-   "id": "semiconductors-learning-retreat-immersion-energy-schools",
-   "name": "Energy schools",
-   "provider": "ICTP / IAEA",
-   "field": "semiconductors",
-   "track": "energy",
-   "format": "Learning retreat / immersion",
-   "fmt": "Community",
-   "section": "programs",
-   "url": "",
-   "domain": "",
-   "logo": "/logos/ictp-iaea.png",
-   "rank": 9,
-   "sources": 1,
-   "cost": "",
-   "score": 9.2,
-   "level": "",
-   "access": "",
-   "selectivity": "",
-   "note": "International immersion",
    "mode": "in person",
    "mode_src": "text",
    "kind": "Retreat",
@@ -82216,25 +81242,6 @@
    "hit_rate": 1.64,
    "alumni": 914,
    "candidate": false
-  },
-  {
-   "category": "Elite Fellowships & Networks",
-   "rank": 12,
-   "name": "White House Fellows",
-   "operator": "US Government",
-   "url": "",
-   "domain": "usa.gov",
-   "logo": "",
-   "kind": "Government program",
-   "type": "Government",
-   "examples": [
-    "CLEAR",
-    "Principal Mineral",
-    "Hound Labs, Inc."
-   ],
-   "hit_rate": 0.84,
-   "alumni": 359,
-   "candidate": true
   },
   {
    "category": "Elite Fellowships & Networks",
