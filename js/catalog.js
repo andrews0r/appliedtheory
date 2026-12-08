@@ -105,11 +105,10 @@
 
     const rows = items.slice(0, s.n).map((i) => `<tr>
         <td class="name" title="${esc(i.provider)}">${logo(i, i.provider || i.name)}${i.url ? ext(i.url, i.name) : esc(i.name)}</td>
+        <td class="mono-cell" title="${esc(i.provider)}">${esc(i.provider)}</td>
         <td>${(i.fmts || [i.fmt]).map((x) => tag(x, link({ fmt: x, n: 0 }))).join('')}${(i.kinds || []).filter((k) => !(i.fmts || [i.fmt]).includes(k)).length ? `<span class="kind">${esc((i.kinds || []).filter((k) => !(i.fmts || [i.fmt]).includes(k)).join(', '))}</span>` : ''}</td>
-        <td>${(i.fields || [i.field]).length >= 7 ? tag('All fields', link({ f: 'all', n: 0 })) : (i.fields || [i.field]).map((x) => tag(fieldLabel(x), link({ f: x, n: 0 }))).join('')}</td>
         <td class="mono-cell mode ${i.mode_src === 'format' || i.mode_src === 'guess' ? 'derived' : ''}" title="${MODE_TITLE[i.mode_src] || ''}">${esc(i.mode || '')}</td>
         <td class="note wide" title="${esc(i.note)}">${esc(i.note)}</td>
-        <td class="mono-cell">${i.url ? ext(i.url, i.domain || 'link') : ''}</td>
       </tr>`).join('');
 
     return `
@@ -120,8 +119,8 @@
         </div>
       </div>
       <div class="table-wrap"><table class="table">
-        <thead><tr>${th('Name', 'name', s, 'name')}${th('Format', 'format', s)}${th('Field', 'field', s)}${th('Mode', 'mode', s)}<th>About</th><th>Link</th></tr></thead>
-        <tbody>${rows || '<tr><td colspan="6" class="empty-row">Nothing matches. Clear a filter or try another word.</td></tr>'}</tbody>
+        <thead><tr>${th('Name', 'name', s, 'name')}${th('Provider', 'provider', s)}${th('Format', 'format', s)}${th('Mode', 'mode', s)}<th>About</th></tr></thead>
+        <tbody>${rows || '<tr><td colspan="5" class="empty-row">Nothing matches. Clear a filter or try another word.</td></tr>'}</tbody>
       </table></div>
       ${items.length > s.n ? `<div class="more"><a class="pill-btn" href="${link({ n: s.n + 100 })}">Show more</a></div>` : ''}`;
   }
@@ -154,39 +153,31 @@
     let head, rows;
     if (SECTION === 'people') {
       const follow = (i) => [i.site ? ext(i.site, i.domain) : '', i.x ? ext('https://x.com/' + i.x, '@' + i.x) : '', i.youtube ? ext(i.youtube, 'YouTube') : ''].filter(Boolean).join(' · ');
-      head = `${th('Person', 'name', s, 'name')}${th('Role', 'org', s)}${th('Kind', 'kind', s)}${th('Field', 'field', s)}<th>Why</th><th>Follow</th>`;
+      head = `${th('Person', 'name', s, 'name')}${th('Role', 'org', s)}<th>About</th><th>Follow</th>`;
       rows = items.slice(0, s.n).map((i) => `<tr>
         <td class="name">${logo(i, i.name).replace('class="logo sm', 'class="logo sm round')}${ext(i.url, i.name)}</td>
         <td class="note" title="${esc(i.role)}${i.org ? ' · ' + esc(i.org) : ''}">${esc(i.role)}${i.org ? ` <span class="muted">· ${esc(i.org)}</span>` : ''}</td>
-        <td>${kindTags(i)}</td>
-        <td>${fieldTags(i)}</td>
         <td class="note wide" title="${esc(i.note)}">${esc(i.note)}</td>
         <td class="mono-cell">${follow(i)}</td>
       </tr>`).join('');
     } else if (SECTION === 'explainers') {
-      head = `${th('Name', 'name', s, 'name')}${th('By', 'org', s)}${th('Kind', 'kind', s)}${th('Field', 'field', s)}<th>Why</th><th>Link</th>`;
+      head = `${th('Name', 'name', s, 'name')}${th('By', 'org', s)}<th>About</th>`;
       rows = items.slice(0, s.n).map((i) => `<tr>
         <td class="name">${logo(i, i.name)}${ext(i.url, i.name)}</td>
         <td class="mono-cell" title="${esc(i.by)}">${esc(i.by)}</td>
-        <td>${kindTags(i)}</td>
-        <td>${fieldTags(i)}</td>
         <td class="note wide" title="${esc(i.note)}">${esc(i.note)}</td>
-        <td class="mono-cell">${ext(i.url, i.domain)}</td>
       </tr>`).join('');
     } else {
-      head = `${th('Title', 'name', s, 'name')}${th('Authors', 'authors', s)}${th('Year', 'year', s, 'num')}${th('Type', 'kind', s)}${th('Field', 'field', s)}<th>Why it matters</th>${th('HN', 'hn', s, 'num')}<th>Link</th>`;
+      head = `${th('Title', 'name', s, 'name')}${th('Authors', 'authors', s)}${th('Year', 'year', s, 'num')}<th>About</th>${th('HN', 'hn', s, 'num')}`;
       rows = items.slice(0, s.n).map((i) => `<tr>
         <td class="name">${ext(i.url, i.name)}</td>
         <td class="mono-cell">${esc(i.authors)}</td>
         <td class="mono-cell num">${i.year}</td>
-        <td>${kindTags(i)}</td>
-        <td>${fieldTags(i)}</td>
         <td class="note wide" title="${esc(i.note)}">${esc(i.note)}</td>
         <td class="mono-cell num">${hnCell(i)}</td>
-        <td class="mono-cell">${ext(i.url, i.domain)}</td>
       </tr>`).join('');
     }
-    const cols = SECTION === 'research' ? 8 : 6;
+    const cols = SECTION === 'research' ? 5 : SECTION === 'people' ? 4 : 3;
     return `
       <div class="filters">
         ${D.sources && Object.keys(srcCount).length > 1 ? `<div class="filter-row"><span class="filter-label">Source</span>${Object.keys(D.sources).filter((x) => srcCount[x]).map((x) => chip(D.sources[x], link({ src: s.src === x ? '' : x, n: 0 }), s.src === x, srcCount[x])).join('')}</div>` : ''}

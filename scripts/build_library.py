@@ -168,15 +168,15 @@ def page(section: str, items: list[dict], description: str) -> str:
     # Pre-rendered list for crawlers; catalog.js replaces it.
     if section == "people":
         rows = "".join(f'<tr><td>{"<img src=" + chr(34) + esc(i["logo"]) + chr(34) + " alt=" + chr(34) + chr(34) + " width=24 height=24> " if i.get("logo") else ""}<a href="{esc(i["url"])}" rel="noopener">{esc(i["name"])}</a></td><td>{esc(i["role"])}{" · " + esc(i["org"]) if i["org"] else ""}</td><td>{esc(LABEL[i["field"]])}</td><td>{esc(i["note"])}</td></tr>' for i in items)
-        head = "<tr><th>Person</th><th>Role</th><th>Field</th><th>Why</th></tr>"
+        head = "<tr><th>Person</th><th>Role</th><th>Field</th><th>About</th></tr>"
         ld_items = [{"@type": "ListItem", "position": n, "item": {"@type": "Person", "name": i["name"], "url": i["url"], "jobTitle": i["role"], **({"affiliation": i["org"]} if i["org"] else {})}} for n, i in enumerate(items, 1)]
     elif section == "explainers":
         rows = "".join(f'<tr><td>{"<img src=" + chr(34) + esc(i["logo"]) + chr(34) + " alt=" + chr(34) + chr(34) + " width=20 height=20> " if i.get("logo") else ""}<a href="{esc(i["url"])}" rel="noopener">{esc(i["name"])}</a></td><td>{esc(i["by"])}</td><td>{esc(i["kind"])}</td><td>{esc(LABEL.get(i["field"], i["field"].title()))}</td><td>{esc(i["note"])}</td></tr>' for i in items)
-        head = "<tr><th>Name</th><th>By</th><th>Kind</th><th>Field</th><th>Why</th></tr>"
+        head = "<tr><th>Name</th><th>By</th><th>Kind</th><th>Field</th><th>About</th></tr>"
         ld_items = [{"@type": "ListItem", "position": n, "item": {"@type": "SoftwareApplication" if i["kind"] in ("Tool", "Simulation", "Visualizer") else "CreativeWork", "name": i["name"], "url": i["url"], "author": {"@type": "Organization", "name": i["by"]}, "description": i["note"]}} for n, i in enumerate(items, 1)]
     else:
         rows = "".join(f'<tr><td><a href="{esc(i["url"])}" rel="noopener">{esc(i["name"])}</a></td><td>{esc(i["authors"])} · {i["year"]}</td><td>{esc(i["kind"])}</td><td>{esc(LABEL[i["field"]])}</td><td>{esc(i["note"])}</td><td>{i.get("hn_points", "")}</td></tr>' for i in items)
-        head = "<tr><th>Title</th><th>Authors</th><th>Type</th><th>Field</th><th>Why</th><th>HN points</th></tr>"
+        head = "<tr><th>Title</th><th>Authors</th><th>Type</th><th>Field</th><th>About</th><th>HN points</th></tr>"
         ld_items = [{"@type": "ListItem", "position": n, "item": {"@type": "ScholarlyArticle" if i["kind"] == "Paper" else "Book" if i["kind"] == "Textbook" else "CreativeWork", "name": i["name"], "url": i["url"], "author": i["authors"], "datePublished": str(i["year"])}} for n, i in enumerate(items, 1)]
     static = f'<header class="page-head"><h1>{m["title"]}</h1><p class="blurb">{esc(m["blurb"])}</p></header><div class="table-wrap"><table class="table"><thead>{head}</thead><tbody>{rows}</tbody></table></div>'
     shell = shell.replace('<main class="main" id="main" tabindex="-1"><noscript><p>This page needs JavaScript to filter the list. <a href="/">Frontier Concepts home</a>.</p></noscript></main>',

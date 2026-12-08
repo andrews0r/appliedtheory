@@ -483,8 +483,41 @@ REDIRECT = """<!doctype html><html lang="en"><head><meta charset="utf-8"><title>
 """
 
 
+
+def load_url_overrides():
+    """data/url_overrides.csv from scripts/fix_links.py: (kind, name, provider) -> specific URL."""
+    import csv as _csv
+    path = DATA / "url_overrides.csv"
+    out = {}
+    if path.exists():
+        for r in _csv.DictReader(path.open(encoding="utf-8")):
+            out[(r["kind"], r["name"].strip().lower(), r["provider"].strip().lower())] = r["url"]
+    return out
+
+
+def is_generic_url(u: str, name: str = "") -> bool:
+    from urllib.parse import urlparse as _up
+    if not u:
+        return True
+    pu = _up(u)
+    path = pu.path.strip("/")
+    root = (not path and not pu.query) or (len(path.split("/")) == 1 and path in ("en", "home", "index.html", "index.php", "en-us", "en-gb", "us", "uk"))
+    host = pu.netloc.lower().replace("www.", "")
+    labels = [l for l in host.split(".") if l]
+    if len(labels) > 2 and not (len(labels) == 3 and labels[-2] in ("ac", "co", "edu", "org", "gov", "com")):
+        return False
+    return root and not any(w in host for w in re.findall(r"[a-z0-9]+", name.lower()) if len(w) > 3)
+
+
 def main():
     items = load_top20()
+    _ov = load_url_overrides()
+    for it in items:
+        if is_generic_url(it.get("url", ""), it["name"]):
+            k = ("course", it["name"].strip().lower(), (it.get("provider") or "").strip().lower())
+            u = _ov.get(("course",) + k[1:]) or _ov.get(("program",) + k[1:])
+            if u:
+                it["url"] = u
     # Majority mode per format among entries whose own page or notes settled it; then re-tag the rest as a guess.
     votes: dict[str, Counter] = {}
     for i in items:
@@ -499,6 +532,11 @@ def main():
         if not i["mode"] and GUESS_BY_FORMAT.get(i["format"]):
             i["mode"], i["mode_src"] = GUESS_BY_FORMAT[i["format"]], "guess"
     ranked = load_ranked()
+    for it in ranked:
+        if is_generic_url(it.get("url", ""), it["name"]):
+            u = _ov.get(("ranked", it["name"].strip().lower(), (it.get("provider") or "").strip().lower()))
+            if u:
+                it["url"] = u
     courses = [i for i in items if i["section"] == "courses"]
     programs = [i for i in items if i["section"] == "programs"]
     out = {
