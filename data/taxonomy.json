@@ -330,7 +330,7 @@
   {
    "slug": "biotech",
    "name": "Biotechnology and neurotechnology",
-   "label": "Biotech + Neurotech",
+   "label": "Bio",
    "tracks": [
     {
      "slug": "biotech",
@@ -479,7 +479,7 @@
   {
    "slug": "semiconductors",
    "name": "Semiconductors and energy",
-   "label": "Semiconductors + Energy",
+   "label": "Hardware",
    "tracks": [
     {
      "slug": "semiconductors",

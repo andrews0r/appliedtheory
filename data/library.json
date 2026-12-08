@@ -23,12 +23,12 @@
 {
 "slug": "biotech",
 "name": "Biotechnology and neurotechnology",
-"label": "Biotech + Neurotech"
+"label": "Bio"
 },
 {
 "slug": "semiconductors",
 "name": "Semiconductors and energy",
-"label": "Semiconductors + Energy"
+"label": "Hardware"
 },
 {
 "slug": "nanotech",
