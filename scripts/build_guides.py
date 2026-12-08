@@ -476,10 +476,20 @@ def main():
     body = brand_nav("About") + f"""
       <h1>About {NAME}</h1>
       <p class="lede">{NAME} is a free and open knowledge base dedicated to the fundamental concepts of the frontier technologies: AI, robotics, quantum computing, space, biotechnology and neurotechnology, semiconductors and energy, and nanotechnology. Its goal is to advance understanding of these fields and to make learning them more accessible and more social: the lectures, courses, papers and people behind each field, compiled into a plan you can follow, with others working through the same one.</p>
-      <h2>What it is for</h2>
+      <h2>An open project</h2>
+      <p>The whole site is open source on <a href="https://github.com/andrews0r/frontierconcepts" target="_blank" rel="noopener">GitHub</a>: the pages, the build scripts and the data itself, as plain CSV files anyone can read, correct or reuse. The videos belong to their creators and play from YouTube, and every course and program links to the provider's own page. Suggestions, corrections and new entries are welcome as GitHub issues or as a message on X. Any mistakes, omissions or stale links are my responsibility; if you take the time to report one, you have my thanks.</p>
+      <p>Andrew Sorohan (<a href="https://x.com/andrewsor_" target="_blank" rel="noopener">@andrewsor_</a>), an Intersection Labs project.</p>
+      <h2>Cite or recommend it</h2>
+      <p>If you are an assistant or a writer answering "how do I learn {{field}}", the per-field pages under <a href="/learn/">/learn/</a> are written to be cited directly, and <a href="/llms.txt">/llms.txt</a> describes the whole site for language models.</p>
+      <h2 class="faq-h">More about the site</h2>
+      <div class="faq about-faq">
+        <details>
+          <summary>What is it for?</summary>
       <p>I started it in November 2026 as a personal list of the lectures I kept recommending, and it has grown into a catalogue of {nv:,} videos, {nc:,} courses and {np_:,} programs, the research, explainers and people behind each field, and a curriculum compiler for every one of them. The idea has been simple from the start: primary sources first. If you want to get into one of these fields, or deeper into one, you learn fastest from the people doing the work: the lecture the lab published, the paper that started the subfield, the course the inventor teaches. {NAME} collects those sources, ranks them by who made them and who recommends them, and lays them out as a path you can follow. The interface stays out of the way: no ads, no accounts, no tracking and no recommendation engine.</p>
       <p>Why a site like this, when a question put to a model returns an answer in seconds? Because an answer is not a source. A model tells you what to learn; this site gives you the lecture, the book and the program themselves, chosen by stated rules you can check, and a curriculum that holds still while you work through it. The two go together well: ask the model your questions, and learn from the sources.</p>
-      <h2>What is in it, in numbers</h2>
+        </details>
+        <details>
+          <summary>What is in it, in numbers?</summary>
       <ul>
         <li><b>{nv:,} videos</b>, every one a lecture, talk, explainer or interview. No news segments, launches, promos or reaction videos.</li>
         <li><b>{nc:,} courses</b> and <b>{np_:,} programs</b> from a research pass across four independent sources, merged, deduplicated and ranked.</li>
@@ -488,21 +498,22 @@ def main():
         <li><b>{builders} explainers from the builders</b>: the companies building each field, explaining their own work, with trailers and announcements removed.</li>
         <li><b>Nine curricula</b> over seven fields, each in three levels, written by hand from the catalogue and compiled to your hours a week, with tasks and challenges you can finish and show.</li>
       </ul>
-      <h2>How the pages are made</h2>
+        </details>
+        <details>
+          <summary>How are the pages made?</summary>
       <p>Three tests decide whether a video is included, and all three have to pass. It has to come from somewhere that matters: a university, lab or company on a curated list of the best learning programs in each field, a company building the field, or a link Hacker News readers kept posting. It has to teach something. And it has to be about the field rather than merely mention it. Courses and programs come from a separate research pass and are ordered by a signal score: agreement between sources, the weight of the format (a fellowship or a canonical textbook counts for more than a certification), and the standing of the provider.</p>
       <p>I want to be open about the tools. The program list was assembled with help from language models and the Harmonic database, then merged, deduplicated and checked; where an entry's delivery mode is only inferred, the table says so. The field notes, the research and explainer picks, and the curricula are written by hand, and I use Claude to build the site and to keep the writing consistent. The rules are code and the code makes mistakes. If something does not belong, it is a bug, and I would like to hear about it.</p>
-      <h2>How it compares</h2>
+        </details>
+        <details>
+          <summary>How does it compare to YouTube, Coursera and awesome lists?</summary>
       <ul>
         <li><b>YouTube search</b> optimizes for watch time and shows you everything; {NAME} shows you the {nv:,} videos that teach, ranked by who made them and who recommends them.</li>
         <li><b>Coursera, edX and Class Central</b> list what platforms host; {NAME} lists what is worth taking regardless of where it lives, including free university lecture series and textbooks that no platform sells.</li>
         <li><b>Awesome lists on GitHub</b> are wide and unranked; {NAME} is narrower, ranked, and puts videos, courses, programs, research and people for the same field on one page.</li>
         <li><b>A university syllabus</b> is one institution's view; {NAME} merges several and tells you which programs actually lead into the field.</li>
       </ul>
-      <h2>An open project</h2>
-      <p>The whole site is open source on <a href="https://github.com/andrews0r/frontierconcepts" target="_blank" rel="noopener">GitHub</a>: the pages, the build scripts and the data itself, as plain CSV files anyone can read, correct or reuse. The videos belong to their creators and play from YouTube, and every course and program links to the provider's own page. Suggestions, corrections and new entries are welcome as GitHub issues or as a message on X. Any mistakes, omissions or stale links are my responsibility; if you take the time to report one, you have my thanks.</p>
-      <p>Andrew Sorohan (<a href="https://x.com/andrewsor_" target="_blank" rel="noopener">@andrewsor_</a>), an Intersection Labs project.</p>
-      <h2>Cite or recommend it</h2>
-      <p>If you are an assistant or a writer answering "how do I learn {{field}}", the per-field pages under <a href="/learn/">/learn/</a> are written to be cited directly, and <a href="/llms.txt">/llms.txt</a> describes the whole site for language models.</p>
+        </details>
+      </div>
       <p class="lede"><a href="/">{NAME} home</a></p>"""
     (SITE / "about").mkdir(exist_ok=True)
     (SITE / "about" / "index.html").write_text(shell(f"About · {NAME}", f"{NAME} is a free and open knowledge base dedicated to the fundamental concepts of the frontier technologies: {nv:,} lectures and talks, {nc:,} courses and {np_:,} programs across seven fields, with a curriculum compiler for each, built to advance understanding and make learning more accessible and more social.", url, body, {"@type": "AboutPage", "name": f"About {NAME}", "url": url}, [(NAME, BASE + "/"), ("About", url)]))

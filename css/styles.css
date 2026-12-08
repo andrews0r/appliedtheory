@@ -574,3 +574,13 @@ body.fm-open { overflow: hidden; }
   .cp-it .t { grid-column: 2; }
   .cp-it .hrs { grid-column: 3; grid-row: 1; }
 }
+
+/* About page: the long-form sections fold away at the bottom, in small type */
+.about-faq { margin-top: 6px; }
+.about-faq summary { font-size: 13px; padding: 9px 28px 9px 0; }
+.about-faq summary::after { font-size: 14px; top: 7px; }
+.about-faq details p, .about-faq details li { font-size: 12.5px; line-height: 1.55; color: var(--ink-2); max-width: 70ch; }
+.about-faq details p { margin: 0 0 10px; }
+.about-faq details ul { margin: 0 0 10px; padding-left: 18px; }
+.about-faq details li { margin: 0 0 5px; }
+.page h2.faq-h { margin-top: 40px; font-size: 13px; font-family: var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); font-weight: 500; }
