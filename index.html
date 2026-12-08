@@ -78,8 +78,9 @@
   .contents td.field .guide { display: none; }
   .contents td.field .open { display: none; font-family: var(--mono); font-size: 10px; letter-spacing: .04em; text-transform: uppercase; font-weight: 400; color: var(--cardinal); margin-left: 8px; vertical-align: 2px; }
   .contents tbody tr:hover td.field .open { display: inline; }
-  .contents td.c a { display: inline-block; font-family: var(--mono); font-size: 13px; color: var(--ink-2); padding: 2px 4px; border-radius: 3px; }
-  .contents td.c a:hover { color: var(--ink); background: var(--bg-chip); }
+  .contents td.c a { display: flex; align-items: center; justify-content: flex-end; width: 100%; height: 54px; box-sizing: border-box; font-family: var(--mono); font-size: 13px; color: var(--ink-2); padding: 0 4px; }
+  .contents td.c a:hover { color: var(--cardinal); font-weight: 600; }
+  .contents td.field a { height: 54px; align-content: center; box-sizing: border-box; }
   .contents tfoot td { padding-top: 14px; font-family: var(--mono); font-size: 11px; color: var(--ink-3); letter-spacing: .02em; }
   .contents tfoot td:first-child { font-family: var(--mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; }
   .contents tfoot td a { color: var(--ink-2); }
@@ -109,7 +110,8 @@
     .contents td.field a { font-size: 14px; gap: 6px; }
     .contents td.field a { display: block; }
     .contents td.field .num, .contents td.field .full { display: none; }
-    .contents td.c a { font-size: 11px; padding: 2px 0; }
+    .contents td.c a { font-size: 11px; padding: 0; height: 42px; }
+    .contents td.field a { height: 42px; }
     .contents tbody td { height: 42px; }
     .contents col.f { width: 34%; }
     .contents tfoot td:first-child { display: none; }
