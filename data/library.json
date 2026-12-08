@@ -3203,6 +3203,84 @@
 "rank": 47
 },
 {
+"id": "space-elon-musk",
+"name": "Elon Musk",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Founder and CEO",
+"org": "SpaceX",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://www.spacex.com/",
+"x": "elonmusk",
+"youtube": "",
+"url": "https://www.spacex.com/",
+"domain": "spacex.com",
+"logo": "",
+"note": "Founded SpaceX, whose Falcon 9 made landing and reflying orbital-class rocket boosters a routine part of commercial launch.",
+"rank": 1
+},
+{
+"id": "space-david-limp",
+"name": "David Limp",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "CEO",
+"org": "Blue Origin",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://www.blueorigin.com/",
+"x": "davill",
+"youtube": "",
+"url": "https://www.blueorigin.com/",
+"domain": "blueorigin.com",
+"logo": "",
+"note": "Led Blue Origin during New Glenn’s first successful flight to orbit.",
+"rank": 2
+},
+{
+"id": "space-delian-asparouhov",
+"name": "Delian Asparouhov",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Co-founder and president; partner at Founders Fund",
+"org": "Varda Space Industries",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://delian.io",
+"x": "zebulgar",
+"youtube": "",
+"url": "https://delian.io",
+"domain": "delian.io",
+"logo": "",
+"note": "Co-founded Varda to manufacture pharmaceuticals in orbit and return them in reusable capsules; writes and invests in hard-tech founders",
+"rank": 3
+},
+{
 "id": "space-scott-manley",
 "name": "Scott Manley",
 "kind": "Builder",
@@ -3226,7 +3304,7 @@
 "domain": "youtube.com",
 "logo": "/logos/people/space-scott-manley.jpg",
 "note": "Explains every launch and failure with the orbital mechanics behind it; the field's best explainer",
-"rank": 1
+"rank": 4
 },
 {
 "id": "space-tim-dodd",
@@ -3252,7 +3330,7 @@
 "domain": "everydayastronaut.com",
 "logo": "/logos/people/space-tim-dodd.jpg",
 "note": "Long-form explainers on rocket engines and launch systems; interviews the people who build them",
-"rank": 2
+"rank": 5
 },
 {
 "id": "space-casey-handmer",
@@ -3278,7 +3356,7 @@
 "domain": "caseyhandmer.wordpress.com",
 "logo": "",
 "note": "Essays on why Starship changes everything and what solar does to energy; first-principles and numerate",
-"rank": 3
+"rank": 6
 },
 {
 "id": "space-jonathan-mcdowell",
@@ -3304,7 +3382,7 @@
 "domain": "planet4589.org",
 "logo": "/logos/people/space-jonathan-mcdowell.jpg",
 "note": "Tracks every object launched since 1957; the General Catalog is the field's reference dataset",
-"rank": 4
+"rank": 7
 },
 {
 "id": "space-sara-seager",
@@ -3330,7 +3408,7 @@
 "domain": "saraseager.com",
 "logo": "/logos/people/space-sara-seager.jpg",
 "note": "Exoplanet atmospheres and the search for life; her Exoplanet Atmospheres is the textbook",
-"rank": 5
+"rank": 8
 },
 {
 "id": "space-eric-berger",
@@ -3356,7 +3434,7 @@
 "domain": "arstechnica.com",
 "logo": "",
 "note": "The reporter the industry reads; Liftoff and Reentry are the histories of SpaceX",
-"rank": 6
+"rank": 9
 },
 {
 "id": "space-jeff-foust",
@@ -3382,7 +3460,7 @@
 "domain": "spacenews.com",
 "logo": "/logos/people/space-jeff-foust.jpg",
 "note": "Policy and industry reporting with the documents attached",
-"rank": 7
+"rank": 10
 },
 {
 "id": "space-peter-beck",
@@ -3408,7 +3486,7 @@
 "domain": "rocketlabcorp.com",
 "logo": "/logos/people/space-peter-beck.jpg",
 "note": "Electron and Neutron; the second company to make orbital launch routine",
-"rank": 8
+"rank": 11
 },
 {
 "id": "space-tory-bruno",
@@ -3434,7 +3512,7 @@
 "domain": "x.com",
 "logo": "/logos/people/space-tory-bruno.jpg",
 "note": "Explains launch vehicle engineering trade-offs in public, with the numbers",
-"rank": 9
+"rank": 12
 },
 {
 "id": "space-jared-isaacman",
@@ -3460,7 +3538,7 @@
 "domain": "x.com",
 "logo": "/logos/people/space-jared-isaacman.jpg",
 "note": "Flew the first commercial spacewalk; posts from the inside of the program",
-"rank": 10
+"rank": 13
 },
 {
 "id": "space-jason-major",
@@ -3486,7 +3564,7 @@
 "domain": "lightsinthedark.com",
 "logo": "",
 "note": "Daily coverage of missions and images from the probes",
-"rank": 11
+"rank": 14
 },
 {
 "id": "space-adrian-radocea",
@@ -3512,7 +3590,7 @@
 "domain": "varda.com",
 "logo": "",
 "note": "Co-authored research on how gravity affects pharmaceutical crystal sizes, part of Varda’s effort to manufacture drugs in orbit.",
-"rank": 12
+"rank": 15
 },
 {
 "id": "space-alan-stern",
@@ -3538,7 +3616,7 @@
 "domain": "science.nasa.gov",
 "logo": "",
 "note": "Led New Horizons through the first close-up exploration of Pluto and its subsequent flyby of the Kuiper Belt object Arrokoth.",
-"rank": 13
+"rank": 16
 },
 {
 "id": "space-andrea-ghez",
@@ -3564,7 +3642,7 @@
 "domain": "ucla.edu",
 "logo": "",
 "note": "Tracked the orbits of stars near the center of the Milky Way and established the case for a supermassive black hole there.",
-"rank": 14
+"rank": 17
 },
 {
 "id": "space-andy-lapsa",
@@ -3590,7 +3668,7 @@
 "domain": "stokespace.com",
 "logo": "",
 "note": "Co-founded Stoke Space and led development of its reusable upper stage, including a flight demonstration of its propulsion and cooling system.",
-"rank": 15
+"rank": 18
 },
 {
 "id": "space-bethany-ehlmann",
@@ -3616,7 +3694,7 @@
 "domain": "colorado.edu",
 "logo": "",
 "note": "Used orbital infrared spectra of Martian clays to reconstruct where liquid water altered the planet’s crust.",
-"rank": 16
+"rank": 19
 },
 {
 "id": "space-bridgit-mendler",
@@ -3642,7 +3720,7 @@
 "domain": "spacefoundation.org",
 "logo": "",
 "note": "Co-founded Northwood to build phased-array ground stations that can communicate with multiple satellites.",
-"rank": 17
+"rank": 20
 },
 {
 "id": "space-carlos-grodsinsky",
@@ -3668,7 +3746,7 @@
 "domain": "oai.org",
 "logo": "",
 "note": "Led ZIN Technologies’ work on spaceflight experiments and microgravity research hardware before its integration into Voyager.",
-"rank": 18
+"rank": 21
 },
 {
 "id": "space-carolyn-porco",
@@ -3694,7 +3772,7 @@
 "domain": "carolynporco.com",
 "logo": "",
 "note": "Led the imaging team that photographed jets erupting from Enceladus, revealing geological activity on the icy moon.",
-"rank": 19
+"rank": 22
 },
 {
 "id": "space-chris-lewicki",
@@ -3720,33 +3798,7 @@
 "domain": "computerhistory.org",
 "logo": "",
 "note": "Directed flight operations for the Spirit and Opportunity Mars rovers and managed surface operations for the Phoenix lander.",
-"rank": 20
-},
-{
-"id": "space-david-limp",
-"name": "David Limp",
-"kind": "Builder",
-"kinds": [
-"Builder"
-],
-"role": "CEO",
-"org": "Blue Origin",
-"field": "space",
-"fields": [
-"space"
-],
-"track": "space",
-"tracks": [
-"space"
-],
-"site": "https://exploremars.org/h2m-speaker-david-limp/",
-"x": "davill",
-"youtube": "",
-"url": "https://exploremars.org/h2m-speaker-david-limp/",
-"domain": "exploremars.org",
-"logo": "",
-"note": "Led Blue Origin during New Glenn’s first successful flight to orbit.",
-"rank": 21
+"rank": 23
 },
 {
 "id": "space-david-spergel",
@@ -3772,33 +3824,7 @@
 "domain": "astro.princeton.edu",
 "logo": "",
 "note": "Led analyses of WMAP’s microwave-sky measurements that tightly constrained the universe’s age, composition, and geometry.",
-"rank": 22
-},
-{
-"id": "space-elon-musk",
-"name": "Elon Musk",
-"kind": "Builder",
-"kinds": [
-"Builder"
-],
-"role": "founder",
-"org": "SpaceX",
-"field": "space",
-"fields": [
-"space"
-],
-"track": "space",
-"tracks": [
-"space"
-],
-"site": "https://ir.spacex.com/leadership/default.aspx",
-"x": "elonmusk",
-"youtube": "",
-"url": "https://ir.spacex.com/leadership/default.aspx",
-"domain": "ir.spacex.com",
-"logo": "",
-"note": "Founded SpaceX, whose Falcon 9 made landing and reflying orbital-class rocket boosters a routine part of commercial launch.",
-"rank": 23
+"rank": 24
 },
 {
 "id": "space-giulio-ranzo",
@@ -3824,7 +3850,7 @@
 "domain": "avio.com",
 "logo": "",
 "note": "Led Avio through development and flight of Vega-C, Europe’s upgraded small launch vehicle.",
-"rank": 24
+"rank": 25
 },
 {
 "id": "space-gwynne-shotwell",
@@ -3850,7 +3876,7 @@
 "domain": "nasa.gov",
 "logo": "",
 "note": "Built the customer and flight-operations side of SpaceX as it grew into a recurring launch, cargo, and crew transport provider.",
-"rank": 25
+"rank": 26
 },
 {
 "id": "space-hu-hao",
@@ -3876,7 +3902,7 @@
 "domain": "cnsa.gov.cn",
 "logo": "",
 "note": "Led mission design for Chang’e-6, which returned the first samples collected from the far side of the Moon.",
-"rank": 26
+"rank": 27
 },
 {
 "id": "space-ian-cinnamon",
@@ -3902,7 +3928,7 @@
 "domain": "apexspace.com",
 "logo": "",
 "note": "Co-founded Apex to manufacture standardized satellite buses, beginning with the Aries spacecraft platform.",
-"rank": 27
+"rank": 28
 },
 {
 "id": "space-jane-rigby",
@@ -3928,7 +3954,7 @@
 "domain": "science.nasa.gov",
 "logo": "",
 "note": "Helped commission Webb as one of its three commissioning scientists, then became the observatory’s senior project scientist.",
-"rank": 28
+"rank": 29
 },
 {
 "id": "space-john-gedmark",
@@ -3954,7 +3980,7 @@
 "domain": "engineering.purdue.edu",
 "logo": "",
 "note": "Co-founded Astranis to build small geostationary satellites that supply broadband capacity to specific regions.",
-"rank": 29
+"rank": 30
 },
 {
 "id": "space-john-mather",
@@ -3980,7 +4006,7 @@
 "domain": "science.nasa.gov",
 "logo": "",
 "note": "Led COBE’s measurement of the cosmic microwave background’s nearly perfect blackbody spectrum and later led Webb’s science team.",
-"rank": 30
+"rank": 31
 },
 {
 "id": "space-karan-kunjur",
@@ -4006,7 +4032,7 @@
 "domain": "spacesymposium.org",
 "logo": "",
 "note": "Co-founded K2 Space to build larger, higher-power satellite buses for payloads that small spacecraft cannot accommodate.",
-"rank": 31
+"rank": 32
 },
 {
 "id": "space-kaz-gunning",
@@ -4032,7 +4058,7 @@
 "domain": "xonaspace.com",
 "logo": "",
 "note": "Co-founded Xona and worked on navigation algorithms for a low-Earth-orbit alternative to conventional satellite positioning services.",
-"rank": 32
+"rank": 33
 },
 {
 "id": "space-lars-blackmore",
@@ -4058,7 +4084,7 @@
 "domain": "kennedytrust.org.uk",
 "logo": "",
 "note": "Led Falcon 9 entry, descent, and landing work during development of the booster’s precision-landing capability.",
-"rank": 33
+"rank": 34
 },
 {
 "id": "space-lucie-low",
@@ -4084,7 +4110,7 @@
 "domain": "axiomspace.com",
 "logo": "",
 "note": "Led the NIH Tissue Chips in Space program and shaped the research requirements for Axiom’s commercial space station.",
-"rank": 34
+"rank": 35
 },
 {
 "id": "space-max-haot",
@@ -4110,7 +4136,7 @@
 "domain": "vastspace.com",
 "logo": "",
 "note": "Founded rocket-engine company Launcher and led Vast’s commercial space-station program after Vast acquired it.",
-"rank": 35
+"rank": 36
 },
 {
 "id": "space-nate-shakouri",
@@ -4136,7 +4162,7 @@
 "domain": "chemecat.com",
 "logo": "",
 "note": "Developed catalysts and chemical process systems for aerospace applications, testing how they withstand real operating conditions.",
-"rank": 36
+"rank": 37
 },
 {
 "id": "space-nobu-okada",
@@ -4162,7 +4188,7 @@
 "domain": "astroscale.com",
 "logo": "",
 "note": "Founded Astroscale, whose ADRAS-J spacecraft approached and imaged an unprepared spent rocket stage in orbit.",
-"rank": 37
+"rank": 38
 },
 {
 "id": "space-peter-black",
@@ -4188,7 +4214,7 @@
 "domain": "investors.globalstar.com",
 "logo": "",
 "note": "Helped architect Qualcomm’s first commercial CDMA modem chip and later applied that wireless-systems expertise at Globalstar.",
-"rank": 38
+"rank": 39
 },
 {
 "id": "space-philip-johnston",
@@ -4214,7 +4240,7 @@
 "domain": "starcloud.com",
 "logo": "",
 "note": "Co-founded Starcloud to test data-center hardware in orbit, beginning with an NVIDIA H100 GPU aboard Starcloud-1.",
-"rank": 39
+"rank": 40
 },
 {
 "id": "space-ray-sedwick",
@@ -4240,7 +4266,7 @@
 "domain": "eng.umd.edu",
 "logo": "",
 "note": "Developed electromagnetic formation-flight concepts that let satellites control their relative positions without consuming propellant.",
-"rank": 40
+"rank": 41
 },
 {
 "id": "space-robert-zubrin",
@@ -4266,7 +4292,7 @@
 "domain": "marssociety.org",
 "logo": "",
 "note": "With David A. Baker, proposed Mars Direct, a crewed mission design that would produce return propellant on Mars.",
-"rank": 41
+"rank": 42
 },
 {
 "id": "space-s-somanath",
@@ -4292,7 +4318,7 @@
 "domain": "isro.gov.in",
 "logo": "",
 "note": "Led India’s space agency during Chandrayaan-3, which achieved India’s first successful soft landing on the Moon.",
-"rank": 42
+"rank": 43
 },
 {
 "id": "space-sheperd-doeleman",
@@ -4318,7 +4344,7 @@
 "domain": "sdoeleman.hsites.harvard.edu",
 "logo": "",
 "note": "Built the global telescope collaboration that produced the first image of a black hole’s shadow, in the galaxy M87.",
-"rank": 43
+"rank": 44
 },
 {
 "id": "space-tara-ruttley",
@@ -4344,7 +4370,7 @@
 "domain": "beyondearth.stanford.edu",
 "logo": "",
 "note": "Developed research programs for the International Space Station at NASA and shaped the science plan for Blue Origin’s proposed Orbital Reef station.",
-"rank": 44
+"rank": 45
 },
 {
 "id": "space-thomas-cooley",
@@ -4370,7 +4396,7 @@
 "domain": "tcconsulting.space",
 "logo": "",
 "note": "Led space-vehicle research at the Air Force Research Laboratory and set the scientific direction for Turion’s orbital sensing work.",
-"rank": 45
+"rank": 46
 },
 {
 "id": "space-tim-ellis",
@@ -4396,7 +4422,7 @@
 "domain": "marssociety.org",
 "logo": "",
 "note": "Co-founded Relativity Space, whose predominantly 3D-printed Terran 1 rocket flew in 2023.",
-"rank": 46
+"rank": 47
 },
 {
 "id": "space-will-marshall",
@@ -4422,7 +4448,7 @@
 "domain": "planet.com",
 "logo": "",
 "note": "Built a fleet of small Dove satellites that repeatedly images Earth’s land, making day-to-day physical changes visible from orbit.",
-"rank": 47
+"rank": 48
 },
 {
 "id": "space-yuichi-tsuda",
@@ -4448,7 +4474,7 @@
 "domain": "iafastro.org",
 "logo": "",
 "note": "Led Hayabusa2 through its encounters with asteroid Ryugu and the return of samples to Earth.",
-"rank": 48
+"rank": 49
 },
 {
 "id": "biotech-jennifer-doudna",

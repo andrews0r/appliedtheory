@@ -39,7 +39,7 @@ Frontier Concepts (https://frontierconcepts.org) is a curated guide, not a searc
 - [Videos](https://frontierconcepts.org/videos/): the open section, 1981 videos
 - [Programs](https://frontierconcepts.org/programs/): courses and self-study texts, live courses and bootcamps, degrees, fellowships, internships, research training, accelerators, competitions and communities per field, plus programs ranked by founder outcomes
 - [Research](https://frontierconcepts.org/research/): 255 papers, textbooks, lecture notes and essays each field is built on, each with why it matters
-- [People](https://frontierconcepts.org/people/): 332 researchers, builders and writers to follow, with where to find their work
+- [People](https://frontierconcepts.org/people/): 333 researchers, builders and writers to follow, with where to find their work
 - [Interactive explainers](https://frontierconcepts.org/explainers/): 193 simulations, visual essays, interactive textbooks and visualizers per field, plus foundations and the tools they are built with
 - Opportunities: jobs, paid challenges and model evals from the labs and companies at the frontier; in the works, waitlist open from the home page
 
