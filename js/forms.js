@@ -72,6 +72,7 @@
       '<p class="fm-kicker">Frontier Concepts</p><h2 id="fm-title">' + esc(f.title) + '</h2><p class="fm-lede">' + esc(f.lede) + '</p>' +
       '<form class="fm-form" novalidate>' + f.body() + '<div class="fm-actions"><button class="fm-submit" type="submit">' + esc(f.submit) + '</button><span class="fm-note">No account needed.</span></div></form><p class="fm-done" hidden></p></div>';
     document.body.appendChild(root); document.body.classList.add('fm-open');
+    if (window.matchMedia && matchMedia('(pointer: coarse)').matches) { scrollY0 = window.scrollY || 0; document.body.style.top = -scrollY0 + 'px'; document.body.classList.add('fm-lock'); }
     root.querySelectorAll('[data-close]').forEach(function (el) { el.addEventListener('click', close); });
     root.querySelectorAll('[data-pick]').forEach(function (g) {
       g.addEventListener('click', function (e) { var a = e.target.closest('a'); if (!a) return; e.preventDefault(); g.querySelectorAll('a').forEach(function (x) { x.classList.toggle('active', x === a); }); g.parentNode.querySelector('input[type=hidden]').value = a.getAttribute('data-v'); });
@@ -89,9 +90,16 @@
           .catch(function () { finish(f.fallback(d)); });
       } else finish(f.fallback(d));
     });
-    var first = form.querySelector('input:not([type=hidden]), select, textarea'); if (first) first.focus();
+    // Autofocus only with a mouse or keyboard: on a phone it raises the keyboard and shifts the sheet before anything is read.
+    var first = form.querySelector('input:not([type=hidden]), select, textarea'); if (first && !(window.matchMedia && matchMedia('(pointer: coarse)').matches)) first.focus();
   }
-  function close() { if (!root) return; root.remove(); root = null; document.body.classList.remove('fm-open'); }
+  var scrollY0 = 0;
+  function close() {
+    if (!root) return; root.remove(); root = null;
+    var locked = document.body.classList.contains('fm-lock');
+    document.body.classList.remove('fm-open'); document.body.classList.remove('fm-lock'); document.body.style.top = '';
+    if (locked) window.scrollTo(0, scrollY0);
+  }
   document.addEventListener('click', function (e) { var el = e.target.closest('[data-modal]'); if (!el) return; e.preventDefault(); open(el.getAttribute('data-modal')); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
   window.FCForms = { open: open, close: close };

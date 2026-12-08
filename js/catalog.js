@@ -174,7 +174,7 @@
         <td class="mono-cell">${esc(i.authors)}</td>
         <td class="mono-cell num">${i.year}</td>
         <td class="note wide" title="${esc(i.note)}">${esc(i.note)}</td>
-        <td class="mono-cell num">${hnCell(i)}</td>
+        <td class="mono-cell num" data-l="HN">${hnCell(i)}</td>
       </tr>`).join('');
     }
     const cols = SECTION === 'research' ? 5 : SECTION === 'people' ? 4 : 3;
@@ -208,13 +208,13 @@
     if (s.dir === 'desc') rs.reverse();
     const catCount = {}; for (const r of D.ranked) catCount[r.category] = (catCount[r.category] || 0) + 1;
     const rows = rs.map((r) => `<tr>
-        <td class="mono-cell num">${String(r.rank).padStart(2, '0')}</td>
+        <td class="mono-cell num rank">${String(r.rank).padStart(2, '0')}</td>
         <td class="name">${logo(r, r.operator || r.name)}${r.url ? ext(r.url, r.name) : esc(r.name)}${r.candidate ? ' <span class="tag" title="Candidate, under editorial review">candidate</span>' : ''}</td>
         <td class="mono-cell">${esc(r.operator)}</td>
         <td>${tag(r.type || r.category, link({ cat: s.cat === r.category ? '' : r.category }))}</td>
         <td class="note">${esc(r.examples.join(', '))}</td>
-        <td class="mono-cell num">${r.hit_rate != null ? r.hit_rate + '%' : ''}</td>
-        <td class="mono-cell num">${r.alumni != null ? r.alumni.toLocaleString() : ''}</td>
+        <td class="mono-cell num" data-l="Hit rate">${r.hit_rate != null ? r.hit_rate + '%' : ''}</td>
+        <td class="mono-cell num" data-l="Alumni">${r.alumni != null ? r.alumni.toLocaleString() : ''}</td>
       </tr>`).join('');
     return `
       <div class="filters">
