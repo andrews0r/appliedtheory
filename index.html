@@ -72,8 +72,8 @@
   .contents td.field .num { font-family: var(--mono); font-size: 10px; color: var(--ink-3); letter-spacing: .04em; font-weight: 400; }
   .contents td.field a:hover { color: var(--cardinal); }
   .contents td.field .guide { display: none; }
-  .contents tbody tr:hover td.field .full { color: var(--cardinal); }
-  .contents tbody tr:hover td.field .full::after { content: " · Open →"; }
+  .contents td.field .open { display: none; font-family: var(--mono); font-size: 10px; letter-spacing: .04em; text-transform: uppercase; font-weight: 400; color: var(--cardinal); margin-left: 8px; vertical-align: 2px; }
+  .contents tbody tr:hover td.field .open { display: inline; }
   .contents td.c a { display: inline-block; font-family: var(--mono); font-size: 13px; color: var(--ink-2); padding: 2px 4px; border-radius: 3px; }
   .contents td.c a:hover { color: var(--ink); background: var(--bg-chip); }
   .contents tfoot td { padding-top: 14px; font-family: var(--mono); font-size: 11px; color: var(--ink-3); letter-spacing: .02em; }
@@ -156,7 +156,7 @@
   var rows = H.fields.map(function (f, i) {
     var s = f.slug;
     return '<tr>' +
-      '<td class="field"><a href="/learn/' + s + '/"><span class="num">' + ('0' + (i + 1)).slice(-2) + '</span><span>' + esc(f.label) + '</span>' + '<span class="full">' + esc(f.keywords || '') + '</span>' + '</a></td>' +
+      '<td class="field"><a href="/learn/' + s + '/"><span class="num">' + ('0' + (i + 1)).slice(-2) + '</span><span class="name">' + esc(f.label) + '<span class="open">Open →</span></span>' + '<span class="full">' + esc(f.keywords || '') + '</span>' + '</a></td>' +
       cell('/videos/#/p/' + s, f.videos) + cell('/explainers/#f=' + s, f.explainers) + cell('/programs/#f=' + s, f.programs) +
       cell('/research/#f=' + s, f.research) + cell('/people/#f=' + s, f.people) + '</tr>';
   }).join('');
