@@ -67,10 +67,6 @@ Two feeders: `scripts/mine_papers.py` pulls every Hacker News story that links t
 
 `js/forms.js` renders three forms in the site's style from any element with `data-modal="contribute"`, `data-modal="join"` or `data-modal="waitlist"` (the Opportunities row on the home page: email and an optional X or LinkedIn handle). Contribute asks for a link, a note and an optional email; the page's field travels along as a hidden value. Set `window.FC_FORMS = { endpoint: "https://..." }` before the script to POST submissions as JSON (`form`, `page` and the fields); without an endpoint a contribution opens a prefilled GitHub issue in a new tab and a join or waitlist request is kept in the visitor's browser (or mailed, if `mail` is set). The Contribute chip sits in every page's navigation.
 
-## Learn with AI (demo)
-
-`/learnwithai/` is a demo of the learning assistant, built from the same catalogue and kept out of search (`noindex`). A **pursuit** is one subject you build expertise in: a field, a narrower topic, a duration (3, 6, 9 or 12 months) and a weekly load (minimal, part time, full time). `js/learnwithai.js` plans it week by week from `data/videos.js`, `data/programs.js` and `data/library.js` in four phases (Foundations, Core, Practice, Launch) and keeps each pursuit as a conversation the assistant leads: it opens every week with a check-in (questions with inline choices), adapts the week to the answers, answers each Done, Skip and Swap (a rating, three alternatives to pick from, an hours slider), and matches experts from the People section, who can also be reached from the Connect fold in the rail (Experts and sample Learners). Every move opens as its own session whose layout follows the format: a player for a talk, a reading guide for a paper, a brief and checklist for a project, a profile and message draft for a conversation, an application checklist for a program. Home lists what is coming up and what was done; Discover lists fellowships, internships, residencies, accelerators, competitions and live courses from the programs data, with Apply adding the program to the path. Calendar, Library and Tasks are views over the same plan. State lives in `localStorage`; nothing is sent anywhere.
-
 ## Refreshing the catalogue
 
 1. Put a YouTube Data API key in `.env` as `YOUTUBE_API_KEY=...` (git-ignored).
@@ -80,7 +76,7 @@ Responses are cached in `cache/`, so re-runs are nearly free. The default run st
 
 ## Routes
 
-- `/` site home: a table of the seven fields by section drawn from `data/home.js` (counts, written by the page builder) with an expandable index · `/programs/` (`#f=<field>&fmt=<format group>&cost=free|funded|paid&q=&sort=<column>&dir=asc|desc`; `#view=ranked` for the founder-outcomes list; `/courses/` redirects here) · `/research/`, `/people/` and `/explainers/` (`#f=<field>&fmt=<kind>&q=&sort=<column>&dir=`) · `/videos/#/` videos home · `/videos/#/p/<slug>` playlist · `#/w/<id>` watch · `#/search?q=` · `#/builders` · `#/hn` · `#/history` · `#/about` · `/learnwithai/` demo (`#/home` · `#/discover` · `#/new` · `#/p/<id>` · `#/p/<id>/i/<item>` · `#/calendar` · `#/library` · `#/tasks`)
+- `/` site home: a table of the seven fields by section drawn from `data/home.js` (counts, written by the page builder) with an expandable index · `/programs/` (`#f=<field>&fmt=<format group>&cost=free|funded|paid&q=&sort=<column>&dir=asc|desc`; `#view=ranked` for the founder-outcomes list; `/courses/` redirects here) · `/research/`, `/people/` and `/explainers/` (`#f=<field>&fmt=<kind>&q=&sort=<column>&dir=`) · `/videos/#/` videos home · `/videos/#/p/<slug>` playlist · `#/w/<id>` watch · `#/search?q=` · `#/builders` · `#/hn` · `#/history` · `#/about`
 - `/videos/#/tv?p=<slug>` TV mode: arrows next/previous, Space pause, S shuffle, F full screen, M mute, 0–9 switch playlist, Esc exit.
 
 ## Contributing and licenses
