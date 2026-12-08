@@ -1274,7 +1274,7 @@
 "youtube": "",
 "url": "https://bedrockrobotics.co/about",
 "domain": "bedrockrobotics.co",
-"logo": "",
+"logo": "/logos/people/robotics-boris-sofman.jpg",
 "note": "Co-founded Bedrock Robotics to fit existing construction machinery with autonomy systems.",
 "rank": 20
 },
@@ -1300,7 +1300,7 @@
 "youtube": "",
 "url": "https://brianichter.com/",
 "domain": "brianichter.com",
-"logo": "",
+"logo": "/logos/people/robotics-brian-ichter.jpg",
 "note": "Co-founded Physical Intelligence and co-authored its π₀ model, which learns manipulation policies from data collected on different robots.",
 "rank": 21
 },
@@ -1326,7 +1326,7 @@
 "youtube": "",
 "url": "https://www.rhoda.ai/team",
 "domain": "rhoda.ai",
-"logo": "",
+"logo": "/logos/people/robotics-changan-chen.jpg",
 "note": "Led research at Rhoda AI on Direct Video-Action models that predict how a scene will change as a robot acts.",
 "rank": 22
 },
@@ -10365,18 +10365,11 @@
 ],
 "field": "ai",
 "fields": [
-"ai",
-"quantum",
-"biotech",
-"semiconductors"
+"ai"
 ],
 "track": "ai",
 "tracks": [
-"ai",
-"quantum",
-"biotech",
-"energy",
-"neurotech"
+"ai"
 ],
 "url": "https://openproblems.space/",
 "domain": "openproblems.space",
