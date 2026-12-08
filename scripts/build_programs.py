@@ -543,6 +543,8 @@ def main():
             u = _ov.get(("course",) + k) or _ov.get(("program",) + k)
         if u:
             it["url"] = u
+        if not it.get("url"):
+            it["score"] = -100.0  # nothing to open: sorts below every linked entry in the default order
     # Majority mode per format among entries whose own page or notes settled it; then re-tag the rest as a guess.
     votes: dict[str, Counter] = {}
     for i in items:
