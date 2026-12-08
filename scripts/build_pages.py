@@ -114,10 +114,8 @@ def page_shell(title: str, description: str, canonical: str, body: str, jsonld: 
 
 
 def brand() -> str:
-    return (f'<header><a href="/" class="brand" aria-label="{NAME} home"><span class="brand-mark">'
-            f'<svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="6" fill="#141414" stroke="#2a2a2a"/>'
-            f'<g stroke="#fff" stroke-width="1.1" fill="none" stroke-linecap="round"><circle cx="16" cy="16" r="11"/></g></svg>'
-            f'</span><span class="brand-text">frontier <span class="brand-tv">concepts.</span></span></a><a class="hdr-contribute" href="#" data-modal="contribute">Contribute</a></header>')
+    return (f'<header><a href="/" class="brand" aria-label="{NAME} home">'
+            f'<span class="brand-text">frontier <span class="brand-tv">concepts.</span></span></a><a class="hdr-contribute" href="#" data-modal="contribute">Contribute</a></header>')
 
 
 def playlist_page(d: dict, videos: list[dict], all_dirs: list[dict]) -> str:

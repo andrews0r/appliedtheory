@@ -858,7 +858,7 @@
 "youtube": "",
 "url": "https://locomotion.csail.mit.edu/russt.html",
 "domain": "locomotion.csail.mit.edu",
-"logo": "",
+"logo": "/logos/people/robotics-russ-tedrake.jpg",
 "note": "Underactuated Robotics and Robotic Manipulation: free courses that teach the control theory behind it all",
 "rank": 4
 },
@@ -936,7 +936,7 @@
 "youtube": "",
 "url": "https://jimfan.me",
 "domain": "jimfan.me",
-"logo": "",
+"logo": "/logos/people/robotics-jim-fan.jpg",
 "note": "Humanoid foundation models and simulation at scale; posts the results with the caveats",
 "rank": 7
 },
@@ -988,7 +988,7 @@
 "youtube": "",
 "url": "https://profiles.stanford.edu/shuran-song",
 "domain": "profiles.stanford.edu",
-"logo": "",
+"logo": "/logos/people/robotics-shuran-song.jpg",
 "note": "Diffusion Policy and UMI; makes robot data collection cheap enough to scale",
 "rank": 9
 },
@@ -1014,7 +1014,7 @@
 "youtube": "",
 "url": "https://www.cs.utexas.edu/~yukez/",
 "domain": "cs.utexas.edu",
-"logo": "",
+"logo": "/logos/people/robotics-yuke-zhu.jpg",
 "note": "Robot learning benchmarks and humanoid control; open code for most of it",
 "rank": 10
 },
@@ -1040,7 +1040,7 @@
 "youtube": "",
 "url": "https://xiaolonw.github.io",
 "domain": "xiaolonw.github.io",
-"logo": "",
+"logo": "/logos/people/robotics-xiaolong-wang.jpg",
 "note": "Sim-to-real for humanoids and dexterous hands; the videos come with the papers",
 "rank": 11
 },
@@ -1066,7 +1066,7 @@
 "youtube": "",
 "url": "https://karolhausman.github.io",
 "domain": "karolhausman.github.io",
-"logo": "",
+"logo": "/logos/people/robotics-karol-hausman.jpg",
 "note": "RT-1 and RT-2 at Google, now general robot policies; explains the recipe",
 "rank": 12
 },
@@ -1092,7 +1092,7 @@
 "youtube": "",
 "url": "https://cpaxton.github.io",
 "domain": "cpaxton.github.io",
-"logo": "",
+"logo": "/logos/people/robotics-chris-paxton.jpg",
 "note": "Reads the robotics papers for you every week and argues with the authors",
 "rank": 13
 },
@@ -1118,7 +1118,7 @@
 "youtube": "",
 "url": "https://x.com/RemiCadene",
 "domain": "x.com",
-"logo": "",
+"logo": "/logos/people/robotics-remi-cadene.jpg",
 "note": "Made robot learning as open as language models with LeRobot; low-cost arms and datasets",
 "rank": 14
 },
@@ -1196,7 +1196,7 @@
 "youtube": "",
 "url": "https://www.mobileye.com/amnon-shashua/",
 "domain": "mobileye.com",
-"logo": "",
+"logo": "/logos/people/robotics-amnon-shashua.jpg",
 "note": "Co-founded Mobileye to commercialize camera-based driver assistance and later co-founded humanoid robotics company Mentee Robotics.",
 "rank": 17
 },
@@ -1222,7 +1222,7 @@
 "youtube": "",
 "url": "https://www.diligentrobots.com/andrea-thomaz",
 "domain": "diligentrobots.com",
-"logo": "",
+"logo": "/logos/people/robotics-andrea-thomaz.jpg",
 "note": "Co-founded Diligent Robotics and built Moxi, which carries supplies and specimens through hospitals to free up clinical staff.",
 "rank": 18
 },
@@ -1248,7 +1248,7 @@
 "youtube": "",
 "url": "https://andyzeng.github.io/",
 "domain": "andyzeng.github.io",
-"logo": "",
+"logo": "/logos/people/robotics-andy-zeng.jpg",
 "note": "Co-founded Generalist and co-developed Transporter Networks, which teach robots to pick and rearrange objects from visual demonstrations.",
 "rank": 19
 },
