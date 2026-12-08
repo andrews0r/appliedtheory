@@ -66,7 +66,6 @@
     const tab = (href, label, active, n) => `<a class="chip ${active ? 'active' : ''}" href="${href}">${esc(label)}${n != null ? ` <span>${n}</span>` : ''}</a>`;
     let html = `<div class="tabs-row"><a class="chip back" href="/" title="Frontier Concepts home">‹ Home</a>` + tab(link({ f: 'all', n: 0 }), 'All', s.f === 'all');
     for (const f of FIELDS) html += tab(link({ f: f.slug }), f.label, s.f === f.slug);
-    html += '<a class="chip contribute" href="#" data-modal="contribute">Contribute</a>';
     html += '</div><div class="tabs-row secondary">';
     const ranked = SECTION === 'programs' && s.view === 'ranked';
     const base = ITEMS.filter((i) => s.f === 'all' || (i.fields || [i.field]).includes(s.f));

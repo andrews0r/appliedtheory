@@ -33,8 +33,8 @@ NAME = "Frontier Concepts"
 FIELD_GUIDE = {
     "ai": {
         "q": "How do I learn AI and machine learning?",
-        "intro": "AI is the most crowded field to learn and the easiest one to waste time in. The shortest honest path is a canonical textbook, one code-first course that has you training models in the first week, and the primary-source talks from the labs actually building frontier models.",
-        "start": "Start with Andrej Karpathy's Neural Networks: Zero to Hero to build a GPT from scratch, pair it with Goodfellow, Bengio and Courville's Deep Learning for the theory, then fast.ai's Practical Deep Learning for Coders to ship something. For reinforcement learning, OpenAI's Spinning Up in Deep RL is the standard entry point.",
+        "intro": "AI is the most crowded field to learn and the easiest one to waste time in. The plan below cuts it to the sources that teach: one canonical text, one code-first course that has you training models in the first week, the founding papers, and the talks from the labs building frontier models.",
+        "start": "Pick a level and the hours you have, then compile. Beginner builds a network by hand with Karpathy and ships one classifier; intermediate is fast.ai, the transformer paper and a fine-tuned model of your own; advanced is reinforcement learning, scaling laws and interpretability, ending in a replication and an application to a research programme.",
         "faq": [
             ("Do I need a degree to work in AI?", "No for engineering roles, usually yes for research roles at frontier labs, where a PhD or a research fellowship (Anthropic Fellows, Google PhD Fellowship, NVIDIA Graduate Fellowship) is the common route."),
             ("What is the best free way to learn deep learning?", "Karpathy's Zero to Hero series plus the free Deep Learning book and fast.ai; all three are free and are the most frequently recommended resources on Hacker News over the past decade."),
@@ -43,8 +43,8 @@ FIELD_GUIDE = {
     },
     "robotics": {
         "q": "How do I get into robotics?",
-        "intro": "Robotics rewards people who can do both the math of motion and the engineering of real hardware. Unlike AI, the field still runs on a few canonical university courses, and the best of them are free.",
-        "start": "Start with Russ Tedrake's MIT courses, Underactuated Robotics and Robotic Manipulation, which are complete textbooks with lectures and code; add Stanford's CS223A for kinematics and control, then learn ROS through The Construct or Open Robotics tutorials. For the research frontier, follow Robotics: Science and Systems and the Conference on Robot Learning.",
+        "intro": "Robotics rewards people who can do both the mathematics of motion and the engineering of real hardware. The field still runs on a few canonical university courses, and the best of them are free, so the plan below is built around them.",
+        "start": "Pick a level and the hours you have, then compile. Beginner is kinematics, feedback and a simulated robot you drive; intermediate is Tedrake's courses, SLAM, planning and a pick-and-place that works; advanced is robot learning from ACT to π0, a policy you train yourself, and the research summers that lead into the field.",
         "faq": [
             ("Should I learn ROS first?", "Learn the fundamentals (kinematics, dynamics, control) first; ROS is tooling and is fastest to pick up once you have a robot or simulator to point it at."),
             ("Which programs lead into robotics companies?", "ETH Zurich's Robotics, Systems and Control MSc, Michigan Robotics, CMU's Robotics Institute, and internships at NVIDIA, Boston Dynamics and the national labs are the routes that appear repeatedly among hires."),
@@ -53,8 +53,8 @@ FIELD_GUIDE = {
     },
     "quantum": {
         "q": "How do I learn quantum computing?",
-        "intro": "Quantum computing has a clear curriculum: linear algebra, the qubit and gate model, a few canonical algorithms, then error correction and hardware. Most of the best material comes from the companies building the machines.",
-        "start": "Start with IBM's Qiskit textbook and the Qiskit Global Summer School, which teach by running circuits on real hardware; Quantum Country for durable intuition; Preskill's Caltech Ph219 notes and Nielsen and Chuang when you want depth. Xanadu's PennyLane Codebook covers the variational and photonic side.",
+        "intro": "Quantum computing has an unusually clear curriculum: linear algebra, the qubit and gate model, a few canonical algorithms, then error correction and hardware. Most of the best material comes from the companies building the machines, and it is free.",
+        "start": "Pick a level and the hours you have, then compile. Beginner is qubits, Bell states and a first algorithm on a simulator; intermediate is Qiskit on real hardware, Nielsen and Chuang, and a VQE you run; advanced is Preskill's notes, surface codes with a decoder you write, and the way into a lab.",
         "faq": [
             ("Do I need a physics degree?", "Not to start: linear algebra and a willingness to work in the Dirac notation are enough for the gate model. Hardware research is where the physics PhD becomes necessary."),
             ("Which language or framework should I use?", "Qiskit (IBM) is the most widely taught; Cirq (Google) and PennyLane (Xanadu) are the other two worth knowing. All are Python."),
@@ -63,8 +63,8 @@ FIELD_GUIDE = {
     },
     "space": {
         "q": "How do I get into space exploration and aerospace?",
-        "intro": "Spaceflight is engineering under constraints: orbital mechanics, propulsion, structures and systems. The field has unusually good public lectures because NASA, ESA and the universities publish nearly everything.",
-        "start": "Start with MIT OpenCourseWare's aerospace lectures and Everyday Astronaut's rocket engine series for intuition, then a proper orbital mechanics course. For a career, NASA internships, the Brooke Owens and Patti Grace Smith fellowships, and the International Space University's Space Studies Program are the recognized entry points.",
+        "intro": "Spaceflight is engineering under constraints: orbital mechanics, propulsion, structures and systems. The field has unusually good public lectures because NASA, ESA and the universities publish nearly everything, and the plan below leans on them.",
+        "start": "Pick a level and the hours you have, then compile. Beginner is orbits by intuition, a Hohmann transfer by hand and a launch to orbit in Kerbal; intermediate is astrodynamics, propulsion and budgets that close; advanced is systems engineering, a CubeSat proposal and the internships and fellowships that take you in.",
         "faq": [
             ("What degree do space companies hire from?", "Aerospace, mechanical and electrical engineering, plus computer science for flight software; Stanford Aero/Astro, Purdue, Michigan, Colorado Boulder and Caltech appear most often."),
             ("How do I get hands-on experience?", "University rocketry and CubeSat teams, NASA's Lunabotics and Space Apps challenges, and the Mars Desert Research Station field program."),
@@ -73,8 +73,8 @@ FIELD_GUIDE = {
     },
     "biotech": {
         "q": "How do I learn biotechnology and synthetic biology?",
-        "intro": "Biotech now spans wet-lab biology, genomics and increasingly machine learning. The best way in is a strong molecular biology foundation, then a lab or a program that puts you at a bench.",
-        "start": "Start with MIT's 7.00x Introduction to Biology and Stanford's molecular genetics lectures, EMBL-EBI's free bioinformatics training, and iGEM or BioBuilder if you want to build something. Cold Spring Harbor Laboratory's courses and the Broad, HHMI and Arc Institute programs are the research routes.",
+        "intro": "Biotechnology is the field where the textbooks are thick and the tools move fast. The plan below pairs the cell and the molecule with the methods that changed them, CRISPR and protein design, and puts real sequences and structures in your hands early.",
+        "start": "Pick a level and the hours you have, then compile. Beginner is the cell, CRISPR explained, a protein annotated and twenty Rosalind problems; intermediate is bioinformatics, wet-lab methods, an edit designed and a circuit modelled; advanced is protein design from the papers, single-cell data end to end, and the research summer.",
         "faq": [
             ("Can I work in biotech without a PhD?", "Yes in engineering, data and manufacturing roles; discovery research still expects a PhD, which is why fellowships and research training programs matter here."),
             ("Where do I learn CRISPR and gene editing?", "Jennifer Doudna's and the Broad Institute's lectures for the science; Addgene's guides and iGEM for hands-on; Mammoth Biosciences and Profluent for where the field is going."),
@@ -83,8 +83,8 @@ FIELD_GUIDE = {
     },
     "neurotech": {
         "q": "How do I get into neurotechnology and brain-computer interfaces?",
-        "intro": "Neurotech sits between neuroscience, electrical engineering and machine learning. A good foundation in neural computation plus hands-on signal work gets you further than any one of them alone.",
-        "start": "Start with MIT's 9.40 Introduction to Neural Computation and Nancy Kanwisher's 9.13 The Human Brain, then Neuromatch Academy for computational neuroscience and OpenBCI or NeuroTechX for building with real signals. Neuralink's, Synchron's and Paradromics' technical updates show the state of implants.",
+        "intro": "Neurotech sits between neuroscience, electrical engineering and machine learning. A foundation in neural computation plus hands-on signal work gets you further than any one of them alone, and the plan below alternates the two.",
+        "start": "Pick a level and the hours you have, then compile. Beginner is the brain, neurons you simulate and an EEG you read; intermediate is neural computation, recording methods and a decoder you build; advanced is implants in people, a closed loop on live signal, and the way into a lab or a company.",
         "faq": [
             ("What background do BCI companies want?", "Electrical or biomedical engineering, neuroscience with programming, or machine learning with signal processing; Neuralink, Synchron and Paradromics hire across all three."),
             ("How do I get hands-on without a lab?", "An OpenBCI board, NeuroTechX's community projects, Backyard Brains kits and the Brainhack events."),
@@ -93,8 +93,8 @@ FIELD_GUIDE = {
     },
     "semiconductors": {
         "q": "How do I learn chip design and semiconductors?",
-        "intro": "Semiconductors reward patience: device physics, digital design, then the tools. The open-source toolchain has made it possible to tape out a real chip from a laptop, which was not true five years ago.",
-        "start": "Start with MIT 6.012 for device physics and Onur Mutlu's ETH Zurich lectures for computer architecture, then Matt Venn's Zero to ASIC course and Tiny Tapeout to design and fabricate your own silicon. Asianometry explains the industry; Purdue's and imec's programs are the professional routes.",
+        "intro": "Semiconductors reward patience: device physics, digital design, then the tools. The open-source toolchain has made it possible to tape out a real chip from a laptop, which was not true five years ago, and the plan below ends there.",
+        "start": "Pick a level and the hours you have, then compile. Beginner is gates to a CPU you build and the transistor from its inventors; intermediate is device physics, Verilog until fluent, a pipelined core and a Tiny Tapeout submission; advanced is architecture, scaling, fabs and analog, with the REU and the industry route at the end.",
         "faq": [
             ("Can I really make my own chip?", "Yes: Tiny Tapeout puts your design on a shared wafer for a few hundred dollars using the open SkyWater process and the OpenROAD tools."),
             ("Which companies train people?", "TSMC, Intel, Micron, ASML, Applied Materials and Lam Research all run internships and early-career programs; Cadence and Synopsys run tool certification."),
@@ -103,8 +103,8 @@ FIELD_GUIDE = {
     },
     "energy": {
         "q": "How do I get into advanced energy and fusion?",
-        "intro": "Advanced energy covers fusion, fission, storage and the grid, and it is unusual in how much of the serious material comes from national labs and a handful of companies. The field is hiring engineers faster than it can train them.",
-        "start": "Start with MIT's nuclear and energy lectures on OpenCourseWare and the MIT Energy Initiative's talks, Helion's and Commonwealth Fusion Systems' technical explainers for fusion, and NREL's and the Department of Energy's training for renewables and the grid. The national labs' internships are the entry point for research.",
+        "intro": "Advanced energy covers fusion, fission, storage and the grid, and it is unusual in how much of the serious material comes from national labs and a handful of companies. The field is hiring engineers faster than it can train them, and the plan below starts with numbers.",
+        "start": "Pick a level and the hours you have, then compile. Beginner is MacKay's numbers, a rooftop array sized and a week of grid data; intermediate is sustainable energy and fission from MIT, the Shockley-Queisser limit computed and a grid dispatched for a year; advanced is fusion engineering, storage at scale, a firm clean portfolio and the fellowships.",
         "faq": [
             ("Is fusion a realistic career now?", "Yes: Commonwealth Fusion Systems, Helion, TAE and the public ITER and SPARC programs are hiring across plasma physics, magnets, materials and controls."),
             ("Which programs lead into energy work?", "MIT's and Stanford's energy degrees, the DOE and NREL internships, the Princeton Plasma Physics Laboratory programs and Breakthrough Energy's fellows."),
@@ -113,8 +113,8 @@ FIELD_GUIDE = {
     },
     "nanotech": {
         "q": "How do I learn nanotechnology and nanofabrication?",
-        "intro": "Nanotechnology is less a field than a set of tools, cleanrooms, microscopes and materials chemistry, that several fields share. Access to a facility matters more than any course.",
-        "start": "Start with MIT's Introduction to Nanotechnology lectures and Stanford Nanofabrication Facility's process videos, then the Cornell NanoScale Facility and NNCI user programs, which train outside users on real equipment. Bruker's and Oxford Instruments' tutorials cover the measurement side.",
+        "intro": "Nanotechnology is materials science at the scale where surfaces win and quantum effects appear. The plan below moves from Feynman's talk to the microscopes that see atoms and the fabrication that builds with them.",
+        "start": "Pick a level and the hours you have, then compile. Beginner is Feynman, solid-state chemistry and a crystal you build; intermediate is nanoelectronics, microscopy, carbon and a DNA origami designed; advanced is DNA nanotechnology, devices modelled, one material traced from paper to product, and the research summer.",
         "faq": [
             ("How do I get access to a cleanroom?", "Through university user facilities in the NNCI network, which take external users, and through programs like Penn State's NACK network and MIT.nano."),
             ("Which degrees lead here?", "Materials science, electrical engineering, chemistry and physics; Cornell, Purdue, Stanford and Penn State run the largest nanofabrication programs."),
@@ -141,7 +141,7 @@ def brand_nav(active=""):
     from build_pages import brand
     links = [("Videos", "/videos/"), ("Programs", "/programs/"), ("Research", "/research/"), ("People", "/people/"), ("Explainers", "/explainers/"), ("About", "/about/")]
     return brand() + '<nav class="chips" style="position:static">' + "".join(
-        f'<a class="chip small {"active" if l == active else ""}" href="{u}">{l}</a>' for l, u in links) + '<a class="chip small contribute" href="#" data-modal="contribute">Contribute</a></nav>'
+        f'<a class="chip small {"active" if l == active else ""}" href="{u}">{l}</a>' for l, u in links) + "</nav>"
 
 
 def table(rows, cols):
@@ -280,11 +280,20 @@ def track_payload(track, videos, progs, lib, curricula, tasks):
     subname = {sf["slug"]: sf["name"] for sf in t["subfields"]}
     levels = {}
     for lv, _, _ in LEVELS:
-        us = [{"n": int(u["n"]), "sub": u["subfield"], "section": subname.get(u["subfield"], u["subfield"]), "title": u["title"], "desc": u["description"], "items": []}
-              for u in UNITS.get(track, {}).get(lv, [])]
+        us = []
+        for u in UNITS.get(track, {}).get(lv, []):
+            unit = {"n": int(u["n"]), "sub": u["subfield"], "section": subname.get(u["subfield"], u["subfield"]), "title": u["title"], "desc": u["description"], "items": []}
+            if u.get("read"):
+                r = resolve_step({"kind": "read", "ref": u["read"], "note": u.get("read_note", ""), "level": lv, "step": 0}, track, videos, progs, lib)
+                unit["must"] = {"id": f"must-{track}-{lv}-{u['n']}", "level": lv, "kind": "read", "sub": u["subfield"], "title": r["title"], "href": r["href"], "by": r["by"], "ext": r["external"], "note": u.get("read_note", ""), "h": 3, "must": True}
+            us.append(unit)
         if not us:
             continue
         attach(us, [x for x in steps if x["level"] == lv] + [x for x in bank if x["level"] == lv])
+        for unit in us:  # the must-read leads the list; a step that is the same book is folded into it
+            if unit.get("must"):
+                unit["items"] = [x for x in unit["items"] if _norm(x["title"]) != _norm(unit["must"]["title"])]
+                unit["items"].insert(0, unit.pop("must"))
         levels[lv] = us
     return {"slug": track, "name": t["name"], "q": g["q"], "intro": g["intro"], "start": g["start"], "faq": [list(x) for x in g["faq"]],
             "subfields": t["subfields"], "units": levels}
@@ -293,7 +302,7 @@ def track_payload(track, videos, progs, lib, curricula, tasks):
 COMPILER_JS = r"""<script>(function(){var D=window.FC_COMPILER;if(!D)return;var field=D.field;var $=function(s,el){return (el||document).querySelector(s)};var esc=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
 var LV=['beginner','intermediate','advanced'];
 var KL={watch:'Watch',take:'Take',play:'Play',read:'Read',follow:'Follow',build:'Build',challenge:'Challenge',apply:'Apply',join:'Join',attend:'Attend',exercise:'Exercise',project:'Project',writeup:'Write-up',teach:'Teach'};
-var LEARN={watch:1,take:1,play:1,follow:1,join:1,attend:1,apply:1},READ={read:1};
+var LEARN={watch:1,take:1,play:1,follow:1,join:1,attend:1,apply:1},READ={read:1};function must(i){return !!i.must}
 var key='fc-compiler-'+field,pkey='fc-curriculum-'+field;var S={track:D.tracks[0].slug,level:'beginner',hours:6,style:'balanced'};var done={};var C=null;
 try{Object.assign(S,JSON.parse(localStorage.getItem(key)||'{}'));done=JSON.parse(localStorage.getItem(pkey)||'{}')}catch(e){}
 var h=(location.hash||'').replace(/^#/,'');h.split('&').forEach(function(kv){var p=kv.split('=');if(p[0]==='track'&&D.tracks.some(function(t){return t.slug===p[1]}))S.track=p[1];if(p[0]==='level'&&LV.indexOf(p[1])>=0)S.level=p[1]});
@@ -301,9 +310,10 @@ function save(){try{localStorage.setItem(key,JSON.stringify(S));localStorage.set
 function track(){return D.tracks.find(function(t){return t.slug===S.track})||D.tracks[0]}
 function isTask(it){return it.id.indexOf('task-')===0||it.kind==='build'||it.kind==='challenge'}
 function compile(){var t=track(),units=(t.units[S.level]||[]),budget=S.hours,cum=0,out=[];
- units.forEach(function(u){var learn=u.items.filter(function(i){return LEARN[i.kind]}),reads=u.items.filter(function(i){return READ[i.kind]}),own=u.items.filter(function(i){return (i.kind==='build'||i.kind==='challenge')&&i.id.indexOf('task-')!==0}),bank=u.items.filter(function(i){return i.id.indexOf('task-')===0});
+ units.forEach(function(u){var learn=u.items.filter(function(i){return LEARN[i.kind]}),reads=u.items.filter(function(i){return READ[i.kind]&&!must(i)}),musts=u.items.filter(must),own=u.items.filter(function(i){return (i.kind==='build'||i.kind==='challenge')&&i.id.indexOf('task-')!==0}),bank=u.items.filter(function(i){return i.id.indexOf('task-')===0});
   var tasks=S.style==='hands'?own.concat(bank):S.style==='theory'?own:own.concat(bank.slice(0,1));
   if(S.style==='theory')learn=reads.concat(learn),reads=[];
+  learn=musts.concat(learn);
   var all=learn.concat(reads,tasks),hrs=all.reduce(function(a,i){return a+i.h},0);var w0=Math.floor(cum/budget)+1;cum+=hrs;var w1=Math.max(w0,Math.ceil(cum/budget));
   out.push({u:u,learn:learn,reads:reads,tasks:tasks,hrs:hrs,w0:w0,w1:w1,ids:all.map(function(i){return i.id})})});
  return{rows:out,hours:cum}}
@@ -317,8 +327,8 @@ function controls(){var t=track();$('[data-h1]').textContent=t.q;$('[data-intro]
 function levels(){var t=track();LV.forEach(function(l){var el=$('[data-lv-done="'+l+'"]');if(!el)return;var ids=[];(t.units[l]||[]).forEach(function(u){u.items.forEach(function(i){ids.push(i.id)})});el.textContent=ids.filter(function(i){return done[i]}).length+'/'+ids.length})}
 function dirty(d){$('[data-compile]').classList.toggle('dirty',!!d)}
 function item(it){var title=it.href?'<a href="'+esc(it.href)+'"'+(it.ext?' target="_blank" rel="noopener"':'')+'>'+esc(it.title)+'</a>':'<span class="plain">'+esc(it.title)+'</span>';
- return'<li class="cp-it kind-'+it.kind+(isTask(it)?' task':'')+(done[it.id]?' done':'')+'" data-id="'+it.id+'"><label class="tick"><input type="checkbox"'+(done[it.id]?' checked':'')+' aria-label="Done"></label><span class="tag">'+esc(KL[it.kind]||it.kind)+'</span><span class="t">'+title+(it.by?'<span class="by">'+esc(it.by)+'</span>':'')+(it.note?'<span class="note">'+esc(it.note)+'</span>':'')+'</span><span class="hrs">'+it.h+' h</span></li>'}
-function plan(){C=compile();var out='<div class="cp-head"><span>Week</span><span>Topic</span><span>Watch, read, do</span></div>';
+ return'<li class="cp-it kind-'+it.kind+(it.must?' must':'')+(isTask(it)?' task':'')+(done[it.id]?' done':'')+'" data-id="'+it.id+'"><label class="tick"><input type="checkbox"'+(done[it.id]?' checked':'')+' aria-label="Done"></label><span class="tag">'+(it.must?'Must read':esc(KL[it.kind]||it.kind))+'</span><span class="t">'+title+(it.by?'<span class="by">'+esc(it.by)+'</span>':'')+(it.note?'<span class="note">'+esc(it.note)+'</span>':'')+'</span><span class="hrs">'+it.h+' h</span></li>'}
+function plan(){C=compile();var out='<div class="cp-head"><span>Week</span><span>Topic</span><span>Do</span></div>';
  C.rows.forEach(function(r,i){var u=r.u;var wk=r.w1>r.w0?r.w0+'–'+r.w1:String(r.w0);
   out+='<section class="cp-unit'+(i%2?' alt':'')+'"><div class="wk"><b>'+wk+'</b><i>'+Math.round(r.hrs)+' h</i></div>'+
    '<div class="topic"><p class="sec">'+esc(u.section)+'</p><h3>'+esc(u.title)+'</h3><p class="cp-desc">'+esc(u.desc)+'</p></div>'+
@@ -348,7 +358,7 @@ def compiler_page(field, tracks_payload):
       {'<nav class="chips cp-tracks" aria-label="Track">' + tchips + '</nav>' if len(tracks_payload) > 1 else ''}
       <h1 data-h1></h1>
       <p class="lede" data-intro></p>
-      <p class="cur-start"><b>Where to start.</b> <span data-start></span></p>
+      <p class="cur-start"><b>How this works.</b> <span data-start></span></p>
       <div class="cp-bar">
         <nav class="chips cp-levels" aria-label="Level">{lchips}</nav>
         <div class="cp-opts">

@@ -1,139 +1,139 @@
-track,level,n,subfield,title,description
-ai,beginner,1,deep-learning,What a network computes,"Neurons as weighted sums, activations, layers, and why depth helps. Watch a network learn before you write one."
-ai,beginner,2,mathematical-foundations,The maths you will keep using,"Vectors, matrices and dot products; derivatives and the chain rule; probability as the language of uncertainty."
-ai,beginner,3,classical-machine-learning,"Training, validation and the first models","Train and test splits, loss functions, overfitting, and a full pipeline from a table of data to a scored prediction."
-ai,beginner,4,deep-learning,Backpropagation by hand,Build micrograd and a character model from scratch; the gradient as the whole trick behind deep learning.
-ai,beginner,5,transformers-and-language-models,How a language model works,"Tokens, attention and next-token prediction, from the 3Blue1Brown pictures to Karpathy's build."
-ai,beginner,6,deep-learning,Ship one working thing,"A small project you can show: a classifier or a character model, with a write-up of what it got wrong."
-ai,intermediate,1,deep-learning,Practical deep learning,"fast.ai's top-down course; convolutional networks, transfer learning, and getting a model to work on real data."
-ai,intermediate,2,computer-vision-and-generative-models,Vision,"Image classification and detection, the ImageNet moment, and vision transformers."
-ai,intermediate,3,transformers-and-language-models,Transformers from the paper,"Attention is all you need, read with the explainer open; then a GPT built from scratch and the tooling to fine-tune one."
-ai,intermediate,4,deep-learning,Theory to lean on,"The Deep Learning book, part II: optimisation, regularisation and why training behaves as it does."
-ai,intermediate,5,ml-systems-and-engineering,Models in production,"Data pipelines, experiment tracking, serving and cost; the difference between a notebook and a system."
-ai,intermediate,6,interpretability-and-safety,What is inside a model,Features and circuits; the first look at how a trained network represents what it knows.
-ai,intermediate,7,transformers-and-language-models,A real project,"Fine-tune an open model on data you assemble, publish a model card, and place in a live competition."
-ai,advanced,1,reinforcement-learning,Reinforcement learning,"MDPs, value and policy methods, DQN and PPO; Spinning Up and CS285 as the spine."
-ai,advanced,2,transformers-and-language-models,Scaling and post-training,"Scaling laws, Chinchilla, instruction tuning and RLHF; how frontier models are sized and shaped."
-ai,advanced,3,computer-vision-and-generative-models,Generative models,Diffusion from the paper; the other half of generative modelling.
-ai,advanced,4,interpretability-and-safety,Mechanistic interpretability,"Superposition, sparse autoencoders, circuits; ARENA and Neuronpedia for hands-on work."
-ai,advanced,5,ml-systems-and-engineering,LLM engineering,"Evals, serving, cost and reliability at scale; taking a model to users."
-ai,advanced,6,deep-learning,Replicate and contribute,"Reproduce a paper's main table, write up the gap, enter a competition, apply to a research programme."
-robotics,beginner,1,mathematics-of-motion,How robots move,"Frames, rotations and transforms; forward kinematics for a simple arm; the Jacobian as velocity."
-robotics,beginner,2,control,Feedback,PID and the idea of a closed loop; a cart-pole or a wheeled robot driven to a goal.
-robotics,beginner,3,perception-and-estimation,Sensing under noise,"Why sensors lie, and how a Kalman filter turns noisy readings into an estimate."
-robotics,beginner,4,software-and-hardware,Simulators and ROS,"Run a robot in simulation, learn the shape of a ROS system, drive a Duckiebot through a lane."
-robotics,beginner,5,manipulation-and-locomotion,What real robots are made of,"Atlas, BigDog and the anatomy of a humanoid: actuators, sensors, and why hardware is hard."
-robotics,beginner,6,control,Build and show,"A two-link arm with a plotted workspace, a differential-drive robot reaching a goal; the first proof of work."
-robotics,intermediate,1,control,Dynamics and optimal control,"Underactuated Robotics: Lagrangian dynamics, LQR, trajectory optimisation, MPC."
-robotics,intermediate,2,perception-and-estimation,Localisation and SLAM,"Probabilistic robotics; filters, mapping and the Stachniss lectures; EKF-SLAM on real data."
-robotics,intermediate,3,planning,Motion planning,"Configuration space, RRT and A*, trajectory optimisation; plan around obstacles and measure it."
-robotics,intermediate,4,manipulation-and-locomotion,Manipulation,"Grasping, contact and compliance; pick and place with a planner in MuJoCo or Drake."
-robotics,intermediate,5,software-and-hardware,The robot software stack,"ROS 2 in earnest, Gazebo, MuJoCo; a package someone else can run."
-robotics,intermediate,6,robot-learning,Learning enters the loop,The first visuomotor policies; where learning replaces hand-written control.
-robotics,intermediate,7,perception-and-estimation,Community and conferences,"ICRA, the LeRobot community, and the people whose work sets the agenda."
-robotics,advanced,1,robot-learning,Imitation learning,"ACT, ALOHA and Diffusion Policy; train a policy on a LeRobot dataset and report success rates."
-robotics,advanced,2,robot-learning,Foundation models for robots,"RT-2, Open X-Embodiment, π0; vision-language-action models and what cross-robot data buys."
-robotics,advanced,3,control,Advanced control and estimation,"CS287: estimation, planning and learning as one subject."
-robotics,advanced,4,software-and-hardware,Simulation at scale,Isaac Lab and GPU-parallel training; sim-to-real and its gap.
-robotics,advanced,5,robot-learning,"Replicate, compete, apply","Reproduce ACT in simulation, enter an ICRA challenge, apply to a research summer or an MSc."
-quantum,beginner,1,mathematics,Linear algebra for qubits,"Complex vectors, unitaries and measurement; 18.06 as the base."
-quantum,beginner,2,qubits-and-circuits,Superposition and entanglement,"Qubits, gates, Bell states; Quantum Country for durable memory, Flytrap and Quirk to play."
-quantum,beginner,3,algorithms,The first speedup,"Deutsch-Jozsa and Grover, drawn and then implemented."
-quantum,beginner,4,programming-and-tools,Run a circuit,"Qiskit, a simulator, 1,000 shots; teleportation and a Bell experiment of your own."
-quantum,beginner,5,qubits-and-circuits,Why now,"Where the field is, who is building it, and the community to join."
-quantum,intermediate,1,programming-and-tools,Qiskit in earnest,The Global Summer School and the Katas; real hardware and the gap from the simulator.
-quantum,intermediate,2,algorithms,The core algorithms,Nielsen and Chuang chapters 1 to 4; Shor explained to the end; VQE for a molecule.
-quantum,intermediate,3,noise-and-error-correction,Noise,The NISQ era; error mitigation measured on a device.
-quantum,intermediate,4,mathematics,Quantum mechanics you need,"Density matrices, tensor products, simulations in QuVis."
-quantum,intermediate,5,programming-and-tools,A second framework and a challenge,Cirq; the IBM Quantum Challenge; QWorld workshops.
-quantum,advanced,1,algorithms,The full theory,Preskill's Ph219 notes; Shor's paper; Aaronson on complexity.
-quantum,advanced,2,noise-and-error-correction,Fault tolerance,Surface codes; a decoder you write; logical error against physical error.
-quantum,advanced,3,hardware,Hardware,"Circuit QED, photonics and measurement; the supremacy experiment; a logical qubit below threshold."
-quantum,advanced,4,programming-and-tools,Variational and photonic,PennyLane; a NISQ result reproduced on hardware.
-quantum,advanced,5,algorithms,Research and the way in,Shor end to end; a summer school fellowship; an MSc.
-space,beginner,1,orbital-mechanics,Orbits by intuition,"Kerbal Space Program, NASA's Eyes and the night sky; what an orbit is and why rockets go sideways."
-space,beginner,2,propulsion,How rockets work,The rocket equation and the engines; Everyday Astronaut and the first launch you understand.
-space,beginner,3,mission-design-and-operations,How missions are run,Seven minutes of terror; the Apollo Guidance Computer; software under constraints.
-space,beginner,4,orbital-mechanics,Your first calculations,A Hohmann transfer by hand; predict an ISS pass and go outside to check.
-space,beginner,5,orbital-mechanics,Reach orbit,Fewest parts you can; the ascent profile documented.
-space,intermediate,1,orbital-mechanics,Astrodynamics,"Bate, Mueller and White; 16.346; a propagator with J2 and ground tracks."
-space,intermediate,2,propulsion,Propulsion,"Rocket Propulsion Elements and 16.512; engines, cycles and why they fail."
-space,intermediate,3,spacecraft-systems,Spacecraft as systems,16.851; power and link budgets that close.
-space,intermediate,4,mission-design-and-operations,Mission design tools,GMAT; LEO to GEO designed and compared with the hand estimate.
-space,intermediate,5,building-and-launching,Build with others,NASA Space Apps; the CubeSat Developers Workshop.
-space,advanced,1,mission-design-and-operations,Systems engineering,"The NASA handbook; requirements, concept of operations, flight software."
-space,advanced,2,building-and-launching,CubeSats,Fly Your Satellite and the CubeSat Launch Initiative; a full 1U mission proposal.
-space,advanced,3,spacecraft-systems,Flight dynamics software,Orekit and Basilisk; attitude control in simulation.
-space,advanced,4,building-and-launching,Competitions and fellowships,Lunabotics; NASA internships; Brooke Owens; Alpbach.
-space,advanced,5,science-and-observation,The long view,What full reuse changes; who keeps the catalogue; where to point a career.
-biotech,beginner,1,molecular-and-cell-biology,The cell,"7.00x and Molecular Biology of the Cell chapters 1 to 3; DNA to protein, with numbers."
-biotech,beginner,2,gene-editing-and-synthetic-biology,CRISPR,"What it cuts, how it finds the place, what repairs it; Doudna explains it."
-biotech,beginner,3,protein-science,Proteins you can see,PDB-101 and Mol*; annotate an active site; Foldit.
-biotech,beginner,4,computational-biology,Biology in code,"Rosalind; sequences, Python, the first twenty problems."
-biotech,beginner,5,lab-methods,Hands,Genspace and the first bench.
-biotech,intermediate,1,computational-biology,Bioinformatics,EMBL-EBI training; a variant-calling pipeline from reads to variants.
-biotech,intermediate,2,lab-methods,Wet-lab methods,"20.109, Addgene, biochemistry; a protocol someone can follow."
-biotech,intermediate,3,gene-editing-and-synthetic-biology,Editing and circuits,"The Cas9 paper; the repressilator; design an edit, model a circuit."
-biotech,intermediate,4,protein-science,Structure prediction,AlphaFold's database; what a predicted structure can and cannot tell you.
-biotech,intermediate,5,gene-editing-and-synthetic-biology,iGEM,"A team, a project, a jamboree."
-biotech,advanced,1,protein-science,Protein design,AlphaFold and RFdiffusion from the papers; a binder designed and scored.
-biotech,advanced,2,computational-biology,Single-cell and systems,A dataset end to end; the immune system's wiring diagram.
-biotech,advanced,3,lab-methods,Advanced courses,Cold Spring Harbor; EMBL courses; the techniques from the people who invented them.
-biotech,advanced,4,translation,Translation,Biodesign; a therapy torn down; the research summer and the fellowship.
-neurotech,beginner,1,neuroscience-foundations,The brain,Kanwisher's lectures; 9.13; Fundamentals of Neuroscience; the orders of magnitude.
-neurotech,beginner,2,computational-neuroscience,Neurons as circuits,Integrate-and-fire and Hodgkin-Huxley simulated; Neuronify and NeuroSims to play.
-neurotech,beginner,3,recording-and-stimulation,Signals,"A public EEG read for alpha, blinks and noise."
-neurotech,beginner,4,brain-computer-interfaces,How a BCI works,"Signal, features, decoder, feedback; one page, one diagram."
-neurotech,beginner,5,computational-neuroscience,A network that prefers,A spiking network with a tuning curve.
-neurotech,intermediate,1,computational-neuroscience,Neural computation,9.40; Neuromatch; Dayan and Abbott; a network that learns with STDP.
-neurotech,intermediate,2,recording-and-stimulation,Methods,Hodgkin and Huxley's paper; optogenetics; OpenBCI; record yourself.
-neurotech,intermediate,3,brain-computer-interfaces,Decoding,"Motor imagery, eyes open against closed, a P300 speller."
-neurotech,intermediate,4,connectomics-and-data,Data at scale,"Allen Brain Map, Neuroglancer; spike sorting on a public recording."
-neurotech,intermediate,5,brain-computer-interfaces,The meeting,The International BCI Meeting workshops.
-neurotech,advanced,1,brain-computer-interfaces,Implants in people,Neuralink's device paper; speech neuroprostheses; a brain-spine interface.
-neurotech,advanced,2,brain-computer-interfaces,Build the decoder,A cursor or speech decoder on a public intracortical dataset; close the loop on live signal.
-neurotech,advanced,3,connectomics-and-data,Connectomics,Lichtman; Neurohackademy; the Dynamic Brain workshop.
-neurotech,advanced,4,devices-and-translation,The way in,Cybathlon; Neuralink; a PhD; the spring school.
-semiconductors,beginner,1,digital-design,From gates to a computer,nand2tetris; Harris and Harris; Boolean logic to a CPU you built.
-semiconductors,beginner,2,device-physics,The transistor,The 1953 documentary; how transistors build into a CPU; Moore's paper.
-semiconductors,beginner,3,circuits,Circuits you can touch,"Falstad; a 4-bit adder, an 8-bit register, gate delays counted."
-semiconductors,beginner,4,manufacturing,Inside the chip,Layer by layer; what a chip looks like.
-semiconductors,beginner,5,digital-design,The Hack CPU,Finish part one; run a program on your own processor.
-semiconductors,intermediate,1,device-physics,Device physics,6.012; solid-state physics; the Bardeen and Brattain paper.
-semiconductors,intermediate,2,digital-design,Hardware description,HDLBits until fluent; 6.004 from transistors to an operating system.
-semiconductors,intermediate,3,computer-architecture,A pipelined core,A five-stage RISC-V in Verilog with hazards handled.
-semiconductors,intermediate,4,physical-design-and-eda,RTL to silicon,Zero to ASIC; OpenLane; Tiny Tapeout submitted.
-semiconductors,intermediate,5,manufacturing,Lithography,EUV explained; Hot Chips tutorials.
-semiconductors,advanced,1,computer-architecture,Architecture,Hennessy and Patterson; a cache simulator; Keller on design.
-semiconductors,advanced,2,device-physics,Scaling,Dennard; gate-all-around; a MOSFET characterised.
-semiconductors,advanced,3,manufacturing,Fabs,Semiconductor Fabrication 101; Cornell's cleanroom; Morris Chang on the foundry.
-semiconductors,advanced,4,circuits,Analog,An op-amp or bandgap across PVT corners; ISSCC tutorials.
-semiconductors,advanced,5,computer-architecture,Compete and apply,RISC-V challenges; Cornell REU; Intel.
-energy,beginner,1,energy-fundamentals,Numbers first,MacKay; a day in kilowatt-hours; Bartlett on exponentials.
-energy,beginner,2,solar-and-wind,Solar,How solar got cheap; a rooftop array sized from irradiance.
-energy,beginner,3,storage-and-grids,The grid,A week of real grid data; the hardest hour.
-energy,beginner,4,systems-and-policy,The whole system,Understand Energy; En-ROADS; hold warming to two degrees.
-energy,beginner,5,fusion,First look at fusion,Confine a plasma in a simulator.
-energy,intermediate,1,systems-and-policy,Sustainable energy,22.081; the technologies and their limits; ARPA-E.
-energy,intermediate,2,nuclear-fission,Fission,22.01; reactor construction; a reactor type explained.
-energy,intermediate,3,solar-and-wind,Limits,Shockley-Queisser computed from the spectrum.
-energy,intermediate,4,storage-and-grids,Dispatch,A grid dispatched for a year; connecting solar to the grid.
-energy,intermediate,5,fusion,Fusion physics,Lawson; SPARC's magnets; the plasma confined.
-energy,advanced,1,fusion,Fusion engineering,"SPARC, Wendelstein 7-X, ignition at NIF; the triple product chart; ITER's school."
-energy,advanced,2,storage-and-grids,Storage at scale,"Fleet batteries; long-duration storage, honestly."
-energy,advanced,3,systems-and-policy,Portfolios,A firm clean gigawatt; a capacity-expansion result reproduced; Stanford's course.
-energy,advanced,4,fusion,The way in,Breakthrough Energy; SULI; Activate.
-nanotech,beginner,1,foundations,Room at the bottom,Feynman's talk; what nanotechnology is; surface-to-volume.
-nanotech,beginner,2,foundations,Solid-state chemistry,3.091; a crystal built and its density checked.
-nanotech,beginner,3,nanomaterials,Materials,Graphene's promise; the Materials Project; a material profile.
-nanotech,beginner,4,characterisation,Seeing small,DoITPoMS; micrographs read; quantum confinement explained.
-nanotech,beginner,5,foundations,Explain one,A Materials Project entry explained.
-nanotech,intermediate,1,nanoelectronics-and-devices,Nanoelectronics,6.701; nanotransistors on nanoHUB; a quantum dot simulated.
-nanotech,intermediate,2,characterisation,Microscopy,STM's paper; an AFM at work; teach one microscope.
-nanotech,intermediate,3,nanomaterials,Carbon,Graphene isolated; nanotubes; make graphene.
-nanotech,intermediate,4,fabrication,Fabrication,The Maker's Course; Cornell's short course; a DNA origami designed.
-nanotech,intermediate,5,nanoelectronics-and-devices,MEMS,The second silicon revolution.
-nanotech,advanced,1,fabrication,DNA nanotechnology,Rothemund; Shih; caDNAno; the cleanroom.
-nanotech,advanced,2,nanoelectronics-and-devices,Devices,Memristors; a MEMS cantilever modelled.
-nanotech,advanced,3,applications,Applications,Engines of Creation; metamaterials; from paper to product.
-nanotech,advanced,4,applications,The way in,Cornell REU; KNI; MIT DMSE.
+track,level,n,subfield,title,description,read,read_note
+ai,beginner,1,deep-learning,What a network computes,"Neurons as weighted sums, activations, layers, and why depth helps. Watch a network learn before you write one.",But what is a neural network?,Watch first; the pictures carry the rest of the level.
+ai,beginner,2,mathematical-foundations,The maths you will keep using,"Vectors, matrices and dot products; derivatives and the chain rule; probability as the language of uncertainty.",Mathematics for Machine Learning (Deisenroth,Chapters 2 to 6; the free text written for this.
+ai,beginner,3,classical-machine-learning,"Training, validation and the first models","Train and test splits, loss functions, overfitting, and a full pipeline from a table of data to a scored prediction.",Dive into Deep Learning,"Chapter 3, linear regression end to end."
+ai,beginner,4,deep-learning,Backpropagation by hand,Build micrograd and a character model from scratch; the gradient as the whole trick behind deep learning.,Neural Networks: Zero to Hero,Micrograd and makemore; the course is the reading.
+ai,beginner,5,transformers-and-language-models,How a language model works,"Tokens, attention and next-token prediction, from the 3Blue1Brown pictures to Karpathy's build.",The Bitter Lesson,One page; why scale and general methods win.
+ai,beginner,6,deep-learning,Ship one working thing,"A small project you can show: a classifier or a character model, with a write-up of what it got wrong.",Advice for machine learning beginners,Karpathy on the ten thousand hours.
+ai,intermediate,1,deep-learning,Practical deep learning,"fast.ai's top-down course; convolutional networks, transfer learning, and getting a model to work on real data.",Deep Learning (Goodfellow,"Part II, chapters 6 to 9."
+ai,intermediate,2,computer-vision-and-generative-models,Vision,"Image classification and detection, the ImageNet moment, and vision transformers.",ImageNet Classification with Deep Convolutional,"AlexNet, the paper that started the era."
+ai,intermediate,3,transformers-and-language-models,Transformers from the paper,"Attention is all you need, read with the explainer open; then a GPT built from scratch and the tooling to fine-tune one.",Attention Is All You Need,The transformer; read with the explainer open.
+ai,intermediate,4,deep-learning,Theory to lean on,"The Deep Learning book, part II: optimisation, regularisation and why training behaves as it does.",Deep Learning (Goodfellow,Chapters 7 and 8: regularisation and optimisation.
+ai,intermediate,5,ml-systems-and-engineering,Models in production,"Data pipelines, experiment tracking, serving and cost; the difference between a notebook and a system.",Full Stack Deep Learning LLM Bootcamp,"The lectures on evals, serving and cost."
+ai,intermediate,6,interpretability-and-safety,What is inside a model,Features and circuits; the first look at how a trained network represents what it knows.,Zoom In: An Introduction to Circuits,Features and circuits as the units of understanding.
+ai,intermediate,7,transformers-and-language-models,A real project,"Fine-tune an open model on data you assemble, publish a model card, and place in a live competition.",Hugging Face LLM Course,The fine-tuning chapters before the project.
+ai,advanced,1,reinforcement-learning,Reinforcement learning,"MDPs, value and policy methods, DQN and PPO; Spinning Up and CS285 as the spine.",Reinforcement Learning: An Introduction,"Sutton and Barto, chapters 3 to 6 and 13."
+ai,advanced,2,transformers-and-language-models,Scaling and post-training,"Scaling laws, Chinchilla, instruction tuning and RLHF; how frontier models are sized and shaped.",Scaling Laws for Neural Language Models,Then Chinchilla; read both.
+ai,advanced,3,computer-vision-and-generative-models,Generative models,Diffusion from the paper; the other half of generative modelling.,Denoising Diffusion Probabilistic Models,Diffusion from the paper.
+ai,advanced,4,interpretability-and-safety,Mechanistic interpretability,"Superposition, sparse autoencoders, circuits; ARENA and Neuronpedia for hands-on work.",Toy Models of Superposition,Why features outnumber neurons.
+ai,advanced,5,ml-systems-and-engineering,LLM engineering,"Evals, serving, cost and reliability at scale; taking a model to users.",Training Compute-Optimal Large Language Models,How to size a run for a budget.
+ai,advanced,6,deep-learning,Replicate and contribute,"Reproduce a paper's main table, write up the gap, enter a competition, apply to a research programme.",Mastering the Game of Go with Deep Neural Networks,AlphaGo; a paper worth reproducing a piece of.
+robotics,beginner,1,mathematics-of-motion,How robots move,"Frames, rotations and transforms; forward kinematics for a simple arm; the Jacobian as velocity.",Modern Robotics: Mechanics,"Chapters 2 to 4: configuration space, rigid-body motion, forward kinematics."
+robotics,beginner,2,control,Feedback,PID and the idea of a closed loop; a cart-pole or a wheeled robot driven to a goal.,Modern Robotics: Mechanics,Chapter 11: robot control.
+robotics,beginner,3,perception-and-estimation,Sensing under noise,"Why sensors lie, and how a Kalman filter turns noisy readings into an estimate.","How a Kalman Filter Works, in Pictures",The one explainer to read before any filter code.
+robotics,beginner,4,software-and-hardware,Simulators and ROS,"Run a robot in simulation, learn the shape of a ROS system, drive a Duckiebot through a lane.",ROS 2 documentation and tutorials,"The concepts pages, then the first tutorial."
+robotics,beginner,5,manipulation-and-locomotion,What real robots are made of,"Atlas, BigDog and the anatomy of a humanoid: actuators, sensors, and why hardware is hard.",Inside the lab: How does Atlas work?,Watch; then write down every component you can name.
+robotics,beginner,6,control,Build and show,"A two-link arm with a plotted workspace, a differential-drive robot reaching a goal; the first proof of work.",Modern Robotics: Mechanics,"Chapter 5: velocity kinematics and the Jacobian, for the build."
+robotics,intermediate,1,control,Dynamics and optimal control,"Underactuated Robotics: Lagrangian dynamics, LQR, trajectory optimisation, MPC.",Underactuated Robotics,"Tedrake's notes, chapters 1 to 8."
+robotics,intermediate,2,perception-and-estimation,Localisation and SLAM,"Probabilistic robotics; filters, mapping and the Stachniss lectures; EKF-SLAM on real data.",Probabilistic Robotics,Chapters 2 to 4 and 7: filters and localisation.
+robotics,intermediate,3,planning,Motion planning,"Configuration space, RRT and A*, trajectory optimisation; plan around obstacles and measure it.",Modern Robotics: Mechanics,Chapter 10: motion planning.
+robotics,intermediate,4,manipulation-and-locomotion,Manipulation,"Grasping, contact and compliance; pick and place with a planner in MuJoCo or Drake.",Robotic Manipulation,"Tedrake's manipulation notes, the grasping chapters."
+robotics,intermediate,5,software-and-hardware,The robot software stack,"ROS 2 in earnest, Gazebo, MuJoCo; a package someone else can run.",ROS 2 documentation and tutorials,"Packages, launch files and the build system."
+robotics,intermediate,6,robot-learning,Learning enters the loop,The first visuomotor policies; where learning replaces hand-written control.,End-to-End Training of Deep Visuomotor Policies,Levine et al.; learning enters the control loop.
+robotics,intermediate,7,perception-and-estimation,Community and conferences,"ICRA, the LeRobot community, and the people whose work sets the agenda.",Diffusion Policy,Read ahead of the advanced level.
+robotics,advanced,1,robot-learning,Imitation learning,"ACT, ALOHA and Diffusion Policy; train a policy on a LeRobot dataset and report success rates.",Learning Fine-Grained Bimanual Manipulation,ACT and ALOHA; the recipe you will reproduce.
+robotics,advanced,2,robot-learning,Foundation models for robots,"RT-2, Open X-Embodiment, π0; vision-language-action models and what cross-robot data buys.",π0: A Vision-Language-Action Flow Model,Then RT-2 and Open X-Embodiment.
+robotics,advanced,3,control,Advanced control and estimation,"CS287: estimation, planning and learning as one subject.",Probabilistic Robotics,Chapters 10 and 11: SLAM in full.
+robotics,advanced,4,software-and-hardware,Simulation at scale,Isaac Lab and GPU-parallel training; sim-to-real and its gap.,Open X-Embodiment,What cross-robot data buys.
+robotics,advanced,5,robot-learning,"Replicate, compete, apply","Reproduce ACT in simulation, enter an ICRA challenge, apply to a research summer or an MSc.",Diffusion Policy,The baseline to beat.
+quantum,beginner,1,mathematics,Linear algebra for qubits,"Complex vectors, unitaries and measurement; 18.06 as the base.",Quantum Computation and Quantum Information,"Chapter 2, the linear algebra."
+quantum,beginner,2,qubits-and-circuits,Superposition and entanglement,"Qubits, gates, Bell states; Quantum Country for durable memory, Flytrap and Quirk to play.",Quantum Country,"Read it all, with the spaced repetition on."
+quantum,beginner,3,algorithms,The first speedup,"Deutsch-Jozsa and Grover, drawn and then implemented.",Quantum Algorithm Implementations for Beginners,Deutsch-Jozsa and Grover sections.
+quantum,beginner,4,programming-and-tools,Run a circuit,"Qiskit, a simulator, 1,000 shots; teleportation and a Bell experiment of your own.",Basics of Quantum Information,"IBM's course text, the circuits chapter."
+quantum,beginner,5,qubits-and-circuits,Why now,"Where the field is, who is building it, and the community to join.",Why now is the right time to study quantum computing,A short map of the field.
+quantum,intermediate,1,programming-and-tools,Qiskit in earnest,The Global Summer School and the Katas; real hardware and the gap from the simulator.,Quantum Algorithm Implementations for Beginners,Run every algorithm in it.
+quantum,intermediate,2,algorithms,The core algorithms,Nielsen and Chuang chapters 1 to 4; Shor explained to the end; VQE for a molecule.,Quantum Computation and Quantum Information,Chapters 4 and 5: circuits and the Fourier transform.
+quantum,intermediate,3,noise-and-error-correction,Noise,The NISQ era; error mitigation measured on a device.,Quantum Computing in the NISQ Era and Beyond,Preskill on what today's machines can do.
+quantum,intermediate,4,mathematics,Quantum mechanics you need,"Density matrices, tensor products, simulations in QuVis.",Quantum Computation and Quantum Information,"Chapter 2.4, density operators."
+quantum,intermediate,5,programming-and-tools,A second framework and a challenge,Cirq; the IBM Quantum Challenge; QWorld workshops.,Quantum Supremacy Using a Programmable,"The experiment, with its supplement."
+quantum,advanced,1,algorithms,The full theory,Preskill's Ph219 notes; Shor's paper; Aaronson on complexity.,Physics 219: Quantum Computation,"Preskill's notes, in full."
+quantum,advanced,2,noise-and-error-correction,Fault tolerance,Surface codes; a decoder you write; logical error against physical error.,Surface Codes,Fowler et al.; the code you will decode.
+quantum,advanced,3,hardware,Hardware,"Circuit QED, photonics and measurement; the supremacy experiment; a logical qubit below threshold.",Quantum Hardware lecture notes,Circuit QED and measurement.
+quantum,advanced,4,programming-and-tools,Variational and photonic,PennyLane; a NISQ result reproduced on hardware.,Polynomial-Time Algorithms for Prime Factorization,Shor's paper.
+quantum,advanced,5,algorithms,Research and the way in,Shor end to end; a summer school fellowship; an MSc.,Quantum Computing Since Democritus,Aaronson on complexity and the limits.
+space,beginner,1,orbital-mechanics,Orbits by intuition,"Kerbal Space Program, NASA's Eyes and the night sky; what an orbit is and why rockets go sideways.",Orbital Mechanics,"The interactive course, chapters 1 to 3."
+space,beginner,2,propulsion,How rockets work,The rocket equation and the engines; Everyday Astronaut and the first launch you understand.,Rocket Propulsion Elements,Chapters 1 to 4.
+space,beginner,3,mission-design-and-operations,How missions are run,Seven minutes of terror; the Apollo Guidance Computer; software under constraints.,NASA Systems Engineering Handbook,Chapter 2: the fundamentals.
+space,beginner,4,orbital-mechanics,Your first calculations,A Hohmann transfer by hand; predict an ISS pass and go outside to check.,Fundamentals of Astrodynamics,Chapter 1 and the Hohmann transfer.
+space,beginner,5,orbital-mechanics,Reach orbit,Fewest parts you can; the ascent profile documented.,Starship Is Still Not Understood,What cheap launch changes.
+space,intermediate,1,orbital-mechanics,Astrodynamics,"Bate, Mueller and White; 16.346; a propagator with J2 and ground tracks.",Fundamentals of Astrodynamics,Chapters 1 to 4 and 9.
+space,intermediate,2,propulsion,Propulsion,"Rocket Propulsion Elements and 16.512; engines, cycles and why they fail.",Rocket Propulsion Elements,Chapters 5 to 8: liquid engines.
+space,intermediate,3,spacecraft-systems,Spacecraft as systems,16.851; power and link budgets that close.,Spacecraft Systems Engineering,"Fortescue, Swinerd and Stark; power and communications chapters."
+space,intermediate,4,mission-design-and-operations,Mission design tools,GMAT; LEO to GEO designed and compared with the hand estimate.,Fundamentals of Astrodynamics,Chapter 7: lunar and interplanetary trajectories.
+space,intermediate,5,building-and-launching,Build with others,NASA Space Apps; the CubeSat Developers Workshop.,NASA Systems Engineering Handbook,Chapter 4: the technical processes.
+space,advanced,1,mission-design-and-operations,Systems engineering,"The NASA handbook; requirements, concept of operations, flight software.",NASA Systems Engineering Handbook,In full.
+space,advanced,2,building-and-launching,CubeSats,Fly Your Satellite and the CubeSat Launch Initiative; a full 1U mission proposal.,Spacecraft Systems Engineering,"The structures, thermal and attitude chapters."
+space,advanced,3,spacecraft-systems,Flight dynamics software,Orekit and Basilisk; attitude control in simulation.,Fundamentals of Astrodynamics,Chapter 9: perturbations.
+space,advanced,4,building-and-launching,Competitions and fellowships,Lunabotics; NASA internships; Brooke Owens; Alpbach.,Starship Is Still Not Understood,Handmer; then argue with it.
+space,advanced,5,science-and-observation,The long view,What full reuse changes; who keeps the catalogue; where to point a career.,General Catalog of Artificial Space Objects,McDowell's catalogue; learn to read it.
+biotech,beginner,1,molecular-and-cell-biology,The cell,"7.00x and Molecular Biology of the Cell chapters 1 to 3; DNA to protein, with numbers.",Molecular Biology of the Cell,Chapters 1 to 3.
+biotech,beginner,2,gene-editing-and-synthetic-biology,CRISPR,"What it cuts, how it finds the place, what repairs it; Doudna explains it.",A Programmable Dual-RNA-Guided DNA Endonuclease,The Cas9 paper; read the abstract and figures first.
+biotech,beginner,3,protein-science,Proteins you can see,PDB-101 and Mol*; annotate an active site; Foldit.,Molecular Biology of the Cell,Chapter 3: proteins.
+biotech,beginner,4,computational-biology,Biology in code,"Rosalind; sequences, Python, the first twenty problems.",Molecular Biology of the Cell,Chapter 8: analysing cells and genomes.
+biotech,beginner,5,lab-methods,Hands,Genspace and the first bench.,Addgene educational resources,The plasmid and cloning guides.
+biotech,intermediate,1,computational-biology,Bioinformatics,EMBL-EBI training; a variant-calling pipeline from reads to variants.,EMBL-EBI Training,The sequence analysis course notes.
+biotech,intermediate,2,lab-methods,Wet-lab methods,"20.109, Addgene, biochemistry; a protocol someone can follow.",Addgene educational resources,Protocols and the CRISPR guide.
+biotech,intermediate,3,gene-editing-and-synthetic-biology,Editing and circuits,"The Cas9 paper; the repressilator; design an edit, model a circuit.",A Synthetic Oscillatory Network of Transcriptional Regulators,The repressilator paper.
+biotech,intermediate,4,protein-science,Structure prediction,AlphaFold's database; what a predicted structure can and cannot tell you.,Highly Accurate Protein Structure Prediction with AlphaFold,The paper and its methods.
+biotech,intermediate,5,gene-editing-and-synthetic-biology,iGEM,"A team, a project, a jamboree.",A Programmable Dual-RNA-Guided DNA Endonuclease,Reread before the team project.
+biotech,advanced,1,protein-science,Protein design,AlphaFold and RFdiffusion from the papers; a binder designed and scored.,De Novo Design of Protein Structure and Function with RFdiffusion,Design from the paper.
+biotech,advanced,2,computational-biology,Single-cell and systems,A dataset end to end; the immune system's wiring diagram.,A physical wiring diagram for the human immune system,"A field-scale map, as a model of a paper."
+biotech,advanced,3,lab-methods,Advanced courses,Cold Spring Harbor; EMBL courses; the techniques from the people who invented them.,Molecular Biology of the Cell,"Chapter 9: visualising cells, before the bench."
+biotech,advanced,4,translation,Translation,Biodesign; a therapy torn down; the research summer and the fellowship.,Highly Accurate Protein Structure Prediction with AlphaFold,Reread for what translation needs.
+neurotech,beginner,1,neuroscience-foundations,The brain,Kanwisher's lectures; 9.13; Fundamentals of Neuroscience; the orders of magnitude.,Principles of Neural Science,"Kandel, part I."
+neurotech,beginner,2,computational-neuroscience,Neurons as circuits,Integrate-and-fire and Hodgkin-Huxley simulated; Neuronify and NeuroSims to play.,A Quantitative Description of Membrane Current,"Hodgkin and Huxley, the model itself."
+neurotech,beginner,3,recording-and-stimulation,Signals,"A public EEG read for alpha, blinks and noise.",Principles of Neural Science,The chapters on recording and the EEG.
+neurotech,beginner,4,brain-computer-interfaces,How a BCI works,"Signal, features, decoder, feedback; one page, one diagram.",An Integrated Brain-Machine Interface Platform with Thousands of Channels,Read the introduction for what a BCI is for.
+neurotech,beginner,5,computational-neuroscience,A network that prefers,A spiking network with a tuning curve.,Theoretical Neuroscience,"Dayan and Abbott, chapter 1: neural encoding."
+neurotech,intermediate,1,computational-neuroscience,Neural computation,9.40; Neuromatch; Dayan and Abbott; a network that learns with STDP.,Theoretical Neuroscience,Chapters 5 to 8: model neurons and networks.
+neurotech,intermediate,2,recording-and-stimulation,Methods,Hodgkin and Huxley's paper; optogenetics; OpenBCI; record yourself.,Millisecond-Timescale Genetically Targeted Optical Control,"Optogenetics, from the source."
+neurotech,intermediate,3,brain-computer-interfaces,Decoding,"Motor imagery, eyes open against closed, a P300 speller.",A High-Performance Speech Neuroprosthesis,Decoding at its best.
+neurotech,intermediate,4,connectomics-and-data,Data at scale,"Allen Brain Map, Neuroglancer; spike sorting on a public recording.",Principles of Neural Science,The chapters on cortical organisation.
+neurotech,intermediate,5,brain-computer-interfaces,The meeting,The International BCI Meeting workshops.,An Integrated Brain-Machine Interface Platform with Thousands of Channels,"The device paper, in full."
+neurotech,advanced,1,brain-computer-interfaces,Implants in people,Neuralink's device paper; speech neuroprostheses; a brain-spine interface.,Walking naturally after spinal cord injury,A brain-spine interface in a patient.
+neurotech,advanced,2,brain-computer-interfaces,Build the decoder,A cursor or speech decoder on a public intracortical dataset; close the loop on live signal.,A High-Performance Speech Neuroprosthesis,"The methods, for the decoder you build."
+neurotech,advanced,3,connectomics-and-data,Connectomics,Lichtman; Neurohackademy; the Dynamic Brain workshop.,Principles of Neural Science,The chapters on development and plasticity.
+neurotech,advanced,4,devices-and-translation,The way in,Cybathlon; Neuralink; a PhD; the spring school.,An Integrated Brain-Machine Interface Platform with Thousands of Channels,Reread for the engineering trade-offs.
+semiconductors,beginner,1,digital-design,From gates to a computer,nand2tetris; Harris and Harris; Boolean logic to a CPU you built.,Digital Design and Computer Architecture,"Harris and Harris, chapters 1 to 3."
+semiconductors,beginner,2,device-physics,The transistor,The 1953 documentary; how transistors build into a CPU; Moore's paper.,Cramming More Components onto Integrated Circuits,Moore's paper.
+semiconductors,beginner,3,circuits,Circuits you can touch,"Falstad; a 4-bit adder, an 8-bit register, gate delays counted.",Digital Design and Computer Architecture,Chapter 5: digital building blocks.
+semiconductors,beginner,4,manufacturing,Inside the chip,Layer by layer; what a chip looks like.,The Transistor: A Semi-Conductor Triode,"Bardeen and Brattain, one page."
+semiconductors,beginner,5,digital-design,The Hack CPU,Finish part one; run a program on your own processor.,Digital Design and Computer Architecture,Chapters 6 and 7: architecture and microarchitecture.
+semiconductors,intermediate,1,device-physics,Device physics,6.012; solid-state physics; the Bardeen and Brattain paper.,The Transistor: A Semi-Conductor Triode,Then the device chapters of 6.012.
+semiconductors,intermediate,2,digital-design,Hardware description,HDLBits until fluent; 6.004 from transistors to an operating system.,Digital Design and Computer Architecture,Chapter 4: hardware description languages.
+semiconductors,intermediate,3,computer-architecture,A pipelined core,A five-stage RISC-V in Verilog with hazards handled.,Computer Architecture: A Quantitative Approach,Appendix C: pipelining.
+semiconductors,intermediate,4,physical-design-and-eda,RTL to silicon,Zero to ASIC; OpenLane; Tiny Tapeout submitted.,Introduction to VLSI Systems,Mead and Conway; the design methodology chapters.
+semiconductors,intermediate,5,manufacturing,Lithography,EUV explained; Hot Chips tutorials.,Design of Ion-Implanted MOSFETs,"Dennard scaling, before lithography."
+semiconductors,advanced,1,computer-architecture,Architecture,Hennessy and Patterson; a cache simulator; Keller on design.,Computer Architecture: A Quantitative Approach,Chapters 2 and 3: memory hierarchy and ILP.
+semiconductors,advanced,2,device-physics,Scaling,Dennard; gate-all-around; a MOSFET characterised.,Design of Ion-Implanted MOSFETs,"The scaling rules, derived."
+semiconductors,advanced,3,manufacturing,Fabs,Semiconductor Fabrication 101; Cornell's cleanroom; Morris Chang on the foundry.,Cramming More Components onto Integrated Circuits,Reread with the economics in mind.
+semiconductors,advanced,4,circuits,Analog,An op-amp or bandgap across PVT corners; ISSCC tutorials.,Introduction to VLSI Systems,The circuit chapters.
+semiconductors,advanced,5,computer-architecture,Compete and apply,RISC-V challenges; Cornell REU; Intel.,MLIR: A Compiler Infrastructure,Where hardware meets the compiler.
+energy,beginner,1,energy-fundamentals,Numbers first,MacKay; a day in kilowatt-hours; Bartlett on exponentials.,Sustainable Energy Without the Hot Air,Chapters 1 to 4.
+energy,beginner,2,solar-and-wind,Solar,How solar got cheap; a rooftop array sized from irradiance.,Sustainable Energy Without the Hot Air,Chapter 6: solar.
+energy,beginner,3,storage-and-grids,The grid,A week of real grid data; the hardest hour.,Sustainable Energy Without the Hot Air,Chapter 26: fluctuations and storage.
+energy,beginner,4,systems-and-policy,The whole system,Understand Energy; En-ROADS; hold warming to two degrees.,Sustainable Energy Without the Hot Air,Part II: making a difference.
+energy,beginner,5,fusion,First look at fusion,Confine a plasma in a simulator.,Some Criteria for a Power Producing Thermonuclear Reactor,"Lawson, the first page."
+energy,intermediate,1,systems-and-policy,Sustainable energy,22.081; the technologies and their limits; ARPA-E.,Sustainable Energy Without the Hot Air,Part III: the technical chapters.
+energy,intermediate,2,nuclear-fission,Fission,22.01; reactor construction; a reactor type explained.,Some Criteria for a Power Producing Thermonuclear Reactor,Then the fission chapters of 22.01.
+energy,intermediate,3,solar-and-wind,Limits,Shockley-Queisser computed from the spectrum.,Detailed Balance Limit of Efficiency of p-n Junction Solar Cells,Shockley and Queisser.
+energy,intermediate,4,storage-and-grids,Dispatch,A grid dispatched for a year; connecting solar to the grid.,Electric vehicle batteries alone could satisfy,Storage at the scale of the fleet.
+energy,intermediate,5,fusion,Fusion physics,Lawson; SPARC's magnets; the plasma confined.,Overview of the SPARC Tokamak,The machine being built.
+energy,advanced,1,fusion,Fusion engineering,"SPARC, Wendelstein 7-X, ignition at NIF; the triple product chart; ITER's school.",Achievement of Target Gain Larger than Unity,Ignition at NIF; then Wendelstein 7-X.
+energy,advanced,2,storage-and-grids,Storage at scale,"Fleet batteries; long-duration storage, honestly.",Electric vehicle batteries alone could satisfy,Reread with the dispatch model in hand.
+energy,advanced,3,systems-and-policy,Portfolios,A firm clean gigawatt; a capacity-expansion result reproduced; Stanford's course.,Sustainable Energy Without the Hot Air,Chapter 27: five energy plans.
+energy,advanced,4,fusion,The way in,Breakthrough Energy; SULI; Activate.,Overview of the SPARC Tokamak,Know it before you apply.
+nanotech,beginner,1,foundations,Room at the bottom,Feynman's talk; what nanotechnology is; surface-to-volume.,There's Plenty of Room at the Bottom,Feynman's talk.
+nanotech,beginner,2,foundations,Solid-state chemistry,3.091; a crystal built and its density checked.,Surface Studies by Scanning Tunneling Microscopy,Binnig and Rohrer; seeing atoms.
+nanotech,beginner,3,nanomaterials,Materials,Graphene's promise; the Materials Project; a material profile.,Electric Field Effect in Atomically Thin Carbon Films,"Graphene, isolated."
+nanotech,beginner,4,characterisation,Seeing small,DoITPoMS; micrographs read; quantum confinement explained.,Surface Studies by Scanning Tunneling Microscopy,Reread for what the image means.
+nanotech,beginner,5,foundations,Explain one,A Materials Project entry explained.,Engines of Creation,"The first chapters, for the long view."
+nanotech,intermediate,1,nanoelectronics-and-devices,Nanoelectronics,6.701; nanotransistors on nanoHUB; a quantum dot simulated.,Helical Microtubules of Graphitic Carbon,Iijima's nanotubes.
+nanotech,intermediate,2,characterisation,Microscopy,STM's paper; an AFM at work; teach one microscope.,Surface Studies by Scanning Tunneling Microscopy,"The instrument, from the source."
+nanotech,intermediate,3,nanomaterials,Carbon,Graphene isolated; nanotubes; make graphene.,Electric Field Effect in Atomically Thin Carbon Films,Then make it.
+nanotech,intermediate,4,fabrication,Fabrication,The Maker's Course; Cornell's short course; a DNA origami designed.,Folding DNA to Create Nanoscale Shapes and Patterns,Rothemund's origami.
+nanotech,intermediate,5,nanoelectronics-and-devices,MEMS,The second silicon revolution.,Engines of Creation,The chapters on machines.
+nanotech,advanced,1,fabrication,DNA nanotechnology,Rothemund; Shih; caDNAno; the cleanroom.,Folding DNA to Create Nanoscale Shapes and Patterns,Reread with caDNAno open.
+nanotech,advanced,2,nanoelectronics-and-devices,Devices,Memristors; a MEMS cantilever modelled.,Helical Microtubules of Graphitic Carbon,Devices from one material.
+nanotech,advanced,3,applications,Applications,Engines of Creation; metamaterials; from paper to product.,"Ultralight, strong, and self-reprogrammable",Mechanical metamaterials.
+nanotech,advanced,4,applications,The way in,Cornell REU; KNI; MIT DMSE.,Engines of Creation,Finish it.

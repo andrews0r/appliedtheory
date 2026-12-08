@@ -110,7 +110,6 @@
     html += '</div><div class="tabs-row secondary"><span class="tabs-label">Playlists</span>';
     for (const d of DATA.directions) if (SPECIAL.has(d.slug)) html += tab(`#/p/${d.slug}`, d.label, d.slug);
     html += tab('#/hn', 'HN favorites', 'hn') + tab('#/builders', BUILDERS.nav, 'leaders') + tab('#/history', 'History', 'history');
-    html += '<a class="chip contribute" href="#" data-modal="contribute">Contribute</a>';
     html += '</div>';
     tabsEl.innerHTML = html;
   }

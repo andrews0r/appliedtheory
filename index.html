@@ -43,7 +43,8 @@
   body { margin: 0; overflow-x: hidden; background: var(--bg); color: var(--ink); font-family: var(--font); display: flex; flex-direction: column; min-height: 100vh; -webkit-font-smoothing: antialiased; }
   a { color: inherit; text-decoration: none; }
 
-  .top { display: flex; align-items: center; justify-content: space-between; padding: 18px 24px; }
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 24px; }
+  .top .tag { flex: 1; text-align: center; }
   .brand { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: 17px; letter-spacing: -.2px; }
   .brand em { font-style: normal; color: var(--cardinal); }
   .top .tag { font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
@@ -113,6 +114,7 @@
 <header class="top">
   <a class="brand" href="/"><span>frontier <em>concepts.</em></span></a>
   <span class="tag">Explore the concepts shaping frontier technologies</span>
+  <a class="hdr-contribute" href="#" data-modal="contribute">Contribute</a>
 </header>
 
 <main class="page">
@@ -141,7 +143,7 @@
 </main>
 
 <footer class="foot">
-  <span><a href="/about/">About</a> · <a href="#" data-modal="contribute">Contribute</a></span>
+  <span><a href="/about/">About</a></span>
   <span><a href="https://x.com/andrewsor_" target="_blank" rel="noopener">Created by @andrewsor_</a></span>
 </footer>
 
