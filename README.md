@@ -22,7 +22,7 @@ Primary sources first: the lecture the lab published, the paper that started the
 - [x] Contribute, Join and Opportunities-waitlist pop-ups, posting to an endpoint when one is configured and falling back to a prefilled GitHub issue or the visitor's browser until then
 - [ ] Opportunities: the matching itself, behind the waitlist
 - [ ] A community for people working through the curricula together
-- [ ] A license and a contributing guide, so the data can be reused and corrected by others
+- [x] A license and a contributing guide: code under MIT, data and notes under CC BY 4.0 (`LICENSE`, `DATA-LICENSE.md`, `CONTRIBUTING.md`)
 
 ## Run locally
 
@@ -82,6 +82,10 @@ Responses are cached in `cache/`, so re-runs are nearly free. The default run st
 
 - `/` site home: a table of the seven fields by section drawn from `data/home.js` (counts, written by the page builder) with an expandable index · `/programs/` (`#f=<field>&fmt=<format group>&cost=free|funded|paid&q=&sort=<column>&dir=asc|desc`; `#view=ranked` for the founder-outcomes list; `/courses/` redirects here) · `/research/`, `/people/` and `/explainers/` (`#f=<field>&fmt=<kind>&q=&sort=<column>&dir=`) · `/videos/#/` videos home · `/videos/#/p/<slug>` playlist · `#/w/<id>` watch · `#/search?q=` · `#/builders` · `#/hn` · `#/history` · `#/about` · `/learnwithai/` demo (`#/home` · `#/discover` · `#/new` · `#/p/<id>` · `#/p/<id>/i/<item>` · `#/calendar` · `#/library` · `#/tasks`)
 - `/videos/#/tv?p=<slug>` TV mode: arrows next/previous, Space pause, S shuffle, F full screen, M mute, 0–9 switch playlist, Esc exit.
+
+## Contributing and licenses
+
+`CONTRIBUTING.md` says what belongs, which CSV to edit for what, and how links and notes are written. The code is under the MIT license (`LICENSE`); the curated data and the one-line notes are under CC BY 4.0 (`DATA-LICENSE.md`), so they can be reused with credit to Frontier Concepts. Videos belong to their creators; logos and profile pictures to their owners.
 
 ## Deploying
 
