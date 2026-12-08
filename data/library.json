@@ -1175,6 +1175,812 @@
 "rank": 16
 },
 {
+"id": "robotics-amnon-shashua",
+"name": "Amnon Shashua",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Chairman & Co-Founder",
+"org": "Mentee Robotics",
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
+"site": "https://www.mobileye.com/amnon-shashua/",
+"x": "AmnonShashua",
+"youtube": "",
+"url": "https://www.mobileye.com/amnon-shashua/",
+"domain": "mobileye.com",
+"logo": "",
+"note": "Co-founded Mobileye to commercialize camera-based driver assistance and later co-founded humanoid robotics company Mentee Robotics.",
+"rank": 17
+},
+{
+"id": "robotics-andrea-thomaz",
+"name": "Andrea Thomaz",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "cofounder",
+"org": "Diligent Robotics",
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
+"site": "https://www.diligentrobots.com/andrea-thomaz",
+"x": "andreaT",
+"youtube": "",
+"url": "https://www.diligentrobots.com/andrea-thomaz",
+"domain": "diligentrobots.com",
+"logo": "",
+"note": "Co-founded Diligent Robotics and built Moxi, which carries supplies and specimens through hospitals to free up clinical staff.",
+"rank": 18
+},
+{
+"id": "robotics-andy-zeng",
+"name": "Andy Zeng",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Co-Founder & Chief Scientist",
+"org": "Generalist",
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
+"site": "https://andyzeng.github.io/",
+"x": "andyzengineer",
+"youtube": "",
+"url": "https://andyzeng.github.io/",
+"domain": "andyzeng.github.io",
+"logo": "",
+"note": "Co-founded Generalist and co-developed Transporter Networks, which teach robots to pick and rearrange objects from visual demonstrations.",
+"rank": 19
+},
+{
+"id": "robotics-boris-sofman",
+"name": "Boris Sofman",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Co-Founder & CEO",
+"org": "Bedrock Robotics",
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
+"site": "https://bedrockrobotics.co/about",
+"x": "bsofman",
+"youtube": "",
+"url": "https://bedrockrobotics.co/about",
+"domain": "bedrockrobotics.co",
+"logo": "",
+"note": "Co-founded Bedrock Robotics to fit existing construction machinery with autonomy systems.",
+"rank": 20
+},
+{
+"id": "robotics-brian-ichter",
+"name": "Brian Ichter",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Co-Founder",
+"org": "Physical Intelligence",
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
+"site": "https://brianichter.com/",
+"x": "brian_ichter",
+"youtube": "",
+"url": "https://brianichter.com/",
+"domain": "brianichter.com",
+"logo": "",
+"note": "Co-founded Physical Intelligence and co-authored its π₀ model, which learns manipulation policies from data collected on different robots.",
+"rank": 21
+},
+{
+"id": "robotics-changan-chen",
+"name": "Changan Chen",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Co-Founder & Chief Research Officer",
+"org": "Rhoda AI",
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
+"site": "https://www.rhoda.ai/team",
+"x": "changanvr",
+"youtube": "",
+"url": "https://www.rhoda.ai/team",
+"domain": "rhoda.ai",
+"logo": "",
+"note": "Led research at Rhoda AI on Direct Video-Action models that predict how a scene will change as a robot acts.",
+"rank": 22
+},
+{
+"id": "robotics-cynthia-breazeal",
+"name": "Cynthia Breazeal",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Jibo founder",
+"org": "MIT Personal Robots Group",
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
+"site": "https://cynthiabreazeal.media.mit.edu/bio/",
+"x": "cynthiabreazeal",
+"youtube": "",
+"url": "https://cynthiabreazeal.media.mit.edu/bio/",
+"domain": "cynthiabreazeal.media.mit.edu",
+"logo": "",
+"note": "Created Kismet, a robot that responded to social cues, and founded Jibo to bring socially interactive robots into homes.",
+"rank": 23
+},
+{
+"id": "robotics-davide-scaramuzza",
+"name": "Davide Scaramuzza",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Robotics and Perception Group",
+"org": "University of Zürich",
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
+"site": "https://www.ifi.uzh.ch/en/news/swift-ai-drone-documentary.html",
+"x": "davsca1",
+"youtube": "",
+"url": "https://www.ifi.uzh.ch/en/news/swift-ai-drone-documentary.html",
+"domain": "ifi.uzh.ch",
+"logo": "",
+"note": "His team built Swift, an autonomous racing drone that beat human world champions in head-to-head races on a physical course.",
+"rank": 24
+},
+{
+"id": "robotics-deepak-pathak",
+"name": "Deepak Pathak",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Co-Founder & CEO",
+"org": "Skild AI",
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
+"site": "https://deepakpathak.com/",
+"x": "DeepakPathak",
+"youtube": "",
+"url": "https://deepakpathak.com/",
+"domain": "deepakpathak.com",
+"logo": "",
+"note": "Co-founded Skild AI to develop a general-purpose robot control model that can run on different bodies.",
+"rank": 25
+},
+{
+"id": "robotics-hiroshi-ishiguro",
+"name": "Hiroshi Ishiguro",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "ATR",
+"org": "University of Osaka",
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
+"site": "https://www.cinet.jp/english/people/2014263/",
+"x": "hiroshiishiguro",
+"youtube": "",
+"url": "https://www.cinet.jp/english/people/2014263/",
+"domain": "cinet.jp",
+"logo": "",
+"note": "Created the Geminoid androids so researchers could study how much of a remote speaker’s physical presence a robot can convey.",
+"rank": 26
+},
+{
+"id": "robotics-huaxia-xia",
+"name": "Huaxia Xia",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Chief Scientist",
+"org": "LINKERBOT",
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
+"site": "https://cn.linkedin.com/in/huaxia",
+"x": "",
+"youtube": "",
+"url": "https://cn.linkedin.com/in/huaxia",
+"domain": "cn.linkedin.com",
+"logo": "",
+"note": "Led autonomous-delivery research at Meituan before becoming chief scientist at Linkerbot, a maker of dexterous robot hands.",
+"rank": 27
+},
+{
+"id": "robotics-hugh-herr",
+"name": "Hugh Herr",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "BiOM cofounder",
+"org": "MIT",
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
+"site": "https://www.media.mit.edu/people/hherr/overview/",
+"x": "hughherr",
+"youtube": "",
+"url": "https://www.media.mit.edu/people/hherr/overview/",
+"domain": "media.mit.edu",
+"logo": "",
+"note": "Developed a powered ankle-foot prosthesis that actively pushes off the ground during walking and brought it into use through BiOM.",
+"rank": 28
+},
+{
+"id": "robotics-jagdeep-singh",
+"name": "Jagdeep Singh",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "CEO",
+"org": "Rhoda AI",
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
+"site": "https://www.rhoda.ai/team",
+"x": "startupjag",
+"youtube": "",
+"url": "https://www.rhoda.ai/team",
+"domain": "rhoda.ai",
+"logo": "",
+"note": "Co-founded Rhoda AI, whose Direct Video-Action model uses video prediction to teach robots to manipulate objects.",
+"rank": 29
+},
+{
+"id": "robotics-jonathan-hurst",
+"name": "Jonathan Hurst",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Co-Founder, Chief Robot Officer",
+"org": "Agility Robotics",
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
+"site": "https://engineering.oregonstate.edu/about/directory/jonathan-hurst",
+"x": "",
+"youtube": "",
+"url": "https://engineering.oregonstate.edu/about/directory/jonathan-hurst",
+"domain": "engineering.oregonstate.edu",
+"logo": "",
+"note": "Turned research on spring-like walking legs into Cassie and then Digit, a two-legged robot built to move goods in warehouses.",
+"rank": 30
+},
+{
+"id": "robotics-karl-iagnemma",
+"name": "Karl Iagnemma",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "CEO",
+"org": "Vecna Robotics",
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
+"site": "https://www.weforum.org/people/karl-iagnemma",
+"x": "",
+"youtube": "",
+"url": "https://www.weforum.org/people/karl-iagnemma",
+"domain": "weforum.org",
+"logo": "",
+"note": "Co-founded nuTonomy to build autonomous-driving software and later led Vecna Robotics’ warehouse automation business.",
+"rank": 31
+},
+{
+"id": "robotics-katsu-yamane",
+"name": "Katsu Yamane",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Principal Research Scientist",
+"org": "Path Robotics",
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
+"site": "https://www.katsuyamane.com/",
+"x": "",
+"youtube": "",
+"url": "https://www.katsuyamane.com/",
+"domain": "katsuyamane.com",
+"logo": "",
+"note": "Developed motion-planning and control techniques for articulated robots and applied that work at industrial welding company Path Robotics.",
+"rank": 32
+},
+{
+"id": "robotics-kyle-vogt",
+"name": "Kyle Vogt",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Founder & CEO",
+"org": "The Bot Company",
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
+"site": "https://actuate.foxglove.dev/recordings/fireside-chat-with-kyle-vogt/",
+"x": "kvogt",
+"youtube": "",
+"url": "https://actuate.foxglove.dev/recordings/fireside-chat-with-kyle-vogt/",
+"domain": "actuate.foxglove.dev",
+"logo": "",
+"note": "Co-founded Cruise to develop self-driving vehicles, then founded The Bot Company to build household robots.",
+"rank": 33
+},
+{
+"id": "robotics-lindon-gao",
+"name": "Lindon Gao",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Co-founder & CEO",
+"org": "Dyna Robotics",
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
+"site": "https://salesforceventures.com/perspectives/welcome-dyna-robotics/",
+"x": "Lindon_Gao",
+"youtube": "",
+"url": "https://salesforceventures.com/perspectives/welcome-dyna-robotics/",
+"domain": "salesforceventures.com",
+"logo": "",
+"note": "Co-founded Dyna Robotics to train robot arms for repeated real-world manipulation tasks, including folding linens.",
+"rank": 34
+},
+{
+"id": "robotics-marco-hutter",
+"name": "Marco Hutter",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "ANYbotics cofounder",
+"org": "ETH Zürich",
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
+"site": "https://mavt.ethz.ch/people/person-detail.hutter.html",
+"x": "",
+"youtube": "",
+"url": "https://mavt.ethz.ch/people/person-detail.hutter.html",
+"domain": "mavt.ethz.ch",
+"logo": "",
+"note": "Co-developed ANYmal and spun it out through ANYbotics to put four-legged inspection robots into industrial facilities.",
+"rank": 35
+},
+{
+"id": "robotics-markus-wulfmeier",
+"name": "Markus Wulfmeier",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Chief Scientist",
+"org": "Nomagic",
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
+"site": "https://nomagic.ai/news/nomagic-hires-new-chief-scientist-from-google-deepmind-to-lead-development-of-foundational-models-for-robotics/",
+"x": "m_wulfmeier",
+"youtube": "",
+"url": "https://nomagic.ai/news/nomagic-hires-new-chief-scientist-from-google-deepmind-to-lead-development-of-foundational-models-for-robotics/",
+"domain": "nomagic.ai",
+"logo": "",
+"note": "Led work on learned robot control at DeepMind and joined Nomagic to develop vision-language-action models for warehouse picking.",
+"rank": 36
+},
+{
+"id": "robotics-oussama-khatib",
+"name": "Oussama Khatib",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "",
+"org": "Stanford Robotics Lab",
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
+"site": "https://khatib.stanford.edu/",
+"x": "",
+"youtube": "",
+"url": "https://khatib.stanford.edu/",
+"domain": "khatib.stanford.edu",
+"logo": "",
+"note": "Led OceanOneK, an underwater humanoid that lets a pilot feel contact forces while handling objects at deep shipwrecks.",
+"rank": 37
+},
+{
+"id": "robotics-pete-florence",
+"name": "Pete Florence",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Co-Founder & CEO",
+"org": "Generalist",
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
+"site": "https://www.peteflorence.com/",
+"x": "peteflorence",
+"youtube": "",
+"url": "https://www.peteflorence.com/",
+"domain": "peteflorence.com",
+"logo": "",
+"note": "Co-founded Generalist and co-developed Dense Object Nets, a way for robots to recognize corresponding points on an object across views.",
+"rank": 38
+},
+{
+"id": "robotics-pulkit-agrawal",
+"name": "Pulkit Agrawal",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Co-Founder",
+"org": "Eka Robotics",
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
+"site": "https://people.csail.mit.edu/pulkitag/",
+"x": "pulkitology",
+"youtube": "",
+"url": "https://people.csail.mit.edu/pulkitag/",
+"domain": "people.csail.mit.edu",
+"logo": "",
+"note": "Co-founded Eka Robotics and leads research at MIT on robots that learn movement and manipulation skills through interaction.",
+"rank": 39
+},
+{
+"id": "robotics-raffaello-d-andrea",
+"name": "Raffaello D’Andrea",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Kiva and Verity founder",
+"org": "ETH Zürich",
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
+"site": "https://www.invent.org/inductees/raffaello-dandrea",
+"x": "",
+"youtube": "",
+"url": "https://www.invent.org/inductees/raffaello-dandrea",
+"domain": "invent.org",
+"logo": "",
+"note": "Co-founded Kiva to move warehouse shelves with robots, then founded Verity to count inventory with autonomous drones.",
+"rank": 40
+},
+{
+"id": "robotics-raquel-urtasun",
+"name": "Raquel Urtasun",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "University of Toronto",
+"org": "Waabi founder",
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
+"site": "https://www.cs.toronto.edu/~urtasun/",
+"x": "RaquelUrtasun",
+"youtube": "",
+"url": "https://www.cs.toronto.edu/~urtasun/",
+"domain": "cs.toronto.edu",
+"logo": "",
+"note": "Founded Waabi and built Waabi World, a simulator for training and testing autonomous trucks before putting them on public roads.",
+"rank": 41
+},
+{
+"id": "robotics-rodney-brooks",
+"name": "Rodney Brooks",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "iRobot cofounder",
+"org": "MIT",
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
+"site": "https://people.csail.mit.edu/brooks/",
+"x": "rodneyabrooks",
+"youtube": "",
+"url": "https://people.csail.mit.edu/brooks/",
+"domain": "people.csail.mit.edu",
+"logo": "",
+"note": "Co-founded iRobot, maker of Roomba, and founded Rethink Robotics, whose Baxter robot could work alongside people on factory floors.",
+"rank": 42
+},
+{
+"id": "robotics-sangbae-kim",
+"name": "Sangbae Kim",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "",
+"org": "MIT Cheetah program",
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
+"site": "https://meche.mit.edu/people/faculty/sangbae%40mit.edu",
+"x": "",
+"youtube": "",
+"url": "https://meche.mit.edu/people/faculty/sangbae%40mit.edu",
+"domain": "meche.mit.edu",
+"logo": "",
+"note": "Led the MIT Cheetah program, whose compact, electrically powered Mini Cheetah could run and perform a standing backflip.",
+"rank": 43
+},
+{
+"id": "robotics-satyandra-k-sk-gupta",
+"name": "Satyandra K. (SK) Gupta",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Co-Founder & Chief Scientist",
+"org": "GrayMatter Robotics",
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
+"site": "https://www.roboticsreviewed.com/people/sk-gupta/",
+"x": "",
+"youtube": "",
+"url": "https://www.roboticsreviewed.com/people/sk-gupta/",
+"domain": "roboticsreviewed.com",
+"logo": "",
+"note": "Co-founded GrayMatter Robotics to build robotic workcells that sand and finish parts with varying shapes.",
+"rank": 44
+},
+{
+"id": "robotics-th-ophile-gervet",
+"name": "Théophile Gervet",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Co-Founder & President",
+"org": "Genesis AI",
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
+"site": "https://theophilegervet.github.io/",
+"x": "theo_gervet",
+"youtube": "",
+"url": "https://theophilegervet.github.io/",
+"domain": "theophilegervet.github.io",
+"logo": "",
+"note": "Co-founded Genesis AI to develop general-purpose manipulation systems and previously helped build Mistral’s first multimodal model.",
+"rank": 45
+},
+{
+"id": "robotics-tony-zhao",
+"name": "Tony Zhao",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Co-founder & CEO",
+"org": "Sunday",
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
+"site": "https://mobile-aloha.github.io/index.html",
+"x": "tonyzzhao",
+"youtube": "",
+"url": "https://mobile-aloha.github.io/index.html",
+"domain": "mobile-aloha.github.io",
+"logo": "",
+"note": "Built ALOHA and co-developed the ACT imitation-learning method for fine two-handed manipulation before co-founding Sunday.",
+"rank": 46
+},
+{
+"id": "robotics-wang-xingxing",
+"name": "Wang Xingxing",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "founder",
+"org": "Unitree",
+"field": "robotics",
+"fields": [
+"robotics"
+],
+"track": "robotics",
+"tracks": [
+"robotics"
+],
+"site": "https://www.unitree.com/g1/",
+"x": "",
+"youtube": "",
+"url": "https://www.unitree.com/g1/",
+"domain": "unitree.com",
+"logo": "",
+"note": "Built Unitree’s low-cost quadrupeds and introduced the G1 humanoid at a launch price of roughly $16,000.",
+"rank": 47
+},
+{
 "id": "quantum-john-preskill",
 "name": "John Preskill",
 "kind": "Researcher",
@@ -1407,6 +2213,994 @@
 "logo": "",
 "note": "Dequantized the quantum recommendation algorithm as an undergraduate; the person who checks the speedups",
 "rank": 9
+},
+{
+"id": "quantum-alexander-keesling",
+"name": "Alexander Keesling",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Chief Science Officer",
+"org": "QuEra Computing",
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
+"site": "https://aws.amazon.com/blogs/quantum-computing/author/alexkeesling/",
+"x": "",
+"youtube": "",
+"url": "https://aws.amazon.com/blogs/quantum-computing/author/alexkeesling/",
+"domain": "aws.amazon.com",
+"logo": "",
+"note": "Developed programmable neutral-atom arrays at Harvard and co-founded QuEra to commercialize that approach.",
+"rank": 10
+},
+{
+"id": "quantum-amir-naveh",
+"name": "Amir Naveh",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Co-Founder, Head of Algorithms",
+"org": "Classiq",
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
+"site": "https://team8.vc/team/amir-naveh/",
+"x": "amir_naveh",
+"youtube": "",
+"url": "https://team8.vc/team/amir-naveh/",
+"domain": "team8.vc",
+"logo": "",
+"note": "Co-founded Classiq to translate high-level descriptions of quantum algorithms into circuits that fit hardware constraints.",
+"rank": 11
+},
+{
+"id": "quantum-anton-zeilinger",
+"name": "Anton Zeilinger",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "",
+"org": "University of Vienna",
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
+"site": "https://www.oeaw.ac.at/en/m/zeilinger-anton/",
+"x": "",
+"youtube": "",
+"url": "https://www.oeaw.ac.at/en/m/zeilinger-anton/",
+"domain": "oeaw.ac.at",
+"logo": "",
+"note": "His group demonstrated quantum teleportation of a photon’s polarization state using an entangled pair.",
+"rank": 12
+},
+{
+"id": "quantum-christopher-monroe",
+"name": "Christopher Monroe",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "IonQ cofounder",
+"org": "Duke",
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
+"site": "https://ece.duke.edu/people/christopher-monroe/",
+"x": "",
+"youtube": "",
+"url": "https://ece.duke.edu/people/christopher-monroe/",
+"domain": "ece.duke.edu",
+"logo": "",
+"note": "With David Wineland and colleagues, demonstrated the first trapped-ion quantum logic gate, then co-founded IonQ to build computers around trapped ions.",
+"rank": 13
+},
+{
+"id": "quantum-craig-ciesla",
+"name": "Craig Ciesla",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "CTO",
+"org": "IQM Quantum Computers",
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
+"site": "https://iqm.tech/story/one-quarter-in-reflections-from-iqms-new-cto/",
+"x": "",
+"youtube": "",
+"url": "https://iqm.tech/story/one-quarter-in-reflections-from-iqms-new-cto/",
+"domain": "iqm.tech",
+"logo": "",
+"note": "Led technology development at IQM, which builds and installs superconducting quantum computers for research and computing centers.",
+"rank": 14
+},
+{
+"id": "quantum-curtis-volin",
+"name": "Curtis Volin",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Chief Scientist, Ion Trap Design",
+"org": "Quantinuum",
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
+"site": "https://quantum.ncsu.edu/event/triangle-quantum-computing-seminar-series-talk-9/",
+"x": "",
+"youtube": "",
+"url": "https://quantum.ncsu.edu/event/triangle-quantum-computing-seminar-series-talk-9/",
+"domain": "quantum.ncsu.edu",
+"logo": "",
+"note": "Co-designed microfabricated ion traps for quantum computing at Quantinuum before joining Oxford Ionics as a principal trap designer.",
+"rank": 15
+},
+{
+"id": "quantum-david-wineland",
+"name": "David Wineland",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "University of Oregon",
+"org": "NIST",
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
+"site": "https://www.nist.gov/nist-and-nobel/dave-wineland",
+"x": "",
+"youtube": "",
+"url": "https://www.nist.gov/nist-and-nobel/dave-wineland",
+"domain": "nist.gov",
+"logo": "",
+"note": "His group used trapped ions for quantum logic and developed spectroscopy in which one ion helps read the clock transition of another.",
+"rank": 16
+},
+{
+"id": "quantum-dolev-bluvstein",
+"name": "Dolev Bluvstein",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "CEO",
+"org": "Oratomic",
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
+"site": "https://www.nist.gov/publications/logical-quantum-processor-based-reconfigurable-atom-arrays",
+"x": "DolevBluvstein",
+"youtube": "",
+"url": "https://www.nist.gov/publications/logical-quantum-processor-based-reconfigurable-atom-arrays",
+"domain": "nist.gov",
+"logo": "",
+"note": "Led the experimental work on a logical processor made from reconfigurable neutral-atom arrays and co-founded Oratomic.",
+"rank": 17
+},
+{
+"id": "quantum-don-mattrick",
+"name": "Don Mattrick",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "CEO",
+"org": "Photonic Inc.",
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
+"site": "https://photonic.com/team/don-mattrick/",
+"x": "",
+"youtube": "",
+"url": "https://photonic.com/team/don-mattrick/",
+"domain": "photonic.com",
+"logo": "",
+"note": "Led Photonic’s commercialization effort for quantum systems that link silicon spin qubits using telecommunications-wavelength photons.",
+"rank": 18
+},
+{
+"id": "quantum-ignacio-cirac",
+"name": "Ignacio Cirac",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "",
+"org": "Max Planck Institute of Quantum Optics",
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
+"site": "https://www.mpq.mpg.de/ignacio-cirac",
+"x": "",
+"youtube": "",
+"url": "https://www.mpq.mpg.de/ignacio-cirac",
+"domain": "mpq.mpg.de",
+"logo": "",
+"note": "With Peter Zoller, proposed how lasers and trapped ions could implement the logic gates of a programmable quantum computer.",
+"rank": 19
+},
+{
+"id": "quantum-jeremy-o-brien",
+"name": "Jeremy O’Brien",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "cofounder",
+"org": "PsiQuantum",
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
+"site": "https://www.psiquantum.com/prof-jeremy-obrien",
+"x": "",
+"youtube": "",
+"url": "https://www.psiquantum.com/prof-jeremy-obrien",
+"domain": "psiquantum.com",
+"logo": "",
+"note": "Demonstrated a two-qubit optical logic gate and co-founded PsiQuantum to pursue a quantum computer made with semiconductor photonics.",
+"rank": 20
+},
+{
+"id": "quantum-jian-wei-pan",
+"name": "Jian-Wei Pan",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Micius mission",
+"org": "USTC",
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
+"site": "https://quantum.ustc.edu.cn/en/node/32",
+"x": "",
+"youtube": "",
+"url": "https://quantum.ustc.edu.cn/en/node/32",
+"domain": "quantum.ustc.edu.cn",
+"logo": "",
+"note": "Led the Micius satellite program, whose team distributed entangled photon pairs to ground stations 1,203 km apart.",
+"rank": 21
+},
+{
+"id": "quantum-john-clarke",
+"name": "John Clarke",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "",
+"org": "UC Berkeley",
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
+"site": "https://physics.berkeley.edu/people/faculty/john-clarke",
+"x": "",
+"youtube": "",
+"url": "https://physics.berkeley.edu/people/faculty/john-clarke",
+"domain": "physics.berkeley.edu",
+"logo": "",
+"note": "With Michel Devoret and John Martinis, showed that a macroscopic electrical circuit could exhibit quantum tunneling and discrete energy levels.",
+"rank": 22
+},
+{
+"id": "quantum-john-martinis",
+"name": "John Martinis",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Qolab cofounder",
+"org": "UC Santa Barbara",
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
+"site": "https://qolab.ai/team/john-martinis",
+"x": "",
+"youtube": "",
+"url": "https://qolab.ai/team/john-martinis",
+"domain": "qolab.ai",
+"logo": "",
+"note": "Led the Google hardware team behind Sycamore, the superconducting processor used for the landmark 2019 random-circuit sampling experiment.",
+"rank": 23
+},
+{
+"id": "quantum-jonathan-king",
+"name": "Jonathan King",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Co-Founder & Chief Scientist",
+"org": "Atom Computing",
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
+"site": "https://atom-computing.com/wp-content/uploads/2022/08/Jonathan-King_Bio_Atom-Computing_August-2022.pdf#page=1",
+"x": "",
+"youtube": "",
+"url": "https://atom-computing.com/wp-content/uploads/2022/08/Jonathan-King_Bio_Atom-Computing_August-2022.pdf#page=1",
+"domain": "atom-computing.com",
+"logo": "",
+"note": "Co-founded Atom Computing and led work on benchmarks and applications for processors built from optically trapped neutral atoms.",
+"rank": 24
+},
+{
+"id": "quantum-julien-camirand-lemyre",
+"name": "Julien Camirand Lemyre",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "CEO",
+"org": "Nord Quantique",
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
+"site": "https://www.nordquantique.com/people/",
+"x": "",
+"youtube": "",
+"url": "https://www.nordquantique.com/people/",
+"domain": "nordquantique.com",
+"logo": "",
+"note": "Co-founded Nord Quantique to encode quantum information in superconducting oscillators and correct errors within individual logical qubits.",
+"rank": 25
+},
+{
+"id": "quantum-leo-kouwenhoven",
+"name": "Leo Kouwenhoven",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "",
+"org": "TU Delft",
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
+"site": "https://www.tudelft.nl/en/staff/l.p.kouwenhoven/",
+"x": "",
+"youtube": "",
+"url": "https://www.tudelft.nl/en/staff/l.p.kouwenhoven/",
+"domain": "tudelft.nl",
+"logo": "",
+"note": "Helped demonstrate how electrons in semiconductor quantum dots fill discrete energy levels, allowing the devices to behave like artificial atoms.",
+"rank": 26
+},
+{
+"id": "quantum-michael-biercuk",
+"name": "Michael Biercuk",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "CEO & Founder",
+"org": "Q-CTRL",
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
+"site": "https://q-ctrl.com/about",
+"x": "MJBiercuk",
+"youtube": "",
+"url": "https://q-ctrl.com/about",
+"domain": "q-ctrl.com",
+"logo": "",
+"note": "Founded Q-CTRL to build software that stabilizes quantum devices and reduces the impact of noise on their measurements.",
+"rank": 27
+},
+{
+"id": "quantum-michael-hush",
+"name": "Michael Hush",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Chief Scientist",
+"org": "Q-CTRL",
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
+"site": "https://q-ctrl.com/about",
+"x": "",
+"youtube": "",
+"url": "https://q-ctrl.com/about",
+"domain": "q-ctrl.com",
+"logo": "",
+"note": "Led scientific work at Q-CTRL on software that characterizes and suppresses errors in quantum hardware.",
+"rank": 28
+},
+{
+"id": "quantum-michelle-simmons",
+"name": "Michelle Simmons",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "founder",
+"org": "Silicon Quantum Computing",
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
+"site": "https://sqc.com/about",
+"x": "",
+"youtube": "",
+"url": "https://sqc.com/about",
+"domain": "sqc.com",
+"logo": "",
+"note": "Led the team that fabricated a single-atom transistor in silicon and founded a company to build quantum processors with atomic precision.",
+"rank": 29
+},
+{
+"id": "quantum-mikhail-lukin",
+"name": "Mikhail Lukin",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "QuEra cofounder",
+"org": "Harvard",
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
+"site": "https://lukin.physics.harvard.edu/people/mikhail-lukin",
+"x": "",
+"youtube": "",
+"url": "https://lukin.physics.harvard.edu/people/mikhail-lukin",
+"domain": "lukin.physics.harvard.edu",
+"logo": "",
+"note": "Led a neutral-atom experiment that encoded up to 48 logical qubits, giving researchers a processor for testing quantum error-correction schemes.",
+"rank": 30
+},
+{
+"id": "quantum-nissim-ofek",
+"name": "Nissim Ofek",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Co-Founder & Chief Engineer",
+"org": "Quantum Machines",
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
+"site": "https://www.quantum-machines.co/about/",
+"x": "",
+"youtube": "",
+"url": "https://www.quantum-machines.co/about/",
+"domain": "quantum-machines.co",
+"logo": "",
+"note": "Led work extending the lifetime of an error-corrected quantum memory and co-founded Quantum Machines to build real-time quantum controllers.",
+"rank": 31
+},
+{
+"id": "quantum-ofer-firstenberg",
+"name": "Ofer Firstenberg",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Co-Founder & Chief Scientist",
+"org": "Q-Factor",
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
+"site": "https://www.weizmann.ac.il/WeizmannCompass/sections/new-scientists/dr-ofer-firstenberg",
+"x": "",
+"youtube": "",
+"url": "https://www.weizmann.ac.il/WeizmannCompass/sections/new-scientists/dr-ofer-firstenberg",
+"domain": "weizmann.ac.il",
+"logo": "",
+"note": "Helped demonstrate interactions between individual photons mediated by atoms and co-founded neutral-atom computing company Q-Factor.",
+"rank": 32
+},
+{
+"id": "quantum-pete-shadbolt",
+"name": "Pete Shadbolt",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Co-Founder & CSO",
+"org": "PsiQuantum",
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
+"site": "https://www.psiquantum.com/prof-pete-shadbolt",
+"x": "peteshadbolt",
+"youtube": "",
+"url": "https://www.psiquantum.com/prof-pete-shadbolt",
+"domain": "psiquantum.com",
+"logo": "",
+"note": "Helped demonstrate programmable quantum photonic circuits and co-founded PsiQuantum to scale them using semiconductor manufacturing.",
+"rank": 33
+},
+{
+"id": "quantum-peter-leek",
+"name": "Peter Leek",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "CSO",
+"org": "OQC",
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
+"site": "https://oqc.tech/company/newsroom/oqc-appoints-peter-leek-chief-scientific-officer",
+"x": "peterleek",
+"youtube": "",
+"url": "https://oqc.tech/company/newsroom/oqc-appoints-peter-leek-chief-scientific-officer",
+"domain": "oqc.tech",
+"logo": "",
+"note": "Founded Oxford Quantum Circuits around its three-dimensional Coaxmon architecture for superconducting qubits.",
+"rank": 34
+},
+{
+"id": "quantum-peter-zoller",
+"name": "Peter Zoller",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "",
+"org": "University of Innsbruck",
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
+"site": "https://www.optica.org/History/Biographies/bios/Peter_A_Zoller",
+"x": "",
+"youtube": "",
+"url": "https://www.optica.org/History/Biographies/bios/Peter_A_Zoller",
+"domain": "optica.org",
+"logo": "",
+"note": "With Dieter Jaksch and colleagues, showed how cold atoms in an optical lattice could simulate an interacting many-particle quantum system.",
+"rank": 35
+},
+{
+"id": "quantum-rainer-blatt",
+"name": "Rainer Blatt",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "AQT cofounder",
+"org": "University of Innsbruck",
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
+"site": "https://www.optica.org/History/Biographies/bios/Rainer_Blatt",
+"x": "",
+"youtube": "",
+"url": "https://www.optica.org/History/Biographies/bios/Rainer_Blatt",
+"domain": "optica.org",
+"logo": "",
+"note": "His team entangled multiple trapped ions in a single register and helped turn laboratory ion-trap systems into quantum computers through AQT.",
+"rank": 36
+},
+{
+"id": "quantum-rajeeb-hazra",
+"name": "Rajeeb Hazra",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "President & CEO",
+"org": "Quantinuum",
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
+"site": "https://ir.quantinuum.com/corporate-governance/leadership-team",
+"x": "rajeeb_hazra",
+"youtube": "",
+"url": "https://ir.quantinuum.com/corporate-governance/leadership-team",
+"domain": "ir.quantinuum.com",
+"logo": "",
+"note": "Led Quantinuum during development and release of Helios, its trapped-ion quantum computing system.",
+"rank": 37
+},
+{
+"id": "quantum-robert-schoelkopf",
+"name": "Robert Schoelkopf",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Chief Scientist",
+"org": "D-Wave",
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
+"site": "https://engineering.yale.edu/research-and-faculty/faculty-directory/robert-j-schoelkopf",
+"x": "",
+"youtube": "",
+"url": "https://engineering.yale.edu/research-and-faculty/faculty-directory/robert-j-schoelkopf",
+"domain": "engineering.yale.edu",
+"logo": "",
+"note": "Helped establish circuit quantum electrodynamics and develop the transmon, a superconducting qubit designed to be less sensitive to charge noise.",
+"rank": 38
+},
+{
+"id": "quantum-ronald-hanson",
+"name": "Ronald Hanson",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "QuTech",
+"org": "TU Delft",
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
+"site": "https://kavli.tudelft.nl/community/ronald-hanson/",
+"x": "",
+"youtube": "",
+"url": "https://kavli.tudelft.nl/community/ronald-hanson/",
+"domain": "kavli.tudelft.nl",
+"logo": "",
+"note": "Led a loophole-free Bell test using distant electron spins in diamond, ruling out a broad class of local explanations for the measured correlations.",
+"rank": 39
+},
+{
+"id": "quantum-sabrina-maniscalco",
+"name": "Sabrina Maniscalco",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Algorithmiq cofounder",
+"org": "University of Helsinki",
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
+"site": "https://researchportal.helsinki.fi/en/persons/sabrina-maniscalco/",
+"x": "",
+"youtube": "",
+"url": "https://researchportal.helsinki.fi/en/persons/sabrina-maniscalco/",
+"domain": "researchportal.helsinki.fi",
+"logo": "",
+"note": "Co-founded Algorithmiq to develop quantum algorithms for chemistry, including methods for extracting better estimates from noisy processors.",
+"rank": 40
+},
+{
+"id": "quantum-stephanie-wehner",
+"name": "Stephanie Wehner",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Quantum Internet Alliance",
+"org": "TU Delft",
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
+"site": "https://learningforlife.tudelft.nl/instructors/stephanie-wehner/",
+"x": "",
+"youtube": "",
+"url": "https://learningforlife.tudelft.nl/instructors/stephanie-wehner/",
+"domain": "learningforlife.tudelft.nl",
+"logo": "",
+"note": "Led the research behind QNodeOS, an operating system demonstrated on different kinds of quantum-network hardware.",
+"rank": 41
+},
+{
+"id": "quantum-th-au-peronnin",
+"name": "Théau Peronnin",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "cofounder",
+"org": "Alice & Bob",
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
+"site": "https://eic.ec.europa.eu/theau-peronnin_en",
+"x": "PeronninTheau",
+"youtube": "",
+"url": "https://eic.ec.europa.eu/theau-peronnin_en",
+"domain": "eic.ec.europa.eu",
+"logo": "",
+"note": "With Raphaël Lescanne and colleagues, developed a superconducting “cat qubit” that suppresses bit flips, then co-founded Alice & Bob.",
+"rank": 42
+},
+{
+"id": "quantum-tim-day",
+"name": "Tim Day",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Chairman & CEO",
+"org": "Monarch Quantum",
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
+"site": "https://ossc.org/content.aspx?club_id=239344&item_id=3020497&page_id=4002",
+"x": "",
+"youtube": "",
+"url": "https://ossc.org/content.aspx?club_id=239344&item_id=3020497&page_id=4002",
+"domain": "ossc.org",
+"logo": "",
+"note": "Built laser businesses including Daylight Solutions and launched Monarch Quantum to supply photonics systems for quantum instruments.",
+"rank": 43
+},
+{
+"id": "quantum-tristan-meunier",
+"name": "Tristan Meunier",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Co-founder & CSO",
+"org": "Quobly",
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
+"site": "https://www.quobly.io/leadership/tristan-meunier/",
+"x": "",
+"youtube": "",
+"url": "https://www.quobly.io/leadership/tristan-meunier/",
+"domain": "quobly.io",
+"logo": "",
+"note": "Co-founded Quobly to turn silicon spin-qubit research into processors that can be made with semiconductor fabrication processes.",
+"rank": 44
+},
+{
+"id": "quantum-victor-peng",
+"name": "Victor Peng",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "CEO",
+"org": "PsiQuantum",
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
+"site": "https://www.psiquantum.com/victor-peng",
+"x": "",
+"youtube": "",
+"url": "https://www.psiquantum.com/victor-peng",
+"domain": "psiquantum.com",
+"logo": "",
+"note": "Led Xilinx’s adaptive-computing business before taking charge of PsiQuantum’s effort to manufacture photonic quantum computers.",
+"rank": 45
+},
+{
+"id": "quantum-wasiq-bokhari",
+"name": "Wasiq Bokhari",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "CEO",
+"org": "Pasqal",
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
+"site": "https://www.pasqal.com/about-us/leadership/wasiq-bokhari/",
+"x": "",
+"youtube": "",
+"url": "https://www.pasqal.com/about-us/leadership/wasiq-bokhari/",
+"domain": "pasqal.com",
+"logo": "",
+"note": "Led Pasqal’s effort to turn neutral-atom arrays controlled with laser light into commercially available quantum processors.",
+"rank": 46
+},
+{
+"id": "quantum-yudong-cao",
+"name": "Yudong Cao",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "CTO",
+"org": "Zapata Quantum",
+"field": "quantum",
+"fields": [
+"quantum"
+],
+"track": "quantum",
+"tracks": [
+"quantum"
+],
+"site": "https://innovationexchange.mayoclinic.org/quantum-today-healthcare-tomorrow/",
+"x": "caoyudong",
+"youtube": "",
+"url": "https://innovationexchange.mayoclinic.org/quantum-today-healthcare-tomorrow/",
+"domain": "innovationexchange.mayoclinic.org",
+"logo": "",
+"note": "Co-founded Zapata and helped develop software for running hybrid quantum–classical algorithms, including applications in chemistry.",
+"rank": 47
 },
 {
 "id": "space-scott-manley",
@@ -1693,6 +3487,968 @@
 "logo": "",
 "note": "Daily coverage of missions and images from the probes",
 "rank": 11
+},
+{
+"id": "space-adrian-radocea",
+"name": "Adrian Radocea",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Chief Science Officer",
+"org": "Varda Space",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://www.varda.com/science/gravity-as-a-knob-for-tuning-particle-size-distributions-of-small-molecules",
+"x": "",
+"youtube": "",
+"url": "https://www.varda.com/science/gravity-as-a-knob-for-tuning-particle-size-distributions-of-small-molecules",
+"domain": "varda.com",
+"logo": "",
+"note": "Co-authored research on how gravity affects pharmaceutical crystal sizes, part of Varda’s effort to manufacture drugs in orbit.",
+"rank": 12
+},
+{
+"id": "space-alan-stern",
+"name": "Alan Stern",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "New Horizons",
+"org": "Southwest Research Institute",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://science.nasa.gov/people/alan-stern/",
+"x": "AlanStern",
+"youtube": "",
+"url": "https://science.nasa.gov/people/alan-stern/",
+"domain": "science.nasa.gov",
+"logo": "",
+"note": "Led New Horizons through the first close-up exploration of Pluto and its subsequent flyby of the Kuiper Belt object Arrokoth.",
+"rank": 13
+},
+{
+"id": "space-andrea-ghez",
+"name": "Andrea Ghez",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "",
+"org": "UCLA Galactic Center Group",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://www.ucla.edu/about/notable-bruins/07-andrea-ghez",
+"x": "",
+"youtube": "",
+"url": "https://www.ucla.edu/about/notable-bruins/07-andrea-ghez",
+"domain": "ucla.edu",
+"logo": "",
+"note": "Tracked the orbits of stars near the center of the Milky Way and established the case for a supermassive black hole there.",
+"rank": 14
+},
+{
+"id": "space-andy-lapsa",
+"name": "Andy Lapsa",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Co-Founder & CEO",
+"org": "Stoke Space",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://www.stokespace.com/our-team",
+"x": "AndyLapsa",
+"youtube": "",
+"url": "https://www.stokespace.com/our-team",
+"domain": "stokespace.com",
+"logo": "",
+"note": "Co-founded Stoke Space and led development of its reusable upper stage, including a flight demonstration of its propulsion and cooling system.",
+"rank": 15
+},
+{
+"id": "space-bethany-ehlmann",
+"name": "Bethany Ehlmann",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "planetary scientist",
+"org": "University of Colorado Boulder",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://www.colorado.edu/earthscience/bethany-ehlmann",
+"x": "",
+"youtube": "",
+"url": "https://www.colorado.edu/earthscience/bethany-ehlmann",
+"domain": "colorado.edu",
+"logo": "",
+"note": "Used orbital infrared spectra of Martian clays to reconstruct where liquid water altered the planet’s crust.",
+"rank": 16
+},
+{
+"id": "space-bridgit-mendler",
+"name": "Bridgit Mendler",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "CEO & Co-founder",
+"org": "Northwood",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://www.spacefoundation.org/people/bridgit-mendler/",
+"x": "bridgitmendler",
+"youtube": "",
+"url": "https://www.spacefoundation.org/people/bridgit-mendler/",
+"domain": "spacefoundation.org",
+"logo": "",
+"note": "Co-founded Northwood to build phased-array ground stations that can communicate with multiple satellites.",
+"rank": 17
+},
+{
+"id": "space-carlos-grodsinsky",
+"name": "Carlos Grodsinsky",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Chief Science Officer",
+"org": "Voyager Technologies",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://oai.org/people/board/carlos-grodsinsky",
+"x": "",
+"youtube": "",
+"url": "https://oai.org/people/board/carlos-grodsinsky",
+"domain": "oai.org",
+"logo": "",
+"note": "Led ZIN Technologies’ work on spaceflight experiments and microgravity research hardware before its integration into Voyager.",
+"rank": 18
+},
+{
+"id": "space-carolyn-porco",
+"name": "Carolyn Porco",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "",
+"org": "Cassini imaging team leader",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://carolynporco.com/about/biography/",
+"x": "carolynporco",
+"youtube": "",
+"url": "https://carolynporco.com/about/biography/",
+"domain": "carolynporco.com",
+"logo": "",
+"note": "Led the imaging team that photographed jets erupting from Enceladus, revealing geological activity on the icy moon.",
+"rank": 19
+},
+{
+"id": "space-chris-lewicki",
+"name": "Chris Lewicki",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "former Planetary Resources CEO",
+"org": "NASA/JPL flight director",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://computerhistory.org/profile/chris-lewicki/",
+"x": "interplanetary",
+"youtube": "",
+"url": "https://computerhistory.org/profile/chris-lewicki/",
+"domain": "computerhistory.org",
+"logo": "",
+"note": "Directed flight operations for the Spirit and Opportunity Mars rovers and managed surface operations for the Phoenix lander.",
+"rank": 20
+},
+{
+"id": "space-david-limp",
+"name": "David Limp",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "CEO",
+"org": "Blue Origin",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://exploremars.org/h2m-speaker-david-limp/",
+"x": "davill",
+"youtube": "",
+"url": "https://exploremars.org/h2m-speaker-david-limp/",
+"domain": "exploremars.org",
+"logo": "",
+"note": "Led Blue Origin during New Glenn’s first successful flight to orbit.",
+"rank": 21
+},
+{
+"id": "space-david-spergel",
+"name": "David Spergel",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "WMAP science team",
+"org": "Princeton",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://www.astro.princeton.edu/~dns/",
+"x": "DavidSpergel",
+"youtube": "",
+"url": "https://www.astro.princeton.edu/~dns/",
+"domain": "astro.princeton.edu",
+"logo": "",
+"note": "Led analyses of WMAP’s microwave-sky measurements that tightly constrained the universe’s age, composition, and geometry.",
+"rank": 22
+},
+{
+"id": "space-elon-musk",
+"name": "Elon Musk",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "founder",
+"org": "SpaceX",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://ir.spacex.com/leadership/default.aspx",
+"x": "elonmusk",
+"youtube": "",
+"url": "https://ir.spacex.com/leadership/default.aspx",
+"domain": "ir.spacex.com",
+"logo": "",
+"note": "Founded SpaceX, whose Falcon 9 made landing and reflying orbital-class rocket boosters a routine part of commercial launch.",
+"rank": 23
+},
+{
+"id": "space-giulio-ranzo",
+"name": "Giulio Ranzo",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "CEO",
+"org": "AVIO",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://www.avio.com/sites/avio.com/files/downloads/AVIO_Press_Kit_ENG_2023.pdf#page=9",
+"x": "",
+"youtube": "",
+"url": "https://www.avio.com/sites/avio.com/files/downloads/AVIO_Press_Kit_ENG_2023.pdf#page=9",
+"domain": "avio.com",
+"logo": "",
+"note": "Led Avio through development and flight of Vega-C, Europe’s upgraded small launch vehicle.",
+"rank": 24
+},
+{
+"id": "space-gwynne-shotwell",
+"name": "Gwynne Shotwell",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "",
+"org": "SpaceX president and COO",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://www.nasa.gov/people/ms-gwynne-shotwell/",
+"x": "Gwynne_Shotwell",
+"youtube": "",
+"url": "https://www.nasa.gov/people/ms-gwynne-shotwell/",
+"domain": "nasa.gov",
+"logo": "",
+"note": "Built the customer and flight-operations side of SpaceX as it grew into a recurring launch, cargo, and crew transport provider.",
+"rank": 25
+},
+{
+"id": "space-hu-hao",
+"name": "Hu Hao",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "",
+"org": "Chang’e-6 chief designer",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://www.cnsa.gov.cn/english/n6465652/n6465653/c10573140/content.html",
+"x": "",
+"youtube": "",
+"url": "https://www.cnsa.gov.cn/english/n6465652/n6465653/c10573140/content.html",
+"domain": "cnsa.gov.cn",
+"logo": "",
+"note": "Led mission design for Chang’e-6, which returned the first samples collected from the far side of the Moon.",
+"rank": 26
+},
+{
+"id": "space-ian-cinnamon",
+"name": "Ian Cinnamon",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "CEO & Co-Founder",
+"org": "Apex",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://www.apexspace.com/about",
+"x": "IanCinnamon",
+"youtube": "",
+"url": "https://www.apexspace.com/about",
+"domain": "apexspace.com",
+"logo": "",
+"note": "Co-founded Apex to manufacture standardized satellite buses, beginning with the Aries spacecraft platform.",
+"rank": 27
+},
+{
+"id": "space-jane-rigby",
+"name": "Jane Rigby",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "James Webb Space Telescope",
+"org": "NASA",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://science.nasa.gov/people/webb-people-jane-rigby/",
+"x": "janerrigby",
+"youtube": "",
+"url": "https://science.nasa.gov/people/webb-people-jane-rigby/",
+"domain": "science.nasa.gov",
+"logo": "",
+"note": "Helped commission Webb as one of its three commissioning scientists, then became the observatory’s senior project scientist.",
+"rank": 28
+},
+{
+"id": "space-john-gedmark",
+"name": "John Gedmark",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "CEO & Co-founder",
+"org": "Astranis",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://engineering.purdue.edu/AAE/people/alumni/oae/2025/profiles/john_gedmark",
+"x": "Gedmark",
+"youtube": "",
+"url": "https://engineering.purdue.edu/AAE/people/alumni/oae/2025/profiles/john_gedmark",
+"domain": "engineering.purdue.edu",
+"logo": "",
+"note": "Co-founded Astranis to build small geostationary satellites that supply broadband capacity to specific regions.",
+"rank": 29
+},
+{
+"id": "space-john-mather",
+"name": "John Mather",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "COBE and Webb",
+"org": "NASA",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://science.nasa.gov/people/webb-people-john-mather/",
+"x": "",
+"youtube": "",
+"url": "https://science.nasa.gov/people/webb-people-john-mather/",
+"domain": "science.nasa.gov",
+"logo": "",
+"note": "Led COBE’s measurement of the cosmic microwave background’s nearly perfect blackbody spectrum and later led Webb’s science team.",
+"rank": 30
+},
+{
+"id": "space-karan-kunjur",
+"name": "Karan Kunjur",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Co-Founder & CEO",
+"org": "K2 Space",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://www.spacesymposium.org/speaker/karan-kunjur/",
+"x": "KaranKunjur",
+"youtube": "",
+"url": "https://www.spacesymposium.org/speaker/karan-kunjur/",
+"domain": "spacesymposium.org",
+"logo": "",
+"note": "Co-founded K2 Space to build larger, higher-power satellite buses for payloads that small spacecraft cannot accommodate.",
+"rank": 31
+},
+{
+"id": "space-kaz-gunning",
+"name": "Kaz Gunning",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Co-Founder",
+"org": "Xona",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://www.xonaspace.com/mission",
+"x": "",
+"youtube": "",
+"url": "https://www.xonaspace.com/mission",
+"domain": "xonaspace.com",
+"logo": "",
+"note": "Co-founded Xona and worked on navigation algorithms for a low-Earth-orbit alternative to conventional satellite positioning services.",
+"rank": 32
+},
+{
+"id": "space-lars-blackmore",
+"name": "Lars Blackmore",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "",
+"org": "SpaceX landing engineer",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://www.kennedytrust.org.uk/scholars/dr-lars-blackmore/",
+"x": "larsblackmore",
+"youtube": "",
+"url": "https://www.kennedytrust.org.uk/scholars/dr-lars-blackmore/",
+"domain": "kennedytrust.org.uk",
+"logo": "",
+"note": "Led Falcon 9 entry, descent, and landing work during development of the booster’s precision-landing capability.",
+"rank": 33
+},
+{
+"id": "space-lucie-low",
+"name": "Lucie Low",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Chief Science Officer",
+"org": "Axiom Space",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://www.axiomspace.com/team/lucie-low",
+"x": "drlucieinthesky",
+"youtube": "",
+"url": "https://www.axiomspace.com/team/lucie-low",
+"domain": "axiomspace.com",
+"logo": "",
+"note": "Led the NIH Tissue Chips in Space program and shaped the research requirements for Axiom’s commercial space station.",
+"rank": 34
+},
+{
+"id": "space-max-haot",
+"name": "Max Haot",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "CEO",
+"org": "Vast",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://www.vastspace.com/team",
+"x": "MaxHaot",
+"youtube": "",
+"url": "https://www.vastspace.com/team",
+"domain": "vastspace.com",
+"logo": "",
+"note": "Founded rocket-engine company Launcher and led Vast’s commercial space-station program after Vast acquired it.",
+"rank": 35
+},
+{
+"id": "space-nate-shakouri",
+"name": "Nate Shakouri",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Principal Scientist",
+"org": "Sierra Space",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://www.chemecat.com/about",
+"x": "",
+"youtube": "",
+"url": "https://www.chemecat.com/about",
+"domain": "chemecat.com",
+"logo": "",
+"note": "Developed catalysts and chemical process systems for aerospace applications, testing how they withstand real operating conditions.",
+"rank": 36
+},
+{
+"id": "space-nobu-okada",
+"name": "Nobu Okada",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "founder",
+"org": "Astroscale",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://www.astroscale.com/en/ir/management/executive",
+"x": "nobuokada",
+"youtube": "",
+"url": "https://www.astroscale.com/en/ir/management/executive",
+"domain": "astroscale.com",
+"logo": "",
+"note": "Founded Astroscale, whose ADRAS-J spacecraft approached and imaged an unprepared spent rocket stage in orbit.",
+"rank": 37
+},
+{
+"id": "space-peter-black",
+"name": "Peter Black",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Chief Scientist",
+"org": "Globalstar",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://investors.globalstar.com/management/peter-black/",
+"x": "",
+"youtube": "",
+"url": "https://investors.globalstar.com/management/peter-black/",
+"domain": "investors.globalstar.com",
+"logo": "",
+"note": "Helped architect Qualcomm’s first commercial CDMA modem chip and later applied that wireless-systems expertise at Globalstar.",
+"rank": 38
+},
+{
+"id": "space-philip-johnston",
+"name": "Philip Johnston",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Co-Founder & CEO",
+"org": "Starcloud",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://www.starcloud.com/team",
+"x": "PhilipJohnston",
+"youtube": "",
+"url": "https://www.starcloud.com/team",
+"domain": "starcloud.com",
+"logo": "",
+"note": "Co-founded Starcloud to test data-center hardware in orbit, beginning with an NVIDIA H100 GPU aboard Starcloud-1.",
+"rank": 39
+},
+{
+"id": "space-ray-sedwick",
+"name": "Ray Sedwick",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Chief Scientist, Space Systems",
+"org": "AST SpaceMobile",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://eng.umd.edu/clark/faculty/66/Ray-Sedwick",
+"x": "",
+"youtube": "",
+"url": "https://eng.umd.edu/clark/faculty/66/Ray-Sedwick",
+"domain": "eng.umd.edu",
+"logo": "",
+"note": "Developed electromagnetic formation-flight concepts that let satellites control their relative positions without consuming propellant.",
+"rank": 40
+},
+{
+"id": "space-robert-zubrin",
+"name": "Robert Zubrin",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "founder",
+"org": "Mars Society",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://www.marssociety.org/about/",
+"x": "robert_zubrin",
+"youtube": "",
+"url": "https://www.marssociety.org/about/",
+"domain": "marssociety.org",
+"logo": "",
+"note": "With David A. Baker, proposed Mars Direct, a crewed mission design that would produce return propellant on Mars.",
+"rank": 41
+},
+{
+"id": "space-s-somanath",
+"name": "S. Somanath",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "chairman",
+"org": "ISRO former",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://www.isro.gov.in/ISRO_EN/drSSomanath.html",
+"x": "SomanathSpeak",
+"youtube": "",
+"url": "https://www.isro.gov.in/ISRO_EN/drSSomanath.html",
+"domain": "isro.gov.in",
+"logo": "",
+"note": "Led India’s space agency during Chandrayaan-3, which achieved India’s first successful soft landing on the Moon.",
+"rank": 42
+},
+{
+"id": "space-sheperd-doeleman",
+"name": "Sheperd Doeleman",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "director",
+"org": "Event Horizon Telescope founding",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://sdoeleman.hsites.harvard.edu/bio",
+"x": "",
+"youtube": "",
+"url": "https://sdoeleman.hsites.harvard.edu/bio",
+"domain": "sdoeleman.hsites.harvard.edu",
+"logo": "",
+"note": "Built the global telescope collaboration that produced the first image of a black hole’s shadow, in the galaxy M87.",
+"rank": 43
+},
+{
+"id": "space-tara-ruttley",
+"name": "Tara Ruttley",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Chief Scientist, Orbital Reef",
+"org": "Blue Origin",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://beyondearth.stanford.edu/people/tara-ruttley",
+"x": "",
+"youtube": "",
+"url": "https://beyondearth.stanford.edu/people/tara-ruttley",
+"domain": "beyondearth.stanford.edu",
+"logo": "",
+"note": "Developed research programs for the International Space Station at NASA and shaped the science plan for Blue Origin’s proposed Orbital Reef station.",
+"rank": 44
+},
+{
+"id": "space-thomas-cooley",
+"name": "Thomas Cooley",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Chief Scientist",
+"org": "Turion Space",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://tcconsulting.space/wp-content/uploads/2025/12/T_Cooley_Resume_Web.pdf#page=1",
+"x": "",
+"youtube": "",
+"url": "https://tcconsulting.space/wp-content/uploads/2025/12/T_Cooley_Resume_Web.pdf#page=1",
+"domain": "tcconsulting.space",
+"logo": "",
+"note": "Led space-vehicle research at the Air Force Research Laboratory and set the scientific direction for Turion’s orbital sensing work.",
+"rank": 45
+},
+{
+"id": "space-tim-ellis",
+"name": "Tim Ellis",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Co-founder & Board Member",
+"org": "Relativity Space",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://www.marssociety.org/news/2026/07/14/relativity-space-co-founder-tim-ellis-to-join-2026-mars-society-convention/",
+"x": "thetimellis",
+"youtube": "",
+"url": "https://www.marssociety.org/news/2026/07/14/relativity-space-co-founder-tim-ellis-to-join-2026-mars-society-convention/",
+"domain": "marssociety.org",
+"logo": "",
+"note": "Co-founded Relativity Space, whose predominantly 3D-printed Terran 1 rocket flew in 2023.",
+"rank": 46
+},
+{
+"id": "space-will-marshall",
+"name": "Will Marshall",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Co-Founder & CEO",
+"org": "Planet",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://www.planet.com/pulse/author/will/",
+"x": "Will4Planet",
+"youtube": "",
+"url": "https://www.planet.com/pulse/author/will/",
+"domain": "planet.com",
+"logo": "",
+"note": "Built a fleet of small Dove satellites that repeatedly images Earth’s land, making day-to-day physical changes visible from orbit.",
+"rank": 47
+},
+{
+"id": "space-yuichi-tsuda",
+"name": "Yuichi Tsuda",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Hayabusa2 project manager",
+"org": "JAXA",
+"field": "space",
+"fields": [
+"space"
+],
+"track": "space",
+"tracks": [
+"space"
+],
+"site": "https://www.iafastro.org/biographie/yuichi-tsuda.html",
+"x": "",
+"youtube": "",
+"url": "https://www.iafastro.org/biographie/yuichi-tsuda.html",
+"domain": "iafastro.org",
+"logo": "",
+"note": "Led Hayabusa2 through its encounters with asteroid Ryugu and the return of samples to Earth.",
+"rank": 48
 },
 {
 "id": "biotech-jennifer-doudna",
@@ -2033,6 +4789,890 @@
 "rank": 13
 },
 {
+"id": "biotech-aarif-khakoo",
+"name": "Aarif Khakoo",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "CSO",
+"org": "Generate:Biomedicines",
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
+"site": "https://investors.generatebiomedicines.com/leadership-team/",
+"x": "",
+"youtube": "",
+"url": "https://investors.generatebiomedicines.com/leadership-team/",
+"domain": "investors.generatebiomedicines.com",
+"logo": "",
+"note": "Led platform and discovery research at Scribe Therapeutics before overseeing scientific programs for computationally designed medicines at Generate.",
+"rank": 14
+},
+{
+"id": "biotech-adam-rosenthal",
+"name": "Adam Rosenthal",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "CEO & Founder",
+"org": "Star Therapeutics",
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
+"site": "https://star-therapeutics.com/our-leadership/",
+"x": "",
+"youtube": "",
+"url": "https://star-therapeutics.com/our-leadership/",
+"domain": "star-therapeutics.com",
+"logo": "",
+"note": "Founded Star Therapeutics to develop antibody medicines, including programs targeting rare blood disorders.",
+"rank": 15
+},
+{
+"id": "biotech-alexis-borisy",
+"name": "Alexis Borisy",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Co-Founder & Chairman",
+"org": "Relay Therapeutics",
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
+"site": "https://relaytx.com/our-team/alexis-borisy//",
+"x": "",
+"youtube": "",
+"url": "https://relaytx.com/our-team/alexis-borisy//",
+"domain": "relaytx.com",
+"logo": "",
+"note": "Helped establish Relay Therapeutics around the study of protein motion and co-founded Curie.Bio to help scientists launch drug companies.",
+"rank": 16
+},
+{
+"id": "biotech-aviv-regev",
+"name": "Aviv Regev",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Human Cell Atlas founding co-chair",
+"org": "Genentech",
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
+"site": "https://www.broadinstitute.org/bios/aviv-regev",
+"x": "",
+"youtube": "",
+"url": "https://www.broadinstitute.org/bios/aviv-regev",
+"domain": "broadinstitute.org",
+"logo": "",
+"note": "Developed methods for reading gene activity in individual cells and co-founded the Human Cell Atlas effort to map human cell types.",
+"rank": 17
+},
+{
+"id": "biotech-bob-mcdowell",
+"name": "Bob McDowell",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "CSO",
+"org": "Kardigan",
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
+"site": "https://www.kardigan.bio/leadership/",
+"x": "",
+"youtube": "",
+"url": "https://www.kardigan.bio/leadership/",
+"domain": "kardigan.bio",
+"logo": "",
+"note": "Led research at cardiovascular biotech MyoKardia and co-founded Kardigan to develop heart-disease treatments.",
+"rank": 18
+},
+{
+"id": "biotech-carl-june",
+"name": "Carl June",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "cell-therapy researcher",
+"org": "University of Pennsylvania",
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
+"site": "https://www.med.upenn.edu/junelab/principal-investigator.html",
+"x": "carlhjune",
+"youtube": "",
+"url": "https://www.med.upenn.edu/junelab/principal-investigator.html",
+"domain": "med.upenn.edu",
+"logo": "",
+"note": "Led the Penn team whose CAR T-cell treatment for leukemia became Kymriah, the first FDA-approved CAR T-cell therapy.",
+"rank": 19
+},
+{
+"id": "biotech-carolyn-bertozzi",
+"name": "Carolyn Bertozzi",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "",
+"org": "Stanford chemist",
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
+"site": "https://med.stanford.edu/profiles/carolyn-bertozzi",
+"x": "CarolynBertozzi",
+"youtube": "",
+"url": "https://med.stanford.edu/profiles/carolyn-bertozzi",
+"domain": "med.stanford.edu",
+"logo": "",
+"note": "Pioneered bioorthogonal chemistry, which uses reactions that can label molecules inside living systems without disrupting ordinary cellular chemistry.",
+"rank": 20
+},
+{
+"id": "biotech-daphne-koller",
+"name": "Daphne Koller",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Founder & CEO",
+"org": "insitro",
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
+"site": "https://www.insitro.com/leadership/daphne-koller/",
+"x": "DaphneKoller",
+"youtube": "",
+"url": "https://www.insitro.com/leadership/daphne-koller/",
+"domain": "insitro.com",
+"logo": "",
+"note": "Founded insitro to combine high-throughput cell experiments with machine learning to identify drug targets and candidates.",
+"rank": 21
+},
+{
+"id": "biotech-david-liu",
+"name": "David Liu",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Harvard",
+"org": "Broad Institute",
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
+"site": "https://www.broadinstitute.org/bios/david-liu",
+"x": "davidrliu",
+"youtube": "",
+"url": "https://www.broadinstitute.org/bios/david-liu",
+"domain": "broadinstitute.org",
+"logo": "",
+"note": "His lab invented base editing and prime editing, two approaches for making targeted changes to DNA.",
+"rank": 22
+},
+{
+"id": "biotech-david-walt",
+"name": "David Walt",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Co-Founder & Director",
+"org": "Arbor Biotechnologies",
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
+"site": "https://waltlab.bwh.harvard.edu/professor-david-r-walt/",
+"x": "",
+"youtube": "",
+"url": "https://waltlab.bwh.harvard.edu/professor-david-r-walt/",
+"domain": "waltlab.bwh.harvard.edu",
+"logo": "",
+"note": "Invented bead-array technology underlying early Illumina instruments and co-founded Arbor Biotechnologies.",
+"rank": 23
+},
+{
+"id": "biotech-debbie-law",
+"name": "Debbie Law",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "CSO",
+"org": "Xaira Therapeutics",
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
+"site": "https://www.xaira.net/team/debbie-law-e2a79",
+"x": "",
+"youtube": "",
+"url": "https://www.xaira.net/team/debbie-law-e2a79",
+"domain": "xaira.net",
+"logo": "",
+"note": "Led discovery work on antibody medicines at Bristol Myers Squibb before becoming Xaira’s chief scientific officer.",
+"rank": 24
+},
+{
+"id": "biotech-emmanuelle-charpentier",
+"name": "Emmanuelle Charpentier",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "CRISPR Therapeutics cofounder",
+"org": "Max Planck scientist",
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
+"site": "https://www.emmanuelle-charpentier.org/bio",
+"x": "e__charpentier",
+"youtube": "",
+"url": "https://www.emmanuelle-charpentier.org/bio",
+"domain": "emmanuelle-charpentier.org",
+"logo": "",
+"note": "Discovered the role of tracrRNA in the bacterial CRISPR system and co-developed programmable Cas9 genome editing with Jennifer Doudna.",
+"rank": 25
+},
+{
+"id": "biotech-fabian-roth",
+"name": "Fabian Roth",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Principal Research Engineer",
+"org": "Isomorphic Labs",
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
+"site": "https://ch.linkedin.com/in/fabianroth",
+"x": "",
+"youtube": "",
+"url": "https://ch.linkedin.com/in/fabianroth",
+"domain": "ch.linkedin.com",
+"logo": "",
+"note": "Developed research software at Isomorphic Labs for AI-assisted drug design. Public sources establish his engineering role but give limited individual project attribution.",
+"rank": 26
+},
+{
+"id": "biotech-feng-zhang",
+"name": "Feng Zhang",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "MIT",
+"org": "Broad Institute",
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
+"site": "https://www.broadinstitute.org/bios/feng-zhang",
+"x": "zhangf",
+"youtube": "",
+"url": "https://www.broadinstitute.org/bios/feng-zhang",
+"domain": "broadinstitute.org",
+"logo": "",
+"note": "His team demonstrated programmable CRISPR-Cas9 editing in mammalian cells, helping turn a biochemical discovery into a practical research tool.",
+"rank": 27
+},
+{
+"id": "biotech-fiona-watt",
+"name": "Fiona Watt",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "stem-cell researcher",
+"org": "EMBL",
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
+"site": "https://www.embl.org/people/person/c3673d0686fa2def1609a8f8f2ca3b6dee4edef5b0744d9fce174237c6277628/",
+"x": "",
+"youtube": "",
+"url": "https://www.embl.org/people/person/c3673d0686fa2def1609a8f8f2ca3b6dee4edef5b0744d9fce174237c6277628/",
+"domain": "embl.org",
+"logo": "",
+"note": "Her group identified markers for isolating human epidermal stem cells and uncovered signals that influence whether they renew or differentiate.",
+"rank": 28
+},
+{
+"id": "biotech-frances-arnold",
+"name": "Frances Arnold",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "",
+"org": "Caltech chemical engineer",
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
+"site": "https://cce.caltech.edu/faculty/frances-h-arnold?back_url=%2Ffaculty",
+"x": "francesarnold",
+"youtube": "",
+"url": "https://cce.caltech.edu/faculty/frances-h-arnold?back_url=%2Ffaculty",
+"domain": "cce.caltech.edu",
+"logo": "",
+"note": "Pioneered directed evolution of enzymes, using repeated selection to produce catalysts with useful new properties.",
+"rank": 29
+},
+{
+"id": "biotech-gary-glick",
+"name": "Gary Glick",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Founder & CEO",
+"org": "Odyssey Therapeutics",
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
+"site": "https://www.aktisoncology.com/team/gary-glick-phd/",
+"x": "",
+"youtube": "",
+"url": "https://www.aktisoncology.com/team/gary-glick-phd/",
+"domain": "aktisoncology.com",
+"logo": "",
+"note": "Founded Odyssey Therapeutics and previously led the early discovery of a mutant-selective PI3Kα inhibitor at Scorpion Therapeutics.",
+"rank": 30
+},
+{
+"id": "biotech-janice-chen",
+"name": "Janice Chen",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Co-founder, CSO & President, Research",
+"org": "Mammoth Biosciences",
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
+"site": "https://www.biocom.org/people/janice-chen-phd/",
+"x": "janiceschen",
+"youtube": "",
+"url": "https://www.biocom.org/people/janice-chen-phd/",
+"domain": "biocom.org",
+"logo": "",
+"note": "Co-discovered a DNA-cleavage property of Cas12a that enabled CRISPR diagnostics and co-founded Mammoth Biosciences.",
+"rank": 31
+},
+{
+"id": "biotech-john-jumper",
+"name": "John Jumper",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "",
+"org": "AlphaFold2 research lead",
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
+"site": "https://royalsociety.org/people/john-jumper-37403/",
+"x": "JohnJumperSci",
+"youtube": "",
+"url": "https://royalsociety.org/people/john-jumper-37403/",
+"domain": "royalsociety.org",
+"logo": "",
+"note": "Led the team that built AlphaFold2, which predicted protein structures from sequence with unprecedented accuracy in the CASP14 blind assessment.",
+"rank": 32
+},
+{
+"id": "biotech-jonathan-yingling",
+"name": "Jonathan Yingling",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "CSO",
+"org": "Arcus Biosciences",
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
+"site": "https://arcusbio.com/about-us/leadership/",
+"x": "",
+"youtube": "",
+"url": "https://arcusbio.com/about-us/leadership/",
+"domain": "arcusbio.com",
+"logo": "",
+"note": "Led oncology discovery and translational research programs at Bristol Myers Squibb and subsequently scientific research at Arcus.",
+"rank": 33
+},
+{
+"id": "biotech-katalin-karik",
+"name": "Katalin Karikó",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "mRNA researcher",
+"org": "University of Pennsylvania",
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
+"site": "https://www.med.upenn.edu/apps/faculty/index.php/g346/p13418",
+"x": "kkariko",
+"youtube": "",
+"url": "https://www.med.upenn.edu/apps/faculty/index.php/g346/p13418",
+"domain": "med.upenn.edu",
+"logo": "",
+"note": "With Drew Weissman, showed that altering RNA nucleosides could temper inflammatory recognition, a discovery that enabled effective mRNA vaccines.",
+"rank": 34
+},
+{
+"id": "biotech-marco-quarta",
+"name": "Marco Quarta",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Co-Founder & CSO",
+"org": "Rubedo Life Sciences",
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
+"site": "https://www.rubedolife.com/about/",
+"x": "",
+"youtube": "",
+"url": "https://www.rubedolife.com/about/",
+"domain": "rubedolife.com",
+"logo": "",
+"note": "Co-founded Rubedo, whose lead program advanced an investigational drug aimed at pathological senescent cells into human trials.",
+"rank": 35
+},
+{
+"id": "biotech-mathai-mammen",
+"name": "Mathai Mammen",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Chairman, CEO & President",
+"org": "Parabilis Medicines",
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
+"site": "https://parabilismed.com/leadership/mathai-mammen-md-phd/",
+"x": "mmammen",
+"youtube": "",
+"url": "https://parabilismed.com/leadership/mathai-mammen-md-phd/",
+"domain": "parabilismed.com",
+"logo": "",
+"note": "Co-founded Theravance and later led Parabilis Medicines, which develops stabilized helical peptides for difficult drug targets.",
+"rank": 36
+},
+{
+"id": "biotech-noubar-afeyan",
+"name": "Noubar Afeyan",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Co-Founder & Chairman",
+"org": "Moderna",
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
+"site": "https://www.weforum.org/people/noubar-afeyan",
+"x": "NoubarAfeyan",
+"youtube": "",
+"url": "https://www.weforum.org/people/noubar-afeyan",
+"domain": "weforum.org",
+"logo": "",
+"note": "Founded Flagship Pioneering and co-founded Moderna to develop medicines using messenger RNA.",
+"rank": 37
+},
+{
+"id": "biotech-zlem-t-reci",
+"name": "Özlem Türeci",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "cofounder",
+"org": "BioNTech",
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
+"site": "https://www.biontech.com/content/dam/biontech-corporate/global/pdf/home/about/our-board-members/assets/management-board/O%CC%88zlem-Tu%CC%88reci_CV_EN.pdf#page=1",
+"x": "",
+"youtube": "",
+"url": "https://www.biontech.com/content/dam/biontech-corporate/global/pdf/home/about/our-board-members/assets/management-board/O%CC%88zlem-Tu%CC%88reci_CV_EN.pdf#page=1",
+"domain": "biontech.com",
+"logo": "",
+"note": "Led clinical development at BioNTech during the trials that established the safety and efficacy of its COVID-19 vaccine.",
+"rank": 38
+},
+{
+"id": "biotech-pardis-sabeti",
+"name": "Pardis Sabeti",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Harvard",
+"org": "Broad Institute",
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
+"site": "https://www.broadinstitute.org/bios/pardis-sabeti",
+"x": "PardisSabeti",
+"youtube": "",
+"url": "https://www.broadinstitute.org/bios/pardis-sabeti",
+"domain": "broadinstitute.org",
+"logo": "",
+"note": "Developed statistical methods for detecting the signatures of recent natural selection in human genomes.",
+"rank": 39
+},
+{
+"id": "biotech-raymond-stevens",
+"name": "Raymond Stevens",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "CEO",
+"org": "Structure Therapeutics",
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
+"site": "https://ir.structuretx.com/static-files/a9cb472b-e9fe-4a4e-9000-a48e07671b5d#page=16",
+"x": "",
+"youtube": "",
+"url": "https://ir.structuretx.com/static-files/a9cb472b-e9fe-4a4e-9000-a48e07671b5d#page=16",
+"domain": "ir.structuretx.com",
+"logo": "",
+"note": "Co-founded Structure Therapeutics to translate three-dimensional receptor structures into designs for oral small-molecule medicines.",
+"rank": 40
+},
+{
+"id": "biotech-richard-klausner",
+"name": "Richard Klausner",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Founder & Co-Chair",
+"org": "Altos Labs",
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
+"site": "https://www.altoslabs.com/team/rick-klausner",
+"x": "",
+"youtube": "",
+"url": "https://www.altoslabs.com/team/rick-klausner",
+"domain": "altoslabs.com",
+"logo": "",
+"note": "Co-founded Altos Labs to investigate cellular rejuvenation and helped establish the cancer diagnostics company GRAIL.",
+"rank": 41
+},
+{
+"id": "biotech-robert-langer",
+"name": "Robert Langer",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Moderna cofounder",
+"org": "MIT",
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
+"site": "https://lemelson.mit.edu/resources/robert-langer",
+"x": "",
+"youtube": "",
+"url": "https://lemelson.mit.edu/resources/robert-langer",
+"domain": "lemelson.mit.edu",
+"logo": "",
+"note": "Demonstrated that polymers could release large therapeutic molecules over time, laying groundwork for controlled drug delivery.",
+"rank": 42
+},
+{
+"id": "biotech-saptarsi-haldar",
+"name": "Saptarsi Haldar",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "SVP, Head of Research Biology",
+"org": "Genentech",
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
+"site": "https://data.the-asci.org/controllers/asci/DirectoryController.php?action=profile&entryId=501522",
+"x": "saptarsi_haldar",
+"youtube": "",
+"url": "https://data.the-asci.org/controllers/asci/DirectoryController.php?action=profile&entryId=501522",
+"domain": "data.the-asci.org",
+"logo": "",
+"note": "Investigated mechanisms of heart and metabolic disease and led cardiometabolic drug discovery at Amgen before joining Genentech.",
+"rank": 43
+},
+{
+"id": "biotech-shankar-balasubramanian",
+"name": "Shankar Balasubramanian",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Solexa cofounder",
+"org": "University of Cambridge",
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
+"site": "https://www.balasubramanian.co.uk/shankar",
+"x": "",
+"youtube": "",
+"url": "https://www.balasubramanian.co.uk/shankar",
+"domain": "balasubramanian.co.uk",
+"logo": "",
+"note": "With David Klenerman, co-invented the massively parallel DNA-sequencing method that Solexa commercialized and Illumina adopted.",
+"rank": 44
+},
+{
+"id": "biotech-shinya-yamanaka",
+"name": "Shinya Yamanaka",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "stem-cell researcher",
+"org": "Kyoto University",
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
+"site": "https://profiles.ucsf.edu/shinya.yamanaka",
+"x": "",
+"youtube": "",
+"url": "https://profiles.ucsf.edu/shinya.yamanaka",
+"domain": "profiles.ucsf.edu",
+"logo": "",
+"note": "Showed that mature cells could be reprogrammed into induced pluripotent stem cells, opening a route to patient-specific cell models.",
+"rank": 45
+},
+{
+"id": "biotech-u-ur-ahin",
+"name": "Uğur Şahin",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "cofounder",
+"org": "BioNTech",
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
+"site": "https://investorday.biontech.com/speakers",
+"x": "",
+"youtube": "",
+"url": "https://investorday.biontech.com/speakers",
+"domain": "investorday.biontech.com",
+"logo": "",
+"note": "Initiated Project Lightspeed, the BioNTech program that produced the COVID-19 mRNA vaccine developed with Pfizer.",
+"rank": 46
+},
+{
+"id": "biotech-vik-bajaj",
+"name": "Vik Bajaj",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Co-founder & Director",
+"org": "Xaira Therapeutics",
+"field": "biotech",
+"fields": [
+"biotech"
+],
+"track": "biotech",
+"tracks": [
+"biotech"
+],
+"site": "https://www.xaira.com/team/vik-bajaj",
+"x": "vik_bajaj",
+"youtube": "",
+"url": "https://www.xaira.com/team/vik-bajaj",
+"domain": "xaira.com",
+"logo": "",
+"note": "Co-founded Xaira Therapeutics to combine biological experiments, large datasets, and machine learning in drug discovery.",
+"rank": 47
+},
+{
 "id": "biotech-karl-deisseroth",
 "name": "Karl Deisseroth",
 "kind": "Researcher",
@@ -2056,7 +5696,7 @@
 "domain": "dlab.stanford.edu",
 "logo": "",
 "note": "Optogenetics and CLARITY: the tools that let you control and see circuits in a living brain",
-"rank": 14
+"rank": 48
 },
 {
 "id": "biotech-ed-boyden",
@@ -2082,7 +5722,7 @@
 "domain": "synthneuro.org",
 "logo": "",
 "note": "Co-invented optogenetics and expansion microscopy; builds the tools the rest of neuroscience uses",
-"rank": 15
+"rank": 49
 },
 {
 "id": "biotech-edward-chang",
@@ -2108,7 +5748,7 @@
 "domain": "changlab.ucsf.edu",
 "logo": "",
 "note": "Decoded speech from brain activity; the clinical lab closest to a working speech neuroprosthesis",
-"rank": 16
+"rank": 50
 },
 {
 "id": "biotech-tom-oxley",
@@ -2134,7 +5774,7 @@
 "domain": "synchron.com",
 "logo": "",
 "note": "Stentrode: a brain-computer interface implanted through blood vessels; furthest along in human trials",
-"rank": 17
+"rank": 51
 },
 {
 "id": "biotech-matt-angle",
@@ -2160,7 +5800,7 @@
 "domain": "paradromics.com",
 "logo": "",
 "note": "High-channel-count implants aimed at speech; the engineering-heavy end of the BCI field",
-"rank": 18
+"rank": 52
 },
 {
 "id": "biotech-max-hodak",
@@ -2186,7 +5826,7 @@
 "domain": "science.xyz",
 "logo": "",
 "note": "Retinal and cortical implants; the most technical founder writing about brain interfaces",
-"rank": 19
+"rank": 53
 },
 {
 "id": "biotech-sergey-stavisky",
@@ -2212,7 +5852,7 @@
 "domain": "x.com",
 "logo": "",
 "note": "Speech neuroprostheses; the UC Davis trial that decoded speech at conversational speed",
-"rank": 20
+"rank": 54
 },
 {
 "id": "biotech-konrad-kording",
@@ -2238,7 +5878,7 @@
 "domain": "kordinglab.com",
 "logo": "",
 "note": "Neuroscience meets machine learning; co-founded Neuromatch, the free summer school",
-"rank": 21
+"rank": 55
 },
 {
 "id": "biotech-blake-richards",
@@ -2264,7 +5904,7 @@
 "domain": "linclab.org",
 "logo": "",
 "note": "NeuroAI: what the brain can teach deep learning and the reverse",
-"rank": 22
+"rank": 56
 },
 {
 "id": "biotech-patrick-mineault",
@@ -2290,7 +5930,7 @@
 "domain": "xcorr.net",
 "logo": "",
 "note": "Writes the field's best explainers on brain-inspired models and the tools to build them",
-"rank": 23
+"rank": 57
 },
 {
 "id": "biotech-david-sussillo",
@@ -2316,7 +5956,7 @@
 "domain": "x.com",
 "logo": "",
 "note": "Reverse-engineering neural networks and brains with the same tools",
-"rank": 24
+"rank": 58
 },
 {
 "id": "biotech-dileep-george",
@@ -2342,7 +5982,7 @@
 "domain": "astera.org",
 "logo": "",
 "note": "Brain-inspired AI from cortical circuits; the long-running alternative to scaling",
-"rank": 25
+"rank": 59
 },
 {
 "id": "biotech-adam-marblestone",
@@ -2368,7 +6008,7 @@
 "domain": "convergentresearch.org",
 "logo": "",
 "note": "Roadmaps for neurotech and the focused research organizations that execute them",
-"rank": 26
+"rank": 60
 },
 {
 "id": "biotech-dan-goodman",
@@ -2394,7 +6034,7 @@
 "domain": "neural-reckoning.org",
 "logo": "",
 "note": "Computational neuroscience with open courses and code; co-created Brian, the simulator",
-"rank": 27
+"rank": 61
 },
 {
 "id": "semiconductors-jim-keller",
@@ -2709,6 +6349,916 @@
 "rank": 12
 },
 {
+"id": "semiconductors-andrew-feldman",
+"name": "Andrew Feldman",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Founder & CEO",
+"org": "Cerebras",
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
+"site": "https://investors.cerebras.ai/board-member/andrew-feldman",
+"x": "AndrewDFeldman",
+"youtube": "",
+"url": "https://investors.cerebras.ai/board-member/andrew-feldman",
+"domain": "investors.cerebras.ai",
+"logo": "",
+"note": "Built Cerebras around the Wafer-Scale Engine, an AI processor that uses nearly an entire silicon wafer as a single chip.",
+"rank": 13
+},
+{
+"id": "semiconductors-ankur-singla",
+"name": "Ankur Singla",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Founder & CEO",
+"org": "Lumilens",
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
+"site": "https://lumilens.com/",
+"x": "",
+"youtube": "",
+"url": "https://lumilens.com/",
+"domain": "lumilens.com",
+"logo": "",
+"note": "Founded Lumilens to develop optical connectivity for AI data centers after building cloud networking company Volterra.",
+"rank": 14
+},
+{
+"id": "semiconductors-bill-dally",
+"name": "Bill Dally",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Stanford",
+"org": "NVIDIA chief scientist",
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
+"site": "https://blogs.nvidia.com/blog/author/bill-dally/",
+"x": "BillDally",
+"youtube": "",
+"url": "https://blogs.nvidia.com/blog/author/bill-dally/",
+"domain": "blogs.nvidia.com",
+"logo": "",
+"note": "Pioneered interconnection networks that let large numbers of processors exchange data efficiently, a central problem in parallel computers.",
+"rank": 15
+},
+{
+"id": "semiconductors-burn-jeng-lin",
+"name": "Burn-Jeng Lin",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "",
+"org": "TSMC lithography engineer",
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
+"site": "https://academicians.sinica.edu.tw/index.php?_lang=en&id=672&r=academician-n%2Fshow",
+"x": "",
+"youtube": "",
+"url": "https://academicians.sinica.edu.tw/index.php?_lang=en&id=672&r=academician-n%2Fshow",
+"domain": "academicians.sinica.edu.tw",
+"logo": "",
+"note": "Championed immersion lithography and helped demonstrate working chips patterned by exposing a wafer through a liquid layer.",
+"rank": 16
+},
+{
+"id": "semiconductors-byung-joon-bj-han",
+"name": "Byung Joon (BJ) Han",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "CEO & Co-Founder",
+"org": "Silicon Box",
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
+"site": "https://www.ey.com/en_sg/ey-entrepreneur-of-the-year-singapore/2026-award-winners/byung-joon-han",
+"x": "",
+"youtube": "",
+"url": "https://www.ey.com/en_sg/ey-entrepreneur-of-the-year-singapore/2026-award-winners/byung-joon-han",
+"domain": "ey.com",
+"logo": "",
+"note": "Co-founded Silicon Box to package multiple chiplets into a single system using advanced semiconductor integration.",
+"rank": 17
+},
+{
+"id": "semiconductors-carver-mead",
+"name": "Carver Mead",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "",
+"org": "Caltech electrical engineer",
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
+"site": "https://carvermead.caltech.edu/biography",
+"x": "",
+"youtube": "",
+"url": "https://carvermead.caltech.edu/biography",
+"domain": "carvermead.caltech.edu",
+"logo": "",
+"note": "With Lynn Conway, developed and taught a design methodology that let small teams create complex integrated circuits.",
+"rank": 18
+},
+{
+"id": "semiconductors-chen-sun",
+"name": "Chen Sun",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Co-founder & Chief Scientist",
+"org": "Ayar Labs",
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
+"site": "https://ayarlabs.com/leadership/",
+"x": "",
+"youtube": "",
+"url": "https://ayarlabs.com/leadership/",
+"domain": "ayarlabs.com",
+"logo": "",
+"note": "Co-developed a silicon-photonic microprocessor and co-founded Ayar Labs to commercialize optical input/output chiplets.",
+"rank": 19
+},
+{
+"id": "semiconductors-chenming-hu",
+"name": "Chenming Hu",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "FinFET research lead",
+"org": "UC Berkeley",
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
+"site": "https://www.chu.berkeley.edu/biography/",
+"x": "",
+"youtube": "",
+"url": "https://www.chu.berkeley.edu/biography/",
+"domain": "chu.berkeley.edu",
+"logo": "",
+"note": "Led the Berkeley team that developed the FinFET, a three-dimensional transistor whose fin-shaped channel improves electrical control.",
+"rank": 20
+},
+{
+"id": "semiconductors-david-patterson",
+"name": "David Patterson",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "",
+"org": "UC Berkeley computer architect",
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
+"site": "https://www2.eecs.berkeley.edu/Faculty/Homepages/patterson.html",
+"x": "",
+"youtube": "",
+"url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/patterson.html",
+"domain": "www2.eecs.berkeley.edu",
+"logo": "",
+"note": "Led Berkeley’s RISC processor research and co-developed RAID, which combines multiple disks into a faster or more reliable storage system.",
+"rank": 21
+},
+{
+"id": "semiconductors-edward-kmett",
+"name": "Edward Kmett",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Founder & Chief Scientist",
+"org": "Positron AI",
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
+"site": "https://www.house.mi.gov/Document?DocumentId=54834&DocumentType=CommitteeTestimony#page=1",
+"x": "kmett",
+"youtube": "",
+"url": "https://www.house.mi.gov/Document?DocumentId=54834&DocumentType=CommitteeTestimony#page=1",
+"domain": "house.mi.gov",
+"logo": "",
+"note": "Co-founded Positron and helped design the software and architecture for its energy-efficient AI inference systems.",
+"rank": 22
+},
+{
+"id": "semiconductors-federico-faggin",
+"name": "Federico Faggin",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Zilog cofounder",
+"org": "Intel 4004 design leader",
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
+"site": "https://computerhistory.org/profile/federico-faggin/",
+"x": "fedefaggin",
+"youtube": "",
+"url": "https://computerhistory.org/profile/federico-faggin/",
+"domain": "computerhistory.org",
+"logo": "",
+"note": "Led the silicon design of Intel’s 4004 microprocessor and co-founded Zilog, where his team developed the Z80.",
+"rank": 23
+},
+{
+"id": "semiconductors-gavin-uberti",
+"name": "Gavin Uberti",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "CEO",
+"org": "Etched",
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
+"site": "https://www.etched.com/join/gtm",
+"x": "UbertiGavin",
+"youtube": "",
+"url": "https://www.etched.com/join/gtm",
+"domain": "etched.com",
+"logo": "",
+"note": "Co-founded Etched to develop Sohu, a chip designed specifically to execute transformer models.",
+"rank": 24
+},
+{
+"id": "semiconductors-jensen-huang",
+"name": "Jensen Huang",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "CEO",
+"org": "NVIDIA cofounder and",
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
+"site": "https://nvidianews.nvidia.com/bios/jensen-huang?app=true",
+"x": "JensenHuang",
+"youtube": "",
+"url": "https://nvidianews.nvidia.com/bios/jensen-huang?app=true",
+"domain": "nvidianews.nvidia.com",
+"logo": "",
+"note": "Built NVIDIA’s GPU business and backed CUDA, the programming platform that made GPUs broadly useful for scientific and AI computing.",
+"rank": 25
+},
+{
+"id": "semiconductors-jialiang-wang",
+"name": "Jialiang Wang",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Principal Research Scientist",
+"org": "NVIDIA",
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
+"site": "https://jw-vision.github.io/",
+"x": "",
+"youtube": "",
+"url": "https://jw-vision.github.io/",
+"domain": "jw-vision.github.io",
+"logo": "",
+"note": "Developed methods for depth estimation and three-dimensional computer vision before joining NVIDIA’s learning and perception research group.",
+"rank": 26
+},
+{
+"id": "semiconductors-john-hennessy",
+"name": "John Hennessy",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "MIPS Computer Systems cofounder",
+"org": "Stanford",
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
+"site": "https://hennessy.stanford.edu/biography",
+"x": "",
+"youtube": "",
+"url": "https://hennessy.stanford.edu/biography",
+"domain": "hennessy.stanford.edu",
+"logo": "",
+"note": "Led the Stanford MIPS processor project and co-founded MIPS Computer Systems to commercialize reduced-instruction-set processors.",
+"rank": 27
+},
+{
+"id": "semiconductors-jonathan-ross",
+"name": "Jonathan Ross",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "early Google TPU designer",
+"org": "Groq founder",
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
+"site": "https://groq.humain.ai/leadership/",
+"x": "JonathanRoss321",
+"youtube": "",
+"url": "https://groq.humain.ai/leadership/",
+"domain": "groq.humain.ai",
+"logo": "",
+"note": "Started the project that became Google’s Tensor Processing Unit, then founded Groq to build processors for fast AI inference.",
+"rank": 28
+},
+{
+"id": "semiconductors-mark-papermaster",
+"name": "Mark Papermaster",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "",
+"org": "AMD chief technology officer",
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
+"site": "https://www.amd.com/en/corporate/leadership/mark-papermaster.html",
+"x": "mpaper2000",
+"youtube": "",
+"url": "https://www.amd.com/en/corporate/leadership/mark-papermaster.html",
+"domain": "amd.com",
+"logo": "",
+"note": "Led the engineering organization that developed the Zen CPU family and AMD’s chiplet-based processor designs.",
+"rank": 29
+},
+{
+"id": "semiconductors-martin-van-den-brink",
+"name": "Martin van den Brink",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "",
+"org": "ASML former chief technology officer",
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
+"site": "https://www.asml.com/en/technology/how-we-innovate/fellows/martin-van-den-brink",
+"x": "",
+"youtube": "",
+"url": "https://www.asml.com/en/technology/how-we-innovate/fellows/martin-van-den-brink",
+"domain": "asml.com",
+"logo": "",
+"note": "Led engineering programs that moved ASML from early wafer scanners to extreme-ultraviolet lithography systems for advanced chipmaking.",
+"rank": 30
+},
+{
+"id": "semiconductors-morris-chang",
+"name": "Morris Chang",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "founder",
+"org": "TSMC",
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
+"site": "https://stvp.stanford.edu/people/morris-chang",
+"x": "",
+"youtube": "",
+"url": "https://stvp.stanford.edu/people/morris-chang",
+"domain": "stvp.stanford.edu",
+"logo": "",
+"note": "Built the dedicated semiconductor foundry model, allowing chip designers to outsource fabrication to a manufacturer that serves many customers.",
+"rank": 31
+},
+{
+"id": "semiconductors-naveen-rao",
+"name": "Naveen Rao",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "CEO",
+"org": "Unconventional AI",
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
+"site": "https://unconv.ai/blog/author/naveen-rao/",
+"x": "NaveenGRao",
+"youtube": "",
+"url": "https://unconv.ai/blog/author/naveen-rao/",
+"domain": "unconv.ai",
+"logo": "",
+"note": "Co-founded Nervana and MosaicML before launching Unconventional AI to explore more energy-efficient computing hardware.",
+"rank": 32
+},
+{
+"id": "semiconductors-rado-danilak",
+"name": "Rado Danilak",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Co-Founder & CEO",
+"org": "Tachyum",
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
+"site": "https://www.tachyum.com/company/meet-the-team/executive-team/",
+"x": "",
+"youtube": "",
+"url": "https://www.tachyum.com/company/meet-the-team/executive-team/",
+"domain": "tachyum.com",
+"logo": "",
+"note": "Co-founded Tachyum and designed the Prodigy architecture to run conventional and AI workloads on a common processor.",
+"rank": 33
+},
+{
+"id": "semiconductors-rajiv-khemani",
+"name": "Rajiv Khemani",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Co-founder & CEO",
+"org": "Velaura AI",
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
+"site": "https://velaura.ai/team/",
+"x": "rkhemani",
+"youtube": "",
+"url": "https://velaura.ai/team/",
+"domain": "velaura.ai",
+"logo": "",
+"note": "Co-founded Innovium to build data-center switch chips and later co-founded Velaura AI to develop energy-efficient computing silicon.",
+"rank": 34
+},
+{
+"id": "semiconductors-ren-e-james",
+"name": "Renée James",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "founder",
+"org": "Ampere Computing",
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
+"site": "https://amperecomputing.com/en/company/about-us",
+"x": "reneejjames",
+"youtube": "",
+"url": "https://amperecomputing.com/en/company/about-us",
+"domain": "amperecomputing.com",
+"logo": "",
+"note": "Founded Ampere to build Arm-based server processors, including the 80-core Altra for cloud data centers.",
+"rank": 35
+},
+{
+"id": "semiconductors-rob-kalman",
+"name": "Rob Kalman",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Chief Scientist",
+"org": "Avicena Tech",
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
+"site": "https://avicena.tech/rob-kalman-phd/",
+"x": "",
+"youtube": "",
+"url": "https://avicena.tech/rob-kalman-phd/",
+"domain": "avicena.tech",
+"logo": "",
+"note": "Co-founded Avicena to develop optical chip-to-chip links that transmit data with arrays of microscopic LEDs.",
+"rank": 36
+},
+{
+"id": "semiconductors-rodrigo-liang",
+"name": "Rodrigo Liang",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Co-Founder & CEO",
+"org": "SambaNova",
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
+"site": "https://sambanova.ai/company/team",
+"x": "RodrigoLiang",
+"youtube": "",
+"url": "https://sambanova.ai/company/team",
+"domain": "sambanova.ai",
+"logo": "",
+"note": "Co-founded SambaNova to build AI systems around reconfigurable dataflow processors.",
+"rank": 37
+},
+{
+"id": "semiconductors-sara-achour",
+"name": "Sara Achour",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Co-founder Research Fellow",
+"org": "Unconventional AI",
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
+"site": "https://profiles.stanford.edu/sara-achour",
+"x": "sachour__",
+"youtube": "",
+"url": "https://profiles.stanford.edu/sara-achour",
+"domain": "profiles.stanford.edu",
+"logo": "",
+"note": "Developed compilers that map programs onto analog hardware and co-founded Unconventional AI.",
+"rank": 38
+},
+{
+"id": "semiconductors-shuji-nakamura",
+"name": "Shuji Nakamura",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "solid-state lighting researcher",
+"org": "UC Santa Barbara",
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
+"site": "https://www.ucsb.edu/about/faculty-and-alumni/shuji-nakamura",
+"x": "",
+"youtube": "",
+"url": "https://www.ucsb.edu/about/faculty-and-alumni/shuji-nakamura",
+"domain": "ucsb.edu",
+"logo": "",
+"note": "Developed a high-brightness blue LED using gallium nitride, helping make efficient white LED lighting practical.",
+"rank": 39
+},
+{
+"id": "semiconductors-shwetank-kumar",
+"name": "Shwetank Kumar",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Chief Scientist",
+"org": "EnCharge AI",
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
+"site": "https://www.enchargeai.com/about-us",
+"x": "",
+"youtube": "",
+"url": "https://www.enchargeai.com/about-us",
+"domain": "enchargeai.com",
+"logo": "",
+"note": "Worked on AI accelerator design at EnCharge AI, whose chips use charge-domain analog circuits to compute within memory arrays.",
+"rank": 40
+},
+{
+"id": "semiconductors-sophie-wilson",
+"name": "Sophie Wilson",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Arm architecture co-designer",
+"org": "Acorn",
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
+"site": "https://computerhistory.org/profile/sophie-wilson/?alias=bio&person=sophie-wilson",
+"x": "",
+"youtube": "",
+"url": "https://computerhistory.org/profile/sophie-wilson/?alias=bio&person=sophie-wilson",
+"domain": "computerhistory.org",
+"logo": "",
+"note": "Designed the original Arm instruction set and co-led development of ARM1, the first processor to implement it.",
+"rank": 41
+},
+{
+"id": "semiconductors-steve-furber",
+"name": "Steve Furber",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "University of Manchester",
+"org": "Acorn",
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
+"site": "https://research.manchester.ac.uk/en/persons/steve.furber/",
+"x": "FurberSteve",
+"youtube": "",
+"url": "https://research.manchester.ac.uk/en/persons/steve.furber/",
+"domain": "research.manchester.ac.uk",
+"logo": "",
+"note": "Co-designed the original Arm processor and later led SpiNNaker, a massively parallel computer built to simulate networks of neurons.",
+"rank": 42
+},
+{
+"id": "semiconductors-taner-ozcelik",
+"name": "Taner Ozcelik",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Chairman & CEO",
+"org": "Mythic",
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
+"site": "https://www.mythic.ai/company",
+"x": "",
+"youtube": "",
+"url": "https://www.mythic.ai/company",
+"domain": "mythic.ai",
+"logo": "",
+"note": "Led Mythic’s development of AI accelerators that perform analog computation inside memory.",
+"rank": 43
+},
+{
+"id": "semiconductors-thomas-sohmers",
+"name": "Thomas Sohmers",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Founder & CTO",
+"org": "Positron AI",
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
+"site": "https://tickets.raisesummit.com/2025/speaker/1770259/thomas-sohmers",
+"x": "trsohmers",
+"youtube": "",
+"url": "https://tickets.raisesummit.com/2025/speaker/1770259/thomas-sohmers",
+"domain": "tickets.raisesummit.com",
+"logo": "",
+"note": "Co-founded Positron to build inference systems that pair AI accelerators with the memory capacity and bandwidth needed for large models.",
+"rank": 44
+},
+{
+"id": "semiconductors-tony-fadell",
+"name": "Tony Fadell",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Nest cofounder",
+"org": "Apple iPod team lead",
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
+"site": "https://tonyfadell.com/",
+"x": "tfadell",
+"youtube": "",
+"url": "https://tonyfadell.com/",
+"domain": "tonyfadell.com",
+"logo": "",
+"note": "Led development of the first iPod and later co-founded Nest, whose learning thermostat brought connected controls into homes.",
+"rank": 45
+},
+{
+"id": "semiconductors-vladimir-stojanovi",
+"name": "Vladimir Stojanović",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "CTO & Co-Founder",
+"org": "Ayar Labs",
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
+"site": "https://ayarlabs.com/leadership/",
+"x": "",
+"youtube": "",
+"url": "https://ayarlabs.com/leadership/",
+"domain": "ayarlabs.com",
+"logo": "",
+"note": "Co-founded Ayar Labs after leading work on a microprocessor that used integrated photonics to communicate with light.",
+"rank": 46
+},
+{
+"id": "semiconductors-xiaorui-zhu",
+"name": "Xiaorui Zhu",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Co-founder, Principal Scientist",
+"org": "RoboSense",
+"field": "semiconductors",
+"fields": [
+"semiconductors"
+],
+"track": "semiconductors",
+"tracks": [
+"semiconductors"
+],
+"site": "https://www.hkexnews.hk/listedco/listconews/sehk/2025/0428/2025042800961.pdf#page=73",
+"x": "",
+"youtube": "",
+"url": "https://www.hkexnews.hk/listedco/listconews/sehk/2025/0428/2025042800961.pdf#page=73",
+"domain": "hkexnews.hk",
+"logo": "",
+"note": "Co-founded RoboSense to build lidar perception systems for vehicles and robots.",
+"rank": 47
+},
+{
 "id": "semiconductors-dennis-whyte",
 "name": "Dennis Whyte",
 "kind": "Researcher",
@@ -2732,7 +7282,7 @@
 "domain": "nse.mit.edu",
 "logo": "",
 "note": "Led the high-field path to fusion that became SPARC; his MIT lectures explain why it can work now",
-"rank": 13
+"rank": 48
 },
 {
 "id": "semiconductors-bob-mumgaard",
@@ -2758,7 +7308,7 @@
 "domain": "cfs.energy",
 "logo": "",
 "note": "Building SPARC and ARC; the company most likely to put fusion power on the grid first",
-"rank": 14
+"rank": 49
 },
 {
 "id": "semiconductors-jesse-jenkins",
@@ -2784,7 +7334,7 @@
 "domain": "zero.lab.princeton.edu",
 "logo": "",
 "note": "Models how the grid gets to zero carbon; Net-Zero America and the REPEAT project come from his lab",
-"rank": 15
+"rank": 50
 },
 {
 "id": "semiconductors-hannah-ritchie",
@@ -2810,7 +7360,7 @@
 "domain": "hannahritchie.com",
 "logo": "",
 "note": "Energy and climate by the numbers; the charts the rest of the field quotes",
-"rank": 16
+"rank": 51
 },
 {
 "id": "semiconductors-simon-evans",
@@ -2836,7 +7386,7 @@
 "domain": "carbonbrief.org",
 "logo": "",
 "note": "Energy and emissions data for the UK and the world, checked against the sources",
-"rank": 17
+"rank": 52
 },
 {
 "id": "semiconductors-zeke-hausfather",
@@ -2862,7 +7412,7 @@
 "domain": "theclimatebrink.com",
 "logo": "",
 "note": "Climate science and carbon removal by the numbers; writes The Climate Brink",
-"rank": 18
+"rank": 53
 },
 {
 "id": "semiconductors-michael-liebreich",
@@ -2888,7 +7438,7 @@
 "domain": "liebreich.com",
 "logo": "",
 "note": "The economics of the energy transition and the hydrogen ladder",
-"rank": 19
+"rank": 54
 },
 {
 "id": "semiconductors-ramez-naam",
@@ -2914,7 +7464,7 @@
 "domain": "rameznaam.com",
 "logo": "",
 "note": "Forecast the solar cost collapse before it happened; writes the learning-curve analysis",
-"rank": 20
+"rank": 55
 },
 {
 "id": "semiconductors-david-roberts",
@@ -2940,7 +7490,7 @@
 "domain": "volts.wtf",
 "logo": "",
 "note": "Long interviews with the people decarbonizing each sector",
-"rank": 21
+"rank": 56
 },
 {
 "id": "semiconductors-brian-potter",
@@ -2966,7 +7516,7 @@
 "domain": "construction-physics.com",
 "logo": "",
 "note": "Why building things is hard, from transmission lines to fabs to reactors",
-"rank": 22
+"rank": 57
 },
 {
 "id": "semiconductors-fatih-birol",
@@ -2992,7 +7542,7 @@
 "domain": "iea.org",
 "logo": "",
 "note": "The World Energy Outlook; the official numbers on supply and demand",
-"rank": 23
+"rank": 58
 },
 {
 "id": "semiconductors-auke-hoekstra",
@@ -3018,7 +7568,7 @@
 "domain": "x.com",
 "logo": "",
 "note": "Models electric vehicles and the grid; corrects the bad studies in public",
-"rank": 24
+"rank": 59
 },
 {
 "id": "semiconductors-david-kirtley",
@@ -3044,7 +7594,7 @@
 "domain": "helionenergy.com",
 "logo": "",
 "note": "Pulsed fusion with direct electricity recovery; the first fusion power purchase agreement",
-"rank": 25
+"rank": 60
 },
 {
 "id": "nanotech-eric-drexler",
@@ -3201,6 +7751,968 @@
 "logo": "",
 "note": "Digital chemistry and assembly theory; robots that run synthesis",
 "rank": 6
+},
+{
+"id": "nanotech-akin-akinc",
+"name": "Akin Akinc",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "CEO",
+"org": "Aera Therapeutics",
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
+"site": "https://aeratx.com/about-us/",
+"x": "",
+"youtube": "",
+"url": "https://aeratx.com/about-us/",
+"domain": "aeratx.com",
+"logo": "",
+"note": "Worked on RNA drug delivery at Alnylam before leading Aera’s effort to deliver genetic medicines using protein nanoparticles.",
+"rank": 7
+},
+{
+"id": "nanotech-andre-geim",
+"name": "Andre Geim",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "",
+"org": "University of Manchester",
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
+"site": "https://royalsociety.org/people/andre-geim-11484/",
+"x": "",
+"youtube": "",
+"url": "https://royalsociety.org/people/andre-geim-11484/",
+"domain": "royalsociety.org",
+"logo": "",
+"note": "With Konstantin Novoselov and colleagues, isolated graphene and measured electronic transport in a sheet of carbon one atom thick.",
+"rank": 8
+},
+{
+"id": "nanotech-arpana-verma",
+"name": "Arpana Verma",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Chief Science Officer",
+"org": "NanoMech",
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
+"site": "https://scholarworks.uark.edu/pat/525/",
+"x": "",
+"youtube": "",
+"url": "https://scholarworks.uark.edu/pat/525/",
+"domain": "scholarworks.uark.edu",
+"logo": "",
+"note": "Co-invented patented nanoparticle compositions and coatings with Ajay Malshe at the University of Arkansas.",
+"rank": 9
+},
+{
+"id": "nanotech-arrelaine-dameron",
+"name": "Arrelaine Dameron",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "CSO",
+"org": "Forge Nano",
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
+"site": "https://inside.mines.edu/UserFiles/Image/MME/Misc/FrontiersofMaterialsResearch-Meeting2-Mines.pdf#page=13",
+"x": "",
+"youtube": "",
+"url": "https://inside.mines.edu/UserFiles/Image/MME/Misc/FrontiersofMaterialsResearch-Meeting2-Mines.pdf#page=13",
+"domain": "inside.mines.edu",
+"logo": "",
+"note": "Led research at Forge Nano on atomic-layer deposition for applying ultrathin coatings to particles and other materials.",
+"rank": 10
+},
+{
+"id": "nanotech-ben-feringa",
+"name": "Ben Feringa",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "molecular chemist",
+"org": "University of Groningen",
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
+"site": "https://www.rug.nl/staff/b.l.feringa/cv?lang=en",
+"x": "",
+"youtube": "",
+"url": "https://www.rug.nl/staff/b.l.feringa/cv?lang=en",
+"domain": "rug.nl",
+"logo": "",
+"note": "Built a light-driven molecular motor that rotates in one direction, showing that controlled mechanical motion is possible at the molecular scale.",
+"rank": 11
+},
+{
+"id": "nanotech-bill-querbes",
+"name": "Bill Querbes",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "CSO",
+"org": "Aera Therapeutics",
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
+"site": "https://aeratx.com/about-us/",
+"x": "",
+"youtube": "",
+"url": "https://aeratx.com/about-us/",
+"domain": "aeratx.com",
+"logo": "",
+"note": "Led research on the delivery of genetic medicines at Aera after developing RNA therapeutics at Alnylam.",
+"rank": 12
+},
+{
+"id": "nanotech-carlos-andrea-mora",
+"name": "Carlos Andrea Mora",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "CTO & Co-founder",
+"org": "hemotune",
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
+"site": "https://www.hemotune.com/about-us/team/",
+"x": "",
+"youtube": "",
+"url": "https://www.hemotune.com/about-us/team/",
+"domain": "hemotune.com",
+"logo": "",
+"note": "Co-founded hemotune to use magnetic nanoparticles to capture selected molecules and remove them from circulating blood.",
+"rank": 13
+},
+{
+"id": "nanotech-cees-dekker",
+"name": "Cees Dekker",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "bionanoscience researcher",
+"org": "TU Delft",
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
+"site": "https://www.tudelft.nl/en/faculty-of-applied-sciences/about-faculty/departments/bionanoscience/about-the-department/profdr-cees-dekker",
+"x": "cees_dekker",
+"youtube": "",
+"url": "https://www.tudelft.nl/en/faculty-of-applied-sciences/about-faculty/departments/bionanoscience/about-the-department/profdr-cees-dekker",
+"domain": "tudelft.nl",
+"logo": "",
+"note": "Helped develop solid-state nanopores that detect individual DNA molecules by measuring changes in electrical current as they pass through a tiny opening.",
+"rank": 14
+},
+{
+"id": "nanotech-dave-king",
+"name": "Dave King",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "VP Technology",
+"org": "Forge Nano",
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
+"site": "https://www.forgenano.com/",
+"x": "",
+"youtube": "",
+"url": "https://www.forgenano.com/",
+"domain": "forgenano.com",
+"logo": "",
+"note": "Co-founded Forge Nano to scale atomic-layer deposition from laboratory samples to coatings on large batches of particles.",
+"rank": 15
+},
+{
+"id": "nanotech-federico-capasso",
+"name": "Federico Capasso",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Metalenz cofounder",
+"org": "Harvard",
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
+"site": "https://seas.harvard.edu/person/federico-capasso",
+"x": "quantumcascade",
+"youtube": "",
+"url": "https://seas.harvard.edu/person/federico-capasso",
+"domain": "seas.harvard.edu",
+"logo": "",
+"note": "His group developed flat optics made from nanoscale patterns, and Metalenz commercialized the technology for depth sensing.",
+"rank": 16
+},
+{
+"id": "nanotech-gregory-shuster",
+"name": "Gregory Shuster",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "CTO",
+"org": "Feelit Technologies",
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
+"site": "https://feelit.tech/about-us/",
+"x": "",
+"youtube": "",
+"url": "https://feelit.tech/about-us/",
+"domain": "feelit.tech",
+"logo": "",
+"note": "Co-developed Feelit’s printed nanomaterial sensors, which monitor strain and other changes on industrial equipment.",
+"rank": 17
+},
+{
+"id": "nanotech-hagan-bayley",
+"name": "Hagan Bayley",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Oxford Nanopore cofounder",
+"org": "University of Oxford",
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
+"site": "https://www.hertford.ox.ac.uk/staff/professor-hagan-bayley/",
+"x": "",
+"youtube": "",
+"url": "https://www.hertford.ox.ac.uk/staff/professor-hagan-bayley/",
+"domain": "hertford.ox.ac.uk",
+"logo": "",
+"note": "Developed protein nanopores for detecting individual molecules and co-founded Oxford Nanopore to translate pore-based sensing into DNA sequencing.",
+"rank": 18
+},
+{
+"id": "nanotech-j-rodrigo-mora",
+"name": "J. Rodrigo Mora",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "CSO",
+"org": "BreezeBio",
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
+"site": "https://breezebio.com/about/",
+"x": "",
+"youtube": "",
+"url": "https://breezebio.com/about/",
+"domain": "breezebio.com",
+"logo": "",
+"note": "Directed research at BreezeBio on polymer-nanoparticle delivery of genetic medicines.",
+"rank": 19
+},
+{
+"id": "nanotech-jennifer-dionne",
+"name": "Jennifer Dionne",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "nanophotonics researcher",
+"org": "Stanford",
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
+"site": "https://profiles.stanford.edu/jennifer-dionne?tab=bio",
+"x": "jendionne",
+"youtube": "",
+"url": "https://profiles.stanford.edu/jennifer-dionne?tab=bio",
+"domain": "profiles.stanford.edu",
+"logo": "",
+"note": "Developed optical and electron-microscopy methods for watching nanoscale particles change during chemical reactions.",
+"rank": 20
+},
+{
+"id": "nanotech-joanna-aizenberg",
+"name": "Joanna Aizenberg",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Wyss Institute",
+"org": "Harvard",
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
+"site": "https://aizenberglab.seas.harvard.edu/people/joanna-aizenberg",
+"x": "",
+"youtube": "",
+"url": "https://aizenberglab.seas.harvard.edu/people/joanna-aizenberg",
+"domain": "aizenberglab.seas.harvard.edu",
+"logo": "",
+"note": "Led the development of SLIPS, a pitcher-plant-inspired material whose liquid-filled microscopic texture repels fluids and resists fouling.",
+"rank": 21
+},
+{
+"id": "nanotech-john-boyce",
+"name": "John Boyce",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Co-Founder, President & CEO",
+"org": "NanoMosaic",
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
+"site": "https://www.nanomosaicllc.com/about-us",
+"x": "",
+"youtube": "",
+"url": "https://www.nanomosaicllc.com/about-us",
+"domain": "nanomosaicllc.com",
+"logo": "",
+"note": "Co-founded NanoMosaic to commercialize optical nanoneedle arrays for measuring proteins and other biomolecules.",
+"rank": 22
+},
+{
+"id": "nanotech-kira-radinsky",
+"name": "Kira Radinsky",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Scientific Co-Founder",
+"org": "Mana.bio",
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
+"site": "https://kiraradinsky.com/files/kiraradinsky.pdf#page=1",
+"x": "KiraRadinsky",
+"youtube": "",
+"url": "https://kiraradinsky.com/files/kiraradinsky.pdf#page=1",
+"domain": "kiraradinsky.com",
+"logo": "",
+"note": "Co-founded Mana.bio to use machine learning to match delivery nanoparticles with therapeutic payloads.",
+"rank": 23
+},
+{
+"id": "nanotech-konstantin-novoselov",
+"name": "Konstantin Novoselov",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "graphene researcher",
+"org": "National University of Singapore",
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
+"site": "https://www.nus.edu.sg/research/researchers-profiles/konstantin-novoselov",
+"x": "",
+"youtube": "",
+"url": "https://www.nus.edu.sg/research/researchers-profiles/konstantin-novoselov",
+"domain": "nus.edu.sg",
+"logo": "",
+"note": "Co-isolated graphene and helped establish how stacked layers of different two-dimensional materials can form devices with new properties.",
+"rank": 24
+},
+{
+"id": "nanotech-kunwoo-ryan-lee",
+"name": "Kunwoo (Ryan) Lee",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "CEO & Co-founder",
+"org": "BreezeBio",
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
+"site": "https://breezebio.com/about/",
+"x": "",
+"youtube": "",
+"url": "https://breezebio.com/about/",
+"domain": "breezebio.com",
+"logo": "",
+"note": "Co-founded BreezeBio, formerly GenEdit, to develop polymer nanoparticles that target genetic medicines to particular cells.",
+"rank": 25
+},
+{
+"id": "nanotech-moungi-bawendi",
+"name": "Moungi Bawendi",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "",
+"org": "MIT chemist",
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
+"site": "https://chemistry.mit.edu/profile/moungi-bawendi/",
+"x": "",
+"youtube": "",
+"url": "https://chemistry.mit.edu/profile/moungi-bawendi/",
+"domain": "chemistry.mit.edu",
+"logo": "",
+"note": "Developed a synthesis that produces highly uniform quantum dots, enabling precise control over the color of light these nanocrystals emit.",
+"rank": 26
+},
+{
+"id": "nanotech-naomi-halas",
+"name": "Naomi Halas",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Nanospectra cofounder",
+"org": "Rice University",
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
+"site": "https://halas.rice.edu/halas-bio",
+"x": "",
+"youtube": "",
+"url": "https://halas.rice.edu/halas-bio",
+"domain": "halas.rice.edu",
+"logo": "",
+"note": "Developed gold nanoshells that absorb selected wavelengths of light and convert them to heat, including for localized tumor treatment.",
+"rank": 27
+},
+{
+"id": "nanotech-narbe-mardirossian",
+"name": "Narbe Mardirossian",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "CTO",
+"org": "Terray Therapeutics",
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
+"site": "https://www.terraytx.ai/team",
+"x": "nm_dft",
+"youtube": "",
+"url": "https://www.terraytx.ai/team",
+"domain": "terraytx.ai",
+"logo": "",
+"note": "Co-developed the B97M-V density functional for calculating molecular properties and built AI infrastructure for drug discovery at Terray.",
+"rank": 28
+},
+{
+"id": "nanotech-natanael-lanz",
+"name": "Natanael Lanz",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "CTO & Co-founder",
+"org": "Chiral",
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
+"site": "https://www.chiralnano.com/about-us",
+"x": "",
+"youtube": "",
+"url": "https://www.chiralnano.com/about-us",
+"domain": "chiralnano.com",
+"logo": "",
+"note": "Co-founded Chiral and developed an automated approach for placing individual nanomaterials into transistor devices.",
+"rank": 29
+},
+{
+"id": "nanotech-omar-yaghi",
+"name": "Omar Yaghi",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "reticular chemistry researcher",
+"org": "UC Berkeley",
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
+"site": "https://yaghi.berkeley.edu/bio.html",
+"x": "",
+"youtube": "",
+"url": "https://yaghi.berkeley.edu/bio.html",
+"domain": "yaghi.berkeley.edu",
+"logo": "",
+"note": "Pioneered metal-organic frameworks with precisely arranged molecular pores, including materials that capture water from dry air.",
+"rank": 30
+},
+{
+"id": "nanotech-patrick-vandenameele",
+"name": "Patrick Vandenameele",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "CEO",
+"org": "imec",
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
+"site": "https://www.imecitf.com/world/speakers/patrick-vandenameele",
+"x": "",
+"youtube": "",
+"url": "https://www.imecitf.com/world/speakers/patrick-vandenameele",
+"domain": "imecitf.com",
+"logo": "",
+"note": "Co-founded semiconductor ventures spun out of imec and later became CEO of the nanoelectronics research center.",
+"rank": 31
+},
+{
+"id": "nanotech-paul-rothemund",
+"name": "Paul Rothemund",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "molecular engineer",
+"org": "Caltech",
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
+"site": "https://www.kni.caltech.edu/people/paul-w-rothemund",
+"x": "",
+"youtube": "",
+"url": "https://www.kni.caltech.edu/people/paul-w-rothemund",
+"domain": "kni.caltech.edu",
+"logo": "",
+"note": "Invented scaffolded DNA origami, a method for folding a long DNA strand into prescribed two-dimensional nanoscale shapes.",
+"rank": 32
+},
+{
+"id": "nanotech-pulickel-ajayan",
+"name": "Pulickel Ajayan",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "nanomaterials researcher",
+"org": "Rice University",
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
+"site": "https://rcqm.rice.edu/who-we-are/pulickel-ajayan",
+"x": "",
+"youtube": "",
+"url": "https://rcqm.rice.edu/who-we-are/pulickel-ajayan",
+"domain": "rcqm.rice.edu",
+"logo": "",
+"note": "Pioneered carbon-nanotube composites and methods for assembling nanotubes into aligned arrays and fibers.",
+"rank": 33
+},
+{
+"id": "nanotech-qimin-quan",
+"name": "Qimin Quan",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "Co-Founder & CSO",
+"org": "NanoMosaic",
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
+"site": "https://www.rowland.harvard.edu/directory/qimin-quan-phd",
+"x": "",
+"youtube": "",
+"url": "https://www.rowland.harvard.edu/directory/qimin-quan-phd",
+"domain": "rowland.harvard.edu",
+"logo": "",
+"note": "Co-founded NanoMosaic and helped develop its photonic nanoneedles for detecting biomolecules at very low concentrations.",
+"rank": 34
+},
+{
+"id": "nanotech-robert-mabry",
+"name": "Robert Mabry",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "CSO",
+"org": "Averna Therapeutics",
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
+"site": "https://avernatx.com/team/robert-mabry/",
+"x": "",
+"youtube": "",
+"url": "https://avernatx.com/team/robert-mabry/",
+"domain": "avernatx.com",
+"logo": "",
+"note": "Led discovery programs for circular-RNA medicines at Orna before directing genomic-medicine research at Averna.",
+"rank": 35
+},
+{
+"id": "nanotech-simon-thomas",
+"name": "Simon Thomas",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "CEO",
+"org": "Paragraf",
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
+"site": "https://raeng.org.uk/about-us/50th-anniversary/50-for-50-engineers/dr-simon-thomas-freng/",
+"x": "",
+"youtube": "",
+"url": "https://raeng.org.uk/about-us/50th-anniversary/50-for-50-engineers/dr-simon-thomas-freng/",
+"domain": "raeng.org.uk",
+"logo": "",
+"note": "Co-founded Paragraf to manufacture graphene electronics, including magnetic-field sensors based on the Hall effect.",
+"rank": 36
+},
+{
+"id": "nanotech-sumio-iijima",
+"name": "Sumio Iijima",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "electron microscopist",
+"org": "NEC",
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
+"site": "https://www.nec.com/en/global/rd/people/sumio_iijima.html",
+"x": "",
+"youtube": "",
+"url": "https://www.nec.com/en/global/rd/people/sumio_iijima.html",
+"domain": "nec.com",
+"logo": "",
+"note": "Used high-resolution electron microscopy to identify multiwalled carbon nanotubes in 1991, revealing their nested cylindrical structure.",
+"rank": 37
+},
+{
+"id": "nanotech-tom-barnes",
+"name": "Tom Barnes",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "CEO",
+"org": "Averna Therapeutics",
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
+"site": "https://avernatx.com/team/tom-barnes/",
+"x": "",
+"youtube": "",
+"url": "https://avernatx.com/team/tom-barnes/",
+"domain": "avernatx.com",
+"logo": "",
+"note": "Built genomic-medicine programs at Intellia and Orna before leading Averna’s work on targeted insertion of therapeutic DNA.",
+"rank": 38
+},
+{
+"id": "nanotech-vanessa-taylor",
+"name": "Vanessa Taylor",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "CSO",
+"org": "Terray Therapeutics",
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
+"site": "https://www.terraytx.ai/team/vanessa-taylor-phd",
+"x": "",
+"youtube": "",
+"url": "https://www.terraytx.ai/team/vanessa-taylor-phd",
+"domain": "terraytx.ai",
+"logo": "",
+"note": "Built and directed Terray’s internal and partnered drug-discovery pipeline around its experimental chemistry and AI platform.",
+"rank": 39
+},
+{
+"id": "nanotech-yi-cui",
+"name": "Yi Cui",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Amprius founder",
+"org": "Stanford",
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
+"site": "https://profiles.stanford.edu/yi-cui",
+"x": "yicuistanford",
+"youtube": "",
+"url": "https://profiles.stanford.edu/yi-cui",
+"domain": "profiles.stanford.edu",
+"logo": "",
+"note": "His team developed silicon nanowire battery anodes that accommodate expansion during charging, and he founded Amprius to commercialize silicon-anode technology.",
+"rank": 40
+},
+{
+"id": "nanotech-yogev-debbi",
+"name": "Yogev Debbi",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "Co-Founder & CEO",
+"org": "Mana.bio",
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
+"site": "https://www.mana.bio/news/yogev-debbi-discusses-the-future-of-targeted-gene-delivery-in-exclusive-ai-pressroom-interview",
+"x": "yogevdebbi",
+"youtube": "",
+"url": "https://www.mana.bio/news/yogev-debbi-discusses-the-future-of-targeted-gene-delivery-in-exclusive-ai-pressroom-interview",
+"domain": "mana.bio",
+"logo": "",
+"note": "Co-founded Mana.bio to apply machine learning to the design of lipid-nanoparticle delivery systems.",
+"rank": 41
+},
+{
+"id": "nanotech-younan-xia",
+"name": "Younan Xia",
+"kind": "Researcher",
+"kinds": [
+"Researcher"
+],
+"role": "nanocrystal chemist",
+"org": "Georgia Tech",
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
+"site": "https://chemistry.gatech.edu/people/younan-xia",
+"x": "",
+"youtube": "",
+"url": "https://chemistry.gatech.edu/people/younan-xia",
+"domain": "chemistry.gatech.edu",
+"logo": "",
+"note": "Developed methods to grow silver nanocrystals as cubes and other controlled shapes, allowing researchers to tune how the particles interact with light.",
+"rank": 42
+},
+{
+"id": "nanotech-zhenan-bao",
+"name": "Zhenan Bao",
+"kind": "Builder",
+"kinds": [
+"Builder"
+],
+"role": "materials engineer",
+"org": "Stanford",
+"field": "nanotech",
+"fields": [
+"nanotech"
+],
+"track": "nanotech",
+"tracks": [
+"nanotech"
+],
+"site": "https://profiles.stanford.edu/zhenan-bao",
+"x": "zhenanbao",
+"youtube": "",
+"url": "https://profiles.stanford.edu/zhenan-bao",
+"domain": "profiles.stanford.edu",
+"logo": "",
+"note": "Her team built stretchable and self-healing organic semiconductors for electronic skin that can keep sensing as it deforms.",
+"rank": 43
 }
 ],
 "research": [
