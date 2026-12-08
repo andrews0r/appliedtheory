@@ -584,3 +584,9 @@ body.fm-open { overflow: hidden; }
 .about-faq details ul { margin: 0 0 10px; padding-left: 18px; }
 .about-faq details li { margin: 0 0 5px; }
 .page h2.faq-h { margin-top: 40px; font-size: 13px; font-family: var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); font-weight: 500; }
+
+/* About page: title and section heads at the catalogue pages' sizes */
+.page .about-doc h1 { font-size: 20px; margin: 12px 0 8px; letter-spacing: -.2px; }
+.page .about-doc h2 { font-size: 15px; margin: 28px 0 6px; }
+.page .about-doc .lede { font-size: 15px; line-height: 1.6; margin: 0 0 14px; }
+.page .about-doc p { font-size: 14px; }

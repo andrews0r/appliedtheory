@@ -474,8 +474,10 @@ def main():
     hn = sum(1 for v in videos["videos"] if v.get("hn")); builders = sum(1 for v in videos["videos"] if v.get("leader"))
     url = f"{BASE}/about/"
     body = brand_nav("About") + f"""
+      <div class="about-doc">
       <h1>About {NAME}</h1>
-      <p class="lede">{NAME} is a free and open knowledge base dedicated to the fundamental concepts of the frontier technologies: AI, robotics, quantum computing, space, biotechnology and neurotechnology, semiconductors and energy, and nanotechnology. Its goal is to advance understanding of these fields and to make learning them more accessible and more social: the lectures, courses, papers and people behind each field, compiled into a plan you can follow, with others working through the same one.</p>
+      <p class="lede">{NAME} is a free and open knowledge base dedicated to the fundamental concepts of the frontier technologies: AI, robotics, quantum computing, space, biotechnology and neurotechnology, semiconductors and energy, and nanotechnology.</p>
+      <p class="lede">We are entering a remarkable new chapter of human exploration. As AI advances, it could expand what we can imagine and build, on Earth and beyond. These technologies are moving fast, and it is easy to treat them like black boxes. This site is built to open them: the lectures, courses, papers and people behind each field, compiled into a plan you can follow, with others working through the same one. Understanding how these things actually work is harder than being told, and far more inspiring.</p>
       <h2>An open project</h2>
       <p>The whole site is open source on <a href="https://github.com/andrews0r/frontierconcepts" target="_blank" rel="noopener">GitHub</a>: the pages, the build scripts and the data itself, as plain CSV files anyone can read, correct or reuse. The videos belong to their creators and play from YouTube, and every course and program links to the provider's own page. Suggestions, corrections and new entries are welcome as GitHub issues or as a message on X. Any mistakes, omissions or stale links are my responsibility; if you take the time to report one, you have my thanks.</p>
       <p>Andrew Sorohan (<a href="https://x.com/andrewsor_" target="_blank" rel="noopener">@andrewsor_</a>), an Intersection Labs project.</p>
@@ -514,7 +516,8 @@ def main():
       </ul>
         </details>
       </div>
-      <p class="lede"><a href="/">{NAME} home</a></p>"""
+      <p class="lede"><a href="/">{NAME} home</a></p>
+      </div>"""
     (SITE / "about").mkdir(exist_ok=True)
     (SITE / "about" / "index.html").write_text(shell(f"About · {NAME}", f"{NAME} is a free and open knowledge base dedicated to the fundamental concepts of the frontier technologies: {nv:,} lectures and talks, {nc:,} courses and {np_:,} programs across seven fields, with a curriculum compiler for each, built to advance understanding and make learning more accessible and more social.", url, body, {"@type": "AboutPage", "name": f"About {NAME}", "url": url}, [(NAME, BASE + "/"), ("About", url)]))
     urls.append((url, "monthly", "0.8"))
