@@ -94,7 +94,8 @@
       }
      ]
     }
-   ]
+   ],
+   "keywords": "LLMs · RL · Interpretability"
   },
   {
    "slug": "robotics",
@@ -177,7 +178,8 @@
       }
      ]
     }
-   ]
+   ],
+   "keywords": "Control · Manipulation · Robot learning"
   },
   {
    "slug": "quantum",
@@ -251,7 +253,8 @@
       }
      ]
     }
-   ]
+   ],
+   "keywords": "Qubits · Algorithms · Error correction"
   },
   {
    "slug": "space",
@@ -325,7 +328,8 @@
       }
      ]
     }
-   ]
+   ],
+   "keywords": "Orbits · Propulsion · CubeSats"
   },
   {
    "slug": "biotech",
@@ -474,7 +478,8 @@
       }
      ]
     }
-   ]
+   ],
+   "keywords": "CRISPR · Proteins · Brain interfaces"
   },
   {
    "slug": "semiconductors",
@@ -613,7 +618,8 @@
       }
      ]
     }
-   ]
+   ],
+   "keywords": "Chips · Fusion · Grids"
   },
   {
    "slug": "nanotech",
@@ -686,7 +692,8 @@
       }
      ]
     }
-   ]
+   ],
+   "keywords": "Materials · Fabrication · Devices"
   }
  ]
 }

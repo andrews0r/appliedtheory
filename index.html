@@ -65,7 +65,7 @@
   .contents tbody tr:hover td { background: var(--bg-elev); }
   .contents tbody td { height: 54px; }
   .contents td.field a { display: grid; grid-template-columns: 22px minmax(0, 1fr); align-items: baseline; column-gap: 8px; font-size: 17px; font-weight: 600; letter-spacing: -.2px; padding: 0 2px; }
-  .contents td.field .full { grid-column: 2; font-family: var(--mono); font-size: 10px; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-3); font-weight: 400; margin-top: 2px; }
+  .contents td.field .full { grid-column: 2; font-family: var(--mono); font-size: 10px; letter-spacing: .03em; text-transform: uppercase; color: var(--ink-3); font-weight: 400; margin-top: 2px; white-space: nowrap; }
   .contents td.field .num { font-family: var(--mono); font-size: 10px; color: var(--ink-3); letter-spacing: .04em; font-weight: 400; }
   .contents td.field a:hover { color: var(--cardinal); }
   .contents td.field .guide { display: none; }
@@ -156,7 +156,7 @@
   var rows = H.fields.map(function (f, i) {
     var s = f.slug;
     return '<tr>' +
-      '<td class="field"><a href="/learn/' + s + '/"><span class="num">' + ('0' + (i + 1)).slice(-2) + '</span><span>' + esc(f.label) + '</span>' + (f.name && f.name.toLowerCase() !== f.label.toLowerCase() ? '<span class="full">' + esc(f.name) + '</span>' : '<span class="full"></span>') + '</a></td>' +
+      '<td class="field"><a href="/learn/' + s + '/"><span class="num">' + ('0' + (i + 1)).slice(-2) + '</span><span>' + esc(f.label) + '</span>' + '<span class="full">' + esc(f.keywords || '') + '</span>' + '</a></td>' +
       cell('/videos/#/p/' + s, f.videos) + cell('/explainers/#f=' + s, f.explainers) + cell('/programs/#f=' + s, f.programs) +
       cell('/research/#f=' + s, f.research) + cell('/people/#f=' + s, f.people) + '</tr>';
   }).join('');

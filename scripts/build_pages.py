@@ -178,7 +178,7 @@ def playlist_page(d: dict, videos: list[dict], all_dirs: list[dict]) -> str:
 def main():
     import sys as _sys
     _sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-    from fields import MERGE, merge_videos
+    from fields import FIELD_BY_SLUG, MERGE, merge_videos
     data = merge_videos(json.loads((DATA / "videos.json").read_text()))
     data["merge"] = MERGE
     (DATA / "videos.js").write_text("window.FA_DATA = " + json.dumps(data, ensure_ascii=False) + ";\n")  # the app sees fields, not tracks
@@ -235,7 +235,7 @@ def main():
                     out.append({"kind": i.get("kind", kind) if key == "research" else kind, "name": i["name"], "by": i.get(by, ""), "href": i.get("url", "")})
             return out
         home = {
-            "fields": [{"slug": d["slug"], "label": d["label"], "name": d["name"],
+            "fields": [{"slug": d["slug"], "label": d["label"], "name": d["name"], "keywords": FIELD_BY_SLUG.get(d["slug"], {}).get("keywords", ""),
                         "videos": sum(1 for v in videos if d["slug"] in v["directions"]),
                         "courses": sum(1 for c in progs["courses"] if d["slug"] in c.get("fields", [c["field"]])),
                         "programs": sum(1 for c in progs["courses"] + progs["programs"] if d["slug"] in c.get("fields", [c["field"]])),
