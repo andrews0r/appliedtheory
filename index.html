@@ -63,7 +63,9 @@
   .contents thead th .chip.small:hover { color: var(--ink); }
   .contents thead th .short { display: none; }
   .contents tbody tr { border-bottom: 1px solid var(--line); }
-  .contents tbody tr:hover td { background: var(--bg-elev); }
+  .contents tbody tr:hover td, .contents td.hl, .contents th.hl { background: var(--bg-elev); }
+  .contents tbody tr:hover td.hl { background: var(--bg-hover); }
+  .contents th.hl .chip.small { color: var(--ink); }
   .contents tbody td { height: 54px; }
   .contents td.field a { display: grid; grid-template-columns: 22px minmax(0, 1fr); align-items: baseline; column-gap: 8px; font-size: 17px; font-weight: 600; letter-spacing: -.2px; padding: 0 2px; }
   .contents td.field .full { grid-column: 2; font-family: var(--mono); font-size: 10px; letter-spacing: .03em; text-transform: uppercase; color: var(--ink-3); font-weight: 400; margin-top: 2px; white-space: nowrap; }
@@ -163,6 +165,10 @@
       cell('/research/#f=' + s, f.research) + cell('/people/#f=' + s, f.people) + '</tr>';
   }).join('');
   document.getElementById('rows').insertAdjacentHTML('beforeend', rows);
+  var table = document.getElementById('contents');
+  function col(i) { table.querySelectorAll('.hl').forEach(function (c) { c.classList.remove('hl'); }); if (i < 1) return; table.querySelectorAll('tr').forEach(function (tr) { var c = tr.children[i]; if (c) c.classList.add('hl'); }); }
+  table.addEventListener('mouseover', function (e) { var c = e.target.closest('td, th'); if (!c || !table.contains(c)) return; col(c.cellIndex); });
+  table.addEventListener('mouseleave', function () { col(0); });
 })();
 </script>
 </body>
