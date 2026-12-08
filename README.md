@@ -1,6 +1,6 @@
 # Frontier Concepts
 
-**[frontierconcepts.org](https://frontierconcepts.org)** — a free, open guide to learning the frontier technologies: AI, robotics, quantum computing, space, biotech, neurotech, semiconductors, energy and nanotech.
+**[frontierconcepts.org](https://frontierconcepts.org)** — a free and open knowledge base dedicated to the fundamental concepts of the frontier technologies: AI, robotics, quantum computing, space, bio, hardware and nanotech. Its goal is to advance understanding of these fields and to make learning them more accessible and more social.
 
 A curated catalogue, not a search engine: the lectures and talks, interactive explainers, courses and programs, research and people behind each field, chosen because they teach and ranked by who made them and who recommends them, with a hand-written three-level curriculum per field. Vanilla HTML, CSS and JavaScript, no build step, hosted on GitHub Pages. No ads, no accounts, no tracking.
 

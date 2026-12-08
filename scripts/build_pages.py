@@ -25,7 +25,7 @@ SITE = pathlib.Path(__file__).resolve().parent.parent
 DATA = SITE / "data"
 BASE = "https://frontierconcepts.org"
 NAME = "Frontier Concepts"
-TAGLINE = "A free, open guide to learning the frontier technologies."
+TAGLINE = "A free and open knowledge base of the fundamental concepts behind the frontier technologies, built to advance understanding and make learning them more accessible and more social."
 TOPICS = "AI, robotics, quantum computing, space exploration, biotechnology, neurotechnology, semiconductors, advanced energy and nanotechnology"
 
 PLAYLIST_BLURB = {
