@@ -11,21 +11,18 @@
   var FORMS = {
     contribute: {
       title: 'Contribute',
-      lede: 'Suggest a link, correct an entry, or tell me what is missing. Everything here is curated by hand, and the best entries came from readers.',
+      lede: 'Suggest a link or tell me what to fix. Everything here is curated by hand, and the best entries came from readers.',
       body: function () {
-        return '<div class="fm-row"><label>What is it<span class="fm-chips" data-pick="type">' +
-          [['link', 'A link to add'], ['edit', 'A correction'], ['missing', 'Something missing'], ['other', 'Other']].map(function (o, i) { return '<a class="chip small' + (i === 0 ? ' active' : '') + '" href="#" data-v="' + o[0] + '">' + o[1] + '</a>'; }).join('') + '</span><input type="hidden" name="type" value="link"></label></div>' +
-          '<div class="fm-row fm-2">' + '<label>Field' + sel('field', FIELDS, pageField) + '</label>' +
-          '<label>Kind' + sel('kind', [['', 'Kind'], ['video', 'Video'], ['explainer', 'Explainer'], ['course', 'Course'], ['program', 'Program'], ['paper', 'Paper or book'], ['person', 'Person'], ['task', 'Task or challenge'], ['other', 'Other']], '') + '</label></div>' +
-          '<div class="fm-row"><label>Link<input type="url" name="url" placeholder="https://" autocomplete="off"></label></div>' +
-          '<div class="fm-row"><label>Why it belongs<textarea name="why" rows="3" placeholder="What it teaches, who made it, and where it should go. For a correction: what is wrong and what is right."></textarea></label></div>' +
-          '<div class="fm-row fm-2"><label>Your name or handle<input type="text" name="name" placeholder="Optional" autocomplete="nickname"></label><label>Email<input type="email" name="email" placeholder="Optional, for a reply" autocomplete="email"></label></div>';
+        return '<div class="fm-row"><label>Link<input type="url" name="url" placeholder="https://" autocomplete="off"></label></div>' +
+          '<div class="fm-row"><label>Note<textarea name="why" rows="3" placeholder="What it is and where it belongs, or what is wrong and what is right." required></textarea></label></div>' +
+          '<div class="fm-row"><label>Email<input type="email" name="email" placeholder="Optional, for a reply" autocomplete="email"></label></div>' +
+          '<input type="hidden" name="field" value="' + esc(pageField) + '">';
       },
-      submit: 'Send suggestion',
+      submit: 'Send',
       done: 'Thank you. Suggestions are read by hand and added with credit.',
       fallback: function (d) {
-        var title = (d.type === 'edit' ? 'Correction: ' : d.type === 'missing' ? 'Missing: ' : 'Suggest: ') + (d.url || d.why || '').slice(0, 70);
-        var body = ['**Type:** ' + d.type, '**Field:** ' + (d.field || '-'), '**Kind:** ' + (d.kind || '-'), '**Link:** ' + (d.url || '-'), '', d.why || '', '', d.name ? '— ' + d.name : '', 'Page: ' + location.href].join('\n');
+        var title = 'Suggest: ' + (d.url || d.why || '').slice(0, 70);
+        var body = ['**Link:** ' + (d.url || '-'), '**Field:** ' + (d.field || '-'), '', d.why || '', '', 'Page: ' + location.href].join('\n');
         window.open(CFG.github + '?title=' + encodeURIComponent(title) + '&body=' + encodeURIComponent(body), '_blank', 'noopener');
         return 'Thank you. A prefilled GitHub issue opened in a new tab; submit it there and it will be added with credit.';
       }
@@ -50,20 +47,17 @@
     },
     waitlist: {
       title: 'Opportunities',
-      lede: 'Jobs, paid challenges and model evals from the labs and companies at the frontier, matched to what you have learned here. It is in the works. Leave your details and you will be first to try it.',
+      lede: 'Jobs, paid challenges and model evals from the labs and companies at the frontier, matched to what you have learned here. It is in the works. Leave an email and you will be first to try it.',
       body: function () {
-        return '<div class="fm-row"><label>What you are after<span class="fm-chips" data-pick="want">' +
-          [['jobs', 'Jobs'], ['challenges', 'Paid challenges'], ['evals', 'Evals'], ['all', 'All of it']].map(function (o, i) { return '<a class="chip small' + (i === 3 ? ' active' : '') + '" href="#" data-v="' + o[0] + '">' + o[1] + '</a>'; }).join('') + '</span><input type="hidden" name="want" value="all"></label></div>' +
-          '<div class="fm-row fm-2"><label>Field' + sel('field', FIELDS, pageField) + '</label>' +
-          '<label>Level' + sel('level', [['beginner', 'Beginner'], ['intermediate', 'Intermediate'], ['advanced', 'Advanced']], 'intermediate') + '</label></div>' +
-          '<div class="fm-row fm-2"><label>Your name<input type="text" name="name" autocomplete="name" required></label><label>Email<input type="email" name="email" autocomplete="email" required></label></div>' +
-          '<div class="fm-row fm-2"><label>X or LinkedIn<input type="text" name="handle" placeholder="Optional" autocomplete="off"></label><label>Portfolio or GitHub<input type="url" name="url" placeholder="Optional, https://" autocomplete="off"></label></div>';
+        return '<div class="fm-row"><label>Email<input type="email" name="email" autocomplete="email" required></label></div>' +
+          '<div class="fm-row"><label>X or LinkedIn<input type="text" name="handle" placeholder="Optional" autocomplete="off"></label></div>' +
+          '<input type="hidden" name="field" value="' + esc(pageField) + '">';
       },
       submit: 'Join the waitlist',
       done: 'Thank you. You are on the list; you will hear from me when the first opportunities go out.',
       fallback: function (d) {
         if (!CFG.mail) { try { var all = JSON.parse(localStorage.getItem('fc-waitlist') || '[]'); all.push(Object.assign({ at: new Date().toISOString() }, d)); localStorage.setItem('fc-waitlist', JSON.stringify(all)); } catch (e) {} return 'Thank you. Your details are saved in this browser until the list opens; the community link on X has the news.'; }
-        location.href = 'mailto:' + CFG.mail + '?subject=' + encodeURIComponent('Waitlist: ' + (d.want || '') + ' ' + (d.field || '')) + '&body=' + encodeURIComponent(Object.keys(d).map(function (k) { return k + ': ' + d[k]; }).join('\n'));
+        location.href = 'mailto:' + CFG.mail + '?subject=' + encodeURIComponent('Waitlist') + '&body=' + encodeURIComponent(Object.keys(d).map(function (k) { return k + ': ' + d[k]; }).join('\n'));
         return 'Thank you. Your mail app opened with the details.';
       }
     }

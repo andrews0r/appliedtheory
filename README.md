@@ -55,7 +55,7 @@ Two feeders: `scripts/mine_papers.py` pulls every Hacker News story that links t
 
 ## Contribute, Join and Waitlist pop-ups
 
-`js/forms.js` renders three forms in the site's style from any element with `data-modal="contribute"`, `data-modal="join"` or `data-modal="waitlist"` (the Opportunities row on the home page: what the visitor is after, field, level, name, email, handles). Set `window.FC_FORMS = { endpoint: "https://..." }` before the script to POST submissions as JSON (`form`, `page` and the fields); without an endpoint a contribution opens a prefilled GitHub issue in a new tab and a join or waitlist request is kept in the visitor's browser (or mailed, if `mail` is set). The Contribute chip sits in every page's navigation.
+`js/forms.js` renders three forms in the site's style from any element with `data-modal="contribute"`, `data-modal="join"` or `data-modal="waitlist"` (the Opportunities row on the home page: email and an optional X or LinkedIn handle). Contribute asks for a link, a note and an optional email; the page's field travels along as a hidden value. Set `window.FC_FORMS = { endpoint: "https://..." }` before the script to POST submissions as JSON (`form`, `page` and the fields); without an endpoint a contribution opens a prefilled GitHub issue in a new tab and a join or waitlist request is kept in the visitor's browser (or mailed, if `mail` is set). The Contribute chip sits in every page's navigation.
 
 ## Learn with AI (demo)
 
