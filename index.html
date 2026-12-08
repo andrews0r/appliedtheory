@@ -63,9 +63,13 @@
   .contents thead th .chip.small:hover { color: var(--ink); }
   .contents thead th .short { display: none; }
   .contents tbody tr { border-bottom: 1px solid var(--line); }
-  .contents tbody tr:hover td, .contents td.hl, .contents th.hl { background: var(--bg-elev); }
-  .contents tbody tr:hover td.hl { background: var(--bg-hover); }
-  .contents th.hl .chip.small { color: var(--ink); }
+  .contents { --tint: color-mix(in srgb, var(--cardinal) 7%, var(--bg)); --tint-2: color-mix(in srgb, var(--cardinal) 16%, var(--bg)); }
+  .contents tbody tr:hover td, .contents td.hl, .contents th.hl { background: var(--tint); }
+  .contents tbody tr:hover td.hl { background: var(--tint-2); }
+  .contents tbody tr:hover td.hl a { color: var(--cardinal); font-weight: 600; }
+  .contents th.hl .chip.small { color: var(--cardinal); }
+  .contents tbody td.field:hover { background: var(--tint-2); }
+  .contents tbody td.field:hover a .name { color: var(--cardinal); text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
   .contents tbody td { height: 54px; }
   .contents td.field a { display: grid; grid-template-columns: 22px minmax(0, 1fr); align-items: baseline; column-gap: 8px; font-size: 17px; font-weight: 600; letter-spacing: -.2px; padding: 0 2px; }
   .contents td.field .full { grid-column: 2; font-family: var(--mono); font-size: 10px; letter-spacing: .03em; text-transform: uppercase; color: var(--ink-3); font-weight: 400; margin-top: 2px; white-space: nowrap; }
