@@ -523,7 +523,7 @@ body.fm-open { overflow: hidden; }
 .cp-compile { height: 32px; padding: 0 16px; border: 1px solid var(--ink); border-radius: 999px; background: var(--ink); color: var(--bg); font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; cursor: pointer; }
 .cp-compile:hover, .cp-compile.dirty { background: var(--cardinal); border-color: var(--cardinal); color: #fff; }
 .cp-table { margin-top: 10px; }
-.cp-head, .cp-unit { display: grid; grid-template-columns: 64px minmax(0, 1.15fr) minmax(0, 1fr); gap: 0 28px; }
+.cp-head, .cp-unit { display: grid; grid-template-columns: 64px minmax(0, .8fr) minmax(0, 1.4fr); gap: 0 28px; }
 .cp-head { font-family: var(--mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); padding: 0 0 8px; border-bottom: 1px solid var(--ink); }
 .cp-unit { padding: 18px 0 20px; border-bottom: 1px solid var(--line); }
 .cp-unit.alt { background: linear-gradient(to right, var(--bg-elev), var(--bg-elev)); margin: 0 -12px; padding-left: 12px; padding-right: 12px; }
@@ -536,12 +536,13 @@ body.fm-open { overflow: hidden; }
 .cp-unit .lab.none { color: var(--ink-3); font-weight: 400; }
 .cp-unit .lab + .its { margin-bottom: 12px; }
 .its { list-style: none; margin: 0; padding: 0; }
-.cp-it { display: grid; grid-template-columns: 18px 72px minmax(0, 1fr) auto; gap: 0 8px; align-items: baseline; padding: 5px 0; }
+.cp-it { display: grid; grid-template-columns: 18px 80px minmax(0, 1fr) auto; gap: 0 10px; align-items: baseline; padding: 8px 0; border-bottom: 1px solid var(--line); }
+.cp-it:last-child { border-bottom: 0; }
 .cp-it .tick input { width: 13px; height: 13px; margin: 0; accent-color: var(--ink); cursor: pointer; vertical-align: -1px; }
 .cp-it .tag { font-family: var(--mono); font-size: 10px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
 .cp-it.task .tag { color: var(--cardinal); }
 .cp-it .t { min-width: 0; font-size: 14px; line-height: 1.45; }
-.cp-it .t a, .cp-it .t .plain { color: var(--ink); font-weight: 500; }
+.cp-it .t a, .cp-it .t .plain { color: var(--ink); font-weight: 600; font-size: 15px; letter-spacing: -.1px; }
 .cp-it .t a:hover { color: var(--cardinal); }
 .cp-it .t .by { color: var(--ink-3); font-size: 12px; margin-left: 6px; }
 .cp-it .t .note { display: block; color: var(--ink-2); font-size: 13px; line-height: 1.5; margin-top: 1px; }
