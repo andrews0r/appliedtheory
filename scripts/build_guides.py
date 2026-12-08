@@ -356,7 +356,7 @@ def compiler_page(field, tracks_payload):
     schips = "".join(f'<a class="chip small" href="#" data-style="{k}">{n}</a>' for k, n in [("balanced", "Balanced"), ("theory", "Theory first"), ("hands", "Hands-on")])
     return f"""
       {'<nav class="chips cp-tracks" aria-label="Track">' + tchips + '</nav>' if len(tracks_payload) > 1 else ''}
-      <h1 data-h1></h1>
+      <h1 class="cp-h1" data-h1></h1>
       <div class="cp-intro"><p class="lab">Introduction</p><p data-intro></p></div>
       <div class="cp-bar">
         <nav class="chips cp-levels" aria-label="Level">{lchips}</nav>
