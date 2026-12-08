@@ -527,7 +527,8 @@ body.fm-open { overflow: hidden; }
 .cp-compile { height: 32px; padding: 0 16px; border: 1px solid var(--ink); border-radius: 999px; background: var(--ink); color: var(--bg); font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; cursor: pointer; }
 .cp-compile:hover, .cp-compile.dirty { background: var(--cardinal); border-color: var(--cardinal); color: #fff; }
 .cp-table { margin-top: 10px; }
-.cp-head, .cp-unit { display: grid; grid-template-columns: 56px minmax(0, .85fr) minmax(0, 1.35fr); gap: 0 24px; }
+.cp-head, .cp-unit { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.35fr); gap: 0 28px; }
+.cp-unit .cp-hrs { margin: 8px 0 0; font-family: var(--mono); font-size: 10px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
 .cp-head { font-family: var(--mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); padding: 0 0 8px; border-bottom: 1px solid var(--ink); }
 .cp-unit { padding: 18px 0 20px; border-bottom: 1px solid var(--line); }
 .cp-unit.alt { background: linear-gradient(to right, var(--bg-elev), var(--bg-elev)); margin: 0 -12px; padding-left: 12px; padding-right: 12px; }
@@ -558,9 +559,6 @@ body.fm-open { overflow: hidden; }
 @media (max-width: 900px) {
   .cp-head { display: none; }
   .cp-unit { grid-template-columns: 1fr; gap: 10px 0; }
-  .cp-unit .wk { display: flex; gap: 10px; align-items: baseline; }
-  .cp-unit .wk b::before { content: "Week "; }
-  .cp-unit .wk i { margin: 0; }
 }
 @media (max-width: 640px) {
   .cp-bar { flex-direction: column; align-items: stretch; gap: 8px; }
