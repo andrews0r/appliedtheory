@@ -1799,42 +1799,6 @@
    ]
   },
   {
-   "id": "ai-live-course-llm-application-engineering-courses",
-   "name": "LLM application engineering courses",
-   "provider": "Maven (various top practitioners)",
-   "field": "ai",
-   "track": "ai",
-   "format": "Live course",
-   "fmt": "Live course",
-   "section": "courses",
-   "url": "",
-   "domain": "",
-   "logo": "/logos/maven-various-top-practitioners.png",
-   "rank": 12,
-   "sources": 1,
-   "cost": "",
-   "score": 9.4,
-   "level": "",
-   "access": "",
-   "selectivity": "",
-   "note": "Leading live-course marketplace for applied AI",
-   "mode": "online",
-   "mode_src": "format",
-   "kind": "Live course",
-   "fields": [
-    "ai"
-   ],
-   "tracks": [
-    "ai"
-   ],
-   "fmts": [
-    "Live course"
-   ],
-   "kinds": [
-    "Live course"
-   ]
-  },
-  {
    "id": "ai-live-course-agentic-ai-engineering",
    "name": "Agentic AI Engineering",
    "provider": "Hyperskill",
@@ -5390,42 +5354,6 @@
    ]
   },
   {
-   "id": "ai-corporate-training-program-ai-skills-initiative",
-   "name": "AI Skills Initiative",
-   "provider": "Microsoft",
-   "field": "ai",
-   "track": "ai",
-   "format": "Corporate training program",
-   "fmt": "Live course",
-   "section": "courses",
-   "url": "",
-   "domain": "",
-   "logo": "/logos/microsoft.png",
-   "rank": 13,
-   "sources": 1,
-   "cost": "",
-   "score": 12.8,
-   "level": "",
-   "access": "",
-   "selectivity": "",
-   "note": "Large-scale enterprise AI upskilling",
-   "mode": "online",
-   "mode_src": "guess",
-   "kind": "Corporate",
-   "fields": [
-    "ai"
-   ],
-   "tracks": [
-    "ai"
-   ],
-   "fmts": [
-    "Live course"
-   ],
-   "kinds": [
-    "Corporate"
-   ]
-  },
-  {
    "id": "ai-corporate-training-program-ai-for-teams",
    "name": "AI for teams",
    "provider": "DeepLearning.AI / Coursera for Business",
@@ -5481,42 +5409,6 @@
    "access": "",
    "selectivity": "",
    "note": "AI upskilling for business teams",
-   "mode": "online",
-   "mode_src": "guess",
-   "kind": "Corporate",
-   "fields": [
-    "ai"
-   ],
-   "tracks": [
-    "ai"
-   ],
-   "fmts": [
-    "Live course"
-   ],
-   "kinds": [
-    "Corporate"
-   ]
-  },
-  {
-   "id": "ai-corporate-training-program-ai-academy",
-   "name": "AI Academy",
-   "provider": "General Assembly",
-   "field": "ai",
-   "track": "ai",
-   "format": "Corporate training program",
-   "fmt": "Live course",
-   "section": "courses",
-   "url": "",
-   "domain": "",
-   "logo": "/logos/general-assembly.png",
-   "rank": 16,
-   "sources": 1,
-   "cost": "",
-   "score": 11.0,
-   "level": "",
-   "access": "",
-   "selectivity": "",
-   "note": "Corporate AI training",
    "mode": "online",
    "mode_src": "guess",
    "kind": "Corporate",
@@ -5699,42 +5591,6 @@
    "access": "",
    "selectivity": "",
    "note": "Faculty-supervised independent work",
-   "mode": "online",
-   "mode_src": "format",
-   "kind": "Self-study",
-   "fields": [
-    "ai"
-   ],
-   "tracks": [
-    "ai"
-   ],
-   "fmts": [
-    "Course"
-   ],
-   "kinds": [
-    "Self-study"
-   ]
-  },
-  {
-   "id": "ai-guided-independent-study-mats-extension-phase",
-   "name": "MATS extension phase",
-   "provider": "MATS",
-   "field": "ai",
-   "track": "ai",
-   "format": "Guided independent study",
-   "fmt": "Course",
-   "section": "courses",
-   "url": "",
-   "domain": "",
-   "logo": "/logos/mats.svg",
-   "rank": 5,
-   "sources": 1,
-   "cost": "",
-   "score": 17.6,
-   "level": "",
-   "access": "",
-   "selectivity": "",
-   "note": "Independent research with mentor check-ins",
    "mode": "online",
    "mode_src": "format",
    "kind": "Self-study",
@@ -9086,42 +8942,6 @@
    "access": "",
    "selectivity": "",
    "note": "Classic project course",
-   "mode": "online",
-   "mode_src": "guess",
-   "kind": "Project-based",
-   "fields": [
-    "robotics"
-   ],
-   "tracks": [
-    "robotics"
-   ],
-   "fmts": [
-    "Live course"
-   ],
-   "kinds": [
-    "Project-based"
-   ]
-  },
-  {
-   "id": "robotics-studio-project-based-program-robotics-capstone",
-   "name": "Robotics capstone",
-   "provider": "Carnegie Mellon",
-   "field": "robotics",
-   "track": "robotics",
-   "format": "Studio / project-based program",
-   "fmt": "Live course",
-   "section": "courses",
-   "url": "",
-   "domain": "",
-   "logo": "/logos/carnegie-mellon.svg",
-   "rank": 10,
-   "sources": 1,
-   "cost": "",
-   "score": 19.6,
-   "level": "",
-   "access": "",
-   "selectivity": "",
-   "note": "Project-driven",
    "mode": "online",
    "mode_src": "guess",
    "kind": "Project-based",
@@ -25826,42 +25646,6 @@
    ]
   },
   {
-   "id": "semiconductors-workshop-masterclass-imec-academy-courses",
-   "name": "imec Academy courses",
-   "provider": "imec",
-   "field": "semiconductors",
-   "track": "semiconductors",
-   "format": "Workshop / masterclass",
-   "fmt": "Live course",
-   "section": "courses",
-   "url": "",
-   "domain": "",
-   "logo": "/logos/imec.svg",
-   "rank": 9,
-   "sources": 1,
-   "cost": "",
-   "score": 10.2,
-   "level": "",
-   "access": "",
-   "selectivity": "",
-   "note": "Leading semiconductor R&D",
-   "mode": "in person",
-   "mode_src": "guess",
-   "kind": "Workshop",
-   "fields": [
-    "semiconductors"
-   ],
-   "tracks": [
-    "semiconductors"
-   ],
-   "fmts": [
-    "Live course"
-   ],
-   "kinds": [
-    "Workshop"
-   ]
-  },
-  {
    "id": "semiconductors-workshop-masterclass-semi-university-courses",
    "name": "SEMI University courses",
    "provider": "SEMI",
@@ -28367,42 +28151,6 @@
    "access": "",
    "selectivity": "",
    "note": "Energy systems analysis",
-   "mode": "online",
-   "mode_src": "format",
-   "kind": "Online course",
-   "fields": [
-    "semiconductors"
-   ],
-   "tracks": [
-    "energy"
-   ],
-   "fmts": [
-    "Course"
-   ],
-   "kinds": [
-    "Online course"
-   ]
-  },
-  {
-   "id": "semiconductors-open-online-course-mooc-illinois-energyprof",
-   "name": "Illinois EnergyProf",
-   "provider": "University of Illinois, David Ruzic (YouTube)",
-   "field": "semiconductors",
-   "track": "energy",
-   "format": "Open online course / MOOC",
-   "fmt": "Course",
-   "section": "courses",
-   "url": "",
-   "domain": "",
-   "logo": "/logos/university-of-illinois.png",
-   "rank": 10,
-   "sources": 1,
-   "cost": "",
-   "score": 1.6,
-   "level": "",
-   "access": "",
-   "selectivity": "",
-   "note": "Nuclear and plasma explainers",
    "mode": "online",
    "mode_src": "format",
    "kind": "Online course",
@@ -33019,78 +32767,6 @@
    "note": "Microfabrication short courses",
    "mode": "in person",
    "mode_src": "page",
-   "kind": "Workshop",
-   "fields": [
-    "nanotech"
-   ],
-   "tracks": [
-    "nanotech"
-   ],
-   "fmts": [
-    "Live course"
-   ],
-   "kinds": [
-    "Workshop"
-   ]
-  },
-  {
-   "id": "nanotech-workshop-masterclass-gordon-research-conferences-nano",
-   "name": "Gordon Research Conferences (nano)",
-   "provider": "GRC",
-   "field": "nanotech",
-   "track": "nanotech",
-   "format": "Workshop / masterclass",
-   "fmt": "Live course",
-   "section": "courses",
-   "url": "",
-   "domain": "",
-   "logo": "/logos/grc.png",
-   "rank": 9,
-   "sources": 1,
-   "cost": "",
-   "score": 10.2,
-   "level": "",
-   "access": "",
-   "selectivity": "",
-   "note": "Elite",
-   "mode": "in person",
-   "mode_src": "guess",
-   "kind": "Workshop",
-   "fields": [
-    "nanotech"
-   ],
-   "tracks": [
-    "nanotech"
-   ],
-   "fmts": [
-    "Live course"
-   ],
-   "kinds": [
-    "Workshop"
-   ]
-  },
-  {
-   "id": "nanotech-workshop-masterclass-mrs-tutorials",
-   "name": "MRS tutorials",
-   "provider": "Materials Research Society",
-   "field": "nanotech",
-   "track": "nanotech",
-   "format": "Workshop / masterclass",
-   "fmt": "Live course",
-   "section": "courses",
-   "url": "",
-   "domain": "",
-   "logo": "/logos/materials-research-society.png",
-   "rank": 10,
-   "sources": 1,
-   "cost": "",
-   "score": 9.6,
-   "level": "",
-   "access": "",
-   "selectivity": "",
-   "note": "Leading venue",
-   "mode": "in person",
-   "mode_src": "guess",
    "kind": "Workshop",
    "fields": [
     "nanotech"
@@ -49876,42 +49552,6 @@
    ]
   },
   {
-   "id": "quantum-research-training-program-urop-center-for-quantum-engineering",
-   "name": "UROP (Center for Quantum Engineering)",
-   "provider": "MIT",
-   "field": "quantum",
-   "track": "quantum",
-   "format": "Research training program",
-   "fmt": "Research",
-   "section": "programs",
-   "url": "",
-   "domain": "",
-   "logo": "/logos/mit.svg",
-   "rank": 10,
-   "sources": 1,
-   "cost": "",
-   "score": 24.6,
-   "level": "",
-   "access": "",
-   "selectivity": "",
-   "note": "Undergrad research",
-   "mode": "in person",
-   "mode_src": "format",
-   "kind": "Research training",
-   "fields": [
-    "quantum"
-   ],
-   "tracks": [
-    "quantum"
-   ],
-   "fmts": [
-    "Research"
-   ],
-   "kinds": [
-    "Research training"
-   ]
-  },
-  {
    "id": "quantum-research-training-program-reu-sites-in-quantum",
    "name": "REU sites in quantum",
    "provider": "NSF",
@@ -57738,42 +57378,6 @@
    "sources": 1,
    "cost": "",
    "score": 22.8,
-   "level": "",
-   "access": "",
-   "selectivity": "",
-   "note": "Elite",
-   "mode": "in person",
-   "mode_src": "format",
-   "kind": "Degree",
-   "fields": [
-    "biotech"
-   ],
-   "tracks": [
-    "biotech"
-   ],
-   "fmts": [
-    "Degree"
-   ],
-   "kinds": [
-    "Degree"
-   ]
-  },
-  {
-   "id": "biotech-academic-degree-program-dphil",
-   "name": "DPhil",
-   "provider": "University of Oxford",
-   "field": "biotech",
-   "track": "biotech",
-   "format": "Academic degree program",
-   "fmt": "Degree",
-   "section": "programs",
-   "url": "",
-   "domain": "",
-   "logo": "/logos/university-of-oxford.png",
-   "rank": 14,
-   "sources": 1,
-   "cost": "",
-   "score": 22.2,
    "level": "",
    "access": "",
    "selectivity": "",
