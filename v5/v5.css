@@ -70,8 +70,8 @@ body.v5 { min-height: 100vh; display: flex; flex-direction: column; }
 .tile b { display: block; margin: 8px 0 2px; font-size: 32px; line-height: 1; letter-spacing: -1px; font-weight: 500; font-variant-numeric: tabular-nums; }
 .tile .s { font-size: 12.5px; color: var(--ink-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: block; }
 .tile:hover { background: var(--bg-elev); }
-.tile.active { background: var(--ink); color: var(--bg); }
-.tile.active .k, .tile.active .s { color: var(--bg); opacity: .75; }
+.tile.active { background: color-mix(in srgb, var(--cardinal) 8%, var(--bg-elev)); box-shadow: inset 0 0 0 1px var(--ink); }
+.tile.active .k { color: var(--cardinal); }
 
 .v5-bar { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 12px; margin: 0 0 10px; }
 .v5-bar .count { font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
@@ -213,9 +213,9 @@ body.v5 { min-height: 100vh; display: flex; flex-direction: column; }
 .ask-fields { display: flex; flex-wrap: wrap; gap: 8px; }
 .ask-fields a { display: inline-flex; align-items: baseline; gap: 8px; height: 48px; padding: 0 20px; border: 1px solid var(--line); border-radius: 999px; font-size: 18px; font-weight: 600; letter-spacing: -.2px; background: var(--bg-elev); }
 .ask-fields a:hover { border-color: var(--ink); }
-.ask-fields a.sel { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+.ask-fields a.sel { background: color-mix(in srgb, var(--cardinal) 8%, var(--bg-elev)); border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
 .ask-fields a small { font-family: var(--mono); font-size: 10px; font-weight: 400; letter-spacing: .04em; color: var(--ink-3); }
-.ask-fields a.sel small { color: var(--bg); opacity: .7; }
+.ask-fields a.sel small { color: var(--cardinal); }
 .ask-line { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin: 18px 0 0; font-size: 17px; color: var(--ink-2); }
 .ask-line .picks { display: inline-flex; gap: 2px; }
 .ask-line .picks a { font-family: var(--mono); font-size: 12px; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-3); padding: 4px 8px; border-radius: 999px; border: 1px solid transparent; }
