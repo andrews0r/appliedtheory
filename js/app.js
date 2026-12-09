@@ -65,6 +65,11 @@
   const avatarColor = (name) => { let h = 0; for (const c of name) h = (h * 31 + c.charCodeAt(0)) >>> 0; return `hsl(${h % 360} 45% 45%)`; };
   const byViews = (a, b) => b.views - a.views;
   const byDate = (a, b) => (b.published || '').localeCompare(a.published || '');
+  // best first: views on a log scale plus the teaching-quality score (0-4) from the enrichment pass, so a 50K-view lecture can beat a 5M-view promo
+  const byBest = (a, b) => (Math.log10(b.views + 1) + 1.2 * (b.q || 0)) - (Math.log10(a.views + 1) + 1.2 * (a.q || 0));
+  const bySort = (sort) => sort === 'new' ? byDate : sort === 'views' ? byViews : byBest;
+  const SORT_CHIPS = (sort, href) => ['best', 'views', 'new'].map((k) => `<a class="chip small ${sort === k ? 'active' : ''}" href="${href(k)}">${{ best: 'Best first', views: 'Most viewed', new: 'Newest' }[k]}</a>`).join('');
+  const KINDS = ['Lecture', 'Talk', 'Interview', 'Documentary', 'Demo', 'Panel'];
   const shuffle = (arr) => { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   const store = {
     get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
@@ -136,6 +141,7 @@
           <dt>Channel</dt><dd>${esc(v.channel)}</dd>
           ${sourceOf(v) ? `<dt>Source</dt><dd>${sourceOf(v)}</dd>` : ''}
           ${topics ? `<dt>Topic</dt><dd>${topics}</dd>` : ''}
+          ${v.kind || v.level ? `<dt>Kind</dt><dd>${[v.kind, v.level].filter(Boolean).map(esc).join(' · ')}</dd>` : ''}
           <dt>Views</dt><dd>${fmtViews(v.views).replace(' views', '')} · ${(v.published || '').slice(0, 4)}</dd>
         </dl>
       </div>
@@ -162,9 +168,9 @@
 
   function viewHome(params) {
     if (!DATA.videos.length) return emptyState();
-    const sort = params.get('sort') || 'views';
+    const sort = params.get('sort') || 'best';
     const page = +(params.get('n') || 24);
-    const all = videosIn('all').sort(sort === 'new' ? byDate : byViews);
+    const all = videosIn('all').sort(bySort(sort));
     const h = history();
     let html = chipsBar('all');
     if (DATA.sample) html += `<div class="notice"><b>Sample data.</b> These are placeholder entries so the interface can be checked. Run <code>python3 scripts/fetch_videos.py</code> with a YouTube API key to build the real catalogue.</div>`;
@@ -179,8 +185,8 @@
     if (leaderPicks.length) {
       html += `<section class="section"><div class="section-head"><h2>${BUILDERS.title}</h2><a href="#/builders">All ${leaderPicks.length} ${BUILDERS.unit}</a></div><div class="row">${leaderPicks.slice(0, 12).map((v) => card(v)).join('')}</div></section>`;
     }
-    html += `<section class="section"><div class="section-head"><h2>${sort === 'new' ? 'Newest' : 'Most viewed'} across Frontier Concepts</h2>
-      <div class="sort"><a class="chip small ${sort === 'views' ? 'active' : ''}" href="#/?sort=views">Most viewed</a><a class="chip small ${sort === 'new' ? 'active' : ''}" href="#/?sort=new">Newest</a>${viewToggle()}</div></div>
+    html += `<section class="section"><div class="section-head"><h2>${sort === 'new' ? 'Newest' : sort === 'views' ? 'Most viewed' : 'Best first'} across Frontier Concepts</h2>
+      <div class="sort">${SORT_CHIPS(sort, (k) => '#/?sort=' + k)}${viewToggle()}</div></div>
       ${renderVideos(all.slice(0, page), '')}
       ${page < all.length ? `<div class="more"><a class="pill-btn" href="#/?sort=${sort}&n=${page + 24}">Show more</a></div>` : ''}</section>`;
     for (const d of DATA.directions) {
@@ -215,23 +221,26 @@
   function viewPlaylist(slug, params) {
     const d = dirOf(slug);
     if (!d) return `<div class="empty"><h2>Unknown playlist</h2></div>`;
-    const sort = params.get('sort') || 'views';
+    const sort = params.get('sort') || 'best';
     const q = (params.get('prov') || '').toLowerCase();
     const src = params.get('src') || '';
     const field = params.get('field') || '';
+    const kind = params.get('kind') || '';
     const special = SPECIAL.has(slug);
-    let vids = videosIn(slug).sort(sort === 'new' ? byDate : byViews);
+    let vids = videosIn(slug).sort(bySort(sort));
+    if (kind) vids = vids.filter((v) => v.kind === kind);
     if (q) vids = vids.filter((v) => v.providers.some((p) => p.toLowerCase() === q));
     if (src === 'hn') vids = vids.filter((v) => v.hn).sort((a, b) => sort === 'new' ? byDate(a, b) : (b.hn.mentions - a.hn.mentions || b.views - a.views));
     if (src === 'providers') vids = vids.filter((v) => v.sources && v.sources.includes('providers'));
     if (src === 'leaders') vids = vids.filter((v) => v.leader);
     if (field) vids = vids.filter((v) => (v.fields || v.directions).includes(field));
-    if (special && sort === 'views' && slug === 'theory') vids.sort((a, b) => ((a.curated || {}).priority || 9) - ((b.curated || {}).priority || 9) || b.views - a.views);
+    if (special && sort !== 'new' && slug === 'theory') vids.sort((a, b) => ((a.curated || {}).priority || 9) - ((b.curated || {}).priority || 9) || b.views - a.views);
     const fieldCount = {};
     if (special) for (const v of videosIn(slug)) for (const f of (v.fields || v.directions)) if (f !== slug && dirOf(f)) fieldCount[f] = (fieldCount[f] || 0) + 1;
     const hnCount = videosIn(slug).filter((v) => v.hn).length;
     const leaderCount = videosIn(slug).filter((v) => v.leader).length;
     const qs = (extra) => `#/p/${slug}?sort=${sort}${q ? '&prov=' + encodeURIComponent(q) : ''}${src ? '&src=' + src : ''}${extra || ''}`;
+    const kindCount = {}; for (const v of videosIn(slug)) if (v.kind) kindCount[v.kind] = (kindCount[v.kind] || 0) + 1;
     const provCount = {};
     for (const v of videosIn(slug)) for (const p of v.providers) provCount[p] = (provCount[p] || 0) + 1;
     const provs = Object.entries(provCount).sort((a, b) => b[1] - a[1]).slice(0, 18);
@@ -247,8 +256,9 @@
             ${first ? `<a class="pill-btn primary" href="#/w/${first.id}?p=${slug}">${svg('M8 5v14l11-7z', 18)} Play all</a>` : ''}
             <a class="pill-btn" href="#/w/${(shuffle(vids)[0] || {}).id}?p=${slug}&shuffle=1">${svg('M10.6 9.2L5.4 4H2v2h2.6l4.6 4.6 1.4-1.4zM14.5 4l2.1 2.1L4 18.7l1.4 1.4L18 7.5l2 2V4h-5.5zm0 16H20v-5.5l-2.1 2.1-3.3-3.3-1.4 1.4 3.3 3.3L14.5 20z', 18)} Shuffle</a>
             <a class="pill-btn" href="#/tv?p=${slug}">${svg(ICON_TV, 18)} Watch in TV mode</a>
-            <div class="sort"><a class="chip small ${sort === 'views' ? 'active' : ''}" href="#/p/${slug}?sort=views${q ? '&prov=' + encodeURIComponent(q) : ''}">Most viewed</a><a class="chip small ${sort === 'new' ? 'active' : ''}" href="#/p/${slug}?sort=new${q ? '&prov=' + encodeURIComponent(q) : ''}">Newest</a>${viewToggle()}</div>
+            <div class="sort">${SORT_CHIPS(sort, (k) => `#/p/${slug}?sort=${k}${q ? '&prov=' + encodeURIComponent(q) : ''}${src ? '&src=' + src : ''}${kind ? '&kind=' + kind : ''}`)}${viewToggle()}</div>
           </div>
+          ${KINDS.some((k) => kindCount[k]) ? `<div class="kind-strip"><span class="tabs-label">Kind</span><a class="chip small ${!kind ? 'active' : ''}" href="#/p/${slug}?sort=${sort}${src ? '&src=' + src : ''}">All</a>${KINDS.filter((k) => kindCount[k]).map((k) => `<a class="chip small ${kind === k ? 'active' : ''}" href="#/p/${slug}?sort=${sort}&kind=${k}${src ? '&src=' + src : ''}">${k === 'Documentary' ? 'Documentaries' : k + 's'} <span>${kindCount[k]}</span></a>`).join('')}</div>` : ''}
           <div class="providers-strip collapsed">
             ${special ? `<a class="chip small ${!field ? 'active' : ''}" href="#/p/${slug}?sort=${sort}">All fields</a>${DATA.directions.filter((x) => fieldCount[x.slug]).map((x) => `<a class="chip small ${field === x.slug ? 'active' : ''}" href="#/p/${slug}?sort=${sort}&field=${x.slug}" style="color:${dirColor(x.slug)}">${esc(x.label)} <span>${fieldCount[x.slug]}</span></a>`).join('')}<span style="flex-basis:100%"></span>` : `<a class="chip small ${!src ? 'active' : ''}" href="#/p/${slug}?sort=${sort}">All sources</a>`}
             ${special ? '' : `<a class="chip small ${src === 'providers' ? 'active' : ''}" href="#/p/${slug}?sort=${sort}&src=providers">From organizations</a>

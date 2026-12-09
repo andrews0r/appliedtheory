@@ -28,7 +28,7 @@
   const fieldLabel = (slug) => (field(slug) || {}).label || slug;
 
   // ------------------------------------------------------------------ state
-  const KEYS = ['f', 'fmt', 'cost', 'mode', 'q', 'sort', 'dir', 'view', 'cat', 'src'];
+  const KEYS = ['f', 'fmt', 'cost', 'mode', 'q', 'sort', 'dir', 'view', 'cat', 'src', 'lv'];
   function state() {
     const p = new URLSearchParams(location.hash.replace(/^#/, ''));
     const s = {}; for (const k of KEYS) s[k] = p.get(k) || '';
@@ -84,7 +84,8 @@
     if (s.fmt) items = items.filter((i) => (i.fmts || [i.fmt]).includes(s.fmt));
     if (s.cost) items = items.filter((i) => i.cost === s.cost);
     if (s.mode) items = items.filter((i) => i.mode === s.mode);
-    if (s.q) { const terms = s.q.toLowerCase().split(/\s+/); items = items.filter((i) => { const hay = (i.name + ' ' + i.provider + ' ' + i.note + ' ' + i.fmt + ' ' + fieldLabel(i.field)).toLowerCase(); return terms.every((t) => hay.includes(t)); }); }
+    if (s.lv) items = items.filter((i) => (i.level || '').toLowerCase().includes(s.lv));
+    if (s.q) { const terms = s.q.toLowerCase().split(/\s+/); items = items.filter((i) => { const hay = (i.name + ' ' + i.provider + ' ' + i.note + ' ' + i.fmt + ' ' + (i.topic || '') + ' ' + (i.level || '') + ' ' + fieldLabel(i.field)).toLowerCase(); return terms.every((t) => hay.includes(t)); }); }
     const cmp = {
       rank: (a, b) => a.rank - b.rank || b.sources - a.sources,
       name: (a, b) => a.name.localeCompare(b.name),
@@ -100,7 +101,8 @@
 
     const base = ITEMS.filter((i) => s.f === 'all' || (i.fields || [i.field]).includes(s.f));
     const modeCount = {}; for (const i of base) if (i.mode) modeCount[i.mode] = (modeCount[i.mode] || 0) + 1;
-    const filtered = !!(s.fmt || s.cost || s.mode || s.q || s.f !== 'all');
+    const lvCount = {}; for (const i of base) for (const x of ['beginner', 'intermediate', 'advanced']) if ((i.level || '').toLowerCase().includes(x)) lvCount[x] = (lvCount[x] || 0) + 1;
+    const filtered = !!(s.fmt || s.cost || s.mode || s.lv || s.q || s.f !== 'all');
     const MODE_TITLE = { text: 'Stated in the source notes', page: "Read from the program's own page", domain: 'Hosted on an online platform', format: 'Derived from the format; not verified', guess: 'Assumed from what most entries of this format turned out to be; not verified' };
 
     const rows = items.slice(0, s.n).map((i) => `<tr>
@@ -108,14 +110,15 @@
         <td class="mono-cell" title="${esc(i.provider)}">${esc(i.provider)}</td>
         <td>${(i.fmts || [i.fmt]).map((x) => tag(x, link({ fmt: x, n: 0 }))).join('')}${(i.kinds || []).filter((k) => !(i.fmts || [i.fmt]).includes(k)).length ? `<span class="kind">${esc((i.kinds || []).filter((k) => !(i.fmts || [i.fmt]).includes(k)).join(', '))}</span>` : ''}</td>
         <td class="mono-cell mode ${i.mode_src === 'format' || i.mode_src === 'guess' ? 'derived' : ''}" title="${MODE_TITLE[i.mode_src] || ''}">${esc(i.mode || '')}</td>
-        <td class="note wide" title="${esc(i.note)}">${esc(i.note)}</td>
+        <td class="note wide" title="${esc(i.note)}">${i.topic ? `<span class="tag topic">${esc(i.topic)}</span> ` : ''}${esc(i.note)}</td>
       </tr>`).join('');
 
     return `
       <div class="filters">
         <div class="filter-row"><span class="filter-label">Mode</span>${['online', 'in person', 'hybrid'].filter((x) => modeCount[x]).map((x) => chip(x, link({ mode: s.mode === x ? '' : x, n: 0 }), s.mode === x, modeCount[x])).join('')}</div>
+        ${['beginner', 'intermediate', 'advanced'].some((x) => lvCount[x]) ? `<div class="filter-row"><span class="filter-label">Level</span>${['beginner', 'intermediate', 'advanced'].filter((x) => lvCount[x]).map((x) => chip(x, link({ lv: s.lv === x ? '' : x, n: 0 }), s.lv === x, lvCount[x])).join('')}</div>` : ''}
         <div class="filter-row">
-          <span class="filter-meta">${filtered ? `<a href="${link({ f: 'all', fmt: '', cost: '', mode: '', q: '', n: 0 })}">Clear all</a> · ` : ''}${s.sort ? `<a href="${link({ sort: '', dir: '', n: 0 })}">Reset sort</a> · ` : ''}${Math.min(items.length, s.n)} of ${items.length} shown</span>
+          <span class="filter-meta">${filtered ? `<a href="${link({ f: 'all', fmt: '', cost: '', mode: '', lv: '', q: '', n: 0 })}">Clear all</a> · ` : ''}${s.sort ? `<a href="${link({ sort: '', dir: '', n: 0 })}">Reset sort</a> · ` : ''}${Math.min(items.length, s.n)} of ${items.length} shown</span>
         </div>
       </div>
       <div class="table-wrap"><table class="table">
@@ -131,7 +134,7 @@
     if (s.f !== 'all') items = items.filter((i) => i.fields.includes(s.f));
     if (s.fmt) items = items.filter((i) => i.kinds.includes(s.fmt));
     if (s.src) items = items.filter((i) => i.source === s.src);
-    if (s.q) { const terms = s.q.toLowerCase().split(/\s+/); items = items.filter((i) => { const hay = [i.name, i.role, i.org, i.by, i.authors, i.year, i.kind, i.note, i.domain, fieldLabel(i.field)].join(' ').toLowerCase(); return terms.every((t) => hay.includes(t)); }); }
+    if (s.q) { const terms = s.q.toLowerCase().split(/\s+/); items = items.filter((i) => { const hay = [i.name, i.role, i.org, i.by, i.authors, i.year, i.kind, i.note, i.domain, i.topic, i.level, fieldLabel(i.field)].join(' ').toLowerCase(); return terms.every((t) => hay.includes(t)); }); }
     const byRank = (a, b) => fieldOrder(a.field) - fieldOrder(b.field) || a.rank - b.rank;
     const hnCell = (i) => i.hn_points ? `<a href="https://news.ycombinator.com/item?id=${esc(i.hn_id)}" target="_blank" rel="noopener" title="${i.hn_comments} comments on Hacker News">${i.hn_points.toLocaleString()}</a>` : '';
     const cmp = {
@@ -157,7 +160,7 @@
       rows = items.slice(0, s.n).map((i) => `<tr>
         <td class="name">${logo(i, i.name).replace('class="logo sm', 'class="logo sm round')}${ext(i.url, i.name)}</td>
         <td class="note" title="${esc(i.role)}${i.org ? ' · ' + esc(i.org) : ''}">${esc(i.role)}${i.org ? ` <span class="muted">· ${esc(i.org)}</span>` : ''}</td>
-        <td class="note wide" title="${esc(i.note)}">${esc(i.note)}</td>
+        <td class="note wide" title="${esc(i.note)}">${i.topic ? `<span class="tag topic">${esc(i.topic)}</span> ` : ''}${esc(i.note)}</td>
         <td class="mono-cell">${follow(i)}</td>
       </tr>`).join('');
     } else if (SECTION === 'explainers') {
@@ -165,7 +168,7 @@
       rows = items.slice(0, s.n).map((i) => `<tr>
         <td class="name">${logo(i, i.name)}${ext(i.url, i.name)}</td>
         <td class="mono-cell" title="${esc(i.by)}">${esc(i.by)}</td>
-        <td class="note wide" title="${esc(i.note)}">${esc(i.note)}</td>
+        <td class="note wide" title="${esc(i.note)}">${i.topic ? `<span class="tag topic">${esc(i.topic)}</span> ` : ''}${esc(i.note)}</td>
       </tr>`).join('');
     } else {
       head = `${th('Title', 'name', s, 'name')}${th('Authors', 'authors', s)}${th('Year', 'year', s, 'num')}<th>About</th>${th('HN', 'hn', s, 'num')}`;
@@ -173,7 +176,7 @@
         <td class="name">${ext(i.url, i.name)}</td>
         <td class="mono-cell">${esc(i.authors)}</td>
         <td class="mono-cell num">${i.year}</td>
-        <td class="note wide" title="${esc(i.note)}">${esc(i.note)}</td>
+        <td class="note wide" title="${esc(i.note)}">${i.topic ? `<span class="tag topic">${esc(i.topic)}</span> ` : ''}${esc(i.note)}</td>
         <td class="mono-cell num" data-l="HN">${hnCell(i)}</td>
       </tr>`).join('');
     }

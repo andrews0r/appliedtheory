@@ -28,6 +28,7 @@ BASE = "https://frontierconcepts.org"
 import sys as _sys
 _sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from fields import FIELDS, MERGE, field_of, merge_fields  # noqa: E402
+import enrich  # noqa: E402
 
 LABEL = {s: l for s, _, l in FIELDS}
 PEOPLE_KINDS = ["Researcher", "Builder", "Writer"]
@@ -188,6 +189,13 @@ def page(section: str, items: list[dict], description: str) -> str:
 
 def main():
     P, R, X = people(), research(), explainers()
+    for p in P:
+        enrich.apply(p, "person", p["name"], " · ".join([x for x in [p.get("role", ""), p.get("org", "")] if x]))
+        p.pop("q", None); p.pop("level", None); p.pop("level_src", None)
+    for r in R:
+        enrich.apply(r, "research", r["name"], r.get("authors", ""))
+    for x in X:
+        enrich.apply(x, "explainer", x["name"], x.get("by", ""))
     lib = {"fields": [{"slug": s, "name": n, "label": l} for s, n, l in FIELDS], "kinds": {"people": PEOPLE_KINDS, "research": RESEARCH_KINDS, "explainers": EXPLAINER_KINDS},
            "sectionFields": {"explainers": [{"slug": s, "name": n, "label": l} for s, n, l in EXPLAINER_FIELDS]}, "merge": MERGE,
            "sources": {"editorial": "Editorial picks", "hn": "Hacker News"}, "people": P, "research": R, "explainers": X}

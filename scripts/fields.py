@@ -50,9 +50,23 @@ def drop_excluded_videos(data: dict) -> dict:
     return out
 
 
+def enrich_videos(data: dict) -> dict:
+    """Videos with the Jev fields from data/enrich.csv: kind, level, topic, q (teaching quality 0-4)."""
+    try:
+        import enrich
+    except ImportError:
+        return data
+    for v in data["videos"]:
+        f = enrich.fields_of(enrich.get("video", v.get("title", ""), v.get("channel", "")), "video")
+        for k in ("kind", "level", "topic", "q"):
+            if k in f:
+                v[k] = f[k]
+    return data
+
+
 def merge_videos(data: dict) -> dict:
     """A copy of videos.json with tracks folded into their fields: directions and per-video lists."""
-    data = drop_excluded_videos(data)
+    data = enrich_videos(drop_excluded_videos(data))
     out = dict(data)
     dirs = []
     for d in data["directions"]:

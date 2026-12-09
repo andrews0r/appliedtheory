@@ -20,6 +20,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 sys.path.insert(0, str(ROOT / "scripts"))
 import build_guides as bg  # noqa: E402
+import enrich  # noqa: E402
 from fields import FIELD_BY_SLUG, TRACKS, merge_videos  # noqa: E402
 
 TYPE_LABEL = {"video": "Video", "course": "Course", "program": "Program", "research": "Research", "explainer": "Explainer", "person": "Person"}
@@ -140,7 +141,7 @@ def collect() -> dict:
     fields = [{"slug": s, "label": f["label"], "name": f["name"]} for s, f in FIELD_BY_SLUG.items()]
     seen = set()
     for it in items:  # stable id: type, name, by; a suffix only where two rows collide
-        base = it["t"][0] + ":" + slug(it["n"]) + ":" + slug(it["by"])[:24]
+        base = enrich.key(it["t"], it["n"], it["by"])
         k, n = base, 2
         while k in seen:
             k, n = f"{base}-{n}", n + 1

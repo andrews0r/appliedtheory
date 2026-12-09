@@ -112,7 +112,6 @@
   function sidebar() {
     var all = count('', function () { return true; });
     var h = '<a class="row all' + (!S.t && !S.f && !S.k && !S.lv && !S.m && !S.tp && !S.pr ? ' active' : '') + '" href="' + link({ t: '', f: '', k: '', lv: '', m: '', tp: '', pr: '', n: 100, view: '' }) + '"><span>Everything</span><span class="n">' + fmt(all) + '</span></a>';
-    h += compileCard();
     h += facet('Type', 't', TYPES.map(function (t) { return { v: t, l: TYPE_P[t], n: count('t', function (i) { return i.t === t; }) }; }));
     h += facet('Field', 'f', D.fields.map(function (f) { return { v: f.slug, l: f.label === f.name ? f.name : f.label + ' · ' + f.name, n: count('f', function (i) { return i.f.indexOf(f.slug) >= 0; }) }; }));
     var kinds = {}; ITEMS.forEach(function (i) { if (pass(i, 'k') && i.k) kinds[i.k] = 1; });
@@ -124,6 +123,7 @@
     h += facet('Level', 'lv', LV.map(function (l) { return { v: l, l: l[0].toUpperCase() + l.slice(1), n: count('lv', function (i) { return i.lg.indexOf(l) >= 0; }) }; }));
     h += facet('Mode', 'm', ['online', 'in person', 'hybrid'].map(function (m) { return { v: m, l: m[0].toUpperCase() + m.slice(1), n: count('m', function (i) { return i.m === m; }) }; }));
     if (ITEMS.some(function (i) { return i.pr != null; })) h += facet('Source', 'pr', [{ v: 'primary', l: 'Primary sources', n: count('pr', function (i) { return (i.pr || 0) >= 0.7; }) }, { v: 'secondary', l: 'Secondary', n: count('pr', function (i) { return i.pr != null && i.pr < 0.7; }) }]);
+    h += compileCard();
     $('#side').innerHTML = h;
   }
 

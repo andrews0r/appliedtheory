@@ -29,6 +29,7 @@ BASE = "https://frontierconcepts.org"
 import sys as _sys
 _sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from fields import FIELDS as _FIELDS, MERGE, field_of  # noqa: E402
+import enrich  # noqa: E402
 
 # CSV direction names -> track slugs (the nine original fields); tracks fold into fields via the taxonomy.
 TRACK_SLUG = {"Artificial intelligence": "ai", "Robotics": "robotics", "Quantum computing": "quantum", "Space exploration": "space",
@@ -544,6 +545,9 @@ def main():
             it["url"] = u
         if not it.get("url"):
             it["score"] = -100.0  # nothing to open: sorts below every linked entry in the default order
+        enrich.apply(it, "course" if it.get("section") == "courses" else "program", it["name"], it.get("provider") or "")
+        if it.get("section") != "courses":
+            it.pop("q", None)  # a programme is not graded on teaching
     # Majority mode per format among entries whose own page or notes settled it; then re-tag the rest as a guess.
     votes: dict[str, Counter] = {}
     for i in items:

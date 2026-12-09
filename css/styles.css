@@ -411,6 +411,7 @@ body.tv-on .footer, body.tv-on .tabs { display: none; }
 .table td.note.wide { max-width: 560px; white-space: normal; line-height: 1.35; }
 .table td.empty-row { color: var(--ink-3); padding: 24px 0; white-space: normal; }
 .table .tag { font-size: 10.5px; }
+.table .tag.topic { color: var(--ink-2); border-color: var(--line); margin-right: 2px; }
 .table .tag + .tag { margin-left: 2px; }
 .table td .tag { white-space: nowrap; }
 .table td:nth-child(2), .table td:nth-child(3) { white-space: normal; max-width: 260px; }
@@ -631,3 +632,4 @@ body.fm-open.fm-lock { position: fixed; left: 0; right: 0; width: 100%; } /* iOS
 .page .about-doc p { font-size: 14px; line-height: 1.6; color: var(--ink-2); max-width: 72ch; margin: 0 0 12px; }
 .page .about-doc p a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
 .page .about-doc .about-faq details p, .page .about-doc .about-faq details li { font-size: 12.5px; line-height: 1.55; }
+.kind-strip { display: flex; flex-wrap: wrap; align-items: center; gap: 2px; margin: 8px 0 2px; }
