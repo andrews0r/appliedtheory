@@ -31,7 +31,9 @@
   TYPES.forEach(function (t) {
     var xs = ITEMS.filter(function (i) { return i.t === t; });
     xs.sort(function (a, b) {
-      if (t === 'video' || t === 'course' || t === 'program') return (b.s - a.s) || ((a.r || 999) - (b.r || 999));
+      // rank blends the type's own signal with the teaching-quality score from the enrichment pass, where there is one
+      if (t === 'video') return ((Math.log10(b.s + 1) + 1.2 * (b.qs || 0)) - (Math.log10(a.s + 1) + 1.2 * (a.qs || 0)));
+      if (t === 'course' || t === 'program') return ((b.s + 3 * (b.qs || 0)) - (a.s + 3 * (a.qs || 0))) || ((a.r || 999) - (b.r || 999));
       if (t === 'research') return ((a.r || 999) - (b.r || 999)) || (b.s - a.s);
       return (a.r || 999) - (b.r || 999);
     });
@@ -40,7 +42,7 @@
 
   // ------------------------------------------------------------------ state
   function parse() {
-    var s = { q: '', t: '', f: '', k: '', lv: '', m: '', sort: 'relevant', n: 100, view: '', track: '', level: 'beginner', hours: 6, style: 'balanced' };
+    var s = { q: '', t: '', f: '', k: '', lv: '', m: '', tp: '', pr: '', sort: 'relevant', n: 100, view: '', track: '', level: 'beginner', hours: 6, style: 'balanced' };
     (location.hash || '').replace(/^#/, '').split('&').forEach(function (kv) {
       if (!kv) return; var p = kv.split('='), key = decodeURIComponent(p[0]), val = decodeURIComponent((p[1] || '').replace(/\+/g, ' '));
       if (key in s) s[key] = (key === 'n' || key === 'hours') ? +val || s[key] : val;
@@ -49,7 +51,7 @@
   }
   function link(ch) {
     var s = Object.assign({}, S, ch), parts = [];
-    ['q', 't', 'f', 'k', 'lv', 'm'].forEach(function (k) { if (s[k]) parts.push(k + '=' + encodeURIComponent(s[k])); });
+    ['q', 't', 'f', 'k', 'lv', 'm', 'tp', 'pr'].forEach(function (k) { if (s[k]) parts.push(k + '=' + encodeURIComponent(s[k])); });
     if (s.sort !== 'relevant') parts.push('sort=' + s.sort);
     if (s.n !== 100) parts.push('n=' + s.n);
     if (s.view) parts.push('view=' + s.view);
@@ -66,6 +68,8 @@
     if (skip !== 'k' && S.k && it.k !== S.k) return false;
     if (skip !== 'lv' && S.lv && it.lg.indexOf(S.lv) < 0) return false;
     if (skip !== 'm' && S.m && it.m !== S.m) return false;
+    if (skip !== 'tp' && S.tp && it.tp !== S.tp) return false;
+    if (skip !== 'pr' && S.pr && (S.pr === 'primary' ? !((it.pr || 0) >= 0.7) : (it.pr || 0) >= 0.7)) return false;
     return true;
   }
   function matchScore(it, ts) {
@@ -107,15 +111,19 @@
   }
   function sidebar() {
     var all = count('', function () { return true; });
-    var h = '<a class="row all' + (!S.t && !S.f && !S.k && !S.lv && !S.m ? ' active' : '') + '" href="' + link({ t: '', f: '', k: '', lv: '', m: '', n: 100, view: '' }) + '"><span>Everything</span><span class="n">' + fmt(all) + '</span></a>';
+    var h = '<a class="row all' + (!S.t && !S.f && !S.k && !S.lv && !S.m && !S.tp && !S.pr ? ' active' : '') + '" href="' + link({ t: '', f: '', k: '', lv: '', m: '', tp: '', pr: '', n: 100, view: '' }) + '"><span>Everything</span><span class="n">' + fmt(all) + '</span></a>';
     h += compileCard();
     h += facet('Type', 't', TYPES.map(function (t) { return { v: t, l: TYPE_P[t], n: count('t', function (i) { return i.t === t; }) }; }));
     h += facet('Field', 'f', D.fields.map(function (f) { return { v: f.slug, l: f.label === f.name ? f.name : f.label + ' · ' + f.name, n: count('f', function (i) { return i.f.indexOf(f.slug) >= 0; }) }; }));
     var kinds = {}; ITEMS.forEach(function (i) { if (pass(i, 'k') && i.k) kinds[i.k] = 1; });
     var ks = Object.keys(kinds).map(function (k) { return { v: k, l: k, n: count('k', function (i) { return i.k === k; }) }; }).filter(function (r) { return r.n; }).sort(function (a, b) { return b.n - a.n; });
     if (ks.length) h += facet('Kind', 'k', ks.slice(0, 14));
+    var tps = {}; ITEMS.forEach(function (i) { if (pass(i, 'tp') && i.tp) tps[i.tp] = 1; });
+    var tl = Object.keys(tps).map(function (k) { return { v: k, l: k, n: count('tp', function (i) { return i.tp === k; }) }; }).filter(function (r) { return r.n; }).sort(function (a, b) { return b.n - a.n; });
+    if (tl.length) h += facet('Topic', 'tp', tl.slice(0, 16));
     h += facet('Level', 'lv', LV.map(function (l) { return { v: l, l: l[0].toUpperCase() + l.slice(1), n: count('lv', function (i) { return i.lg.indexOf(l) >= 0; }) }; }));
     h += facet('Mode', 'm', ['online', 'in person', 'hybrid'].map(function (m) { return { v: m, l: m[0].toUpperCase() + m.slice(1), n: count('m', function (i) { return i.m === m; }) }; }));
+    if (ITEMS.some(function (i) { return i.pr != null; })) h += facet('Source', 'pr', [{ v: 'primary', l: 'Primary sources', n: count('pr', function (i) { return (i.pr || 0) >= 0.7; }) }, { v: 'secondary', l: 'Secondary', n: count('pr', function (i) { return i.pr != null && i.pr < 0.7; }) }]);
     $('#side').innerHTML = h;
   }
 
@@ -194,7 +202,7 @@
     return '<tr><td class="name"><div class="ent">' + pic(it) + '<div><div class="ttl">' + a + '<span class="tp">' + esc(D.types[it.t]) + '</span></div>' + (it.d ? '<div class="sub" title="' + esc(it.d) + '">' + esc(it.d) + '</div>' : '') + '</div></div></td>' +
       '<td class="f">' + it.f.map(function (f) { return '<a href="' + link({ f: f, n: 100 }) + '">' + esc(FIELD[f] ? FIELD[f].label : f) + '</a>'; }).join(', ') + '</td>' +
       '<td class="by" title="' + esc(it.by) + '">' + esc(it.by) + '</td>' +
-      '<td class="kind">' + (it.k ? '<a class="tag" href="' + link({ k: it.k, n: 100 }) + '">' + esc(it.k) + '</a>' : '') + (it.kk && it.kk !== it.k ? ' <span class="muted">' + esc(it.kk) + '</span>' : '') + '</td>' +
+      '<td class="kind">' + (it.k ? '<a class="tag" href="' + link({ k: it.k, n: 100 }) + '">' + esc(it.k) + '</a>' : '') + (it.tp ? ' <a class="tag topic" href="' + link({ tp: it.tp, n: 100 }) + '" title="Topic">' + esc(it.tp) + '</a>' : (it.kk && it.kk !== it.k ? ' <span class="muted">' + esc(it.kk) + '</span>' : '')) + '</td>' +
       '<td class="mono-cell">' + esc(when) + '</td>' +
       '<td class="sig">' + sig + '</td></tr>';
   }
@@ -208,7 +216,7 @@
   }
   function activeChips() {
     var xs = [];
-    if (S.t) xs.push(['t', TYPE_P[S.t]]); if (S.f) xs.push(['f', FIELD[S.f].label]); if (S.k) xs.push(['k', S.k]); if (S.lv) xs.push(['lv', S.lv]); if (S.m) xs.push(['m', S.m]);
+    if (S.t) xs.push(['t', TYPE_P[S.t]]); if (S.f) xs.push(['f', FIELD[S.f].label]); if (S.k) xs.push(['k', S.k]); if (S.tp) xs.push(['tp', S.tp]); if (S.lv) xs.push(['lv', S.lv]); if (S.m) xs.push(['m', S.m]); if (S.pr) xs.push(['pr', S.pr]);
     return xs.map(function (x) { var o = { n: 100 }; o[x[0]] = ''; return '<a class="chip small" href="' + link(o) + '" title="Remove">' + esc(x[1]) + ' ×</a>'; }).join('');
   }
   function main() {

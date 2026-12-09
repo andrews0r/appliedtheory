@@ -102,6 +102,7 @@ body.v5 { min-height: 100vh; display: flex; flex-direction: column; }
 .v5-main .table td.sig { text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; padding-right: 6px; white-space: nowrap; }
 .v5-main .table td.sig .soft { font-weight: 400; color: var(--ink-3); }
 .v5-main .table td.kind .tag { font-size: 10.5px; }
+.v5-main .table td.kind .tag.topic { color: var(--ink-2); border-color: var(--line); }
 .v5-main .table td.f a { color: var(--ink-2); }
 .v5-main .table td.f a:hover { color: var(--ink); }
 .v5-main .more { margin-top: 22px; }

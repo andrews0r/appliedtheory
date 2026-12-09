@@ -49,7 +49,12 @@ def flist(x, default):
     return [default] if default in FIELD_BY_SLUG else []
 
 
-def main() -> None:
+def slug(s: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", (s or "").lower()).strip("-")[:80]
+
+
+def collect() -> dict:
+    """Every entry in one shape, plus the curriculum tracks. Shared with scripts/enrich_jev.py."""
     videos = merge_videos(json.loads((DATA / "videos.json").read_text()))
     progs = json.loads((DATA / "programs.json").read_text())
     lib = json.loads((DATA / "library.json").read_text())
@@ -133,6 +138,51 @@ def main() -> None:
             tracks.append(pay)
 
     fields = [{"slug": s, "label": f["label"], "name": f["name"]} for s, f in FIELD_BY_SLUG.items()]
+    seen = set()
+    for it in items:  # stable id: type, name, by; a suffix only where two rows collide
+        base = it["t"][0] + ":" + slug(it["n"]) + ":" + slug(it["by"])[:24]
+        k, n = base, 2
+        while k in seen:
+            k, n = f"{base}-{n}", n + 1
+        seen.add(k)
+        it["id"] = k
+    return {"items": items, "tracks": tracks, "fields": fields}
+
+
+def apply_enrichment(items: list) -> int:
+    """Fold data/enrich.csv (from scripts/enrich_jev.py) into the rows: level where missing, topic, quality, kind."""
+    path = DATA / "enrich.csv"
+    if not path.exists():
+        return 0
+    import csv
+    rows = {r["id"]: r for r in csv.DictReader(path.open())}
+    n = 0
+    for it in items:
+        r = rows.get(it["id"])
+        if not r:
+            continue
+        n += 1
+        if r.get("level") and float(r.get("level_conf") or 0) >= 0.5 and not it.get("lv"):
+            it["lv"] = r["level"].capitalize()
+            it["lvs"] = "jev"
+        if r.get("topic") and r["topic"] != "other" and float(r.get("topic_conf") or 0) >= 0.35:
+            it["tp"] = r["topic"]
+        if r.get("quality"):
+            it["qs"] = round(float(r["quality"]), 2)
+        if r.get("primary"):
+            it["pr"] = round(float(r["primary"]), 2)
+        if r.get("kind") and r["kind"] != "other" and float(r.get("kind_conf") or 0) >= 0.5 and it["t"] == "video":
+            it["src"] = it["k"]  # where the video came from (builders, Hacker News, curated)
+            it["k"] = r["kind"].capitalize()  # what it is (lecture, talk, interview...), which is what a Kind facet should say
+    return n
+
+
+def main() -> None:
+    c = collect()
+    items, tracks, fields = c["items"], c["tracks"], c["fields"]
+    enriched = apply_enrichment(items)
+    for it in items:
+        it.pop("id", None)  # only the enrichment pass needs it; 300 KB saved in the page payload
     counts = {}
     for it in items:
         counts[it["t"]] = counts.get(it["t"], 0) + 1
@@ -144,7 +194,7 @@ def main() -> None:
     per_field = {f["slug"]: sum(1 for it in items if f["slug"] in it["f"]) for f in fields}
     home = {"generated": out["generated"], "total": len(items), "counts": counts, "fields": [dict(f, n=per_field[f["slug"]]) for f in fields], "stats": out["stats"]}
     (DATA / "v5home.js").write_text("window.FC_V5H = " + json.dumps(home, ensure_ascii=False, separators=(",", ":")) + ";\n")
-    print(f"v5: {len(items)} items {counts}, {len(tracks)} tracks, {units} units -> data/v5.js ({(DATA / 'v5.js').stat().st_size // 1024} KB)")
+    print(f"v5: {len(items)} items {counts}, {enriched} enriched, {len(tracks)} tracks, {units} units -> data/v5.js ({(DATA / 'v5.js').stat().st_size // 1024} KB)")
 
 
 if __name__ == "__main__":
