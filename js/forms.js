@@ -11,7 +11,7 @@
   var FORMS = {
     contribute: {
       title: 'Contribute',
-      lede: 'Suggest a link or tell me what to fix. Everything here is curated by hand, and the best entries came from readers.',
+      lede: 'Everything here is curated by hand, and the best entries came from readers. Send a link, or tell me what is wrong.',
       body: function () {
         return '<div class="fm-row"><label>Link<input type="url" name="url" placeholder="https://" autocomplete="off"></label></div>' +
           '<div class="fm-row"><label>Note<textarea name="why" rows="3" placeholder="What it is and where it belongs, or what is wrong and what is right." required></textarea></label></div>' +
@@ -47,7 +47,7 @@
     },
     waitlist: {
       title: 'Opportunities',
-      lede: 'Jobs, paid challenges and model evals from the labs and companies at the frontier, matched to what you have learned here. It is in the works. Leave an email and you will be first to try it.',
+      lede: 'Jobs, paid challenges and model evals from the labs and companies at the frontier. It is in the works. Leave an email and you will be first to try it.',
       body: function () {
         return '<div class="fm-row"><label>Email<input type="email" name="email" autocomplete="email" required></label></div>' +
           '<div class="fm-row"><label>X or LinkedIn<input type="text" name="handle" placeholder="Optional" autocomplete="off"></label></div>' +
