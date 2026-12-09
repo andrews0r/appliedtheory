@@ -8,7 +8,7 @@ Primary sources first: the lecture the lab published, the paper that started the
 
 | Section | Count | What |
 |---|---|---|
-| Videos | 1,981 | Lectures, talks, explainers and interviews. No news or promos. |
+| Videos | 1,354 | Lectures, talks, explainers and interviews. No news or promos. |
 | Programs | 950 courses, 1,276 programs | Merged from four research passes, deduplicated, link-checked; 108 ranked by founder outcomes. |
 | Research | 255 | The papers, textbooks and essays each field is built on, with why each matters. |
 | Explainers | 193 | Interactive explainers, simulations and visualizers. |

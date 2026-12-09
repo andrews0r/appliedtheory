@@ -29,8 +29,30 @@ def merge_fields(slugs) -> list[str]:
     return list(dict.fromkeys(field_of(s) for s in slugs))
 
 
+def excluded_video_ids() -> set:
+    """Video ids listed in data/videos_exclude.csv (id, title, channel, quality, kind, reason): dropped everywhere."""
+    path = pathlib.Path(__file__).resolve().parents[1] / "data" / "videos_exclude.csv"
+    if not path.exists():
+        return set()
+    import csv
+    with path.open() as fh:
+        return {r["id"].strip() for r in csv.DictReader(fh) if r.get("id", "").strip()}
+
+
+def drop_excluded_videos(data: dict) -> dict:
+    """videos.json without the excluded ids, with the direction counts recomputed."""
+    bad = excluded_video_ids()
+    if not bad:
+        return data
+    out = dict(data)
+    out["videos"] = [v for v in data["videos"] if v["id"] not in bad]
+    out["directions"] = [dict(d, count=sum(1 for v in out["videos"] if d["slug"] in v.get("directions", []))) for d in data["directions"]]
+    return out
+
+
 def merge_videos(data: dict) -> dict:
     """A copy of videos.json with tracks folded into their fields: directions and per-video lists."""
+    data = drop_excluded_videos(data)
     out = dict(data)
     dirs = []
     for d in data["directions"]:

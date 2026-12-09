@@ -1329,6 +1329,15 @@ def main():
         }
 
     DATA.mkdir(exist_ok=True)
+    try:
+        from fields import excluded_video_ids
+        _bad = excluded_video_ids()
+        _before = len(videos)
+        videos = [v for v in videos if v["id"] not in _bad]
+        if _before - len(videos):
+            log(f"dropped {_before - len(videos)} videos listed in data/videos_exclude.csv")
+    except Exception as e:  # noqa: BLE001
+        log(f"video exclude list not applied: {e}")
     out = {
         "generated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "source": args.csv.name,

@@ -25,6 +25,7 @@ Every list is a CSV under `data/`, and a build script turns it into pages. Edit 
 | Add a person | `data/people.csv` | `python3 scripts/build_library.py`, then `scripts/fetch_avatars.py` if you want a picture |
 | Add an interactive explainer | `data/explainers.csv` | `python3 scripts/build_library.py` |
 | Add a video | `data/manual_adds.txt` (URL, playlist slug, optional label) | `python3 scripts/fetch_videos.py` (needs a YouTube API key) |
+| Remove a video that does not teach | `data/videos_exclude.csv` (id, title, channel, quality, kind, reason) | `python3 scripts/build_pages.py` |
 | Change a curriculum | `data/units.csv`, `data/curriculum.csv`, `data/tasks.csv` | `python3 scripts/build_pages.py` |
 | Change the taxonomy | `data/taxonomy.json` | all three builders |
 
