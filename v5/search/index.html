@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search · Frontier Concepts</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#e9e9e7">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/styles.css">
+<link rel="stylesheet" href="/v5/v5.css">
+<script>try { var t = localStorage.getItem('fa-theme'); t = t && t.replace(/"/g, ''); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}</script>
+</head>
+<body class="v5">
+<a class="skip" href="#results">Skip to results</a>
+<header class="v5-top">
+  <a class="brand" href="/v5/">frontier <em>concepts.</em></a>
+  <nav class="v5-nav" aria-label="Sections">
+    <a class="active" href="/v5/search/">Search <small id="nav-n"></small></a>
+    <a href="/v5/search/#f=ai&view=compile">Compile</a>
+    <a href="/about/">About</a>
+  </nav>
+  <div class="right">
+    <a class="hdr-contribute" href="#" data-modal="contribute">Contribute</a>
+    <button class="icon-btn" id="theme-btn" aria-label="Toggle dark mode" title="Toggle dark mode">
+      <svg class="ico-sun" viewBox="0 0 24 24" width="22" height="22"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0-5h0a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0V3a1 1 0 0 1 1-1zm0 18a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0v-2a1 1 0 0 1 1-1zM2 12a1 1 0 0 1 1-1h2a1 1 0 1 1 0 2H3a1 1 0 0 1-1-1zm17-1h2a1 1 0 1 1 0 2h-2a1 1 0 1 1 0-2zM4.9 4.9a1 1 0 0 1 1.4 0l1.4 1.4a1 1 0 0 1-1.4 1.4L4.9 6.3a1 1 0 0 1 0-1.4zm11.4 11.4a1 1 0 0 1 1.4 0l1.4 1.4a1 1 0 0 1-1.4 1.4l-1.4-1.4a1 1 0 0 1 0-1.4zM4.9 19.1l1.4-1.4a1 1 0 0 1 1.4 1.4l-1.4 1.4a1 1 0 0 1-1.4-1.4zm11.4-11.4l1.4-1.4a1 1 0 1 1 1.4 1.4l-1.4 1.4a1 1 0 0 1-1.4-1.4z" fill="currentColor"/></svg>
+      <svg class="ico-moon" viewBox="0 0 24 24" width="22" height="22"><path d="M12 3a9 9 0 1 0 9 9c0-.5 0-.9-.1-1.3A5.5 5.5 0 0 1 13.3 3.1C12.9 3 12.5 3 12 3z" fill="currentColor"/></svg>
+    </button>
+  </div>
+</header>
+<div class="v5-wrap">
+  <aside class="v5-side" id="side" aria-label="Filters"></aside>
+  <main class="v5-main">
+    <div class="v5-head">
+      <h1 id="h1">Search</h1>
+      <p class="meta" id="meta"></p>
+    </div>
+    <form class="v5-search" id="qf" role="search">
+      <label for="q">Search</label>
+      <input id="q" type="search" placeholder="Search 4,965 entries: try transformer, quantum error correction, fellowship, Karpathy" autocomplete="off" spellcheck="false">
+      <a class="clear" id="clear" href="#" hidden>Clear</a>
+    </form>
+    <div class="tiles" id="tiles"></div>
+    <div class="v5-bar">
+      <button class="fbtn" id="fbtn" type="button">Filters</button>
+      <span class="count" id="count"></span>
+      <span class="active-f" id="active"></span>
+      <span class="sort" id="sort"></span>
+    </div>
+    <div id="results"></div>
+  </main>
+</div>
+<footer class="v5-foot">
+  <span>/v5 prototype · one search over every catalogue</span>
+  <span><a href="/">Current site</a> · <a href="/about/">About</a> · <a href="https://x.com/andrewsor_" target="_blank" rel="noopener">Created by @andrewsor_</a></span>
+</footer>
+<script src="/data/v5.js"></script>
+<script src="/v5/app.js"></script>
+<script src="/js/forms.js"></script>
+<script>document.getElementById('nav-n').textContent = (window.FC_V5 && window.FC_V5.items.length || 0).toLocaleString('en-US');</script>
+</body>
+</html>
