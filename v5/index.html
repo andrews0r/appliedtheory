@@ -15,68 +15,53 @@
 <header class="v5-top">
   <a class="brand" href="/v5/">frontier <em>concepts.</em></a>
   <nav class="v5-nav" aria-label="Sections">
+    <a class="active" href="/v5/">Plan</a>
     <a href="/v5/search/">Search <small id="nav-n"></small></a>
-    <a href="/v5/search/#f=ai&view=compile">Compile</a>
     <a href="/about/">About</a>
   </nav>
   <div class="right">
+    <form class="topq" id="topq" role="search" action="/v5/search/">
+      <input id="topq-in" type="search" name="q" placeholder="Search the catalogue" autocomplete="off" spellcheck="false" aria-label="Search the catalogue">
+    </form>
     <a class="hdr-contribute" href="#" data-modal="contribute">Contribute</a>
   </div>
 </header>
-<main class="v5-home">
-  <p class="lede"><b>Learn how the frontier technologies actually work.</b> Every lecture, course, program, paper and person worth your time, in one search.</p>
-  <form class="v5-search" id="qf" role="search" action="/v5/search/">
-    <label for="q">Search</label>
-    <input id="q" type="search" name="q" placeholder="transformer, quantum error correction, robotics fellowship, Karpathy…" autocomplete="off" spellcheck="false">
-    <button class="go" type="submit">Search</button>
-  </form>
-  <p class="try"><span class="l">Try</span>
-    <a href="/v5/search/#q=transformer&t=video">transformer lectures</a> ·
-    <a href="/v5/search/#q=fellowship&f=robotics">robotics fellowships</a> ·
-    <a href="/v5/search/#t=research&f=quantum">quantum papers</a> ·
-    <a href="/v5/search/#t=person&f=space">people in space</a> ·
-    <a href="/v5/search/#q=free&lv=beginner">free beginner courses</a>
-  </p>
+<main class="v5-home plan-home">
+  <p class="lede"><b>Learn how a frontier technology actually works.</b> Pick a field, your level and your hours. You get a plan: the lectures, papers and projects, week by week.</p>
 
-  <section class="block">
-    <div class="h"><span>Start from a field</span><span>Search opens filtered</span></div>
-    <div class="fields" id="fields"></div>
+  <section class="chooser" id="chooser">
+    <div class="ch-step">
+      <div class="h"><span>1 · Field</span><span id="ch-field"></span></div>
+      <div class="fields" id="fields"></div>
+      <div class="picks tracks" id="tracks" hidden></div>
+    </div>
+    <div class="ch-row">
+      <div class="ch-step"><div class="h"><span>2 · Level</span></div><div class="picks" id="levels"></div></div>
+      <div class="ch-step"><div class="h"><span>3 · Hours a week</span><b id="hours-out">6</b></div><input type="range" id="hours" min="2" max="20" step="1" value="6" aria-label="Hours a week"></div>
+      <div class="ch-step"><div class="h"><span>Style</span></div><div class="picks" id="styles"></div></div>
+    </div>
+    <div class="ch-go">
+      <button class="v5-btn" id="go" type="button">Compile my plan</button>
+      <span class="hint" id="hint"></span>
+    </div>
   </section>
 
-  <section class="block">
-    <div class="h"><span>Or compile a plan</span><span>Level, hours a week, style</span></div>
-    <div class="compile-row" id="compile"></div>
-  </section>
+  <section class="plan" id="plan"></section>
 
-  <section class="block">
-    <div class="h"><span>What is in it</span><span id="updated"></span></div>
+  <section class="block" id="more">
+    <div class="h"><span>Or go straight to the catalogue</span><span id="updated"></span></div>
     <div class="tiles" id="tiles"></div>
   </section>
 </main>
 <footer class="v5-foot">
-  <span>/v5 prototype · a simpler front door to the same catalogue</span>
+  <span>/v5 prototype · the compiler as the front door</span>
   <span><a href="/">Current site</a> · <a href="/about/">About</a> · <a href="https://x.com/andrewsor_" target="_blank" rel="noopener">Created by @andrewsor_</a></span>
 </footer>
-<script src="/data/home.js"></script>
+<script src="/data/v5plan.js"></script>
 <script src="/data/v5home.js"></script>
+<script src="/data/home.js"></script>
+<script src="/v5/plan.js"></script>
 <script src="/js/forms.js"></script>
-<script>
-(function () {
-  var H = window.FC_HOME, V = window.FC_V5H; if (!H || !V) return;
-  var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
-  var fmt = function (n) { return Number(n).toLocaleString('en-US'); };
-  var tot = V.counts, perField = {}; V.fields.forEach(function (f) { perField[f.slug] = f.n; });
-  document.getElementById('fields').innerHTML = H.fields.map(function (f) {
-    return '<a href="/v5/search/#f=' + f.slug + '"><b>' + esc(f.label) + '</b><span>' + esc(f.keywords || f.name) + '</span><span class="n">' + fmt(perField[f.slug] || 0) + ' entries</span></a>';
-  }).join('');
-  document.getElementById('compile').innerHTML = H.fields.map(function (f) { return '<a class="chip small" href="/v5/search/#f=' + f.slug + '&view=compile">' + esc(f.label) + '</a>'; }).join('');
-  var T = [['video', 'Videos', 'lectures and talks'], ['course', 'Courses', 'courses and self-study'], ['program', 'Programs', 'degrees, fellowships, labs'], ['research', 'Research', 'papers and books'], ['explainer', 'Explainers', 'interactive'], ['person', 'People', 'to follow']];
-  document.getElementById('tiles').innerHTML = T.map(function (t) { return '<a class="tile" href="/v5/search/#t=' + t[0] + '"><span class="k">' + t[1] + '</span><b>' + fmt(tot[t[0]]) + '</b><span class="s">' + t[2] + '</span></a>'; }).join('');
-  document.getElementById('nav-n').textContent = fmt(V.total);
-  document.getElementById('updated').textContent = fmt(V.total) + ' entries · updated ' + V.generated;
-  document.getElementById('qf').addEventListener('submit', function (e) { e.preventDefault(); var q = document.getElementById('q').value.trim(); location.href = '/v5/search/' + (q ? '#q=' + encodeURIComponent(q) : ''); });
-  if (!(window.matchMedia && matchMedia('(pointer: coarse)').matches)) document.getElementById('q').focus();
-})();
-</script>
+<script src="/v5/home.js"></script>
 </body>
 </html>

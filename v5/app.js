@@ -42,7 +42,7 @@
 
   // ------------------------------------------------------------------ state
   function parse() {
-    var s = { q: '', t: '', f: '', k: '', lv: '', m: '', tp: '', pr: '', sort: 'relevant', n: 100, view: '', track: '', level: 'beginner', hours: 6, style: 'balanced' };
+    var s = { q: '', t: '', f: '', k: '', lv: '', m: '', tp: '', pr: '', sf: '', sort: 'relevant', n: 100, view: '', track: '', level: 'beginner', hours: 6, style: 'balanced' };
     (location.hash || '').replace(/^#/, '').split('&').forEach(function (kv) {
       if (!kv) return; var p = kv.split('='), key = decodeURIComponent(p[0]), val = decodeURIComponent((p[1] || '').replace(/\+/g, ' '));
       if (key in s) s[key] = (key === 'n' || key === 'hours') ? +val || s[key] : val;
@@ -51,7 +51,7 @@
   }
   function link(ch) {
     var s = Object.assign({}, S, ch), parts = [];
-    ['q', 't', 'f', 'k', 'lv', 'm', 'tp', 'pr'].forEach(function (k) { if (s[k]) parts.push(k + '=' + encodeURIComponent(s[k])); });
+    ['q', 't', 'f', 'k', 'lv', 'm', 'tp', 'pr', 'sf'].forEach(function (k) { if (s[k]) parts.push(k + '=' + encodeURIComponent(s[k])); });
     if (s.sort !== 'relevant') parts.push('sort=' + s.sort);
     if (s.n !== 100) parts.push('n=' + s.n);
     if (s.view) parts.push('view=' + s.view);
@@ -69,6 +69,7 @@
     if (skip !== 'lv' && S.lv && it.lg.indexOf(S.lv) < 0) return false;
     if (skip !== 'm' && S.m && it.m !== S.m) return false;
     if (skip !== 'tp' && S.tp && it.tp !== S.tp) return false;
+    if (skip !== 'sf' && S.sf && it.sf !== S.sf) return false;
     if (skip !== 'pr' && S.pr && (S.pr === 'primary' ? !((it.pr || 0) >= 0.7) : (it.pr || 0) >= 0.7)) return false;
     return true;
   }
@@ -111,7 +112,7 @@
   }
   function sidebar() {
     var all = count('', function () { return true; });
-    var h = '<a class="row all' + (!S.t && !S.f && !S.k && !S.lv && !S.m && !S.tp && !S.pr ? ' active' : '') + '" href="' + link({ t: '', f: '', k: '', lv: '', m: '', tp: '', pr: '', n: 100, view: '' }) + '"><span>Everything</span><span class="n">' + fmt(all) + '</span></a>';
+    var h = '<a class="row all' + (!S.t && !S.f && !S.k && !S.lv && !S.m && !S.tp && !S.pr && !S.sf ? ' active' : '') + '" href="' + link({ t: '', f: '', k: '', lv: '', m: '', tp: '', pr: '', sf: '', n: 100, view: '' }) + '"><span>Everything</span><span class="n">' + fmt(all) + '</span></a>';
     h += facet('Type', 't', TYPES.map(function (t) { return { v: t, l: TYPE_P[t], n: count('t', function (i) { return i.t === t; }) }; }));
     h += facet('Field', 'f', D.fields.map(function (f) { return { v: f.slug, l: f.label === f.name ? f.name : f.label + ' · ' + f.name, n: count('f', function (i) { return i.f.indexOf(f.slug) >= 0; }) }; }));
     var kinds = {}; ITEMS.forEach(function (i) { if (pass(i, 'k') && i.k) kinds[i.k] = 1; });
@@ -128,6 +129,7 @@
   }
 
   // --------------------------------------------------------------- compiler
+  function sfName(slug) { for (var i = 0; i < D.tracks.length; i++) { var sfs = D.tracks[i].subfields || []; for (var j = 0; j < sfs.length; j++) if (sfs[j].slug === slug) return sfs[j].name; } return slug; }
   function tracksFor(field) { return D.tracks.filter(function (t) { return t.field === field; }); }
   function track() { return D.tracks.filter(function (t) { return t.slug === S.track; })[0] || null; }
   function compileCard() {
@@ -144,47 +146,10 @@
     if (!S.f) h += '<p class="hint">Needs a field</p>';
     return h + '</div>';
   }
-  var LEARN = { watch: 1, take: 1, play: 1, follow: 1, join: 1, attend: 1, apply: 1 }, READ = { read: 1 };
-  var KL = { watch: 'Watch', take: 'Take', play: 'Play', read: 'Read', follow: 'Follow', build: 'Build', challenge: 'Challenge', apply: 'Apply', join: 'Join', attend: 'Attend' };
-  var isTask = function (it) { return it.id.indexOf('task-') === 0 || it.kind === 'build' || it.kind === 'challenge'; };
-  function doneKey() { var t = track(); return 'fc-curriculum-' + (t ? t.field : S.f); }
-  function compile(t) {
-    var units = t.units[S.level] || [], budget = S.hours, cum = 0, out = [];
-    units.forEach(function (u) {
-      var must = function (i) { return !!i.must; };
-      var learn = u.items.filter(function (i) { return LEARN[i.kind]; }), reads = u.items.filter(function (i) { return READ[i.kind] && !must(i); }), musts = u.items.filter(must);
-      var own = u.items.filter(function (i) { return (i.kind === 'build' || i.kind === 'challenge') && i.id.indexOf('task-') !== 0; }), bank = u.items.filter(function (i) { return i.id.indexOf('task-') === 0; });
-      var tasks = S.style === 'hands' ? own.concat(bank) : S.style === 'theory' ? own : own.concat(bank.slice(0, 1));
-      if (S.style === 'theory') { learn = reads.concat(learn); reads = []; }
-      learn = musts.concat(learn);
-      var all = learn.concat(reads, tasks), hrs = all.reduce(function (a, i) { return a + i.h; }, 0);
-      var w0 = Math.floor(cum / budget) + 1; cum += hrs; var w1 = Math.max(w0, Math.ceil(cum / budget));
-      out.push({ u: u, items: all, hrs: hrs, w0: w0, w1: w1 });
-    });
-    return { rows: out, hours: cum };
-  }
+  function doneKey() { var t = track(); return FC_PLAN.doneKey(t || { field: S.f }); }
   function compileView() {
     var t = track(); if (!t) return '<p class="v5-empty">Pick a field in the sidebar to compile a plan.</p>';
-    var done = store.get(doneKey(), {}) || {};
-    var C = compile(t), ids = [], weeks = C.rows.length ? C.rows[C.rows.length - 1].w1 : 0;
-    C.rows.forEach(function (r) { r.items.forEach(function (i) { ids.push(i.id); }); });
-    var n = ids.filter(function (i) { return done[i]; }).length;
-    var lvDone = LV.map(function (l) { var xs = []; (t.units[l] || []).forEach(function (u) { u.items.forEach(function (i) { xs.push(i.id); }); }); return '<a href="#" data-cp="level" data-v="' + l + '" class="' + (S.level === l ? 'active' : '') + '">' + l + ' ' + xs.filter(function (i) { return done[i]; }).length + '/' + xs.length + '</a>'; }).join('');
-    var h = '<div class="cpv-head"><div><h2>' + esc(t.name) + ' <span class="muted">· ' + S.level + '</span></h2><p>' + esc(t.intro) + '</p>' +
-      '<p class="set"><b>' + C.rows.length + ' topics</b> · <b>' + Math.round(C.hours) + ' h</b> at ' + S.hours + ' h a week · about <b>' + weeks + ' week' + (weeks === 1 ? '' : 's') + '</b> · ' + S.style.replace('hands', 'hands-on').replace('theory', 'theory first') + '</p></div>' +
-      '<div class="cpv-prog"><div class="n">' + n + '<small> / ' + ids.length + ' done</small></div><div class="bar"><i style="width:' + (ids.length ? Math.round(100 * n / ids.length) : 0) + '%"></i></div><div class="lv">' + lvDone + '</div></div></div>';
-    if (!C.rows.length) return h + '<p class="v5-empty">Nothing at this level yet.</p>';
-    h += '<div class="cp-head"><span>Topic</span><span>Do</span></div>';
-    C.rows.forEach(function (r, i) {
-      var u = r.u;
-      h += '<section class="cp-unit' + (i % 2 ? ' alt' : '') + '"><div class="topic"><p class="sec">' + esc(u.section) + ' · week ' + (r.w0 === r.w1 ? r.w0 : r.w0 + '–' + r.w1) + '</p><h3>' + esc(u.title) + '</h3><p class="cp-desc">' + esc(u.desc) + '</p><p class="cp-hrs">' + Math.round(r.hrs) + ' h</p></div><div class="mat"><ul class="its">';
-      r.items.forEach(function (it) {
-        var title = it.href ? '<a href="' + esc(it.href) + '"' + (it.ext ? ' target="_blank" rel="noopener"' : '') + '>' + esc(it.title) + '</a>' : '<span class="plain">' + esc(it.title) + '</span>';
-        h += '<li class="cp-it kind-' + it.kind + (it.must ? ' must' : '') + (isTask(it) ? ' task' : '') + (done[it.id] ? ' done' : '') + '" data-id="' + it.id + '"><label class="tick"><input type="checkbox"' + (done[it.id] ? ' checked' : '') + ' aria-label="Done"></label><span class="tag">' + (it.must ? 'Must read' : esc(KL[it.kind] || it.kind)) + '</span><span class="t">' + title + (it.by ? '<span class="by">' + esc(it.by) + '</span>' : '') + (it.note ? '<span class="note">' + esc(it.note) + '</span>' : '') + '</span><span class="hrs">' + it.h + ' h</span></li>';
-      });
-      h += '</ul></div></section>';
-    });
-    return h;
+    return FC_PLAN.view(t, { level: S.level, hours: S.hours, style: S.style }, { search: '/v5/search/' });
   }
 
   // ------------------------------------------------------------------- main
@@ -216,7 +181,7 @@
   }
   function activeChips() {
     var xs = [];
-    if (S.t) xs.push(['t', TYPE_P[S.t]]); if (S.f) xs.push(['f', FIELD[S.f].label]); if (S.k) xs.push(['k', S.k]); if (S.tp) xs.push(['tp', S.tp]); if (S.lv) xs.push(['lv', S.lv]); if (S.m) xs.push(['m', S.m]); if (S.pr) xs.push(['pr', S.pr]);
+    if (S.t) xs.push(['t', TYPE_P[S.t]]); if (S.f) xs.push(['f', FIELD[S.f].label]); if (S.k) xs.push(['k', S.k]); if (S.sf) xs.push(['sf', sfName(S.sf)]); if (S.tp) xs.push(['tp', S.tp]); if (S.lv) xs.push(['lv', S.lv]); if (S.m) xs.push(['m', S.m]); if (S.pr) xs.push(['pr', S.pr]);
     return xs.map(function (x) { var o = { n: 100 }; o[x[0]] = ''; return '<a class="chip small" href="' + link(o) + '" title="Remove">' + esc(x[1]) + ' ×</a>'; }).join('');
   }
   function main() {
@@ -235,7 +200,7 @@
   }
   function head() {
     var f = S.f ? FIELD[S.f] : null;
-    $('#h1').innerHTML = (S.view === 'compile' ? 'Compile' : S.t ? TYPE_P[S.t] : 'Search') + (f ? ' <span class="muted">·</span> ' + esc(f.name) : '');
+    $('#h1').innerHTML = (S.view === 'compile' ? 'Compile' : S.t ? TYPE_P[S.t] : 'Search') + (f ? ' <span class="muted">·</span> ' + esc(S.sf ? sfName(S.sf) : f.name) : '');
     document.title = (S.q ? S.q + ' · ' : '') + (f ? f.name + ' · ' : '') + 'Search · Frontier Concepts';
     var inp = $('#q'); if (inp.value !== S.q) inp.value = S.q;
     $('#clear').hidden = !S.q; $('#clear').setAttribute('href', link({ q: '', n: 100 }));
@@ -258,14 +223,7 @@
       return;
     }
     if (e.target.closest('#fbtn')) { document.body.classList.toggle('side-open'); return; }
-    var tick = e.target.closest('.cp-it .tick input');
-    if (tick) {
-      var li = tick.closest('.cp-it'), id = li.getAttribute('data-id'), done = store.get(doneKey(), {}) || {};
-      if (tick.checked) done[id] = 1; else delete done[id];
-      store.set(doneKey(), done); li.classList.toggle('done', tick.checked);
-      var head2 = $('.cpv-head'); if (head2) { var all = document.querySelectorAll('.cp-it').length, n = document.querySelectorAll('.cp-it.done').length; head2.querySelector('.n').innerHTML = n + '<small> / ' + all + ' done</small>'; head2.querySelector('.bar i').style.width = (all ? Math.round(100 * n / all) : 0) + '%'; }
-      return;
-    }
+    if (FC_PLAN.tick(e, track())) return;
     if (e.target.closest('.v5-side a.row') && window.innerWidth <= 900) document.body.classList.remove('side-open');
   });
   document.addEventListener('input', function (e) { if (e.target.getAttribute('data-cp') === 'hours') { S.hours = +e.target.value; var o = $('[data-hours-out]'); if (o) o.textContent = S.hours; } });

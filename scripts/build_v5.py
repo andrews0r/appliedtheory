@@ -50,6 +50,10 @@ def flist(x, default):
     return [default] if default in FIELD_BY_SLUG else []
 
 
+def out_date() -> str:
+    return dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
+
+
 def slug(s: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", (s or "").lower()).strip("-")[:80]
 
@@ -139,6 +143,14 @@ def collect() -> dict:
             tracks.append(pay)
 
     fields = [{"slug": s, "label": f["label"], "name": f["name"]} for s, f in FIELD_BY_SLUG.items()]
+    # topic -> subfield slug, per field (a topic name can recur across fields, so key by both)
+    tax = json.loads((DATA / "taxonomy.json").read_text())
+    sf_of = {}
+    for f in tax["fields"]:
+        for tr in f["tracks"]:
+            for sf in tr["subfields"]:
+                for tp in sf["topics"]:
+                    sf_of[(f["slug"], tp)] = sf["slug"]
     seen = set()
     for it in items:  # stable id: type, name, by; a suffix only where two rows collide
         base = enrich.key(it["t"], it["n"], it["by"])
@@ -147,7 +159,7 @@ def collect() -> dict:
             k, n = f"{base}-{n}", n + 1
         seen.add(k)
         it["id"] = k
-    return {"items": items, "tracks": tracks, "fields": fields}
+    return {"items": items, "tracks": tracks, "fields": fields, "sf_of": sf_of}
 
 
 def apply_enrichment(items: list) -> int:
@@ -184,6 +196,22 @@ def main() -> None:
     enriched = apply_enrichment(items)
     for it in items:
         it.pop("id", None)  # only the enrichment pass needs it; 300 KB saved in the page payload
+        if it.get("tp"):
+            for f in it["f"]:
+                if (f, it["tp"]) in c["sf_of"]:
+                    it["sf"] = c["sf_of"][(f, it["tp"])]
+                    break
+    # per unit: how much of the catalogue sits under its subfield, for the "more on this" links in a plan
+    for t in tracks:
+        for lv, us in t["units"].items():
+            for u in us:
+                n = {}
+                for it in items:
+                    if it.get("sf") == u["sub"] and t["field"] in it["f"]:
+                        n[it["t"]] = n.get(it["t"], 0) + 1
+                u["more"] = n
+    plan = {"generated": out_date(), "fields": fields, "tracks": tracks, "total": len(items), "stats": {"tracks": len(tracks), "units": sum(len(us) for t in tracks for us in t["units"].values())}}
+    (DATA / "v5plan.js").write_text("window.FC_V5P = " + json.dumps(plan, ensure_ascii=False, separators=(",", ":")) + ";\n")
     counts = {}
     for it in items:
         counts[it["t"]] = counts.get(it["t"], 0) + 1
