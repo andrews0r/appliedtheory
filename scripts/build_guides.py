@@ -195,7 +195,7 @@ def resolve_step(step, slug, videos, progs, lib):
     kind = step["kind"]
     fv = MERGE.get(slug, slug)  # videos carry fields, not tracks
     pools = {
-        "watch": [({"title": v["title"], "href": f"/videos/#/w/{v['id']}?p={fv}", "by": v.get("channel", ""), "external": False}) for v in videos["videos"] if fv in v["directions"]],
+        "watch": [({"title": v["title"], "href": f"/videos/#/w/{v['id']}?p={fv}", "by": v.get("channel", ""), "external": False, "dur": v.get("duration", 0)}) for v in videos["videos"] if fv in v["directions"]],
         "take": [({"title": c["name"], "href": c.get("url", ""), "by": c.get("provider", ""), "external": True}) for c in progs["courses"] + progs["programs"]]
                 + [({"title": e["name"], "href": e.get("url", ""), "by": e.get("by", ""), "external": True}) for e in lib.get("explainers", []) if e.get("kind") == "Course"],
         "play": [({"title": e["name"], "href": e.get("url", ""), "by": e.get("by", ""), "external": True}) for e in lib.get("explainers", [])],
@@ -225,6 +225,45 @@ def resolve_step(step, slug, videos, progs, lib):
 
 UNITS = {}
 KIND_HOURS = {"watch": 1.5, "read": 3, "take": 12, "play": 1, "follow": 0.25, "join": 0.5, "attend": 4, "apply": 2, "build": 6, "challenge": 12}
+_WORDS = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10}
+HOURS_PER_CHAPTER, HOURS_PER_LECTURE, REWATCH = 4.0, 1.5, 1.5
+
+
+def load_step_hours() -> dict:
+    """data/step_hours.csv (id, hours, basis): estimates from scripts/estimate_hours.py for steps no rule covers."""
+    path = DATA / "step_hours.csv"
+    if not path.exists():
+        return {}
+    import csv
+    with path.open() as fh:
+        return {r["id"]: float(r["hours"]) for r in csv.DictReader(fh) if r.get("hours")}
+
+
+STEP_HOURS = load_step_hours()
+
+
+def step_hours(kind: str, ref: str, note: str, cand: dict, key: str) -> float:
+    """Hours for one step. A video is its length and a half; a reading is its chapters; a course its lectures;
+    otherwise the estimate file, then the kind's default. Readers said 3 h for five textbook chapters was absurd."""
+    text = f"{ref} {note}".lower()
+    if kind == "watch" and cand.get("dur"):
+        return max(0.5, round(cand["dur"] / 3600 * REWATCH * 2) / 2)
+    m = re.search(r"chapters? (\d+)(?: to | and |–|-)(\d+)", text)
+    if m:
+        return (int(m.group(2)) - int(m.group(1)) + 1) * HOURS_PER_CHAPTER
+    m = re.search(r"first (\w+) chapters", text)
+    if m and m.group(1) in _WORDS:
+        return _WORDS[m.group(1)] * HOURS_PER_CHAPTER
+    if re.search(r"\bchapter \d+\b", text):
+        return HOURS_PER_CHAPTER
+    m = re.search(r"(\d+) lectures", text)
+    if m:
+        return int(m.group(1)) * HOURS_PER_LECTURE
+    if "one page" in text or "one-page" in text:
+        return 0.5
+    if key in STEP_HOURS:
+        return STEP_HOURS[key]
+    return KIND_HOURS.get(kind, 2)
 TASK_KIND = {"exercise": "Exercise", "project": "Project", "challenge": "Challenge", "writeup": "Write-up", "teach": "Teach"}
 
 
@@ -274,7 +313,7 @@ def track_payload(track, videos, progs, lib, curricula, tasks):
         for st in curricula.get(track, {}).get(lv, []):
             r = resolve_step(st, track, videos, progs, lib)
             steps.append({"id": f"{track}-{lv}-{st['step']}", "level": lv, "kind": st["kind"], "sub": st.get("subfield", ""), "title": r["title"], "href": r["href"],
-                          "by": r["by"], "ext": r["external"], "note": st["note"], "h": KIND_HOURS.get(st["kind"], 2)})
+                          "by": r["by"], "ext": r["external"], "note": st["note"], "h": step_hours(st["kind"], st["ref"], st["note"], r, f"{track}-{lv}-{st['step']}")})
     bank = [{"id": f"task-{track}-{r['level']}-{r['n']}", "level": r["level"], "kind": r["kind"], "sub": r["subfield"], "title": r["title"], "h": float(r["hours"]), "note": r["deliverable"]}
             for r in tasks.get(track, [])]
     subname = {sf["slug"]: sf["name"] for sf in t["subfields"]}
@@ -285,7 +324,7 @@ def track_payload(track, videos, progs, lib, curricula, tasks):
             unit = {"n": int(u["n"]), "sub": u["subfield"], "section": subname.get(u["subfield"], u["subfield"]), "title": u["title"], "desc": u["description"], "items": []}
             if u.get("read"):
                 r = resolve_step({"kind": "read", "ref": u["read"], "note": u.get("read_note", ""), "level": lv, "step": 0}, track, videos, progs, lib)
-                unit["must"] = {"id": f"must-{track}-{lv}-{u['n']}", "level": lv, "kind": "read", "sub": u["subfield"], "title": r["title"], "href": r["href"], "by": r["by"], "ext": r["external"], "note": u.get("read_note", ""), "h": 3, "must": True}
+                unit["must"] = {"id": f"must-{track}-{lv}-{u['n']}", "level": lv, "kind": "read", "sub": u["subfield"], "title": r["title"], "href": r["href"], "by": r["by"], "ext": r["external"], "note": u.get("read_note", ""), "h": step_hours("read", u["read"], u.get("read_note", ""), r, f"must-{track}-{lv}-{u['n']}"), "must": True}
             us.append(unit)
         if not us:
             continue
@@ -295,6 +334,16 @@ def track_payload(track, videos, progs, lib, curricula, tasks):
                 unit["items"] = [x for x in unit["items"] if _norm(x["title"]) != _norm(unit["must"]["title"])]
                 unit["items"].insert(0, unit.pop("must"))
         levels[lv] = us
+    seen = set()  # beginner, then intermediate, then advanced: a reading or lecture appears once, at the first level that uses it
+    for lv, _, _ in LEVELS:
+        for unit in levels.get(lv, []):
+            kept = []
+            for x in unit["items"]:
+                k = _norm(x["title"])
+                if x["id"].startswith("task-") or x["kind"] in ("build", "challenge") or k not in seen:
+                    kept.append(x)
+                    seen.add(k)
+            unit["items"] = kept
     return {"slug": track, "name": t["name"], "q": g["q"], "intro": g["intro"], "start": g["start"], "faq": [list(x) for x in g["faq"]],
             "subfields": t["subfields"], "units": levels}
 
@@ -303,40 +352,45 @@ COMPILER_JS = r"""<script>(function(){var D=window.FC_COMPILER;if(!D)return;var 
 var LV=['beginner','intermediate','advanced'];
 var KL={watch:'Watch',take:'Take',play:'Play',read:'Read',follow:'Follow',build:'Build',challenge:'Challenge',apply:'Apply',join:'Join',attend:'Attend',exercise:'Exercise',project:'Project',writeup:'Write-up',teach:'Teach'};
 var LEARN={watch:1,take:1,play:1,follow:1,join:1,attend:1,apply:1},READ={read:1};function must(i){return !!i.must}
-var key='fc-compiler-'+field,pkey='fc-curriculum-'+field;var S={track:D.tracks[0].slug,level:'beginner',hours:6,style:'balanced'};var done={};var C=null;
+var key='fc-compiler-'+field,pkey='fc-curriculum-'+field;var S={track:D.tracks[0].slug,level:'beginner',hours:6,style:'balanced',focus:''};var CAP=4;var done={};var C=null;
 try{Object.assign(S,JSON.parse(localStorage.getItem(key)||'{}'));done=JSON.parse(localStorage.getItem(pkey)||'{}')}catch(e){}
-var h=(location.hash||'').replace(/^#/,'');h.split('&').forEach(function(kv){var p=kv.split('=');if(p[0]==='track'&&D.tracks.some(function(t){return t.slug===p[1]}))S.track=p[1];if(p[0]==='level'&&LV.indexOf(p[1])>=0)S.level=p[1]});
+var h=(location.hash||'').replace(/^#/,'');h.split('&').forEach(function(kv){var p=kv.split('=');if(p[0]==='track'&&D.tracks.some(function(t){return t.slug===p[1]}))S.track=p[1];if(p[0]==='level'&&LV.indexOf(p[1])>=0)S.level=p[1];if(p[0]==='focus')S.focus=p[1]});
 function save(){try{localStorage.setItem(key,JSON.stringify(S));localStorage.setItem(pkey,JSON.stringify(done))}catch(e){}}
 function track(){return D.tracks.find(function(t){return t.slug===S.track})||D.tracks[0]}
 function isTask(it){return it.id.indexOf('task-')===0||it.kind==='build'||it.kind==='challenge'}
-function compile(){var t=track(),units=(t.units[S.level]||[]),budget=S.hours,cum=0,out=[];
+function subs(){var t=track(),seen={},out=[];(t.units[S.level]||[]).forEach(function(u){if(!seen[u.sub]){seen[u.sub]=1;out.push({slug:u.sub,name:u.section})}});return out}
+function compile(){var t=track(),units=(t.units[S.level]||[]).slice(),budget=S.hours,cum=0,out=[];
+ if(S.focus&&S.level!=='beginner'){units=units.filter(function(u){return u.sub===S.focus}).concat(units.filter(function(u){return u.sub!==S.focus}))}
  units.forEach(function(u){var learn=u.items.filter(function(i){return LEARN[i.kind]}),reads=u.items.filter(function(i){return READ[i.kind]&&!must(i)}),musts=u.items.filter(must),own=u.items.filter(function(i){return (i.kind==='build'||i.kind==='challenge')&&i.id.indexOf('task-')!==0}),bank=u.items.filter(function(i){return i.id.indexOf('task-')===0});
   var tasks=S.style==='hands'?own.concat(bank):S.style==='theory'?own:own.concat(bank.slice(0,1));
   if(S.style==='theory')learn=reads.concat(learn),reads=[];
   learn=musts.concat(learn);
   var all=learn.concat(reads,tasks),hrs=all.reduce(function(a,i){return a+i.h},0);var w0=Math.floor(cum/budget)+1;cum+=hrs;var w1=Math.max(w0,Math.ceil(cum/budget));
-  out.push({u:u,learn:learn,reads:reads,tasks:tasks,hrs:hrs,w0:w0,w1:w1,ids:all.map(function(i){return i.id})})});
+  var core=learn.concat(reads);out.push({u:u,learn:learn,reads:reads,tasks:tasks,shown:core.slice(0,CAP),extra:core.slice(CAP),other:!!(S.focus&&S.level!=='beginner'&&u.sub!==S.focus),hrs:hrs,w0:w0,w1:w1,ids:all.map(function(i){return i.id})})});
  return{rows:out,hours:cum}}
 function controls(){var t=track();$('[data-h1]').textContent=t.name;$('[data-intro]').textContent=t.intro;document.title=t.q+' · Frontier Concepts';
  document.querySelectorAll('[data-track]').forEach(function(c){c.classList.toggle('active',c.getAttribute('data-track')===S.track)});
  document.querySelectorAll('[data-level]').forEach(function(c){c.classList.toggle('active',c.getAttribute('data-level')===S.level)});
  document.querySelectorAll('[data-style]').forEach(function(c){c.classList.toggle('active',c.getAttribute('data-style')===S.style)});
  $('[data-hours]').value=S.hours;$('[data-hours-out]').textContent=S.hours;
+ var fs=subs(),fr=$('[data-focus-row]');if(fr){var show=S.level!=='beginner'&&fs.length>1;fr.hidden=!show;if(!fs.some(function(x){return x.slug===S.focus}))S.focus='';$('[data-focus]').innerHTML='<a class="chip small'+(S.focus?'':' active')+'" href="#" data-focus="">All topics</a>'+fs.map(function(x){return'<a class="chip small'+(S.focus===x.slug?' active':'')+'" href="#" data-focus="'+x.slug+'">'+esc(x.name)+'</a>'}).join('')}
  $('[data-faq]').innerHTML=t.faq.map(function(qa,i){return'<details id="q'+(i+1)+'"><summary>'+esc(qa[0])+'</summary><p>'+esc(qa[1])+'</p></details>'}).join('');
- var hh=[];if(S.track!==D.tracks[0].slug)hh.push('track='+S.track);if(S.level!=='beginner')hh.push('level='+S.level);history.replaceState(null,'',hh.length?'#'+hh.join('&'):location.pathname);save();levels()}
+ var hh=[];if(S.track!==D.tracks[0].slug)hh.push('track='+S.track);if(S.level!=='beginner')hh.push('level='+S.level);if(S.focus&&S.level!=='beginner')hh.push('focus='+S.focus);history.replaceState(null,'',hh.length?'#'+hh.join('&'):location.pathname);save();levels()}
 function levels(){var t=track();LV.forEach(function(l){var el=$('[data-lv-done="'+l+'"]');if(!el)return;var ids=[];(t.units[l]||[]).forEach(function(u){u.items.forEach(function(i){ids.push(i.id)})});el.textContent=ids.filter(function(i){return done[i]}).length+'/'+ids.length})}
 function dirty(d){$('[data-compile]').classList.toggle('dirty',!!d)}
 function item(it){var title=it.href?'<a href="'+esc(it.href)+'"'+(it.ext?' target="_blank" rel="noopener"':'')+'>'+esc(it.title)+'</a>':'<span class="plain">'+esc(it.title)+'</span>';
  return'<li class="cp-it kind-'+it.kind+(it.must?' must':'')+(isTask(it)?' task':'')+(done[it.id]?' done':'')+'" data-id="'+it.id+'"><label class="tick"><input type="checkbox"'+(done[it.id]?' checked':'')+' aria-label="Done"></label><span class="tag">'+(it.must?'Must read':esc(KL[it.kind]||it.kind))+'</span><span class="t">'+title+(it.by?'<span class="by">'+esc(it.by)+'</span>':'')+(it.note?'<span class="note">'+esc(it.note)+'</span>':'')+'</span><span class="hrs">'+it.h+' h</span></li>'}
 function plan(){C=compile();var out='<div class="cp-head"><span>Topic</span><span>Do</span></div>';
  C.rows.forEach(function(r,i){var u=r.u;
-  out+='<section class="cp-unit'+(i%2?' alt':'')+'">'+
+  out+=(r.other&&!(C.rows[i-1]||{}).other?'<div class="cp-divider">Beyond your focus</div>':'')+'<section class="cp-unit'+(i%2?' alt':'')+'">'+
    '<div class="topic"><p class="sec">'+esc(u.section)+'</p><h3>'+esc(u.title)+'</h3><p class="cp-desc">'+esc(u.desc)+'</p><p class="cp-hrs">'+Math.round(r.hrs)+' h</p></div>'+
-   '<div class="mat"><ul class="its">'+r.learn.concat(r.reads,r.tasks).map(item).join('')+'</ul></div></section>'});
+   '<div class="mat"><ul class="its">'+r.shown.map(item).join('')+(r.extra.length?'<li class="cp-toggle"><a href="#" data-more>+'+r.extra.length+' more step'+(r.extra.length===1?'':'s')+'</a></li>'+r.extra.map(function(it){return item(it).replace('class="cp-it ','class="cp-it extra ')}).join(''):'')+r.tasks.map(item).join('')+'</ul></div></section>'});
  $('[data-table]').innerHTML=C.rows.length?out:'<p class="cp-empty">Nothing at this level yet.</p>';progress();dirty(false)}
 function progress(){if(!C)return;var ids=[];C.rows.forEach(function(r){ids=ids.concat(r.ids)});var n=ids.filter(function(i){return done[i]}).length;$('[data-done]').textContent=n;$('[data-total]').textContent=ids.length;$('[data-bar]').style.width=(ids.length?Math.round(100*n/ids.length):0)+'%';
  document.querySelectorAll('.cp-it[data-id]').forEach(function(li){var d=!!done[li.getAttribute('data-id')];li.classList.toggle('done',d);var i=li.querySelector('input');if(i)i.checked=d});levels()}
-document.addEventListener('click',function(e){var a=e.target.closest('[data-track],[data-level],[data-style],[data-reset],[data-compile]');if(!a)return;if(a.tagName==='A')e.preventDefault();
+document.addEventListener('click',function(e){var a=e.target.closest('[data-track],[data-level],[data-style],[data-reset],[data-compile],[data-focus],[data-more]');if(!a)return;if(a.tagName==='A')e.preventDefault();
+ if(a.hasAttribute('data-more')){a.closest('.cp-unit').classList.toggle('open');return}
+ if(a.hasAttribute('data-focus')){S.focus=a.getAttribute('data-focus');controls();plan();return}
  if(a.hasAttribute('data-track')){S.track=a.getAttribute('data-track');controls();plan();return}
  if(a.hasAttribute('data-level')){S.level=a.getAttribute('data-level');controls();dirty(true);return}
  if(a.hasAttribute('data-style')){S.style=a.getAttribute('data-style');controls();dirty(true);return}
@@ -365,6 +419,7 @@ def compiler_page(field, tracks_payload):
           <nav class="chips cp-style" aria-label="Style">{schips}</nav>
         </div>
       </div>
+      <div class="cp-focus-row" data-focus-row hidden><span class="lab">Focus</span><nav class="chips cp-focus" aria-label="Focus" data-focus></nav></div>
       <div class="cp-sum"><button type="button" class="cp-compile" data-compile>Compile</button><span class="cp-progress"><b data-done>0</b>/<span data-total>0</span> done · <button type="button" data-reset>reset</button></span></div>
       <div class="cur-bar" aria-hidden="true"><i data-bar></i></div>
       <div class="cp-table" data-table></div>

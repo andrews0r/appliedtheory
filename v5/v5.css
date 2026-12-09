@@ -250,3 +250,5 @@ body.v5 { min-height: 100vh; display: flex; flex-direction: column; }
   .chooser .ch-go { flex-wrap: wrap; }
   .chooser .ch-go .v5-btn { width: 100%; }
 }
+.plan .cp-unit:not(.open) .cp-it.extra, #results .cp-unit:not(.open) .cp-it.extra { display: none; }
+.chooser #focus-row { margin-top: 22px; }

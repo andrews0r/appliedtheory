@@ -633,3 +633,11 @@ body.fm-open.fm-lock { position: fixed; left: 0; right: 0; width: 100%; } /* iOS
 .page .about-doc p a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
 .page .about-doc .about-faq details p, .page .about-doc .about-faq details li { font-size: 12.5px; line-height: 1.55; }
 .kind-strip { display: flex; flex-wrap: wrap; align-items: center; gap: 2px; margin: 8px 0 2px; }
+.cp-unit:not(.open) .cp-it.extra { display: none; }
+.cp-toggle { list-style: none; padding: 4px 0 6px 32px; font-family: var(--mono); font-size: 10px; letter-spacing: .06em; text-transform: uppercase; }
+.cp-toggle a { color: var(--cardinal); }
+.cp-unit.open .cp-toggle { display: none; }
+.cp-divider { margin: 28px 0 6px; padding-bottom: 8px; border-bottom: 1px solid var(--ink); font-family: var(--mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+.cp-focus-row { display: flex; align-items: center; gap: 8px; margin: 2px 0 0; }
+.cp-focus-row .lab { font-family: var(--mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); white-space: nowrap; }
+.cp-focus-row .chips { padding: 6px 0; }

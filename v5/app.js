@@ -42,7 +42,7 @@
 
   // ------------------------------------------------------------------ state
   function parse() {
-    var s = { q: '', t: '', f: '', k: '', lv: '', m: '', tp: '', pr: '', sf: '', sort: 'relevant', n: 100, view: '', track: '', level: 'beginner', hours: 6, style: 'balanced' };
+    var s = { q: '', t: '', f: '', k: '', lv: '', m: '', tp: '', pr: '', sf: '', sort: 'relevant', n: 100, view: '', track: '', level: 'beginner', hours: 6, style: 'balanced', focus: '' };
     (location.hash || '').replace(/^#/, '').split('&').forEach(function (kv) {
       if (!kv) return; var p = kv.split('='), key = decodeURIComponent(p[0]), val = decodeURIComponent((p[1] || '').replace(/\+/g, ' '));
       if (key in s) s[key] = (key === 'n' || key === 'hours') ? +val || s[key] : val;
@@ -55,7 +55,7 @@
     if (s.sort !== 'relevant') parts.push('sort=' + s.sort);
     if (s.n !== 100) parts.push('n=' + s.n);
     if (s.view) parts.push('view=' + s.view);
-    if (s.view === 'compile') { if (s.track) parts.push('track=' + s.track); if (s.level !== 'beginner') parts.push('level=' + s.level); if (s.hours !== 6) parts.push('hours=' + s.hours); if (s.style !== 'balanced') parts.push('style=' + s.style); }
+    if (s.view === 'compile') { if (s.track) parts.push('track=' + s.track); if (s.level !== 'beginner') parts.push('level=' + s.level); if (s.hours !== 6) parts.push('hours=' + s.hours); if (s.style !== 'balanced') parts.push('style=' + s.style); if (s.focus && s.level !== 'beginner') parts.push('focus=' + s.focus); }
     return '#' + parts.join('&');
   }
   var S = parse();
@@ -140,6 +140,8 @@
     h += '<p>' + (S.f ? 'Pick a level and the hours you have. The list below becomes the topics for ' + esc(FIELD[S.f].name.toLowerCase()) + ', week by week, with the things to read, watch and make.' : 'Pick a field in the list below, then a level and the hours you have, and the results become a week-by-week plan.') + '</p>';
     if (ts.length > 1) { h += '<div class="lab"><span>Track</span></div><div class="picks">' + ts.map(function (x) { return '<a class="chip small' + (S.track === x.slug ? ' active' : '') + '" href="' + link({ track: x.slug }) + '" data-cp="track" data-v="' + x.slug + '">' + esc(x.name) + '</a>'; }).join('') + '</div>'; }
     h += '<div class="lab"><span>Level</span></div><div class="picks">' + LV.map(function (l) { return '<a class="chip small' + (S.level === l ? ' active' : '') + '" href="#" data-cp="level" data-v="' + l + '">' + l + '</a>'; }).join('') + '</div>';
+    var fs = t && S.level !== 'beginner' ? FC_PLAN.subs(t, S.level) : [];
+    if (fs.length > 1) h += '<div class="lab"><span>Focus</span></div><div class="picks"><a class="chip small' + (S.focus ? '' : ' active') + '" href="#" data-cp="focus" data-v="">All</a>' + fs.map(function (x) { return '<a class="chip small' + (S.focus === x.slug ? ' active' : '') + '" href="#" data-cp="focus" data-v="' + x.slug + '">' + esc(x.name) + '</a>'; }).join('') + '</div>';
     h += '<div class="lab"><span>Hours a week</span><b data-hours-out>' + S.hours + '</b></div><input type="range" min="2" max="20" step="1" value="' + S.hours + '" data-cp="hours">';
     h += '<div class="lab"><span>Style</span></div><div class="picks">' + [['balanced', 'Balanced'], ['theory', 'Theory first'], ['hands', 'Hands-on']].map(function (x) { return '<a class="chip small' + (S.style === x[0] ? ' active' : '') + '" href="#" data-cp="style" data-v="' + x[0] + '">' + x[1] + '</a>'; }).join('') + '</div>';
     h += '<button class="v5-btn' + (on ? ' ghost' : '') + '" type="button" data-cp="go">' + (on ? 'Recompile' : 'Compile') + '</button>';
@@ -149,7 +151,7 @@
   function doneKey() { var t = track(); return FC_PLAN.doneKey(t || { field: S.f }); }
   function compileView() {
     var t = track(); if (!t) return '<p class="v5-empty">Pick a field in the sidebar to compile a plan.</p>';
-    return FC_PLAN.view(t, { level: S.level, hours: S.hours, style: S.style }, { search: '/v5/search/' });
+    return FC_PLAN.view(t, { level: S.level, hours: S.hours, style: S.style, focus: S.focus }, { search: '/v5/search/' });
   }
 
   // ------------------------------------------------------------------- main
@@ -218,12 +220,12 @@
       if (what === 'go') { if (!S.f) { $('#side').scrollTop = 0; return; } location.hash = link({ view: 'compile' }); return; }
       if (what === 'hours') return;
       e.preventDefault();
-      if (what === 'track') S.track = v; if (what === 'level') S.level = v; if (what === 'style') S.style = v;
+      if (what === 'track') S.track = v; if (what === 'level') S.level = v; if (what === 'style') S.style = v; if (what === 'focus') S.focus = v;
       if (S.view === 'compile') { location.hash = link({}); } else { history.replaceState(null, '', link({})); sidebar(); }
       return;
     }
     if (e.target.closest('#fbtn')) { document.body.classList.toggle('side-open'); return; }
-    if (FC_PLAN.tick(e, track())) return;
+    if (FC_PLAN.more(e) || FC_PLAN.tick(e, track())) return;
     if (e.target.closest('.v5-side a.row') && window.innerWidth <= 900) document.body.classList.remove('side-open');
   });
   document.addEventListener('input', function (e) { if (e.target.getAttribute('data-cp') === 'hours') { S.hours = +e.target.value; var o = $('[data-hours-out]'); if (o) o.textContent = S.hours; } });

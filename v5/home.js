@@ -9,13 +9,13 @@
   var LV = FC_PLAN.LV, KEY = 'fc-v5-home';
   var FIELD = {}; P.fields.forEach(function (f) { FIELD[f.slug] = f; });
   var KW = {}; (H ? H.fields : []).forEach(function (f) { KW[f.slug] = f.keywords || ''; });
-  var S = { f: '', track: '', level: 'beginner', hours: 6, style: 'balanced' }, compiled = false;
+  var S = { f: '', track: '', level: 'beginner', hours: 6, style: 'balanced', focus: '' }, compiled = false;
   try { Object.assign(S, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
   (location.hash || '').replace(/^#/, '').split('&').forEach(function (kv) { var p = kv.split('='); if (!p[0]) return; var k = decodeURIComponent(p[0]), v = decodeURIComponent(p[1] || ''); if (k === 'hours') S.hours = +v || S.hours; else if (k in S) S[k] = v; });
   if (S.f && !FIELD[S.f]) S.f = '';
   var tracksFor = function (f) { return P.tracks.filter(function (t) { return t.field === f; }); };
   function track() { var ts = tracksFor(S.f); if (!ts.length) return null; var t = ts.filter(function (x) { return x.slug === S.track; })[0]; if (!t) { t = ts[0]; S.track = t.slug; } return t; }
-  function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} var h = []; if (S.f) h.push('f=' + S.f); var ts = tracksFor(S.f); if (ts.length > 1 && S.track !== ts[0].slug) h.push('track=' + S.track); if (S.level !== 'beginner') h.push('level=' + S.level); if (S.hours !== 6) h.push('hours=' + S.hours); if (S.style !== 'balanced') h.push('style=' + S.style); history.replaceState(null, '', h.length ? '#' + h.join('&') : location.pathname); }
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} var h = []; if (S.f) h.push('f=' + S.f); var ts = tracksFor(S.f); if (ts.length > 1 && S.track !== ts[0].slug) h.push('track=' + S.track); if (S.level !== 'beginner') h.push('level=' + S.level); if (S.hours !== 6) h.push('hours=' + S.hours); if (S.style !== 'balanced') h.push('style=' + S.style); if (S.focus && S.level !== 'beginner') h.push('focus=' + S.focus); history.replaceState(null, '', h.length ? '#' + h.join('&') : location.pathname); }
 
   function chooser() {
     $('#fields').innerHTML = P.fields.map(function (f) {
@@ -27,6 +27,9 @@
     $('#tracks').innerHTML = ts.length > 1 ? '<span class="lab">Track</span>' + ts.map(function (t) { return '<a href="#" class="chip small ' + (S.track === t.slug ? 'active' : '') + '" data-track="' + t.slug + '">' + esc(t.name) + '</a>'; }).join('') : '';
     $('#ch-field').textContent = S.f ? FIELD[S.f].name : 'Pick one';
     $('#levels').innerHTML = LV.map(function (l) { return '<a href="#" class="chip small ' + (S.level === l ? 'active' : '') + '" data-level="' + l + '">' + l + '</a>'; }).join('');
+    var t0 = track(), fs = t0 && S.level !== 'beginner' ? FC_PLAN.subs(t0, S.level) : [];
+    $('#focus-row').hidden = fs.length < 2;
+    $('#focus').innerHTML = fs.length > 1 ? '<a href="#" class="chip small ' + (S.focus ? '' : 'active') + '" data-focus="">All topics</a>' + fs.map(function (x) { return '<a href="#" class="chip small ' + (S.focus === x.slug ? 'active' : '') + '" data-focus="' + x.slug + '">' + esc(x.name) + '</a>'; }).join('') : '';
     $('#styles').innerHTML = [['balanced', 'Balanced'], ['theory', 'Theory first'], ['hands', 'Hands-on']].map(function (x) { return '<a href="#" class="chip small ' + (S.style === x[0] ? 'active' : '') + '" data-style="' + x[0] + '">' + x[1] + '</a>'; }).join('');
     $('#hours').value = S.hours; $('#hours-out').textContent = S.hours;
     $('#go').textContent = compiled ? 'Recompile' : 'Compile my plan';
@@ -48,13 +51,15 @@
   }
 
   document.addEventListener('click', function (e) {
-    var a = e.target.closest('[data-f],[data-track],[data-level],[data-style]');
+    if (FC_PLAN.more(e)) return;
+    var a = e.target.closest('[data-f],[data-track],[data-level],[data-style],[data-focus]');
     if (a) {
       e.preventDefault();
       if (a.hasAttribute('data-f')) { var f = a.getAttribute('data-f'); if (S.f !== f) { S.f = f; S.track = ''; } }
       if (a.hasAttribute('data-track')) S.track = a.getAttribute('data-track');
       if (a.hasAttribute('data-level')) S.level = a.getAttribute('data-level');
       if (a.hasAttribute('data-style')) S.style = a.getAttribute('data-style');
+      if (a.hasAttribute('data-focus')) { S.focus = a.getAttribute('data-focus'); save(); chooser(); plan(); return; }
       if (a.hasAttribute('data-cp')) { plan(); return; } // level links inside the plan head recompile at once
       dirty = compiled; save(); chooser(); tiles();
       if (a.hasAttribute('data-f')) plan(); // a field click is the one choice that always compiles at once
