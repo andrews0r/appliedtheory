@@ -162,7 +162,7 @@ def apply_enrichment(items: list) -> int:
         if not r:
             continue
         n += 1
-        if r.get("level") and float(r.get("level_conf") or 0) >= 0.5 and not it.get("lv"):
+        if r.get("level") and float(r.get("level_conf") or 0) >= 0.5 and not it.get("lv") and it["t"] != "person":
             it["lv"] = r["level"].capitalize()
             it["lvs"] = "jev"
         if r.get("topic") and r["topic"] != "other" and float(r.get("topic_conf") or 0) >= 0.35:

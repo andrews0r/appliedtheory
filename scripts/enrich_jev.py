@@ -103,13 +103,16 @@ def questions_of(it: dict, topics: dict) -> dict:
         tops.update(topics.get(f, {}))
     crit = {t: f"Topic in {sf}" for t, sf in list(tops.items())[:254]}
     crit["other"] = "None of these topics, or the whole field in general"
-    q = {
-        "level": {"type": "choice", "instructions": "Which level of learner is this entry for? Judge from what it is, who made it and the kind of entry; a research paper or a graduate program is advanced unless it is explicitly introductory.", "criteria": LEVELS},
-        "topic": {"type": "choice", "instructions": "Which one topic does this entry mainly teach or belong to? Pick 'other' if it covers the whole field or none of the topics fits.", "criteria": crit},
-        "quality": {"type": "score", "instructions": "How much does this entry teach someone about how the subject actually works?", "criteria": QUALITY},
-        "primary": {"type": "noul", "instructions": "Is this a primary source: made by the people, lab, company or university doing the work, or the original paper or textbook, rather than a summary, a reaction or third-party coverage?"},
-    }
-    if it["t"] == "video":
+    # Only the questions that make sense for the type: a person has no level, a programme teaches nothing by itself.
+    t = it["t"]
+    q = {"topic": {"type": "choice", "instructions": "Which one topic does this entry mainly teach or belong to? Pick 'other' if it covers the whole field or none of the topics fits.", "criteria": crit}}
+    if t != "person":
+        q["level"] = {"type": "choice", "instructions": "Which level of learner is this entry for? Judge from what it is, who made it and the kind of entry; a research paper or a graduate program is advanced unless it is explicitly introductory.", "criteria": LEVELS}
+    if t in ("video", "course", "research", "explainer"):
+        q["quality"] = {"type": "score", "instructions": "How much does this entry teach someone about how the subject actually works?", "criteria": QUALITY}
+    if t in ("video", "research", "explainer"):
+        q["primary"] = {"type": "noul", "instructions": "Is this a primary source: made by the people, lab, company or university doing the work, or the original paper or textbook, rather than a summary, a reaction or third-party coverage?"}
+    if t == "video":
         q["kind"] = {"type": "choice", "instructions": "What kind of video is this?", "criteria": VIDEO_KINDS}
     return q
 
@@ -149,8 +152,10 @@ def flatten(it: dict, ans: dict) -> dict:
     row = {"id": it["id"], "type": it["t"], "name": it["n"][:80]}
     lv = a.get("level", {}); row["level"] = lv.get("choice", ""); row["level_conf"] = round(float(lv.get("confidence", 0)), 2)
     tp = a.get("topic", {}); row["topic"] = tp.get("choice", ""); row["topic_conf"] = round(float(tp.get("confidence", 0)), 2)
-    row["quality"] = round(float(a.get("quality", {}).get("score", 0)), 2)
-    row["primary"] = round(float(a.get("primary", {}).get("noul", 0)), 2)
+    row["quality"] = round(float(a["quality"]["score"]), 2) if "quality" in a and it["t"] in ("video", "course", "research", "explainer") else ""
+    row["primary"] = round(float(a["primary"]["noul"]), 2) if "primary" in a and it["t"] in ("video", "research", "explainer") else ""
+    if it["t"] == "person":
+        row["level"], row["level_conf"] = "", ""
     k = a.get("kind", {}); row["kind"] = k.get("choice", ""); row["kind_conf"] = round(float(k.get("confidence", 0)), 2) if k else ""
     return row
 
@@ -231,7 +236,7 @@ def main() -> None:
     if args.sample or args.limit:
         print("\nSample of answers (level · topic · quality 0-4 · primary · kind):")
         for r in [x for x in rows if x["id"] in {i["id"] for i in todo}][:60]:
-            print(f"  {r['type']:9} {r['name'][:52]:52} {r['level']:12} {r['level_conf']:.2f}  {r['topic'][:34]:34} {r['topic_conf']:.2f}  q{r['quality']:.1f}  p{r['primary']:.2f}  {r['kind']}")
+            print(f"  {r['type']:9} {r['name'][:52]:52} {r['level']:12} {r['level_conf'] or '':>4}  {r['topic'][:34]:34} {r['topic_conf']:.2f}  q{r['quality'] or '-'}  p{r['primary'] or '-'}  {r['kind']}")
 
 
 if __name__ == "__main__":
