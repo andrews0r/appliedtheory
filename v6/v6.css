@@ -15,6 +15,9 @@ body.v6 { min-height: 100vh; display: flex; flex-direction: column; }
 .v6-head h1 .muted { color: var(--ink-3); font-weight: 400; }
 .v6-head .sub { margin: 0; font-size: 15px; line-height: 1.5; color: var(--ink-2); max-width: 70ch; }
 .v6-head .sub a { color: var(--ink); border-bottom: 1px solid var(--line); }
+.v6-head .sub a.who { display: inline-flex; align-items: center; gap: 6px; border: 0; }
+.v6-head .sub a.who .av { width: 20px; height: 20px; border-radius: 50%; object-fit: cover; border: 1px solid var(--line); }
+.v6-head .sub a.who:hover { color: var(--cardinal); }
 .v6-head .meta { margin: 10px 0 0; font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
 .v6-head .meta a { color: var(--cardinal); }
 .v6-head .crumb { margin: 0 0 14px; font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
