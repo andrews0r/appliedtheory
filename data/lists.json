@@ -1,0 +1,1124 @@
+[
+ {
+  "group": "Start here",
+  "slug": "start-ai",
+  "title": "Start here in AI",
+  "why": "AI is machine learning at scale: models that learn from data instead of being programmed. The first things to read and watch, must-reads first.",
+  "more": "/v5/#f=ai",
+  "n": 8,
+  "entries": [
+   {
+    "name": "But what is a neural network? | Deep learning chapter 1",
+    "url": "/videos/#/w/aircAruvnKk?p=ai"
+   },
+   {
+    "name": "Mathematics for Machine Learning (Deisenroth, Faisal, Ong)",
+    "url": "https://mml-book.github.io/"
+   },
+   {
+    "name": "Dive into Deep Learning",
+    "url": "https://d2l.ai"
+   },
+   {
+    "name": "Neural Networks: Zero to Hero",
+    "url": "https://karpathy.ai/zero-to-hero.html"
+   },
+   {
+    "name": "Advice for machine learning beginners | Andrej Karpathy and Lex Fridman",
+    "url": "/videos/#/w/I2ZK3ngNvvI?p=ai"
+   },
+   {
+    "name": "TensorFlow Playground",
+    "url": "https://playground.tensorflow.org/"
+   },
+   {
+    "name": "Kaggle Learn Micro-courses",
+    "url": "https://www.kaggle.com/learn"
+   },
+   {
+    "name": "The Bitter Lesson",
+    "url": "http://incompleteideas.net/IncIdeas/BitterLesson.html"
+   }
+  ]
+ },
+ {
+  "group": "Start here",
+  "slug": "start-robotics",
+  "title": "Start here in robotics",
+  "why": "Robotics is making machines move and act in the physical world. The first things to read and watch, must-reads first.",
+  "more": "/v5/#f=robotics",
+  "n": 8,
+  "entries": [
+   {
+    "name": "Modern Robotics: Mechanics and Planning and Control",
+    "url": "https://modernrobotics.org"
+   },
+   {
+    "name": "How a Kalman Filter Works, in Pictures",
+    "url": "https://www.bzarg.com/p/how-a-kalman-filter-works-in-pictures"
+   },
+   {
+    "name": "ROS 2 documentation and tutorials",
+    "url": "https://docs.ros.org"
+   },
+   {
+    "name": "Inside the lab: How does Atlas work?",
+    "url": "/videos/#/w/EezdinoG4mk?p=robotics"
+   },
+   {
+    "name": "Lecture 1 | Introduction to Robotics",
+    "url": "/videos/#/w/0yD3uBshJB0?p=robotics"
+   },
+   {
+    "name": "18.06 Linear Algebra",
+    "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010"
+   },
+   {
+    "name": "QUT Robot Academy",
+    "url": "https://robotacademy.net.au"
+   },
+   {
+    "name": "CS223A Introduction to Robotics",
+    "url": "https://see.stanford.edu/Course/CS223A"
+   }
+  ]
+ },
+ {
+  "group": "Start here",
+  "slug": "start-quantum",
+  "title": "Start here in quantum",
+  "why": "Quantum computing uses qubits, which can be in superposition and entangled, to run algorithms that classical computers cannot run efficiently. The first things to read and watch, must-reads first.",
+  "more": "/v5/#f=quantum",
+  "n": 8,
+  "entries": [
+   {
+    "name": "Quantum Computation and Quantum Information",
+    "url": "https://doi.org/10.1017/CBO9780511976667"
+   },
+   {
+    "name": "Quantum Country",
+    "url": "https://quantum.country"
+   },
+   {
+    "name": "Quantum Algorithm Implementations for Beginners",
+    "url": "https://arxiv.org/abs/1804.03719"
+   },
+   {
+    "name": "18.06 Linear Algebra",
+    "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010"
+   },
+   {
+    "name": "Basics of Quantum Information",
+    "url": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information"
+   },
+   {
+    "name": "Lecture 1: Introduction to Superposition",
+    "url": "/videos/#/w/lZ3bPUKo5zc?p=quantum"
+   },
+   {
+    "name": "Quantum Computing for Computer Scientists",
+    "url": "/videos/#/w/F_Riqjdh2oM?p=quantum"
+   },
+   {
+    "name": "Quantum Flytrap",
+    "url": "https://quantumflytrap.com/"
+   }
+  ]
+ },
+ {
+  "group": "Start here",
+  "slug": "start-space",
+  "title": "Start here in space",
+  "why": "Spaceflight is engineering under the hardest constraints: mass, heat, radiation and no second chances. The first things to read and watch, must-reads first.",
+  "more": "/v5/#f=space",
+  "n": 8,
+  "entries": [
+   {
+    "name": "Orbital Mechanics",
+    "url": "https://orbital-mechanics.space/"
+   },
+   {
+    "name": "Rocket Propulsion Elements",
+    "url": "https://www.wiley.com/en-us/Rocket+Propulsion+Elements%2C+9th+Edition-p-9781118753651"
+   },
+   {
+    "name": "NASA Systems Engineering Handbook",
+    "url": "https://www.nasa.gov/reference/systems-engineering-handbook/"
+   },
+   {
+    "name": "Fundamentals of Astrodynamics",
+    "url": "https://store.doverpublications.com/products/9780486497044"
+   },
+   {
+    "name": "NASA's Eyes",
+    "url": "https://eyes.nasa.gov/"
+   },
+   {
+    "name": "Stellarium Web",
+    "url": "https://stellarium-web.org/"
+   },
+   {
+    "name": "Kerbal Space Program",
+    "url": "https://kerbalspaceprogram.com"
+   },
+   {
+    "name": "7 Minutes of Terror: The Challenges of Getting to Mars",
+    "url": "/videos/#/w/Ki_Af_o9Q9s?p=space"
+   }
+  ]
+ },
+ {
+  "group": "Start here",
+  "slug": "start-biotech",
+  "title": "Start here in bio",
+  "why": "Biotechnology is engineering with living systems. The first things to read and watch, must-reads first.",
+  "more": "/v5/#f=biotech",
+  "n": 8,
+  "entries": [
+   {
+    "name": "Molecular Biology of the Cell",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK21054/"
+   },
+   {
+    "name": "A Programmable Dual-RNA-Guided DNA Endonuclease in Adaptive Bacterial Immunity",
+    "url": "https://doi.org/10.1126/science.1225829"
+   },
+   {
+    "name": "Addgene educational resources",
+    "url": "https://addgene.org"
+   },
+   {
+    "name": "7.00x Introduction to Biology: The Secret of Life",
+    "url": "https://edx.org/school/mitx"
+   },
+   {
+    "name": "iBiology",
+    "url": "https://ibiology.org"
+   },
+   {
+    "name": "Learn.Genetics",
+    "url": "https://learn.genetics.utah.edu/"
+   },
+   {
+    "name": "BioInteractive",
+    "url": "https://www.biointeractive.org/"
+   },
+   {
+    "name": "Genome Editing with CRISPR-Cas9",
+    "url": "/videos/#/w/2pp17E4E-O8?p=biotech"
+   }
+  ]
+ },
+ {
+  "group": "Start here",
+  "slug": "start-semiconductors",
+  "title": "Start here in hardware",
+  "why": "Semiconductors are the devices and circuits that every computer is made of. The first things to read and watch, must-reads first.",
+  "more": "/v5/#f=semiconductors",
+  "n": 8,
+  "entries": [
+   {
+    "name": "Digital Design and Computer Architecture",
+    "url": "https://pages.hmc.edu/harris/ddca/"
+   },
+   {
+    "name": "Cramming More Components onto Integrated Circuits",
+    "url": "https://doi.org/10.1109/N-SSC.2006.4785860"
+   },
+   {
+    "name": "The Transistor: A Semi-Conductor Triode",
+    "url": "https://doi.org/10.1103/PhysRev.74.230"
+   },
+   {
+    "name": "How do CPUs read machine code? — 6502 part 2",
+    "url": "/videos/#/w/yl8vPW5hydQ?p=semiconductors"
+   },
+   {
+    "name": "nand2tetris",
+    "url": "https://nand2tetris.org"
+   },
+   {
+    "name": "Falstad Circuit Simulator",
+    "url": "https://www.falstad.com/circuit/"
+   },
+   {
+    "name": "How do Transistors Build into a CPU?  🖥️🤔  How do Transistors Work? 🖥️🤔",
+    "url": "/videos/#/w/_Pqfjer8-O4?p=semiconductors"
+   },
+   {
+    "name": "The Transistor: a 1953 documentary, anticipating its coming impact on technology",
+    "url": "/videos/#/w/V9xUQWo4vN0?p=semiconductors"
+   }
+  ]
+ },
+ {
+  "group": "Start here",
+  "slug": "start-nanotech",
+  "title": "Start here in nanotech",
+  "why": "Nanotechnology is materials and devices at the scale where surfaces dominate and quantum effects appear. The first things to read and watch, must-reads first.",
+  "more": "/v5/#f=nanotech",
+  "n": 8,
+  "entries": [
+   {
+    "name": "There's Plenty of Room at the Bottom",
+    "url": "https://www.zyvex.com/nanotech/feynman.html"
+   },
+   {
+    "name": "Surface Studies by Scanning Tunneling Microscopy",
+    "url": "https://doi.org/10.1103/PhysRevLett.49.57"
+   },
+   {
+    "name": "Electric Field Effect in Atomically Thin Carbon Films",
+    "url": "https://doi.org/10.1126/science.1102896"
+   },
+   {
+    "name": "Engines of Creation: The Coming Era of Nanotechnology",
+    "url": "https://gwern.net/d/06/00/EOC/EOC_Cover.html"
+   },
+   {
+    "name": "Richard Feynman \"Tiny Machines\" Nanotechnology Lecture - aka \"There's Plenty of Room at the Bottom\"",
+    "url": "/videos/#/w/4eRCygdW--c?p=nanotech"
+   },
+   {
+    "name": "What is nanotechnology?",
+    "url": "/videos/#/w/DAOFpgocfrg?p=nanotech"
+   },
+   {
+    "name": "3.091 Introduction to Solid-State Chemistry",
+    "url": "https://ocw.mit.edu/courses/3-091-introduction-to-solid-state-chemistry-fall-2018"
+   },
+   {
+    "name": "DoITPoMS",
+    "url": "https://www.doitpoms.ac.uk/tlplib/index.php"
+   }
+  ]
+ },
+ {
+  "group": "Watch",
+  "slug": "hacker-news-favourites",
+  "title": "Hacker News favourites",
+  "why": "Lectures and talks that Hacker News readers linked more than once, across every field.",
+  "more": "/videos/#/hn",
+  "n": 8,
+  "entries": [
+   {
+    "name": "Richard Feynman Computer Science Lecture - Hardware, Software and Heuristics",
+    "url": "/videos/#/w/EKWGGDXe5MA"
+   },
+   {
+    "name": "The Next Generation of Neural Networks",
+    "url": "/videos/#/w/AyzOUbkUf3M"
+   },
+   {
+    "name": "Light Years Ahead | The 1969 Apollo Guidance Computer",
+    "url": "/videos/#/w/B1J2RMorJXM"
+   },
+   {
+    "name": "The Backwards Brain Bicycle - Smarter Every Day 133",
+    "url": "/videos/#/w/MFzDaBzBlL0"
+   },
+   {
+    "name": "Finding the Missing Memristor - R. Stanley Williams",
+    "url": "/videos/#/w/bKGhvKyjgLY"
+   },
+   {
+    "name": "1. Introduction to Human Behavioral Biology",
+    "url": "/videos/#/w/NNnIGh9g6fA"
+   },
+   {
+    "name": "The Transistor: a 1953 documentary, anticipating its coming impact on technology",
+    "url": "/videos/#/w/V9xUQWo4vN0"
+   },
+   {
+    "name": "Quantum Computing for Computer Scientists",
+    "url": "/videos/#/w/F_Riqjdh2oM"
+   }
+  ]
+ },
+ {
+  "group": "Watch",
+  "slug": "lectures-worth-your-evenings",
+  "title": "Lectures worth your evenings",
+  "why": "The highest-rated teaching on the site, one per series, picked by how much each lecture explains rather than by views.",
+  "more": "/v5/search/#t=video&k=Lecture&sort=rank",
+  "n": 8,
+  "entries": [
+   {
+    "name": "RL Course by David Silver - Lecture 7: Policy Gradient Methods",
+    "url": "/videos/#/w/KHZVXao4qXs"
+   },
+   {
+    "name": "The spelled-out intro to neural networks and backpropagation: building micrograd",
+    "url": "/videos/#/w/VMj-3S1tku0"
+   },
+   {
+    "name": "Lecture 1 | Machine Learning (Stanford)",
+    "url": "/videos/#/w/UzxYlbK2c7E"
+   },
+   {
+    "name": "But what is a neural network? | Deep learning chapter 1",
+    "url": "/videos/#/w/aircAruvnKk"
+   },
+   {
+    "name": "Richard Feynman \"Tiny Machines\" Nanotechnology Lecture - aka \"There's Plenty of Room at the Bottom\"",
+    "url": "/videos/#/w/4eRCygdW--c"
+   },
+   {
+    "name": "Harvard CS50’s Artificial Intelligence with Python – Full University Course",
+    "url": "/videos/#/w/5NgNicANyqM"
+   },
+   {
+    "name": "Lecture 5 | Convolutional Neural Networks",
+    "url": "/videos/#/w/bNb2fEVKeEo"
+   },
+   {
+    "name": "Lecture 12: MIT 6.832 Underactuated Robotics (Spring 2022) | \"Trajectory Stabilization\"",
+    "url": "/videos/#/w/sd7Lj7StBkA"
+   }
+  ]
+ },
+ {
+  "group": "Watch",
+  "slug": "documentaries",
+  "title": "Documentaries",
+  "why": "Long films on the people and machines behind each field, for an evening rather than a study session.",
+  "more": "/v5/search/#t=video&k=Documentary",
+  "n": 8,
+  "entries": [
+   {
+    "name": "Engineering the World’s Fastest Solar Race Cars",
+    "url": "/videos/#/w/R_lVdrHnbYo"
+   },
+   {
+    "name": "How this helicopter survived 1004 days on Mars, then disappeared...",
+    "url": "/videos/#/w/20vUNgRdB4o"
+   },
+   {
+    "name": "The Insane Biology of: The Dragonfly",
+    "url": "/videos/#/w/iJi61NAIsjs"
+   },
+   {
+    "name": "Light Years Ahead | The 1969 Apollo Guidance Computer",
+    "url": "/videos/#/w/B1J2RMorJXM"
+   },
+   {
+    "name": "Cosmic Dawn (NASA+ Original Documentary)",
+    "url": "/videos/#/w/uSMGENDH_QI"
+   },
+   {
+    "name": "The Transistor: a 1953 documentary, anticipating its coming impact on technology",
+    "url": "/videos/#/w/V9xUQWo4vN0"
+   },
+   {
+    "name": "The $200M Machine that Prints Microchips:  The EUV Photolithography System",
+    "url": "/videos/#/w/B2482h_TNwg"
+   },
+   {
+    "name": "How NASA’s Webb Telescope Will Transform Our Place in the Universe",
+    "url": "/videos/#/w/shPwW11MEHg"
+   }
+  ]
+ },
+ {
+  "group": "Read",
+  "slug": "the-paper-that-started-each-field",
+  "title": "The paper that started each field",
+  "why": "One paper per field: the result everything after it builds on. Read the original before any summary of it.",
+  "more": "/v5/search/#t=research&k=Paper",
+  "n": 7,
+  "entries": [
+   {
+    "name": "Attention Is All You Need",
+    "url": "https://arxiv.org/abs/1706.03762"
+   },
+   {
+    "name": "End-to-End Training of Deep Visuomotor Policies",
+    "url": "https://arxiv.org/abs/1504.00702"
+   },
+   {
+    "name": "Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer",
+    "url": "https://arxiv.org/abs/quant-ph/9508027"
+   },
+   {
+    "name": "Black hole singularity is a surface not a point",
+    "url": "https://arxiv.org/abs/2608.21590"
+   },
+   {
+    "name": "A Programmable Dual-RNA-Guided DNA Endonuclease in Adaptive Bacterial Immunity",
+    "url": "https://doi.org/10.1126/science.1225829"
+   },
+   {
+    "name": "Cramming More Components onto Integrated Circuits",
+    "url": "https://doi.org/10.1109/N-SSC.2006.4785860"
+   },
+   {
+    "name": "Surface Studies by Scanning Tunneling Microscopy",
+    "url": "https://doi.org/10.1103/PhysRevLett.49.57"
+   }
+  ]
+ },
+ {
+  "group": "Read",
+  "slug": "textbooks-people-finish",
+  "title": "Textbooks people finish",
+  "why": "The books each field keeps recommending, with the chapters that matter named in the plans.",
+  "more": "/v5/search/#t=research&k=Textbook",
+  "n": 8,
+  "entries": [
+   {
+    "name": "NASA Systems Engineering Handbook",
+    "url": "https://www.nasa.gov/reference/systems-engineering-handbook/"
+   },
+   {
+    "name": "Quantum Computation and Quantum Information",
+    "url": "https://doi.org/10.1017/CBO9780511976667"
+   },
+   {
+    "name": "Modern Robotics: Mechanics and Planning and Control",
+    "url": "https://modernrobotics.org"
+   },
+   {
+    "name": "Rocket Propulsion Elements",
+    "url": "https://www.wiley.com/en-us/Rocket+Propulsion+Elements%2C+9th+Edition-p-9781118753651"
+   },
+   {
+    "name": "Engines of Creation: The Coming Era of Nanotechnology",
+    "url": "https://gwern.net/d/06/00/EOC/EOC_Cover.html"
+   },
+   {
+    "name": "Fundamentals of Astrodynamics",
+    "url": "https://store.doverpublications.com/products/9780486497044"
+   },
+   {
+    "name": "Probabilistic Robotics",
+    "url": "https://mitpress.mit.edu/9780262201629/probabilistic-robotics/"
+   },
+   {
+    "name": "Computer Architecture: A Quantitative Approach",
+    "url": "https://shop.elsevier.com/books/computer-architecture/hennessy/978-0-12-811905-1"
+   }
+  ]
+ },
+ {
+  "group": "Read",
+  "slug": "essays-and-lecture-notes",
+  "title": "Essays and lecture notes",
+  "why": "Short reads and free notes that explain a field's bets better than its papers do.",
+  "more": "/v5/search/#t=research&k=Essay",
+  "n": 8,
+  "entries": [
+   {
+    "name": "There's Plenty of Room at the Bottom",
+    "url": "https://www.zyvex.com/nanotech/feynman.html"
+   },
+   {
+    "name": "Starship Is Still Not Understood",
+    "url": "https://caseyhandmer.wordpress.com/2021/10/28/starship-is-still-not-understood/"
+   },
+   {
+    "name": "The Bitter Lesson",
+    "url": "http://incompleteideas.net/IncIdeas/BitterLesson.html"
+   },
+   {
+    "name": "Plato's Key",
+    "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key"
+   },
+   {
+    "name": "Zoom In: An Introduction to Circuits",
+    "url": "https://distill.pub/2020/circuits/zoom-in/"
+   },
+   {
+    "name": "Underactuated Robotics",
+    "url": "https://underactuated.mit.edu"
+   },
+   {
+    "name": "General Catalog of Artificial Space Objects",
+    "url": "https://planet4589.org/space/gcat/"
+   },
+   {
+    "name": "Physics 219: Quantum Computation (lecture notes)",
+    "url": "https://preskill.caltech.edu/ph219/"
+   }
+  ]
+ },
+ {
+  "group": "Take",
+  "slug": "free-courses-to-intermediate",
+  "title": "Free courses that get you to intermediate",
+  "why": "One free course per field, the one the plans build on. No account, no fee, real problem sets.",
+  "more": "/v5/search/#t=course&q=free",
+  "n": 7,
+  "entries": [
+   {
+    "name": "Deep Learning (Goodfellow, Bengio, Courville)",
+    "url": "https://deeplearningbook.org"
+   },
+   {
+    "name": "Underactuated Robotics",
+    "url": "https://underactuated.mit.edu"
+   },
+   {
+    "name": "Qiskit Global Summer School",
+    "url": "https://ibm.com/quantum"
+   },
+   {
+    "name": "Satellite Engineering (16.851)",
+    "url": "https://ocw.mit.edu/courses/16-851-satellite-engineering-fall-2003/"
+   },
+   {
+    "name": "9.40 Introduction to Neural Computation",
+    "url": "https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/"
+   },
+   {
+    "name": "6.012 Microelectronic Devices and Circuits",
+    "url": "https://ocw.mit.edu/courses/6-012-microelectronic-devices-and-circuits-fall-2009/"
+   },
+   {
+    "name": "There's Plenty of Room at the Bottom",
+    "url": "https://calteches.library.caltech.edu/1976/"
+   }
+  ]
+ },
+ {
+  "group": "Programs",
+  "slug": "fellowships-ranked",
+  "title": "Fellowships ranked by founder outcomes",
+  "why": "Fellowships whose alumni most often go on to found frontier companies, from the Frontier Programs index.",
+  "more": "/programs/#view=ranked",
+  "n": 8,
+  "entries": [
+   {
+    "name": "Rhodes Scholarship",
+    "url": "https://www.rhodeshouse.ox.ac.uk/scholarships/the-rhodes-scholarship/"
+   },
+   {
+    "name": "Marshall Scholarship",
+    "url": "https://www.marshallscholarship.org/"
+   },
+   {
+    "name": "Knight-Hennessy Scholars",
+    "url": "https://knight-hennessy.stanford.edu/"
+   },
+   {
+    "name": "Fulbright U.S. Student Program",
+    "url": "https://us.fulbrightonline.org/"
+   },
+   {
+    "name": "Gates Cambridge Scholarship",
+    "url": "https://www.gatescambridge.org/"
+   },
+   {
+    "name": "Schwarzman Scholars",
+    "url": "https://www.schwarzmanscholars.org/"
+   },
+   {
+    "name": "Churchill Scholarship",
+    "url": "https://www.churchillscholarship.org/"
+   },
+   {
+    "name": "Mitchell Scholarship",
+    "url": "https://www.us-irelandalliance.org/mitchellscholarship"
+   }
+  ]
+ },
+ {
+  "group": "Programs",
+  "slug": "accelerators-ranked",
+  "title": "Accelerators ranked by founder outcomes",
+  "why": "Founder programs by the share of alumni who built a frontier company after them.",
+  "more": "/programs/#view=ranked",
+  "n": 8,
+  "entries": [
+   {
+    "name": "Y Combinator",
+    "url": "https://www.ycombinator.com/apply"
+   },
+   {
+    "name": "Thiel Fellowship",
+    "url": "https://thielfellowship.org/"
+   },
+   {
+    "name": "Flagship Pioneering Fellows / Origination",
+    "url": "https://www.flagshippioneering.com/join/fellows"
+   },
+   {
+    "name": "South Park Commons — Founder Fellowship",
+    "url": "https://www.southparkcommons.com/founder-fellowship"
+   },
+   {
+    "name": "Entrepreneur First",
+    "url": "https://www.joinef.com/"
+   },
+   {
+    "name": "StartX",
+    "url": "https://startx.com/"
+   },
+   {
+    "name": "a16z Speedrun",
+    "url": "https://speedrun.a16z.com/"
+   },
+   {
+    "name": "Sequoia Arc",
+    "url": "https://www.sequoiacap.com/"
+   }
+  ]
+ },
+ {
+  "group": "Programs",
+  "slug": "research-programs-ranked",
+  "title": "Research programs ranked by founder outcomes",
+  "why": "Labs, PhD programs and research fellowships whose alumni founded the most frontier companies.",
+  "more": "/programs/#view=ranked",
+  "n": 8,
+  "entries": [
+   {
+    "name": "NSF Graduate Research Fellowship",
+    "url": "https://www.nsfgrfp.org/"
+   },
+   {
+    "name": "Hertz Fellowship",
+    "url": "https://www.hertzfoundation.org/hertz-fellowship/"
+   },
+   {
+    "name": "Schmidt Science Fellows",
+    "url": "https://schmidtsciencefellows.org/"
+   },
+   {
+    "name": "Jane Street Graduate Research Fellowship",
+    "url": "https://www.janestreet.com/join-jane-street/programs-and-events/graduate-research-fellowship/"
+   },
+   {
+    "name": "OpenAI Residency",
+    "url": "https://openai.com/residency"
+   },
+   {
+    "name": "Google Brain / Google AI Residency",
+    "url": "https://research.google/programs-and-events/"
+   },
+   {
+    "name": "Google DeepMind Research Scholarships",
+    "url": "https://deepmind.google/about/education/"
+   },
+   {
+    "name": "MATS Research Fellowship",
+    "url": "https://www.matsprogram.org/apply"
+   }
+  ]
+ },
+ {
+  "group": "Programs",
+  "slug": "industry-programs-ranked",
+  "title": "Industry programs ranked by founder outcomes",
+  "why": "Rotation programs, residencies and early-career tracks that produce founders.",
+  "more": "/programs/#view=ranked",
+  "n": 8,
+  "entries": [
+   {
+    "name": "Google Associate Product Manager",
+    "url": "https://buildyourfuture.withgoogle.com/programs/apm"
+   },
+   {
+    "name": "Meta Rotational Product Manager",
+    "url": "https://www.metacareers.com/"
+   },
+   {
+    "name": "Google Software Engineering Internship",
+    "url": "https://buildyourfuture.withgoogle.com/internships"
+   },
+   {
+    "name": "Jane Street Internship Programs",
+    "url": "https://www.janestreet.com/join-jane-street/programs-and-events/"
+   },
+   {
+    "name": "Two Sigma Internship Programs",
+    "url": "https://www.twosigma.com/careers/internships/"
+   },
+   {
+    "name": "Citadel Internship Programs",
+    "url": "https://www.citadel.com/careers/students/internships/"
+   },
+   {
+    "name": "Palantir Forward Deployed Engineer Program",
+    "url": "https://www.palantir.com/careers/"
+   },
+   {
+    "name": "Uber Associate Product Manager",
+    "url": "https://www.uber.com/us/en/careers/teams/university/"
+   }
+  ]
+ },
+ {
+  "group": "People",
+  "slug": "people-ai",
+  "title": "People to follow in AI",
+  "why": "The researchers, builders and writers whose work is the primary source in artificial intelligence, in editorial order.",
+  "more": "/people/#f=ai",
+  "n": 8,
+  "entries": [
+   {
+    "name": "Andrej Karpathy",
+    "url": "https://karpathy.ai"
+   },
+   {
+    "name": "Chris Olah",
+    "url": "https://colah.github.io"
+   },
+   {
+    "name": "Lilian Weng",
+    "url": "https://lilianweng.github.io"
+   },
+   {
+    "name": "Sebastian Raschka",
+    "url": "https://sebastianraschka.com"
+   },
+   {
+    "name": "Andrew Ng",
+    "url": "https://www.andrewng.org"
+   },
+   {
+    "name": "Yann LeCun",
+    "url": "http://yann.lecun.com"
+   },
+   {
+    "name": "Demis Hassabis",
+    "url": "https://deepmind.google/about/"
+   },
+   {
+    "name": "Yoshua Bengio",
+    "url": "https://yoshuabengio.org"
+   }
+  ]
+ },
+ {
+  "group": "People",
+  "slug": "people-robotics",
+  "title": "People to follow in robotics",
+  "why": "The researchers, builders and writers whose work is the primary source in robotics, in editorial order.",
+  "more": "/people/#f=robotics",
+  "n": 8,
+  "entries": [
+   {
+    "name": "Sergey Levine",
+    "url": "https://people.eecs.berkeley.edu/~svlevine/"
+   },
+   {
+    "name": "Chelsea Finn",
+    "url": "https://ai.stanford.edu/~cbfinn/"
+   },
+   {
+    "name": "Pieter Abbeel",
+    "url": "https://people.eecs.berkeley.edu/~pabbeel/"
+   },
+   {
+    "name": "Russ Tedrake",
+    "url": "https://locomotion.csail.mit.edu/russt.html"
+   },
+   {
+    "name": "Daniela Rus",
+    "url": "https://danielarus.csail.mit.edu"
+   },
+   {
+    "name": "Marc Raibert",
+    "url": "https://rai-inst.com"
+   },
+   {
+    "name": "Jim Fan",
+    "url": "https://jimfan.me"
+   },
+   {
+    "name": "Ken Goldberg",
+    "url": "https://goldberg.berkeley.edu"
+   }
+  ]
+ },
+ {
+  "group": "People",
+  "slug": "people-quantum",
+  "title": "People to follow in quantum",
+  "why": "The researchers, builders and writers whose work is the primary source in quantum computing, in editorial order.",
+  "more": "/people/#f=quantum",
+  "n": 8,
+  "entries": [
+   {
+    "name": "John Preskill",
+    "url": "https://preskill.caltech.edu"
+   },
+   {
+    "name": "Scott Aaronson",
+    "url": "https://scottaaronson.blog"
+   },
+   {
+    "name": "Michael Nielsen",
+    "url": "https://michaelnielsen.org"
+   },
+   {
+    "name": "Peter Shor",
+    "url": "https://math.mit.edu/~shor/"
+   },
+   {
+    "name": "Jay Gambetta",
+    "url": "https://research.ibm.com/people/jay-gambetta"
+   },
+   {
+    "name": "Andy Matuschak",
+    "url": "https://andymatuschak.org"
+   },
+   {
+    "name": "Craig Gidney",
+    "url": "https://algassert.com"
+   },
+   {
+    "name": "Boaz Barak",
+    "url": "https://www.boazbarak.org"
+   }
+  ]
+ },
+ {
+  "group": "People",
+  "slug": "people-space",
+  "title": "People to follow in space",
+  "why": "The researchers, builders and writers whose work is the primary source in space exploration, in editorial order.",
+  "more": "/people/#f=space",
+  "n": 8,
+  "entries": [
+   {
+    "name": "Elon Musk",
+    "url": "https://www.spacex.com/"
+   },
+   {
+    "name": "David Limp",
+    "url": "https://www.blueorigin.com/"
+   },
+   {
+    "name": "Delian Asparouhov",
+    "url": "https://delian.io"
+   },
+   {
+    "name": "Scott Manley",
+    "url": "https://www.youtube.com/@scottmanley"
+   },
+   {
+    "name": "Tim Dodd",
+    "url": "https://everydayastronaut.com"
+   },
+   {
+    "name": "Casey Handmer",
+    "url": "https://caseyhandmer.wordpress.com"
+   },
+   {
+    "name": "Jonathan McDowell",
+    "url": "https://planet4589.org"
+   },
+   {
+    "name": "Sara Seager",
+    "url": "https://www.saraseager.com"
+   }
+  ]
+ },
+ {
+  "group": "People",
+  "slug": "people-biotech",
+  "title": "People to follow in bio",
+  "why": "The researchers, builders and writers whose work is the primary source in biotechnology and neurotechnology, in editorial order.",
+  "more": "/people/#f=biotech",
+  "n": 8,
+  "entries": [
+   {
+    "name": "Jennifer Doudna",
+    "url": "https://doudnalab.org"
+   },
+   {
+    "name": "David Baker",
+    "url": "https://www.ipd.uw.edu/david-baker/"
+   },
+   {
+    "name": "George Church",
+    "url": "https://arep.med.harvard.edu/gmc/"
+   },
+   {
+    "name": "Derek Lowe",
+    "url": "https://www.science.org/blogs/pipeline"
+   },
+   {
+    "name": "Eric Topol",
+    "url": "https://erictopol.substack.com"
+   },
+   {
+    "name": "Niko McCarty",
+    "url": "https://www.asimov.press"
+   },
+   {
+    "name": "Patrick Hsu",
+    "url": "https://arcinstitute.org"
+   },
+   {
+    "name": "Brian Hie",
+    "url": "https://brianhie.com"
+   }
+  ]
+ },
+ {
+  "group": "People",
+  "slug": "people-semiconductors",
+  "title": "People to follow in hardware",
+  "why": "The researchers, builders and writers whose work is the primary source in semiconductors and energy, in editorial order.",
+  "more": "/people/#f=semiconductors",
+  "n": 8,
+  "entries": [
+   {
+    "name": "Jim Keller",
+    "url": "https://tenstorrent.com"
+   },
+   {
+    "name": "Dylan Patel",
+    "url": "https://semianalysis.com"
+   },
+   {
+    "name": "Ben Eater",
+    "url": "https://eater.net"
+   },
+   {
+    "name": "Jon Y",
+    "url": "https://www.asianometry.com"
+   },
+   {
+    "name": "Matt Venn",
+    "url": "https://www.zerotoasiccourse.com"
+   },
+   {
+    "name": "Onur Mutlu",
+    "url": "https://people.inf.ethz.ch/omutlu/"
+   },
+   {
+    "name": "Lisa Su",
+    "url": "https://www.amd.com/en/corporate/leadership/lisa-su.html"
+   },
+   {
+    "name": "Ian Cutress",
+    "url": "https://morethanmoore.substack.com"
+   }
+  ]
+ },
+ {
+  "group": "People",
+  "slug": "people-nanotech",
+  "title": "People to follow in nanotech",
+  "why": "The researchers, builders and writers whose work is the primary source in nanotechnology, in editorial order.",
+  "more": "/people/#f=nanotech",
+  "n": 8,
+  "entries": [
+   {
+    "name": "Eric Drexler",
+    "url": "https://en.wikipedia.org/wiki/K._Eric_Drexler"
+   },
+   {
+    "name": "Chad Mirkin",
+    "url": "https://mirkin-group.northwestern.edu"
+   },
+   {
+    "name": "Angela Belcher",
+    "url": "https://belcherlab.mit.edu"
+   },
+   {
+    "name": "Paul Alivisatos",
+    "url": "https://alivisatoslab.uchicago.edu"
+   },
+   {
+    "name": "James Tour",
+    "url": "https://www.jmtour.com"
+   },
+   {
+    "name": "Lee Cronin",
+    "url": "https://www.chem.gla.ac.uk/cronin/"
+   },
+   {
+    "name": "Akin Akinc",
+    "url": "https://aeratx.com/about-us/"
+   },
+   {
+    "name": "Andre Geim",
+    "url": "https://royalsociety.org/people/andre-geim-11484/"
+   }
+  ]
+ },
+ {
+  "group": "Explainers",
+  "slug": "explainers-you-can-touch",
+  "title": "Explainers you can touch",
+  "why": "One interactive piece per field where the idea can be played with rather than read about.",
+  "more": "/explainers/",
+  "n": 7,
+  "entries": [
+   {
+    "name": "Distill",
+    "url": "https://distill.pub/"
+   },
+   {
+    "name": "Robot Explorer",
+    "url": "https://ferrolho.github.io/projects/robot-explorer/"
+   },
+   {
+    "name": "Quantum Flytrap",
+    "url": "https://quantumflytrap.com/"
+   },
+   {
+    "name": "NASA's Eyes",
+    "url": "https://eyes.nasa.gov/"
+   },
+   {
+    "name": "PDB-101",
+    "url": "https://pdb101.rcsb.org/"
+   },
+   {
+    "name": "SemiconLearn",
+    "url": "https://semiconlearn.com/"
+   },
+   {
+    "name": "DoITPoMS",
+    "url": "https://www.doitpoms.ac.uk/tlplib/index.php"
+   }
+  ]
+ },
+ {
+  "group": "Explainers",
+  "slug": "simulations",
+  "title": "Simulations",
+  "why": "Browser simulators of the real systems: circuits, orbits, folding proteins, qubits.",
+  "more": "/explainers/#fmt=Simulation",
+  "n": 8,
+  "entries": [
+   {
+    "name": "Quantum Flytrap",
+    "url": "https://quantumflytrap.com/"
+   },
+   {
+    "name": "Robot Explorer",
+    "url": "https://ferrolho.github.io/projects/robot-explorer/"
+   },
+   {
+    "name": "NASA's Eyes",
+    "url": "https://eyes.nasa.gov/"
+   },
+   {
+    "name": "KinematicsLab",
+    "url": "https://github.com/JoJoFence/KinematicsLab"
+   },
+   {
+    "name": "Interactive Semiconductor Demos",
+    "url": "https://isd.engineering/"
+   },
+   {
+    "name": "nanoHUB",
+    "url": "https://nanohub.org/"
+   },
+   {
+    "name": "Quirk",
+    "url": "https://algassert.com/quirk"
+   },
+   {
+    "name": "RobotForge",
+    "url": "https://www.robotforge.org/"
+   }
+  ]
+ }
+]
