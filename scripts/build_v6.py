@@ -105,19 +105,12 @@ def build_lists(items: list, tracks: list, ranked: list, hn_by_id: dict) -> list
                 es.append(step_entry(st))
             why = (t.get("intro") or "").split(". ")[0].rstrip(".") + ". The first things to read and watch, must-reads first."
             add(g, f"start-{f}", "Start here", why, es[:8], f"/v5/#f={f}", f)
-        lect, seen = [], set()
-        for v in sorted([v for v in vids if f in v["f"] and v.get("k") == "Lecture"], key=best):
-            if v["by"] in seen:
-                continue
-            seen.add(v["by"])
-            lect.append(v)
-        add(g, f"lectures-{f}", "Lectures", f"The lectures that explain {low} best, one per series, ranked by how much each teaches rather than by views.", [entry(v, f"{human(v['s'])} views") for v in lect[:8]], f"/v5/search/#t=video&f={f}&k=Lecture&sort=rank", f)
         papers = sorted([r for r in res if f in r["f"] and r["k"] == "Paper" and r["r"]], key=lambda r: r["r"])
         add(g, f"papers-{f}", "Papers", f"The papers {low} is built on, in the order to read them; the first is the one everything after it cites.", [entry(r, str(r["y"])) for r in papers[:8]], f"/research/#f={f}", f)
         cs = sorted([c for c in courses if f in c["f"] and c.get("u")], key=lambda c: -(c["s"] + 3 * q(c)))
         add(g, f"courses-{f}", "Courses", f"Courses that take you to intermediate in {low}; free ones first where they are as good.", [entry(c, c["sl"] or c["k"].lower()) for c in sorted(cs[:10], key=lambda c: c["sl"] != "free")[:8]], f"/programs/#f={f}", f)
         ps = sorted([p for p in progs if f in p["f"] and p["k"] in APPLY and p.get("u")], key=lambda p: -p["s"])
-        add(g, f"programs-{f}", "Programs worth applying to", f"Fellowships, labs, internships and accelerators in {low} with the strongest record.", [entry(p, p["k"].lower() + (" · " + p["sl"] if p["sl"] else "")) for p in ps[:8]], f"/programs/#f={f}&fmt=Fellowship", f)
+        add(g, f"programs-{f}", "Programs", f"Fellowships, labs, internships and accelerators in {low} with the strongest record.", [entry(p, p["k"].lower() + (" · " + p["sl"] if p["sl"] else "")) for p in ps[:8]], f"/programs/#f={f}&fmt=Fellowship", f)
         ppl = sorted([p for p in people if f in p["f"]], key=lambda p: p["r"] or 99)
         add(g, f"people-{f}", "People to follow", f"The researchers, builders and writers whose work is the primary source in {low}, in editorial order.", [entry(p, p["k"].lower()) for p in ppl[:8]], f"/people/#f={f}", f)
         xs = sorted([x for x in exp if f in x["f"]], key=lambda x: x["r"] or 99)
@@ -243,7 +236,6 @@ def home(lists: list, generated: str, total: int) -> str:
 <div class="v6-head">
   <h1>Frontier Concepts</h1>
   <p class="sub">Curated lists, by field: where to start, the lectures, the papers, the courses, the programs and the people behind each frontier technology. Picked by hand, in order. By <a href="https://x.com/andrewsor_" target="_blank" rel="noopener">@andrewsor_</a>.</p>
-  <p class="meta">{len(lists)} lists · updated {generated} · <a href="/v5/search/">or search all {total:,} entries →</a></p>
 </div>
 {chips('')}
 {table(lists, groups_of(lists), True)}"""

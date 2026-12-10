@@ -45,49 +45,6 @@
  {
   "group": "AI",
   "field": "ai",
-  "slug": "lectures-ai",
-  "title": "Lectures",
-  "why": "The lectures that explain artificial intelligence best, one per series, ranked by how much each teaches rather than by views.",
-  "more": "/v5/search/#t=video&f=ai&k=Lecture&sort=rank",
-  "n": 8,
-  "entries": [
-   {
-    "name": "But what is a neural network? | Deep learning chapter 1",
-    "url": "/videos/#/w/aircAruvnKk"
-   },
-   {
-    "name": "Let's build GPT: from scratch, in code, spelled out.",
-    "url": "/videos/#/w/kCc8FmEb1nY"
-   },
-   {
-    "name": "Harvard CS50’s Artificial Intelligence with Python – Full University Course",
-    "url": "/videos/#/w/5NgNicANyqM"
-   },
-   {
-    "name": "Lecture 1 | Machine Learning (Stanford)",
-    "url": "/videos/#/w/UzxYlbK2c7E"
-   },
-   {
-    "name": "Lecture 1: Algorithmic Thinking, Peak Finding",
-    "url": "/videos/#/w/HtSuA80QTyo"
-   },
-   {
-    "name": "RL Course by David Silver - Lecture 2: Markov Decision Process",
-    "url": "/videos/#/w/lfHX2hHRMVQ"
-   },
-   {
-    "name": "Artificial Intelligence Full Course | Artificial Intelligence Tutorial for Beginners | Edureka",
-    "url": "/videos/#/w/JMUxmLyrhSk"
-   },
-   {
-    "name": "Complete Agentic AI Course In 10 Hours- Langchain, Langgraph, RAG,Vectorless RAG, Guardrails,Evals",
-    "url": "/videos/#/w/rV3HJ4LEZ7k"
-   }
-  ]
- },
- {
-  "group": "AI",
-  "field": "ai",
   "slug": "papers-ai",
   "title": "Papers",
   "why": "The papers artificial intelligence is built on, in the order to read them; the first is the one everything after it cites.",
@@ -175,7 +132,7 @@
   "group": "AI",
   "field": "ai",
   "slug": "programs-ai",
-  "title": "Programs worth applying to",
+  "title": "Programs",
   "why": "Fellowships, labs, internships and accelerators in artificial intelligence with the strongest record.",
   "more": "/programs/#f=ai&fmt=Fellowship",
   "n": 8,
@@ -346,49 +303,6 @@
  {
   "group": "Robotics",
   "field": "robotics",
-  "slug": "lectures-robotics",
-  "title": "Lectures",
-  "why": "The lectures that explain robotics best, one per series, ranked by how much each teaches rather than by views.",
-  "more": "/v5/search/#t=video&f=robotics&k=Lecture&sort=rank",
-  "n": 8,
-  "entries": [
-   {
-    "name": "Lecture 1 | Machine Learning (Stanford)",
-    "url": "/videos/#/w/UzxYlbK2c7E"
-   },
-   {
-    "name": "Controllability [Control Bootcamp]",
-    "url": "/videos/#/w/u5Sv7YKAkt4"
-   },
-   {
-    "name": "Modern Robotics, Chapter 8.1:  Lagrangian Formulation of Dynamics (Part 1 of 2)",
-    "url": "/videos/#/w/1U6y_68CjeY"
-   },
-   {
-    "name": "Who cares about topology?   (Old version)",
-    "url": "/videos/#/w/AmgkSdhK4K8"
-   },
-   {
-    "name": "Programming for Robotics (ROS) Course 1",
-    "url": "/videos/#/w/0BxVPCInS3M"
-   },
-   {
-    "name": "Isaac Sim & Isaac Lab: Full Guide to Building & Training Robots",
-    "url": "/videos/#/w/tQziqSx-F80"
-   },
-   {
-    "name": "6.8210 Spring 2024 Lecture 1: Robot dynamics and model-based control",
-    "url": "/videos/#/w/uyyBT-MHhLE"
-   },
-   {
-    "name": "Robotics Expert Breaks Down Robot Scenes From Film & TV | WIRED",
-    "url": "/videos/#/w/aH480zit0Tg"
-   }
-  ]
- },
- {
-  "group": "Robotics",
-  "field": "robotics",
   "slug": "papers-robotics",
   "title": "Papers",
   "why": "The papers robotics is built on, in the order to read them; the first is the one everything after it cites.",
@@ -476,7 +390,7 @@
   "group": "Robotics",
   "field": "robotics",
   "slug": "programs-robotics",
-  "title": "Programs worth applying to",
+  "title": "Programs",
   "why": "Fellowships, labs, internships and accelerators in robotics with the strongest record.",
   "more": "/programs/#f=robotics&fmt=Fellowship",
   "n": 8,
@@ -647,49 +561,6 @@
  {
   "group": "Quantum",
   "field": "quantum",
-  "slug": "lectures-quantum",
-  "title": "Lectures",
-  "why": "The lectures that explain quantum computing best, one per series, ranked by how much each teaches rather than by views.",
-  "more": "/v5/search/#t=video&f=quantum&k=Lecture&sort=rank",
-  "n": 8,
-  "entries": [
-   {
-    "name": "But what is quantum computing?  (Grover's Algorithm)",
-    "url": "/videos/#/w/RQWpF2Gb-gU"
-   },
-   {
-    "name": "Lecture 1: Introduction to Superposition",
-    "url": "/videos/#/w/lZ3bPUKo5zc"
-   },
-   {
-    "name": "Quantum Computing Expert Explains One Concept in 5 Levels of Difficulty | WIRED",
-    "url": "/videos/#/w/OWJCfOvochA"
-   },
-   {
-    "name": "Quantum Computers Explained – Limits of Human Technology",
-    "url": "/videos/#/w/JhHMJCUmq28"
-   },
-   {
-    "name": "What makes quantum computers SO powerful?",
-    "url": "/videos/#/w/-UrdExQW0cs"
-   },
-   {
-    "name": "Lecture 1 | Quantum Entanglements, Part 1 (Stanford)",
-    "url": "/videos/#/w/0Eeuqh9QfNI"
-   },
-   {
-    "name": "How Quantum Computers Break Encryption | Shor's Algorithm Explained",
-    "url": "/videos/#/w/lvTqbM5Dq4Q"
-   },
-   {
-    "name": "Quantum Computers, Explained With Quantum Physics",
-    "url": "/videos/#/w/jHoEjvuPoB8"
-   }
-  ]
- },
- {
-  "group": "Quantum",
-  "field": "quantum",
   "slug": "papers-quantum",
   "title": "Papers",
   "why": "The papers quantum computing is built on, in the order to read them; the first is the one everything after it cites.",
@@ -777,7 +648,7 @@
   "group": "Quantum",
   "field": "quantum",
   "slug": "programs-quantum",
-  "title": "Programs worth applying to",
+  "title": "Programs",
   "why": "Fellowships, labs, internships and accelerators in quantum computing with the strongest record.",
   "more": "/programs/#f=quantum&fmt=Fellowship",
   "n": 8,
@@ -948,49 +819,6 @@
  {
   "group": "Space",
   "field": "space",
-  "slug": "lectures-space",
-  "title": "Lectures",
-  "why": "The lectures that explain space exploration best, one per series, ranked by how much each teaches rather than by views.",
-  "more": "/v5/search/#t=video&f=space&k=Lecture&sort=rank",
-  "n": 8,
-  "entries": [
-   {
-    "name": "How does the Crew Dragon Spacecraft work? (SpaceX)",
-    "url": "/videos/#/w/Osq_a30_Jd8"
-   },
-   {
-    "name": "Rocket engine cycles: How do you power a rocket engine?",
-    "url": "/videos/#/w/Owji-ukVt9M"
-   },
-   {
-    "name": "Rocket Fuel Injectors - Things Kerbal Space Program Doesn't Teach",
-    "url": "/videos/#/w/aa4ATJGRqA0"
-   },
-   {
-    "name": "The Space Shuttle Program: How NASA Made Reusable Spacecraft",
-    "url": "/videos/#/w/3LiyulrkeUM"
-   },
-   {
-    "name": "How SpaceX Mastered Starship’s Welding",
-    "url": "/videos/#/w/CP8Hbr2jL_c"
-   },
-   {
-    "name": "How NASA Engineers Use Origami To Design Future Spacecraft",
-    "url": "/videos/#/w/Ly3hMBD4h5E"
-   },
-   {
-    "name": "The NEW Crisis in Cosmology",
-    "url": "/videos/#/w/dsCjRjA4O7Y"
-   },
-   {
-    "name": "Relativity 107d: General Relativity Basics - Curved Spacetime for Newtonian Gravity (Newton Cartan)",
-    "url": "/videos/#/w/eOnaYh6VQYw"
-   }
-  ]
- },
- {
-  "group": "Space",
-  "field": "space",
   "slug": "papers-space",
   "title": "Papers",
   "why": "The papers space exploration is built on, in the order to read them; the first is the one everything after it cites.",
@@ -1078,7 +906,7 @@
   "group": "Space",
   "field": "space",
   "slug": "programs-space",
-  "title": "Programs worth applying to",
+  "title": "Programs",
   "why": "Fellowships, labs, internships and accelerators in space exploration with the strongest record.",
   "more": "/programs/#f=space&fmt=Fellowship",
   "n": 8,
@@ -1249,49 +1077,6 @@
  {
   "group": "Bio",
   "field": "biotech",
-  "slug": "lectures-biotech",
-  "title": "Lectures",
-  "why": "The lectures that explain biotechnology and neurotechnology best, one per series, ranked by how much each teaches rather than by views.",
-  "more": "/v5/search/#t=video&f=biotech&k=Lecture&sort=rank",
-  "n": 8,
-  "entries": [
-   {
-    "name": "But what is the Fourier Transform?  A visual introduction.",
-    "url": "/videos/#/w/spUNpyF58BY"
-   },
-   {
-    "name": "Biologist Explains One Concept in 5 Levels of Difficulty - CRISPR | WIRED",
-    "url": "/videos/#/w/sweN8d4_MUg"
-   },
-   {
-    "name": "Stanford's Sapolsky On Depression in U.S. (Full Lecture)",
-    "url": "/videos/#/w/NOAgplgTxfc"
-   },
-   {
-    "name": "1. Introduction to the Human Brain",
-    "url": "/videos/#/w/ba-HMvDn_vU"
-   },
-   {
-    "name": "Erasing Fears & Traumas Based on the Modern Neuroscience of Fear",
-    "url": "/videos/#/w/31wjVhCcI5Y"
-   },
-   {
-    "name": "Why Your Brain Blinds You For 2 Hours Every Day",
-    "url": "/videos/#/w/wo_e0EvEZn8"
-   },
-   {
-    "name": "Transcription and mRNA processing | Biomolecules | MCAT | Khan Academy",
-    "url": "/videos/#/w/JQIwwJqF5D0"
-   },
-   {
-    "name": "Genome Editing with CRISPR-Cas9",
-    "url": "/videos/#/w/2pp17E4E-O8"
-   }
-  ]
- },
- {
-  "group": "Bio",
-  "field": "biotech",
   "slug": "papers-biotech",
   "title": "Papers",
   "why": "The papers biotechnology and neurotechnology is built on, in the order to read them; the first is the one everything after it cites.",
@@ -1379,7 +1164,7 @@
   "group": "Bio",
   "field": "biotech",
   "slug": "programs-biotech",
-  "title": "Programs worth applying to",
+  "title": "Programs",
   "why": "Fellowships, labs, internships and accelerators in biotechnology and neurotechnology with the strongest record.",
   "more": "/programs/#f=biotech&fmt=Fellowship",
   "n": 8,
@@ -1550,49 +1335,6 @@
  {
   "group": "Hardware",
   "field": "semiconductors",
-  "slug": "lectures-semiconductors",
-  "title": "Lectures",
-  "why": "The lectures that explain semiconductors and energy best, one per series, ranked by how much each teaches rather than by views.",
-  "more": "/v5/search/#t=video&f=semiconductors&k=Lecture&sort=rank",
-  "n": 8,
-  "entries": [
-   {
-    "name": "How do CPUs read machine code? — 6502 part 2",
-    "url": "/videos/#/w/yl8vPW5hydQ"
-   },
-   {
-    "name": "How are Microchips Made? 🖥️🛠️ CPU Manufacturing Process Steps",
-    "url": "/videos/#/w/dX9CGRZwD-w"
-   },
-   {
-    "name": "What Is A Black Start Of The Power Grid?",
-    "url": "/videos/#/w/uOSnQM1Zu4w"
-   },
-   {
-    "name": "Solar Panels Plus Farming? Agrivoltaics Explained",
-    "url": "/videos/#/w/lgZBlD-TCFE"
-   },
-   {
-    "name": "Razavi Electronics 1, Lec 1, Intro., Charge Carriers, Doping",
-    "url": "/videos/#/w/yQDfVJzEymI"
-   },
-   {
-    "name": "26. Chernobyl — How It Happened",
-    "url": "/videos/#/w/Ijst4g5KFN0"
-   },
-   {
-    "name": "How a Lithium Ion Battery Actually Works // Photorealistic // 16 Month Project",
-    "url": "/videos/#/w/4-1psMHSpKs"
-   },
-   {
-    "name": "Inside Micron Taiwan’s Semiconductor Factory | Taiwan’s Mega Factories EP1",
-    "url": "/videos/#/w/WKHKy89QaV0"
-   }
-  ]
- },
- {
-  "group": "Hardware",
-  "field": "semiconductors",
   "slug": "papers-semiconductors",
   "title": "Papers",
   "why": "The papers semiconductors and energy is built on, in the order to read them; the first is the one everything after it cites.",
@@ -1680,7 +1422,7 @@
   "group": "Hardware",
   "field": "semiconductors",
   "slug": "programs-semiconductors",
-  "title": "Programs worth applying to",
+  "title": "Programs",
   "why": "Fellowships, labs, internships and accelerators in semiconductors and energy with the strongest record.",
   "more": "/programs/#f=semiconductors&fmt=Fellowship",
   "n": 8,
@@ -1851,49 +1593,6 @@
  {
   "group": "Nanotech",
   "field": "nanotech",
-  "slug": "lectures-nanotech",
-  "title": "Lectures",
-  "why": "The lectures that explain nanotechnology best, one per series, ranked by how much each teaches rather than by views.",
-  "more": "/v5/search/#t=video&f=nanotech&k=Lecture&sort=rank",
-  "n": 8,
-  "entries": [
-   {
-    "name": "Richard Feynman \"Tiny Machines\" Nanotechnology Lecture - aka \"There's Plenty of Room at the Bottom\"",
-    "url": "/videos/#/w/4eRCygdW--c"
-   },
-   {
-    "name": "1. Thermodynamics Part 1",
-    "url": "/videos/#/w/4RX_lpoGRBg"
-   },
-   {
-    "name": "What is nanotechnology?",
-    "url": "/videos/#/w/DAOFpgocfrg"
-   },
-   {
-    "name": "Stanford Nanofabrication Facility: Dry Etching - Basics of Plasmas & Types of Tools (Part 2 of 4)",
-    "url": "/videos/#/w/5LZtsVI_Rg0"
-   },
-   {
-    "name": "William Shih (Harvard) Part 1: Nanofabrication via DNA Origami",
-    "url": "/videos/#/w/Ek-FDPymyyg"
-   },
-   {
-    "name": "Quantum Chemistry 0.1 - Introduction",
-    "url": "/videos/#/w/HC81oYe43DI"
-   },
-   {
-    "name": "What is FT-IR spectroscopy? Here are the basics of infrared spectroscopy.",
-    "url": "/videos/#/w/QSwqU9nJ2Oc"
-   },
-   {
-    "name": "Nanomanufacturing: 10 - Electrical double layer",
-    "url": "/videos/#/w/z00ZELsgyFY"
-   }
-  ]
- },
- {
-  "group": "Nanotech",
-  "field": "nanotech",
   "slug": "papers-nanotech",
   "title": "Papers",
   "why": "The papers nanotechnology is built on, in the order to read them; the first is the one everything after it cites.",
@@ -1981,7 +1680,7 @@
   "group": "Nanotech",
   "field": "nanotech",
   "slug": "programs-nanotech",
-  "title": "Programs worth applying to",
+  "title": "Programs",
   "why": "Fellowships, labs, internships and accelerators in nanotechnology with the strongest record.",
   "more": "/programs/#f=nanotech&fmt=Fellowship",
   "n": 8,
