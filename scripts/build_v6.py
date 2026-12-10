@@ -235,7 +235,7 @@ def home(lists: list, generated: str, total: int) -> str:
     body = f"""
 <div class="v6-head">
   <h1>Frontier Concepts</h1>
-  <p class="sub">Curated lists, by field: where to start, the lectures, the papers, the courses, the programs and the people behind each frontier technology. Picked by hand, in order. By <a href="https://x.com/andrewsor_" target="_blank" rel="noopener">@andrewsor_</a>.</p>
+  <p class="sub">Curated lists, by field: where to start, the papers, the courses, the programs and the people behind each frontier technology. Picked by hand, in order. By <a href="https://x.com/andrewsor_" target="_blank" rel="noopener">@andrewsor_</a>.</p>
 </div>
 {chips('')}
 {table(lists, groups_of(lists), True)}"""
@@ -249,7 +249,7 @@ def field_page(f: str, lists: list, generated: str) -> str:
 <div class="v6-head">
   <p class="crumb"><a href="/v6/">‹ All lists</a></p>
   <h1>{esc(cfg["name"])}</h1>
-  <p class="sub">{len(mine)} lists for {esc(cfg["name"].lower())}: where to start, then the lectures, papers, courses, programs and people. <a href="/v5/#f={f}">Compile a plan →</a></p>
+  <p class="sub">{len(mine)} lists for {esc(cfg["name"].lower())}: where to start, then the papers, courses, programs and people. <a href="/v5/#f={f}">Compile a plan →</a></p>
   <p class="meta">updated {generated} · <a href="/v5/search/#f={f}">everything in {esc(cfg["label"])} →</a></p>
 </div>
 {chips(f)}
