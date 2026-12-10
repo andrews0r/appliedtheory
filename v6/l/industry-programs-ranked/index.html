@@ -33,42 +33,42 @@
 </div>
 <table class="entries">
   <thead><tr><th></th><th>Entry</th><th>About</th><th class="m">Detail</th></tr></thead>
-  <tbody><tr>
+  <tbody><tr data-lv="">
   <td class="i">01</td>
   <td class="who"><span class="e"><img class="ic logo" loading="lazy" src="/logos/google.png" alt="" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'ic mono',textContent:'·'}))"><a class="" href="https://buildyourfuture.withgoogle.com/programs/apm" target="_blank" rel="noopener">Google Associate Product Manager</a></span><span class="by">Google</span></td>
   <td class="note">Motive, Sierra, Doma</td>
   <td class="m">#1 · 1.62% founders</td>
-</tr><tr>
+</tr><tr data-lv="">
   <td class="i">02</td>
   <td class="who"><span class="e"><img class="ic logo" loading="lazy" src="/logos/meta.png" alt="" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'ic mono',textContent:'·'}))"><a class="" href="https://www.metacareers.com/" target="_blank" rel="noopener">Meta Rotational Product Manager</a></span><span class="by">Meta</span></td>
   <td class="note"></td>
   <td class="m">#2</td>
-</tr><tr>
+</tr><tr data-lv="">
   <td class="i">03</td>
   <td class="who"><span class="e"><img class="ic logo" loading="lazy" src="/logos/google.png" alt="" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'ic mono',textContent:'·'}))"><a class="" href="https://buildyourfuture.withgoogle.com/internships" target="_blank" rel="noopener">Google Software Engineering Internship</a></span><span class="by">Google</span></td>
   <td class="note"></td>
   <td class="m">#3</td>
-</tr><tr>
+</tr><tr data-lv="">
   <td class="i">04</td>
   <td class="who"><span class="e"><img class="ic logo" loading="lazy" src="/logos/fav-janestreet.com.png" alt="" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'ic mono',textContent:'·'}))"><a class="" href="https://www.janestreet.com/join-jane-street/programs-and-events/" target="_blank" rel="noopener">Jane Street Internship Programs</a></span><span class="by">Jane Street</span></td>
   <td class="note"></td>
   <td class="m">#4</td>
-</tr><tr>
+</tr><tr data-lv="">
   <td class="i">05</td>
   <td class="who"><span class="e"><span class="ic mono">TW</span><a class="" href="https://www.twosigma.com/careers/internships/" target="_blank" rel="noopener">Two Sigma Internship Programs</a></span><span class="by">Two Sigma</span></td>
   <td class="note"></td>
   <td class="m">#5</td>
-</tr><tr>
+</tr><tr data-lv="">
   <td class="i">06</td>
   <td class="who"><span class="e"><span class="ic mono">CI</span><a class="" href="https://www.citadel.com/careers/students/internships/" target="_blank" rel="noopener">Citadel Internship Programs</a></span><span class="by">Citadel</span></td>
   <td class="note"></td>
   <td class="m">#6</td>
-</tr><tr>
+</tr><tr data-lv="">
   <td class="i">07</td>
   <td class="who"><span class="e"><img class="ic logo" loading="lazy" src="/logos/fav-palantir.com.png" alt="" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'ic mono',textContent:'·'}))"><a class="" href="https://www.palantir.com/careers/" target="_blank" rel="noopener">Palantir Forward Deployed Engineer Program</a></span><span class="by">Palantir</span></td>
   <td class="note">Anduril Industries, Kalshi, Blend</td>
   <td class="m">#7 · 1.37% founders</td>
-</tr><tr>
+</tr><tr data-lv="">
   <td class="i">08</td>
   <td class="who"><span class="e"><span class="ic mono">UB</span><a class="" href="https://www.uber.com/us/en/careers/teams/university/" target="_blank" rel="noopener">Uber Associate Product Manager</a></span><span class="by">Uber</span></td>
   <td class="note"></td>
@@ -82,5 +82,22 @@
   <span><a href="/v5/search/">Search 4,338 entries</a> · <a href="/">Current site</a> · <a href="https://x.com/andrewsor_" target="_blank" rel="noopener">Created by @andrewsor_</a></span>
 </footer>
 <script src="/js/forms.js"></script>
+<script>
+(function () { // level filter: entries with no stated level stay under every filter; the choice is remembered
+  var KEY = 'fc-v6-level', cur = '';
+  try { cur = localStorage.getItem(KEY) || ''; } catch (e) {}
+  var m = (location.hash || '').match(/lv=(beginner|intermediate|advanced)/); if (m) cur = m[1];
+  function apply() {
+    document.documentElement.setAttribute('data-lv', cur);
+    document.querySelectorAll('[data-lv]').forEach(function (el) {
+      if (el.classList.contains('chip')) { el.classList.toggle('active', el.getAttribute('data-lv') === cur); return; }
+      var lv = el.getAttribute('data-lv'); el.hidden = !!(cur && lv && lv.split(' ').indexOf(cur) < 0);
+    });
+    try { localStorage.setItem(KEY, cur); } catch (e) {}
+  }
+  document.addEventListener('click', function (e) { var a = e.target.closest('.chip[data-lv]'); if (!a) return; e.preventDefault(); cur = a.getAttribute('data-lv'); apply(); });
+  apply();
+})();
+</script>
 </body>
 </html>

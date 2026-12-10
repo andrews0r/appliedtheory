@@ -33,37 +33,37 @@
 </div>
 <table class="entries">
   <thead><tr><th></th><th>Entry</th><th>About</th><th class="m">Detail</th></tr></thead>
-  <tbody><tr>
+  <tbody><tr data-lv="advanced">
   <td class="i">01</td>
   <td class="who"><span class="e"><span class="ic mono">VE</span><a class="" href="https://arxiv.org/abs/1706.03762" target="_blank" rel="noopener">Attention Is All You Need</a></span><span class="by">Vaswani et al.</span></td>
   <td class="note">The transformer; every modern language and vision model descends from this architecture</td>
   <td class="m">AI · 2017</td>
-</tr><tr>
+</tr><tr data-lv="advanced">
   <td class="i">02</td>
   <td class="who"><span class="e"><span class="ic mono">LE</span><a class="" href="https://arxiv.org/abs/1504.00702" target="_blank" rel="noopener">End-to-End Training of Deep Visuomotor Policies</a></span><span class="by">Levine et al.</span></td>
   <td class="note">First convincing pixels-to-torques robot learning; the start of the deep robot learning era</td>
   <td class="m">Robotics · 2016</td>
-</tr><tr>
+</tr><tr data-lv="advanced">
   <td class="i">03</td>
   <td class="who"><span class="e"><span class="ic mono">S</span><a class="" href="https://arxiv.org/abs/quant-ph/9508027" target="_blank" rel="noopener">Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer</a></span><span class="by">Shor</span></td>
   <td class="note">Shor&#x27;s algorithm; the result that made quantum computing a goal rather than a curiosity</td>
   <td class="m">Quantum · 1995</td>
-</tr><tr>
+</tr><tr data-lv="advanced">
   <td class="i">04</td>
   <td class="who"><span class="e"><span class="ic mono">HA</span><a class="" href="https://arxiv.org/abs/2608.21590" target="_blank" rel="noopener">Black hole singularity is a surface not a point</a></span><span class="by">Hamilton and McMaken</span></td>
   <td class="note"></td>
   <td class="m">Space · 2026</td>
-</tr><tr>
+</tr><tr data-lv="advanced">
   <td class="i">05</td>
   <td class="who"><span class="e"><span class="ic mono">JE</span><a class="" href="https://doi.org/10.1126/science.1225829" target="_blank" rel="noopener">A Programmable Dual-RNA-Guided DNA Endonuclease in Adaptive Bacterial Immunity</a></span><span class="by">Jinek et al.</span></td>
   <td class="note">The CRISPR-Cas9 paper; showed the system could be programmed to cut any DNA sequence</td>
   <td class="m">Bio · 2012</td>
-</tr><tr>
+</tr><tr data-lv="advanced">
   <td class="i">06</td>
   <td class="who"><span class="e"><span class="ic mono">M</span><a class="" href="https://doi.org/10.1109/N-SSC.2006.4785860" target="_blank" rel="noopener">Cramming More Components onto Integrated Circuits</a></span><span class="by">Moore</span></td>
   <td class="note">Moore&#x27;s law; four pages that set the industry&#x27;s pace for sixty years</td>
   <td class="m">Hardware · 1965</td>
-</tr><tr>
+</tr><tr data-lv="advanced">
   <td class="i">07</td>
   <td class="who"><span class="e"><span class="ic mono">BA</span><a class="" href="https://doi.org/10.1103/PhysRevLett.49.57" target="_blank" rel="noopener">Surface Studies by Scanning Tunneling Microscopy</a></span><span class="by">Binnig and Rohrer et al.</span></td>
   <td class="note">The scanning tunneling microscope; the first instrument to see and later move single atoms</td>
@@ -77,5 +77,22 @@
   <span><a href="/v5/search/">Search 4,338 entries</a> · <a href="/">Current site</a> · <a href="https://x.com/andrewsor_" target="_blank" rel="noopener">Created by @andrewsor_</a></span>
 </footer>
 <script src="/js/forms.js"></script>
+<script>
+(function () { // level filter: entries with no stated level stay under every filter; the choice is remembered
+  var KEY = 'fc-v6-level', cur = '';
+  try { cur = localStorage.getItem(KEY) || ''; } catch (e) {}
+  var m = (location.hash || '').match(/lv=(beginner|intermediate|advanced)/); if (m) cur = m[1];
+  function apply() {
+    document.documentElement.setAttribute('data-lv', cur);
+    document.querySelectorAll('[data-lv]').forEach(function (el) {
+      if (el.classList.contains('chip')) { el.classList.toggle('active', el.getAttribute('data-lv') === cur); return; }
+      var lv = el.getAttribute('data-lv'); el.hidden = !!(cur && lv && lv.split(' ').indexOf(cur) < 0);
+    });
+    try { localStorage.setItem(KEY, cur); } catch (e) {}
+  }
+  document.addEventListener('click', function (e) { var a = e.target.closest('.chip[data-lv]'); if (!a) return; e.preventDefault(); cur = a.getAttribute('data-lv'); apply(); });
+  apply();
+})();
+</script>
 </body>
 </html>

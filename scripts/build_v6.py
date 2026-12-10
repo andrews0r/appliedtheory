@@ -50,10 +50,23 @@ def icon_of(it: dict) -> dict:
     return {"kind": "mono", "text": ((w[0][0] if w else "?") + (w[1][0] if len(w) > 1 else "")).upper()}
 
 
+LEVELS = ("beginner", "intermediate", "advanced")
+
+
+def levels_of(lv: str) -> list:
+    """'Beginner to advanced' -> all three; 'Intermediate' -> one; '' -> none (shown under every filter)."""
+    low = (lv or "").lower()
+    got = [l for l in LEVELS if l in low]
+    if " to " in low and len(got) >= 2:
+        a, b = LEVELS.index(got[0]), LEVELS.index(got[-1])
+        got = list(LEVELS[a:b + 1])
+    return got
+
+
 def entry(it: dict, meta: str = "") -> dict:
     u = it.get("u") or (f"/videos/#/w/{it['v']}" if it["t"] == "video" else "")
     return {"name": it["n"], "url": u, "ext": bool(it.get("e")), "by": it.get("by", ""), "note": it.get("d", ""), "icon": icon_of(it), "meta": meta,
-            "type": it["t"], "fields": it["f"]}
+            "type": it["t"], "fields": it["f"], "lv": levels_of(it.get("lv", ""))}
 
 
 BY_NAME: dict = {}  # normalised catalogue name -> item, so a curriculum step can borrow its logo
@@ -70,7 +83,7 @@ def step_entry(st: dict) -> dict:
         if it and it.get("g"):
             icon = icon_of(it)
     return {"name": st["title"], "url": st.get("href", ""), "ext": bool(st.get("ext")), "by": st.get("by", ""), "note": st.get("note", ""), "icon": icon,
-            "meta": ("must read · " if st.get("must") else st["kind"] + " · ") + f"{st['h']:g} h", "type": "step", "fields": []}
+            "meta": ("must read · " if st.get("must") else st["kind"] + " · ") + f"{st['h']:g} h", "type": "step", "fields": [], "lv": [st["level"]] if st.get("level") else []}
 
 
 # -------------------------------------------------------------------------------- lists
@@ -85,37 +98,81 @@ def build_lists(items: list, tracks: list, ranked: list, hn_by_id: dict) -> list
 
     def add(group, slug, title, why, entries, more=None, field=""):
         if entries:
-            lists.append({"group": group, "field": field, "slug": slug, "title": title, "why": why, "entries": entries, "more": more})
+            lists.append({"group": group, "field": field, "slug": slug, "title": title, "why": why, "entries": entries, "more": more, "sections": [], "total": len(entries), "topics": []})
 
     vids, res, courses, progs, people, exp = (by_type.get(k, []) for k in ("video", "research", "course", "program", "person", "explainer"))
     APPLY = ("Fellowship", "Research", "Internship", "Accelerator", "Competition")
 
-    # ---- one group per field
-    for f, cfg in F.items():
-        g, low = cfg["label"], cfg["name"].lower()
-        t = next((x for x in tracks if x["field"] == f), None)
-        if t:
-            units = t["units"].get("beginner", [])
-            steps = [i for u in units for i in u["items"] if i.get("must")] + [i for u in units for i in u["items"] if not i.get("must") and i["kind"] in ("watch", "take", "read", "play")]
-            seen, es = set(), []
-            for st in steps:
-                if st["title"] in seen:
-                    continue
-                seen.add(st["title"])
-                es.append(step_entry(st))
-            why = (t.get("intro") or "").split(". ")[0].rstrip(".") + ". The first things to read and watch, must-reads first."
-            add(g, f"start-{f}", "Start here", why, es[:8], f"/v5/#f={f}", f)
-        papers = sorted([r for r in res if f in r["f"] and r["k"] == "Paper" and r["r"]], key=lambda r: r["r"])
-        add(g, f"papers-{f}", "Papers", f"The papers {low} is built on, in the order to read them; the first is the one everything after it cites.", [entry(r, str(r["y"])) for r in papers[:8]], f"/research/#f={f}", f)
-        cs = sorted([c for c in courses if f in c["f"] and c.get("u")], key=lambda c: -(c["s"] + 3 * q(c)))
-        add(g, f"courses-{f}", "Courses", f"Courses that take you to intermediate in {low}; free ones first where they are as good.", [entry(c, c["sl"] or c["k"].lower()) for c in sorted(cs[:10], key=lambda c: c["sl"] != "free")[:8]], f"/programs/#f={f}", f)
-        ps = sorted([p for p in progs if f in p["f"] and p["k"] in APPLY and p.get("u")], key=lambda p: -p["s"])
-        add(g, f"programs-{f}", "Programs", f"Fellowships, labs, internships and accelerators in {low} with the strongest record.", [entry(p, p["k"].lower() + (" · " + p["sl"] if p["sl"] else "")) for p in ps[:8]], f"/programs/#f={f}&fmt=Fellowship", f)
-        ppl = sorted([p for p in people if f in p["f"]], key=lambda p: p["r"] or 99)
-        add(g, f"people-{f}", "People to follow", f"The researchers, builders and writers whose work is the primary source in {low}, in editorial order.", [entry(p, p["k"].lower()) for p in ppl[:8]], f"/people/#f={f}", f)
-        xs = sorted([x for x in exp if f in x["f"]], key=lambda x: x["r"] or 99)
-        if len(xs) >= 4:
-            add(g, f"explainers-{f}", "Explainers", f"Interactive pieces where the ideas of {low} can be played with rather than read about.", [entry(x, x["k"].lower()) for x in xs[:8]], f"/explainers/#f={f}", f)
+    # ---- one group per field; one row per subfield, with its topics and suggested content
+    tax = json.loads((DATA / "taxonomy.json").read_text())
+    rank_of = {"video": lambda v: -(math.log10(v["s"] + 1) + 1.2 * q(v)), "course": lambda c: -(c["s"] + 3 * q(c)), "program": lambda p_: -(p_["s"] + 3 * q(p_)),
+               "research": lambda r: (r["r"] or 99), "explainer": lambda x: (x["r"] or 99), "person": lambda x: (x["r"] or 99)}
+    TYPE_WORD = {"video": "watch", "research": "read", "course": "take", "explainer": "play", "program": "apply", "person": "follow"}
+    for fdef in tax["fields"]:
+        f = fdef["slug"]
+        if f not in F:
+            continue
+        cfg = F[f]
+        g = cfg["label"]
+        ftracks = [t for t in tracks if t["field"] == f]
+        for tr in fdef["tracks"]:
+            for sf in tr["subfields"]:
+                slug, topics = sf["slug"], sf["topics"]
+                # the hand-written steps for this subfield, across levels, must-reads first
+                steps, seen = [], set()
+                for t in ftracks:
+                    for lv in ("beginner", "intermediate", "advanced"):
+                        for u in t["units"].get(lv, []):
+                            for it in u["items"]:
+                                if it.get("sub") == slug and it["title"] not in seen and it["kind"] in ("read", "watch", "take", "play"):
+                                    seen.add(it["title"])
+                                    steps.append(it)
+                steps.sort(key=lambda it: (not it.get("must"), ("beginner", "intermediate", "advanced").index(it["level"])))
+                cat = [it for it in items if it.get("sf") == slug and f in it["f"] and it.get("u")]
+                by_t = {}
+                for it in cat:
+                    by_t.setdefault(it["t"], []).append(it)
+                for t_, xs in by_t.items():
+                    xs.sort(key=rank_of[t_])
+                step_titles = {slugify(x["title"]) for x in steps}
+                # inline picks: up to two must-reads, then the best of each type, then more lectures and papers
+                picks = [step_entry(x) for x in steps if x.get("must")][:2]
+                used = {slugify(x["title"]) for x in steps if x.get("must")}
+                for t_ in ("video", "research", "course", "explainer", "program", "person"):
+                    for it in by_t.get(t_, []):
+                        if slugify(it["n"]) in used:
+                            continue
+                        used.add(slugify(it["n"]))
+                        picks.append(entry(it, TYPE_WORD[t_]))
+                        break
+                for t_ in ("video", "research", "course"):
+                    for it in by_t.get(t_, [])[1:3]:
+                        if len(picks) >= 8:
+                            break
+                        if slugify(it["n"]) in used:
+                            continue
+                        used.add(slugify(it["n"]))
+                        picks.append(entry(it, TYPE_WORD[t_]))
+                # the page: start with the steps, then one section per topic with everything suggested under it
+                sections = []
+                if steps:
+                    sections.append({"title": "Start with", "entries": [step_entry(x) for x in steps[:8]]})
+                for tp in topics:
+                    xs = [it for it in cat if it.get("tp") == tp and slugify(it["n"]) not in step_titles]
+                    xs.sort(key=lambda it: (("research", "video", "course", "explainer", "program", "person").index(it["t"]), rank_of[it["t"]](it)))
+                    # interleave: best two of each type first, then the rest
+                    head, tail, cnt = [], [], {}
+                    for it in xs:
+                        cnt[it["t"]] = cnt.get(it["t"], 0) + 1
+                        (head if cnt[it["t"]] <= 2 else tail).append(it)
+                    es = [entry(it, TYPE_WORD[it["t"]] + (" · " + it["sl"] if it["t"] in ("course", "program") and it.get("sl") else "")) for it in head + tail][:12]
+                    if es:
+                        sections.append({"title": tp, "entries": es})
+                total = sum(len(x["entries"]) for x in sections)
+                why = f"{len(topics)} topics: {', '.join(topics)}."
+                if picks or sections:
+                    lists.append({"group": g, "field": f, "slug": f"{f}-{slug}", "title": sf["name"], "why": why, "topics": topics, "entries": picks, "sections": sections, "total": total,
+                                  "more": f"/v5/search/#f={f}&sf={slug}"})
 
     # ---- across fields
     G = "Across fields"
@@ -143,7 +200,7 @@ def build_lists(items: list, tracks: list, ranked: list, hn_by_id: dict) -> list
             p = prog_by_name.get(r["name"].strip().lower())
             icon = {"kind": "logo", "src": r["logo"]} if r.get("logo") else icon_of(p) if p else {"kind": "mono", "text": r["name"][:2].upper()}
             es.append({"name": r["name"], "url": r.get("url", ""), "ext": True, "by": r.get("operator", ""), "note": ", ".join(r.get("examples", [])[:3]), "icon": icon,
-                       "meta": f"#{r['rank']}" + (f" · {r['hit_rate']}% founders" if r.get("hit_rate") is not None else ""), "type": "program", "fields": []})
+                       "meta": f"#{r['rank']}" + (f" · {r['hit_rate']}% founders" if r.get("hit_rate") is not None else ""), "type": "program", "fields": [], "lv": []})
         add(G, slug, title, why, es, "/programs/#view=ranked")
     sims = sorted([x for x in exp if x["k"] == "Simulation"], key=lambda x: x["r"] or 99)
     add(G, "simulations", "Simulations", "Browser simulators of the real systems: circuits, orbits, folding proteins, qubits.", [entry(x, F[x["f"][0]]["label"] if x["f"] and x["f"][0] in F else "") for x in sims[:8]], "/explainers/#fmt=Simulation")
@@ -185,6 +242,23 @@ def shell(title: str, body: str, crumb: bool) -> str:
   <span><a href="/v5/search/">Search 4,338 entries</a> · <a href="/">Current site</a> · <a href="https://x.com/andrewsor_" target="_blank" rel="noopener">Created by @andrewsor_</a></span>
 </footer>
 <script src="/js/forms.js"></script>
+<script>
+(function () {{ // level filter: entries with no stated level stay under every filter; the choice is remembered
+  var KEY = 'fc-v6-level', cur = '';
+  try {{ cur = localStorage.getItem(KEY) || ''; }} catch (e) {{}}
+  var m = (location.hash || '').match(/lv=(beginner|intermediate|advanced)/); if (m) cur = m[1];
+  function apply() {{
+    document.documentElement.setAttribute('data-lv', cur);
+    document.querySelectorAll('[data-lv]').forEach(function (el) {{
+      if (el.classList.contains('chip')) {{ el.classList.toggle('active', el.getAttribute('data-lv') === cur); return; }}
+      var lv = el.getAttribute('data-lv'); el.hidden = !!(cur && lv && lv.split(' ').indexOf(cur) < 0);
+    }});
+    try {{ localStorage.setItem(KEY, cur); }} catch (e) {{}}
+  }}
+  document.addEventListener('click', function (e) {{ var a = e.target.closest('.chip[data-lv]'); if (!a) return; e.preventDefault(); cur = a.getAttribute('data-lv'); apply(); }});
+  apply();
+}})();
+</script>
 </body>
 </html>
 """
@@ -205,13 +279,14 @@ def table(lists: list, groups: list, anchors: bool) -> str:
     rows = []
     for g in groups:
         gid = next((l["field"] for l in lists if l["group"] == g and l["field"]), slugify(g))
-        rows.append(f'<tr class="grp" id="{gid}"><td colspan="3"><span>{esc(g)}</span>' + (f'<a class="all" href="/v6/f/{gid}/">Open {esc(g)} →</a>' if anchors and gid in FIELD_BY_SLUG else '') + '</td></tr>')
+        rows.append(f'<tr class="grp" id="{gid}"><td colspan="3"><span>{esc(g)}</span>' + (f'<a class="all" href="/v6/f/{gid}/">Open →</a>' if anchors and gid in FIELD_BY_SLUG else '') + '</td></tr>')
         for l in [x for x in lists if x["group"] == g]:
-            inc = "".join(f'<span class="e">{icon_html(e["icon"])}{link(e)}</span>' for e in l["entries"][:INLINE])
-            rest = len(l["entries"]) - INLINE
+            inc = "".join(f'<span class="e" data-lv="{" ".join(e.get("lv") or [])}">{icon_html(e["icon"])}{link(e)}</span>' for e in l["entries"][:INLINE])
+            rest = l.get("total", len(l["entries"])) - INLINE
             if rest > 0:
                 inc += f'<a class="e more" href="/v6/l/{l["slug"]}/">+{rest} more</a>'
-            rows.append(f'<tr><td class="l"><a href="/v6/l/{l["slug"]}/">{esc(l["title"])}</a></td><td class="inc">{inc}</td><td class="n">{len(l["entries"])}</td></tr>')
+            tops = f'<div class="topics">{esc(" · ".join(l["topics"]))}</div>' if l.get("topics") else ""
+            rows.append(f'<tr><td class="l"><a href="/v6/l/{l["slug"]}/">{esc(l["title"])}</a>{tops}</td><td class="inc">{inc}</td><td class="n">{l.get("total", len(l["entries"]))}</td></tr>')
     return f"""<table class="lists">
   <thead><tr><th>List</th><th>Included</th><th class="n">Entries</th></tr></thead>
   <tbody>{''.join(rows)}</tbody>
@@ -228,14 +303,15 @@ def groups_of(lists: list) -> list:
 
 def chips(active: str) -> str:
     cs = [('/v6/', 'All', active == '')] + [(f'/v6/f/{f}/', cfg["label"], active == f) for f, cfg in FIELD_BY_SLUG.items()] + [('/v6/#across-fields', 'Across fields', False)]
-    return '<nav class="v6-chips" aria-label="Fields">' + ''.join(f'<a class="chip small{" active" if on else ""}" href="{h}">{esc(t)}</a>' for h, t, on in cs) + '</nav>'
+    lv = '<nav class="v6-chips lv" aria-label="Level"><span class="lab">Level</span>' + ''.join(f'<a class="chip small" href="#" data-lv="{l}">{t}</a>' for l, t in [("", "All"), ("beginner", "Beginner"), ("intermediate", "Intermediate"), ("advanced", "Advanced")]) + '</nav>'
+    return '<nav class="v6-chips" aria-label="Fields">' + ''.join(f'<a class="chip small{" active" if on else ""}" href="{h}">{esc(t)}</a>' for h, t, on in cs) + '</nav>' + lv
 
 
 def home(lists: list, generated: str, total: int) -> str:
     body = f"""
 <div class="v6-head">
   <h1>Frontier Concepts</h1>
-  <p class="sub">Curated lists, by field: where to start, the papers, the courses, the programs and the people behind each frontier technology. Picked by hand, in order. By <a href="https://x.com/andrewsor_" target="_blank" rel="noopener">@andrewsor_</a>.</p>
+  <p class="sub">Each field by its topics, and for each topic what to read, watch, take, play, apply to and follow. Picked by hand and ranked. By <a href="https://x.com/andrewsor_" target="_blank" rel="noopener">@andrewsor_</a>.</p>
 </div>
 {chips('')}
 {table(lists, groups_of(lists), True)}"""
@@ -249,7 +325,7 @@ def field_page(f: str, lists: list, generated: str) -> str:
 <div class="v6-head">
   <p class="crumb"><a href="/v6/">‹ All lists</a></p>
   <h1>{esc(cfg["name"])}</h1>
-  <p class="sub">{len(mine)} lists for {esc(cfg["name"].lower())}: where to start, then the papers, courses, programs and people. <a href="/v5/#f={f}">Compile a plan →</a></p>
+  <p class="sub">{len(mine)} subfields of {esc(cfg["name"].lower())}, each with its topics and the suggested papers, lectures, courses, programs, people and explainers. <a href="/v5/#f={f}">Compile a plan →</a></p>
   <p class="meta">updated {generated} · <a href="/v5/search/#f={f}">everything in {esc(cfg["label"])} →</a></p>
 </div>
 {chips(f)}
@@ -257,10 +333,43 @@ def field_page(f: str, lists: list, generated: str) -> str:
     return shell(f"{cfg['name']} · Lists · Frontier Concepts", body, True)
 
 
+def entry_rows(entries: list, start: int) -> str:
+    rows = []
+    for i, e in enumerate(entries, start):
+        rows.append(f"""<tr data-lv="{" ".join(e.get("lv") or [])}">
+  <td class="i">{i:02d}</td>
+  <td class="who"><span class="e">{icon_html(e["icon"])}{link(e)}</span>{('<span class="by">' + esc(e["by"]) + '</span>') if e["by"] else ''}</td>
+  <td class="note">{esc(e["note"])}</td>
+  <td class="m">{esc(e["meta"])}</td>
+</tr>""")
+    return "".join(rows)
+
+
 def list_page(l: dict) -> str:
+    if l.get("sections"):
+        n, body_rows = 0, []
+        for sec in l["sections"]:
+            body_rows.append(f'<tr class="sec"><td colspan="4">{esc(sec["title"])}<span>{len(sec["entries"])}</span></td></tr>')
+            body_rows.append(entry_rows(sec["entries"], n + 1))
+            n += len(sec["entries"])
+        more = f'<p class="more-link"><a href="{esc(l["more"])}">Everything tagged with this subfield →</a></p>' if l.get("more") else ""
+        body = f"""
+<div class="v6-head">
+  <p class="crumb"><a href="/v6/">‹ All lists</a> · <a href="/v6/f/{l['field']}/">{esc(l["group"])}</a></p>
+  <h1>{esc(l["title"])} <span class="muted">· {esc(FIELD_BY_SLUG[l["field"]]["name"])}</span></h1>
+  <p class="sub">{esc(l["why"])}</p>
+  <p class="meta">{n} entries · by topic · <a href="/v5/#f={l['field']}">compile a plan →</a></p>
+</div>
+<nav class="v6-chips lv" aria-label="Level"><span class="lab">Level</span><a class="chip small" href="#" data-lv="">All</a><a class="chip small" href="#" data-lv="beginner">Beginner</a><a class="chip small" href="#" data-lv="intermediate">Intermediate</a><a class="chip small" href="#" data-lv="advanced">Advanced</a></nav>
+<table class="entries">
+  <thead><tr><th></th><th>Entry</th><th>About</th><th class="m">Detail</th></tr></thead>
+  <tbody>{''.join(body_rows)}</tbody>
+</table>
+{more}"""
+        return shell(f"{l['title']} · {FIELD_BY_SLUG[l['field']]['name']} · Frontier Concepts", body, True)
     rows = []
     for i, e in enumerate(l["entries"], 1):
-        rows.append(f"""<tr>
+        rows.append(f"""<tr data-lv="{" ".join(e.get("lv") or [])}">
   <td class="i">{i:02d}</td>
   <td class="who"><span class="e">{icon_html(e["icon"])}{link(e)}</span>{('<span class="by">' + esc(e["by"]) + '</span>') if e["by"] else ''}</td>
   <td class="note">{esc(e["note"])}</td>
@@ -286,6 +395,12 @@ def main() -> None:
     c = collect()
     items, tracks = c["items"], c["tracks"]
     apply_enrichment(items)
+    for it in items:  # topic -> subfield, as build_v5 does for the search page
+        if it.get("tp"):
+            for f in it["f"]:
+                if (f, it["tp"]) in c["sf_of"]:
+                    it["sf"] = c["sf_of"][(f, it["tp"])]
+                    break
     progs = json.loads((DATA / "programs.json").read_text())
     videos = merge_videos(json.loads((DATA / "videos.json").read_text()))
     hn_by_id = {v["id"]: (v.get("hn") or {}).get("mentions", 0) for v in videos["videos"]}
@@ -303,7 +418,8 @@ def main() -> None:
         d = OUT / "f" / f
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(field_page(f, lists, generated))
-    (DATA / "lists.json").write_text(json.dumps([{k: v for k, v in l.items() if k != "entries"} | {"n": len(l["entries"]), "entries": [{"name": e["name"], "url": e["url"]} for e in l["entries"]]} for l in lists], ensure_ascii=False, indent=1))
+    (DATA / "lists.json").write_text(json.dumps([{k: v for k, v in l.items() if k not in ("entries", "sections")} | {"n": l.get("total", len(l["entries"])), "inline": [e["name"] for e in l["entries"]],
+                                                   "sections": [{"title": x["title"], "entries": [{"name": e["name"], "url": e["url"]} for e in x["entries"]]} for x in l.get("sections", [])]} for l in lists], ensure_ascii=False, indent=1))
     print(f"v6: {len(lists)} lists, {sum(len(l['entries']) for l in lists)} entries -> v6/index.html, v6/l/<slug>/, data/lists.json")
 
 

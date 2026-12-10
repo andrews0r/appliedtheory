@@ -31,6 +31,7 @@ body.v6 { min-height: 100vh; display: flex; flex-direction: column; }
 .lists td.l { width: 29%; padding-right: 20px; font-size: 15px; font-weight: 500; letter-spacing: -.1px; }
 .lists td.l a { border-bottom: 1px solid var(--line); padding-bottom: 1px; }
 .lists td.l a:hover { color: var(--cardinal); border-color: var(--cardinal); }
+.lists td.l .topics { margin-top: 5px; font-family: var(--mono); font-size: 10.5px; line-height: 1.5; letter-spacing: .01em; color: var(--ink-3); font-weight: 400; }
 .lists td.inc { padding-right: 20px; }
 .lists td.n { width: 70px; font-family: var(--mono); font-size: 12px; color: var(--ink-3); font-variant-numeric: tabular-nums; padding-top: 13px; }
 .e { display: inline-flex; align-items: center; gap: 7px; margin: 1px 18px 5px 0; font-family: var(--mono); font-size: 12.5px; letter-spacing: .01em; color: var(--ink-2); }
@@ -48,6 +49,9 @@ body.v6 { min-height: 100vh; display: flex; flex-direction: column; }
 .entries th { text-align: left; padding: 0 0 8px; border-bottom: 1px solid var(--ink); font-family: var(--mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); font-weight: 500; }
 .entries th.m, .entries td.m { text-align: right; }
 .entries td { padding: 12px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+.entries tr.sec td { padding: 26px 0 8px; border-bottom: 1px solid var(--ink); font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--cardinal); }
+.entries tr.sec td span { margin-left: 10px; color: var(--ink-3); letter-spacing: .02em; }
+.entries tbody tr.sec:first-child td { padding-top: 10px; }
 .entries td.i { width: 36px; font-family: var(--mono); font-size: 11px; color: var(--ink-3); padding-top: 14px; }
 .entries td.who { width: 36%; padding-right: 24px; }
 .entries td.who .e { margin: 0; font-size: 13.5px; }
@@ -60,6 +64,8 @@ body.v6 { min-height: 100vh; display: flex; flex-direction: column; }
 /* field chips and group headers */
 .v6-chips { display: flex; flex-wrap: wrap; gap: 2px; margin: 0 0 6px; }
 .v6-chips .chip.small { height: 28px; font-size: 11px; }
+.v6-chips.lv { margin: 0 0 10px; align-items: center; }
+.v6-chips.lv .lab { font-family: var(--mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); margin-right: 8px; }
 .lists tr.grp td { display: flex; justify-content: space-between; align-items: baseline; }
 .lists tr.grp td .all { font-size: 10px; color: var(--ink-3); text-transform: uppercase; letter-spacing: .06em; }
 .lists tr.grp td .all:hover { color: var(--ink); }
@@ -96,4 +102,6 @@ body.v6 { min-height: 100vh; display: flex; flex-direction: column; }
   .entries td.note { grid-column: 2; margin-top: 6px; padding: 0; }
   .entries td.m { grid-column: 2; width: auto; text-align: left; padding: 4px 0 0; white-space: normal; }
   .lists tr.grp td { display: flex; }
+  .entries tr.sec { display: block; padding: 0; border: 0; }
+  .entries tr.sec td { display: block; }
 }

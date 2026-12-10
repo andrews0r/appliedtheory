@@ -33,42 +33,42 @@
 </div>
 <table class="entries">
   <thead><tr><th></th><th>Entry</th><th>About</th><th class="m">Detail</th></tr></thead>
-  <tbody><tr>
+  <tbody><tr data-lv="">
   <td class="i">01</td>
   <td class="who"><span class="e"><span class="ic mono">N</span><a class="" href="https://www.nasa.gov/reference/systems-engineering-handbook/" target="_blank" rel="noopener">NASA Systems Engineering Handbook</a></span><span class="by">NASA</span></td>
   <td class="note">How NASA designs and reviews missions; free and the basis of how every space company works</td>
   <td class="m">Space · 2016</td>
-</tr><tr>
+</tr><tr data-lv="intermediate">
   <td class="i">02</td>
   <td class="who"><span class="e"><span class="ic mono">NA</span><a class="" href="https://doi.org/10.1017/CBO9780511976667" target="_blank" rel="noopener">Quantum Computation and Quantum Information</a></span><span class="by">Nielsen and Chuang</span></td>
   <td class="note">The textbook; qubits and circuits and algorithms and error correction from the ground up</td>
   <td class="m">Quantum · 2000</td>
-</tr><tr>
+</tr><tr data-lv="intermediate">
   <td class="i">03</td>
   <td class="who"><span class="e"><span class="ic mono">LA</span><a class="" href="https://modernrobotics.org" target="_blank" rel="noopener">Modern Robotics: Mechanics and Planning and Control</a></span><span class="by">Lynch and Park</span></td>
   <td class="note">The free textbook for kinematics and dynamics and planning; with a Coursera course and software</td>
   <td class="m">Robotics · 2017</td>
-</tr><tr>
+</tr><tr data-lv="intermediate">
   <td class="i">04</td>
   <td class="who"><span class="e"><span class="ic mono">SA</span><a class="" href="https://www.wiley.com/en-us/Rocket+Propulsion+Elements%2C+9th+Edition-p-9781118753651" target="_blank" rel="noopener">Rocket Propulsion Elements</a></span><span class="by">Sutton and Biblarz</span></td>
   <td class="note">The propulsion textbook since 1949; what every engine designer learned from</td>
   <td class="m">Space · 2016</td>
-</tr><tr>
+</tr><tr data-lv="">
   <td class="i">05</td>
   <td class="who"><span class="e"><span class="ic mono">D</span><a class="" href="https://gwern.net/d/06/00/EOC/EOC_Cover.html" target="_blank" rel="noopener">Engines of Creation: The Coming Era of Nanotechnology</a></span><span class="by">Drexler</span></td>
   <td class="note">The book that named the field; free online; molecular machines argued from physics</td>
   <td class="m">Nanotech · 1986</td>
-</tr><tr>
+</tr><tr data-lv="intermediate">
   <td class="i">06</td>
   <td class="who"><span class="e"><span class="ic mono">BA</span><a class="" href="https://store.doverpublications.com/products/9780486497044" target="_blank" rel="noopener">Fundamentals of Astrodynamics</a></span><span class="by">Bate and Mueller and White</span></td>
   <td class="note">Orbital mechanics for a few dollars; second edition of the 1971 Dover classic used in every astrodynamics course</td>
   <td class="m">Space · 2020</td>
-</tr><tr>
+</tr><tr data-lv="">
   <td class="i">07</td>
   <td class="who"><span class="e"><span class="ic mono">TA</span><a class="" href="https://mitpress.mit.edu/9780262201629/probabilistic-robotics/" target="_blank" rel="noopener">Probabilistic Robotics</a></span><span class="by">Thrun and Burgard and Fox</span></td>
   <td class="note">Localization and mapping and planning under uncertainty; the textbook behind every autonomous vehicle stack</td>
   <td class="m">Robotics · 2005</td>
-</tr><tr>
+</tr><tr data-lv="intermediate">
   <td class="i">08</td>
   <td class="who"><span class="e"><span class="ic mono">HA</span><a class="" href="https://shop.elsevier.com/books/computer-architecture/hennessy/978-0-12-811905-1" target="_blank" rel="noopener">Computer Architecture: A Quantitative Approach</a></span><span class="by">Hennessy and Patterson</span></td>
   <td class="note">The architecture textbook; how to reason about performance and what the numbers mean</td>
@@ -82,5 +82,22 @@
   <span><a href="/v5/search/">Search 4,338 entries</a> · <a href="/">Current site</a> · <a href="https://x.com/andrewsor_" target="_blank" rel="noopener">Created by @andrewsor_</a></span>
 </footer>
 <script src="/js/forms.js"></script>
+<script>
+(function () { // level filter: entries with no stated level stay under every filter; the choice is remembered
+  var KEY = 'fc-v6-level', cur = '';
+  try { cur = localStorage.getItem(KEY) || ''; } catch (e) {}
+  var m = (location.hash || '').match(/lv=(beginner|intermediate|advanced)/); if (m) cur = m[1];
+  function apply() {
+    document.documentElement.setAttribute('data-lv', cur);
+    document.querySelectorAll('[data-lv]').forEach(function (el) {
+      if (el.classList.contains('chip')) { el.classList.toggle('active', el.getAttribute('data-lv') === cur); return; }
+      var lv = el.getAttribute('data-lv'); el.hidden = !!(cur && lv && lv.split(' ').indexOf(cur) < 0);
+    });
+    try { localStorage.setItem(KEY, cur); } catch (e) {}
+  }
+  document.addEventListener('click', function (e) { var a = e.target.closest('.chip[data-lv]'); if (!a) return; e.preventDefault(); cur = a.getAttribute('data-lv'); apply(); });
+  apply();
+})();
+</script>
 </body>
 </html>
