@@ -311,7 +311,7 @@ def home(lists: list, generated: str, total: int) -> str:
     body = f"""
 <div class="v6-head">
   <h1>Frontier Concepts</h1>
-  <p class="sub">Each field by its topics, and for each topic what to read, watch, take, play, apply to and follow. Picked by hand and ranked. By <a href="https://x.com/andrewsor_" target="_blank" rel="noopener">@andrewsor_</a>.</p>
+  <p class="sub">A free and open knowledge base of the fundamental concepts behind the frontier technologies. By <a href="https://x.com/andrewsor_" target="_blank" rel="noopener">@andrewsor_</a>.</p>
 </div>
 {chips('')}
 {table(lists, groups_of(lists), True)}"""
