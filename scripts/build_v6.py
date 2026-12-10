@@ -275,7 +275,7 @@ def list_page(l: dict) -> str:
   <p class="meta">{len(l["entries"])} entries · in order</p>
 </div>
 <table class="entries">
-  <thead><tr><th></th><th>Entry</th><th>Why</th><th class="m">Detail</th></tr></thead>
+  <thead><tr><th></th><th>Entry</th><th>About</th><th class="m">Detail</th></tr></thead>
   <tbody>{''.join(rows)}</tbody>
 </table>
 {more}"""
