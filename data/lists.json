@@ -5199,8 +5199,8 @@
  {
   "group": "Across fields",
   "field": "",
-  "slug": "fellowships-that-produce-founders",
-  "title": "Fellowships that produce founders",
+  "slug": "top-fellowships",
+  "title": "Top fellowships",
   "why": "Ranked by the share of alumni who went on to found a frontier company, from the Frontier Programs index.",
   "more": "/programs/#view=ranked",
   "total": 8,
@@ -5221,8 +5221,8 @@
  {
   "group": "Across fields",
   "field": "",
-  "slug": "accelerators-that-produce-founders",
-  "title": "Accelerators that produce founders",
+  "slug": "top-accelerators",
+  "title": "Top accelerators",
   "why": "Founder programs ranked by the share of alumni who built a frontier company after them.",
   "more": "/programs/#view=ranked",
   "total": 8,
@@ -5243,8 +5243,8 @@
  {
   "group": "Across fields",
   "field": "",
-  "slug": "research-programs-that-produce-founders",
-  "title": "Research programs that produce founders",
+  "slug": "top-research-fellowships",
+  "title": "Top research fellowships",
   "why": "Labs, PhD programs and research fellowships whose alumni founded the most frontier companies.",
   "more": "/programs/#view=ranked",
   "total": 8,
@@ -5265,8 +5265,8 @@
  {
   "group": "Across fields",
   "field": "",
-  "slug": "industry-programs-that-produce-founders",
-  "title": "Industry programs that produce founders",
+  "slug": "top-early-career-programs",
+  "title": "Top early-career programs",
   "why": "Rotation programs, residencies and early-career tracks whose alumni went on to found companies.",
   "more": "/programs/#view=ranked",
   "total": 8,

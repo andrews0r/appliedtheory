@@ -271,10 +271,10 @@ def build_lists(items: list, tracks: list, ranked: list, hn_by_id: dict) -> list
     add(G, "documentaries", "Documentaries", "Long films on the people and machines behind each field, for an evening rather than a study session.", [entry(v, f"{human(v['s'])} views") for v in docs[:8]], "/search/#t=video&k=Documentary")
     sims = sorted([x for x in exp if x["k"] == "Simulation"], key=lambda x: x["r"] or 99)
     add(G, "simulations", "Simulations you can run in a browser", "Circuits, orbits, folding proteins and qubits, live in the page.", [entry(x, F[x["f"][0]]["label"] if x["f"] and x["f"][0] in F else "") for x in sims[:8]], "/explainers/#fmt=Simulation")
-    cats = [("Elite Fellowships & Networks", "fellowships-that-produce-founders", "Fellowships that produce founders", "Ranked by the share of alumni who went on to found a frontier company, from the Frontier Programs index."),
-            ("Founder & Venture", "accelerators-that-produce-founders", "Accelerators that produce founders", "Founder programs ranked by the share of alumni who built a frontier company after them."),
-            ("Research & Science", "research-programs-that-produce-founders", "Research programs that produce founders", "Labs, PhD programs and research fellowships whose alumni founded the most frontier companies."),
-            ("Industry & Professional Talent", "industry-programs-that-produce-founders", "Industry programs that produce founders", "Rotation programs, residencies and early-career tracks whose alumni went on to found companies.")]
+    cats = [("Elite Fellowships & Networks", "top-fellowships", "Top fellowships", "Ranked by the share of alumni who went on to found a frontier company, from the Frontier Programs index."),
+            ("Founder & Venture", "top-accelerators", "Top accelerators", "Founder programs ranked by the share of alumni who built a frontier company after them."),
+            ("Research & Science", "top-research-fellowships", "Top research fellowships", "Labs, PhD programs and research fellowships whose alumni founded the most frontier companies."),
+            ("Industry & Professional Talent", "top-early-career-programs", "Top early-career programs", "Rotation programs, residencies and early-career tracks whose alumni went on to found companies.")]
     prog_by_name = {p["n"].strip().lower(): p for p in progs}
     for cat, slug, title, why in cats:
         rs = sorted([r for r in ranked if r["category"] == cat], key=lambda r: r["rank"])
