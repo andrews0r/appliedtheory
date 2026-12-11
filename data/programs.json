@@ -38992,43 +38992,6 @@
    ]
   },
   {
-   "id": "ai-accelerator-incubator-creative-destruction-lab-ai-stream",
-   "name": "Creative Destruction Lab (AI stream)",
-   "provider": "Creative Destruction Lab",
-   "field": "ai",
-   "track": "ai",
-   "format": "Accelerator / incubator",
-   "fmt": "Accelerator",
-   "section": "programs",
-   "url": "https://creativedestructionlab.com/",
-   "domain": "creativedestructionlab.com",
-   "logo": "/logos/creative-destruction-lab.png",
-   "rank": 16,
-   "sources": 1,
-   "cost": "",
-   "score": 9.0,
-   "level": "Advanced",
-   "access": "",
-   "selectivity": "application",
-   "note": "University-based program known for early AI companies.",
-   "mode": "in person",
-   "mode_src": "guess",
-   "kind": "Accelerator",
-   "fields": [
-    "ai"
-   ],
-   "tracks": [
-    "ai"
-   ],
-   "fmts": [
-    "Accelerator"
-   ],
-   "kinds": [
-    "Accelerator"
-   ],
-   "level_src": "jev"
-  },
-  {
    "id": "ai-mentorship-program-spar-supervised-program-for-alignment-research",
    "name": "SPAR (Supervised Program for Alignment Research)",
    "provider": "SPAR",
@@ -45138,47 +45101,6 @@
    "level_src": "jev"
   },
   {
-   "id": "nanotech-accelerator-incubator-creative-destruction-lab",
-   "name": "Creative Destruction Lab",
-   "provider": "CDL (Rotman and partner schools)",
-   "field": "nanotech",
-   "track": "nanotech",
-   "format": "Accelerator / incubator",
-   "fmt": "Accelerator",
-   "section": "programs",
-   "url": "https://creativedestructionlab.com",
-   "domain": "creativedestructionlab.com",
-   "logo": "/logos/creative-destruction-lab.png",
-   "rank": 2,
-   "sources": 1,
-   "cost": "",
-   "score": 20.4,
-   "level": "Advanced",
-   "access": "",
-   "selectivity": "",
-   "note": "Objectives-based mentoring in science-venture streams; no fees or equity",
-   "mode": "in person",
-   "mode_src": "guess",
-   "kind": "Accelerator",
-   "fields": [
-    "nanotech",
-    "semiconductors",
-    "robotics"
-   ],
-   "tracks": [
-    "nanotech",
-    "semiconductors",
-    "robotics"
-   ],
-   "fmts": [
-    "Accelerator"
-   ],
-   "kinds": [
-    "Accelerator"
-   ],
-   "level_src": "jev"
-  },
-  {
    "id": "robotics-accelerator-incubator-the-engine-blueprint-and-accelerator",
    "name": "The Engine (Blueprint and accelerator)",
    "provider": "The Engine, built by MIT",
@@ -50637,42 +50559,6 @@
    "level_src": "jev"
   },
   {
-   "id": "quantum-accelerator-incubator-creative-destruction-lab-quantum",
-   "name": "Creative Destruction Lab Quantum",
-   "provider": "CDL Toronto",
-   "field": "quantum",
-   "track": "quantum",
-   "format": "Accelerator / incubator",
-   "fmt": "Accelerator",
-   "section": "programs",
-   "url": "https://creativedestructionlab.com/streams/quantum",
-   "domain": "creativedestructionlab.com",
-   "logo": "/logos/creative-destruction-lab.png",
-   "rank": 2,
-   "sources": 4,
-   "cost": "",
-   "score": 41.4,
-   "level": "Advanced",
-   "access": "Competitive founders",
-   "selectivity": "application",
-   "note": "Quantum venture stream",
-   "mode": "hybrid",
-   "mode_src": "page",
-   "kind": "Accelerator",
-   "fields": [
-    "quantum"
-   ],
-   "tracks": [
-    "quantum"
-   ],
-   "fmts": [
-    "Accelerator"
-   ],
-   "kinds": [
-    "Accelerator"
-   ]
-  },
-  {
    "id": "quantum-accelerator-incubator-quantum-startup-foundry",
    "name": "Quantum Startup Foundry",
    "provider": "University of Maryland",
@@ -51208,42 +51094,6 @@
    "access": "",
    "selectivity": "",
    "note": "Global community mentoring",
-   "mode": "online",
-   "mode_src": "format",
-   "kind": "Mentorship",
-   "fields": [
-    "quantum"
-   ],
-   "tracks": [
-    "quantum"
-   ],
-   "fmts": [
-    "Community"
-   ],
-   "kinds": [
-    "Mentorship"
-   ]
-  },
-  {
-   "id": "quantum-mentorship-program-cdl-quantum-stream",
-   "name": "CDL Quantum Stream",
-   "provider": "Creative Destruction Lab",
-   "field": "quantum",
-   "track": "quantum",
-   "format": "Mentorship program",
-   "fmt": "Community",
-   "section": "programs",
-   "url": "https://creativedestructionlab.com/streams/quantum/",
-   "domain": "creativedestructionlab.com",
-   "logo": "/logos/creative-destruction-lab.png",
-   "rank": 6,
-   "sources": 1,
-   "cost": "",
-   "score": 11.0,
-   "level": "Advanced",
-   "access": "Competitive founders",
-   "selectivity": "",
-   "note": "Mentor-led quantum venture development",
    "mode": "online",
    "mode_src": "format",
    "kind": "Mentorship",
@@ -55655,42 +55505,6 @@
    "topic": "Space industry and economics"
   },
   {
-   "id": "space-accelerator-incubator-creative-destruction-lab-space",
-   "name": "Creative Destruction Lab Space",
-   "provider": "Creative Destruction Lab",
-   "field": "space",
-   "track": "space",
-   "format": "Accelerator / incubator",
-   "fmt": "Accelerator",
-   "section": "programs",
-   "url": "https://creativedestructionlab.com/streams/space",
-   "domain": "creativedestructionlab.com",
-   "logo": "/logos/creative-destruction-lab.png",
-   "rank": 5,
-   "sources": 3,
-   "cost": "free",
-   "score": 32.6,
-   "level": "",
-   "access": "",
-   "selectivity": "highly selective",
-   "note": "Space venture stream",
-   "mode": "in person",
-   "mode_src": "page",
-   "kind": "Accelerator",
-   "fields": [
-    "space"
-   ],
-   "tracks": [
-    "space"
-   ],
-   "fmts": [
-    "Accelerator"
-   ],
-   "kinds": [
-    "Accelerator"
-   ]
-  },
-  {
    "id": "space-accelerator-incubator-uk-space-agency-accelerator",
    "name": "UK Space Agency Accelerator",
    "provider": "UK Space Agency",
@@ -55895,42 +55709,6 @@
    "access": "",
    "selectivity": "",
    "note": "Largest space incubation network",
-   "mode": "in person",
-   "mode_src": "guess",
-   "kind": "Accelerator",
-   "fields": [
-    "space"
-   ],
-   "tracks": [
-    "space"
-   ],
-   "fmts": [
-    "Accelerator"
-   ],
-   "kinds": [
-    "Accelerator"
-   ]
-  },
-  {
-   "id": "space-accelerator-incubator-cdl-space-stream",
-   "name": "CDL Space Stream",
-   "provider": "Creative Destruction Lab",
-   "field": "space",
-   "track": "space",
-   "format": "Accelerator / incubator",
-   "fmt": "Accelerator",
-   "section": "programs",
-   "url": "https://creativedestructionlab.com/streams/space/",
-   "domain": "creativedestructionlab.com",
-   "logo": "/logos/creative-destruction-lab.png",
-   "rank": 13,
-   "sources": 1,
-   "cost": "",
-   "score": 10.8,
-   "level": "Advanced",
-   "access": "Competitive founders",
-   "selectivity": "",
-   "note": "Deep tech space venture mentorship",
    "mode": "in person",
    "mode_src": "guess",
    "kind": "Accelerator",
@@ -66445,43 +66223,6 @@
    ]
   },
   {
-   "id": "biotech-accelerator-incubator-creative-destruction-lab-neuro",
-   "name": "Creative Destruction Lab Neuro",
-   "provider": "CDL Toronto",
-   "field": "biotech",
-   "track": "neurotech",
-   "format": "Accelerator / incubator",
-   "fmt": "Accelerator",
-   "section": "programs",
-   "url": "https://creativedestructionlab.com/streams/health/",
-   "domain": "creativedestructionlab.com",
-   "logo": "/logos/creative-destruction-lab.png",
-   "rank": 1,
-   "sources": 2,
-   "cost": "free",
-   "score": 27.0,
-   "level": "Advanced",
-   "access": "",
-   "selectivity": "highly selective",
-   "note": "Nine-month neuroscience venture stream, no fees or equity",
-   "mode": "in person",
-   "mode_src": "guess",
-   "kind": "Accelerator",
-   "fields": [
-    "biotech"
-   ],
-   "tracks": [
-    "neurotech"
-   ],
-   "fmts": [
-    "Accelerator"
-   ],
-   "kinds": [
-    "Accelerator"
-   ],
-   "level_src": "jev"
-  },
-  {
    "id": "biotech-accelerator-incubator-medtech-innovator",
    "name": "MedTech Innovator",
    "provider": "MedTech Innovator",
@@ -76559,42 +76300,6 @@
    "level_src": "jev"
   },
   {
-   "id": "semiconductors-accelerator-incubator-cdl-climate-stream",
-   "name": "CDL Climate Stream",
-   "provider": "Creative Destruction Lab",
-   "field": "semiconductors",
-   "track": "energy",
-   "format": "Accelerator / incubator",
-   "fmt": "Accelerator",
-   "section": "programs",
-   "url": "https://creativedestructionlab.com/streams/climate/",
-   "domain": "creativedestructionlab.com",
-   "logo": "/logos/creative-destruction-lab.png",
-   "rank": 12,
-   "sources": 1,
-   "cost": "",
-   "score": 11.4,
-   "level": "Advanced",
-   "access": "Competitive startups",
-   "selectivity": "",
-   "note": "Mentor-led science venture development",
-   "mode": "in person",
-   "mode_src": "guess",
-   "kind": "Accelerator",
-   "fields": [
-    "semiconductors"
-   ],
-   "tracks": [
-    "energy"
-   ],
-   "fmts": [
-    "Accelerator"
-   ],
-   "kinds": [
-    "Accelerator"
-   ]
-  },
-  {
    "id": "semiconductors-accelerator-incubator-greentown-labs-greentown-go-programs",
    "name": "Greentown Labs Greentown Go Programs",
    "provider": "Greentown Labs",
@@ -81754,42 +81459,6 @@
    ]
   },
   {
-   "id": "nanotech-accelerator-incubator-cdl-advanced-materials-and-deep-tech-programs",
-   "name": "CDL Advanced Materials and Deep Tech Programs",
-   "provider": "Creative Destruction Lab",
-   "field": "nanotech",
-   "track": "nanotech",
-   "format": "Accelerator / incubator",
-   "fmt": "Accelerator",
-   "section": "programs",
-   "url": "https://creativedestructionlab.com/",
-   "domain": "creativedestructionlab.com",
-   "logo": "/logos/creative-destruction-lab.png",
-   "rank": 14,
-   "sources": 1,
-   "cost": "",
-   "score": 10.2,
-   "level": "Advanced",
-   "access": "Competitive science startups",
-   "selectivity": "",
-   "note": "Expert-led nanomaterials commercial validation",
-   "mode": "in person",
-   "mode_src": "guess",
-   "kind": "Accelerator",
-   "fields": [
-    "nanotech"
-   ],
-   "tracks": [
-    "nanotech"
-   ],
-   "fmts": [
-    "Accelerator"
-   ],
-   "kinds": [
-    "Accelerator"
-   ]
-  },
-  {
    "id": "nanotech-mentorship-program-cnf-research-scientist-project-mentorship",
    "name": "CNF Research Scientist Project Mentorship",
    "provider": "Cornell NanoScale Facility",
@@ -83176,6 +82845,368 @@
     "Professional development"
    ],
    "level_src": "jev"
+  },
+  {
+   "id": "ai-accelerator-incubator-creative-destruction-lab-ai-stream",
+   "name": "Creative Destruction Lab – AI stream",
+   "provider": "Creative Destruction Lab",
+   "field": "ai",
+   "track": "ai",
+   "format": "Accelerator / incubator",
+   "fmt": "Accelerator",
+   "section": "programs",
+   "url": "https://creativedestructionlab.com/streams/ai/",
+   "domain": "creativedestructionlab.com",
+   "logo": "/logos/creative-destruction-lab.png",
+   "rank": 6,
+   "sources": 2,
+   "cost": "",
+   "score": 23.0,
+   "level": "Advanced",
+   "access": "Competitive founders",
+   "selectivity": "application",
+   "note": "Nine-month, objectives-based mentoring for founders building on machine learning; Toronto, Montreal, Paris, San Sebastian and Doha. Non-profit: no fees, no equity. Applications open for the 2026/27 year.",
+   "mode": "in person",
+   "mode_src": "page",
+   "kind": "Accelerator",
+   "fields": [
+    "ai"
+   ],
+   "tracks": [
+    "ai"
+   ],
+   "fmts": [
+    "Accelerator"
+   ],
+   "kinds": [
+    "Accelerator"
+   ]
+  },
+  {
+   "id": "robotics-accelerator-incubator-creative-destruction-lab-compute-stream",
+   "name": "Creative Destruction Lab – Compute stream",
+   "provider": "Creative Destruction Lab",
+   "field": "robotics",
+   "track": "robotics",
+   "format": "Accelerator / incubator",
+   "fmt": "Accelerator",
+   "section": "programs",
+   "url": "https://creativedestructionlab.com/streams/compute/",
+   "domain": "creativedestructionlab.com",
+   "logo": "/logos/creative-destruction-lab.png",
+   "rank": 9,
+   "sources": 1,
+   "cost": "",
+   "score": 13.2,
+   "level": "Advanced",
+   "access": "Competitive founders",
+   "selectivity": "application",
+   "note": "For founders deploying intelligence into physical environments: robotics, edge AI, photonics, industrial automation; CDL-Vancouver, three in-person sessions October to April. Non-profit: no fees, no equity. Applications ",
+   "mode": "in person",
+   "mode_src": "text",
+   "kind": "Accelerator",
+   "fields": [
+    "robotics"
+   ],
+   "tracks": [
+    "robotics"
+   ],
+   "fmts": [
+    "Accelerator"
+   ],
+   "kinds": [
+    "Accelerator"
+   ]
+  },
+  {
+   "id": "nanotech-accelerator-incubator-creative-destruction-lab-manufacturing-stream",
+   "name": "Creative Destruction Lab – Manufacturing stream",
+   "provider": "Creative Destruction Lab",
+   "field": "nanotech",
+   "track": "nanotech",
+   "format": "Accelerator / incubator",
+   "fmt": "Accelerator",
+   "section": "programs",
+   "url": "https://creativedestructionlab.com/streams/manufacturing/",
+   "domain": "creativedestructionlab.com",
+   "logo": "/logos/creative-destruction-lab.png",
+   "rank": 8,
+   "sources": 1,
+   "cost": "",
+   "score": 15.3,
+   "level": "Advanced",
+   "access": "Competitive founders",
+   "selectivity": "application",
+   "note": "Advanced materials, biomanufacturing and additive manufacturing ventures; CDL-Seattle and CDL-Milan, five sessions October to June. Non-profit: no fees, no equity. Applications open for the 2026/27 year.",
+   "mode": "in person",
+   "mode_src": "page",
+   "kind": "Accelerator",
+   "fields": [
+    "nanotech",
+    "robotics"
+   ],
+   "tracks": [
+    "nanotech",
+    "robotics"
+   ],
+   "fmts": [
+    "Accelerator"
+   ],
+   "kinds": [
+    "Accelerator"
+   ]
+  },
+  {
+   "id": "quantum-accelerator-incubator-creative-destruction-lab-quantum-stream",
+   "name": "Creative Destruction Lab – Quantum stream",
+   "provider": "Creative Destruction Lab",
+   "field": "quantum",
+   "track": "quantum",
+   "format": "Accelerator / incubator",
+   "fmt": "Accelerator",
+   "section": "programs",
+   "url": "https://creativedestructionlab.com/streams/quantum/",
+   "domain": "creativedestructionlab.com",
+   "logo": "/logos/creative-destruction-lab.png",
+   "rank": 2,
+   "sources": 4,
+   "cost": "",
+   "score": 41.4,
+   "level": "Advanced",
+   "access": "Competitive founders",
+   "selectivity": "application",
+   "note": "The largest quantum startup programme: two-week bootcamp, then five objective-setting sessions over ten months; Toronto, Montreal and San Sebastian; one cohort a year. Non-profit: no fees, no equity. Applications open fo",
+   "mode": "hybrid",
+   "mode_src": "page",
+   "kind": "Accelerator",
+   "fields": [
+    "quantum"
+   ],
+   "tracks": [
+    "quantum"
+   ],
+   "fmts": [
+    "Accelerator"
+   ],
+   "kinds": [
+    "Accelerator"
+   ]
+  },
+  {
+   "id": "space-accelerator-incubator-creative-destruction-lab-space-stream",
+   "name": "Creative Destruction Lab – Space stream",
+   "provider": "Creative Destruction Lab",
+   "field": "space",
+   "track": "space",
+   "format": "Accelerator / incubator",
+   "fmt": "Accelerator",
+   "section": "programs",
+   "url": "https://creativedestructionlab.com/streams/space/",
+   "domain": "creativedestructionlab.com",
+   "logo": "/logos/creative-destruction-lab.png",
+   "rank": 5,
+   "sources": 3,
+   "cost": "",
+   "score": 31.6,
+   "level": "Advanced",
+   "access": "Competitive founders",
+   "selectivity": "application",
+   "note": "For founders pursuing commercial space opportunities, pre-Seed to pre-Series A; five sessions October to June; Paris, Texas (College Station), Milan and Toronto. Non-profit: no fees, no equity. Applications open for the ",
+   "mode": "in person",
+   "mode_src": "page",
+   "kind": "Accelerator",
+   "fields": [
+    "space"
+   ],
+   "tracks": [
+    "space"
+   ],
+   "fmts": [
+    "Accelerator"
+   ],
+   "kinds": [
+    "Accelerator"
+   ]
+  },
+  {
+   "id": "biotech-accelerator-incubator-creative-destruction-lab-neuro-stream",
+   "name": "Creative Destruction Lab – Neuro stream",
+   "provider": "Creative Destruction Lab",
+   "field": "biotech",
+   "track": "neurotech",
+   "format": "Accelerator / incubator",
+   "fmt": "Accelerator",
+   "section": "programs",
+   "url": "https://creativedestructionlab.com/streams/health/neuro/",
+   "domain": "creativedestructionlab.com",
+   "logo": "/logos/creative-destruction-lab.png",
+   "rank": 1,
+   "sources": 2,
+   "cost": "",
+   "score": 26.0,
+   "level": "Advanced",
+   "access": "Competitive founders",
+   "selectivity": "application",
+   "note": "Neuroscience venture stream; cohorts have included non-invasive BCI and neuromodulation founders; Toronto. Non-profit: no fees, no equity. Applications open for the 2026/27 year.",
+   "mode": "in person",
+   "mode_src": "page",
+   "kind": "Accelerator",
+   "fields": [
+    "biotech"
+   ],
+   "tracks": [
+    "neurotech"
+   ],
+   "fmts": [
+    "Accelerator"
+   ],
+   "kinds": [
+    "Accelerator"
+   ]
+  },
+  {
+   "id": "semiconductors-accelerator-incubator-creative-destruction-lab-next-gen-computing-stream",
+   "name": "Creative Destruction Lab – Next Gen Computing stream",
+   "provider": "Creative Destruction Lab",
+   "field": "semiconductors",
+   "track": "semiconductors",
+   "format": "Accelerator / incubator",
+   "fmt": "Accelerator",
+   "section": "programs",
+   "url": "https://creativedestructionlab.com/streams/next-gen-computing/",
+   "domain": "creativedestructionlab.com",
+   "logo": "/logos/creative-destruction-lab.png",
+   "rank": 8,
+   "sources": 1,
+   "cost": "",
+   "score": 13.8,
+   "level": "Advanced",
+   "access": "Competitive founders",
+   "selectivity": "application",
+   "note": "Advanced packaging and chiplets, 2.5D/3D ICs, compute-in-memory, photonic, neuromorphic and spintronic hardware, EDA and cooling; CDL-Paris and CDL-Berlin with HEC Paris and ESMT. Non-profit: no fees, no equity. Applicat",
+   "mode": "in person",
+   "mode_src": "page",
+   "kind": "Accelerator",
+   "fields": [
+    "semiconductors"
+   ],
+   "tracks": [
+    "semiconductors"
+   ],
+   "fmts": [
+    "Accelerator"
+   ],
+   "kinds": [
+    "Accelerator"
+   ]
+  },
+  {
+   "id": "semiconductors-accelerator-incubator-creative-destruction-lab-climate-stream",
+   "name": "Creative Destruction Lab – Climate stream",
+   "provider": "Creative Destruction Lab",
+   "field": "semiconductors",
+   "track": "energy",
+   "format": "Accelerator / incubator",
+   "fmt": "Accelerator",
+   "section": "programs",
+   "url": "https://creativedestructionlab.com/streams/climate/",
+   "domain": "creativedestructionlab.com",
+   "logo": "/logos/creative-destruction-lab.png",
+   "rank": 12,
+   "sources": 2,
+   "cost": "",
+   "score": 19.4,
+   "level": "Advanced",
+   "access": "Competitive founders",
+   "selectivity": "application",
+   "note": "Climate venture stream; mentor-led, objectives-based, nine months. Non-profit: no fees, no equity. Applications open for the 2026/27 year.",
+   "mode": "in person",
+   "mode_src": "page",
+   "kind": "Accelerator",
+   "fields": [
+    "semiconductors"
+   ],
+   "tracks": [
+    "energy"
+   ],
+   "fmts": [
+    "Accelerator"
+   ],
+   "kinds": [
+    "Accelerator"
+   ]
+  },
+  {
+   "id": "semiconductors-accelerator-incubator-creative-destruction-lab-energy-stream",
+   "name": "Creative Destruction Lab – Energy stream",
+   "provider": "Creative Destruction Lab",
+   "field": "semiconductors",
+   "track": "energy",
+   "format": "Accelerator / incubator",
+   "fmt": "Accelerator",
+   "section": "programs",
+   "url": "https://creativedestructionlab.com/streams/energy/",
+   "domain": "creativedestructionlab.com",
+   "logo": "/logos/creative-destruction-lab.png",
+   "rank": 16,
+   "sources": 1,
+   "cost": "",
+   "score": 9.0,
+   "level": "Advanced",
+   "access": "Competitive founders",
+   "selectivity": "application",
+   "note": "Energy venture stream; mentor-led, objectives-based, nine months. Non-profit: no fees, no equity. Applications open for the 2026/27 year.",
+   "mode": "in person",
+   "mode_src": "page",
+   "kind": "Accelerator",
+   "fields": [
+    "semiconductors"
+   ],
+   "tracks": [
+    "energy"
+   ],
+   "fmts": [
+    "Accelerator"
+   ],
+   "kinds": [
+    "Accelerator"
+   ]
+  },
+  {
+   "id": "biotech-accelerator-incubator-creative-destruction-lab-biotech-stream",
+   "name": "Creative Destruction Lab – BioTech stream",
+   "provider": "Creative Destruction Lab",
+   "field": "biotech",
+   "track": "biotech",
+   "format": "Accelerator / incubator",
+   "fmt": "Accelerator",
+   "section": "programs",
+   "url": "https://creativedestructionlab.com/streams/health/biotech/",
+   "domain": "creativedestructionlab.com",
+   "logo": "/logos/creative-destruction-lab.png",
+   "rank": 6,
+   "sources": 1,
+   "cost": "",
+   "score": 15.0,
+   "level": "Advanced",
+   "access": "Competitive founders",
+   "selectivity": "application",
+   "note": "Therapeutics, life-science industrialisation and AI in biology: RNA therapeutics, antibody design, small-molecule discovery, biofoundries; CDL-Paris, five in-person sessions October to June. Non-profit: no fees, no equit",
+   "mode": "in person",
+   "mode_src": "text",
+   "kind": "Accelerator",
+   "fields": [
+    "biotech"
+   ],
+   "tracks": [
+    "biotech"
+   ],
+   "fmts": [
+    "Accelerator"
+   ],
+   "kinds": [
+    "Accelerator"
+   ]
   },
   {
    "id": "space-community-of-practice-claudestronomy",

@@ -289,7 +289,6 @@ AWS Generative AI Accelerator,Amazon Web Services,online,page,3,1,ok
 Entrepreneur First,Entrepreneur First,in person,page,0,7,ok
 Startup Accelerator (AI companies),Y Combinator,in person,page,0,4,ok
 HF0 Residency for technical founders,HF0,,,0,0,http 429
-Creative Destruction Lab (AI stream),Creative Destruction Lab,,,0,0,ok
 ARC Prize,ARC Prize Foundation,,,0,0,ok
 NeurIPS Competition Track,NeurIPS,in person,page,0,5,ok
 AI Mathematical Olympiad Progress Prize,XTX Markets,,,0,1,ok
@@ -326,7 +325,6 @@ Healthcare Robotics Startup Catalyst,"MassRobotics with Festo, Mitsubishi Electr
 MassRobotics Accelerator,MassRobotics,in person,page,0,10,ok
 Robotics Factory Accelerate,"Innovation Works, Pittsburgh",,,0,0,ok
 Odense Robotics StartUp Hub,"Odense Robotics, Denmark",,,0,0,ok
-Creative Destruction Lab,CDL (Rotman and partner schools),,,0,0,ok
 The Engine (Blueprint and accelerator),"The Engine, built by MIT",in person,page,0,2,ok
 HAX,SOSV,,,1,0,ok
 MassRobotics Accelerator / Startup Residency,MassRobotics,,,0,0,ok
@@ -369,7 +367,6 @@ QISE-NET Research Projects,Quantum Information Science and Engineering Network,,
 Herman Goldstine Memorial Postdoctoral Fellowship,IBM Research,,,1,0,ok
 Munich Quantum Valley Doctoral Fellowships,Munich Quantum Valley,hybrid,page,2,2,ok
 Duality,UChicago Polsky Center and Chicago Quantum Exchange,,,0,0,ok
-Creative Destruction Lab Quantum,CDL Toronto,hybrid,page,2,3,ok
 Quantum Startup Foundry,University of Maryland,,,0,0,ok
 Quantum Technology Enterprise Centre,University of Bristol,in person,page,1,3,ok
 QAI Ventures accelerator,"QAI Ventures, Basel and Calgary",,,0,0,ok
@@ -411,13 +408,11 @@ Techstars Space Accelerator,"Techstars, Los Angeles",,,0,0,ok
 Starburst accelerators,Starburst Aerospace,,,0,0,ok
 Seraphim Space Accelerator,Seraphim Space,,,0,0,ok
 ESA Business Incubation Centres,European Space Agency,online,page,3,0,ok
-Creative Destruction Lab Space,Creative Destruction Lab,in person,page,0,2,ok
 UK Space Agency Accelerator,UK Space Agency,in person,page,1,8,ok
 Orbital Edge Accelerator,ISS National Laboratory,,,1,0,ok
 Catalyst Space Accelerator,"Catalyst Campus, Colorado Springs",,,0,0,ok
 Aerospace Xelerated,Boeing,,,0,0,http 403
 SpaceFounders,CNES and Universitat der Bundeswehr Munchen,,,0,0,ok
-CDL Space Stream,Creative Destruction Lab,,,0,0,ok
 Seraphim Academy (formerly Seraphim Space Accelerator),Seraphim Space,hybrid,page,2,2,ok
 NASA Lunabotics,NASA,online,page,7,0,ok
 NASA Student Launch,NASA,online,page,7,0,ok
@@ -508,7 +503,6 @@ BRAIN Initiative Research Training Awards,NIH BRAIN Initiative,,,0,0,error URLEr
 Human Frontier Science Program Fellowships,HFSP,in person,page,2,6,ok
 Graduate Research Fellowship Neural Engineering,NSF,,,0,0,ok
 Wu Tsai Neurosciences Postdoctoral Scholar Awards (incl. Interdisciplinary Scholars),Stanford Wu Tsai Neurosciences Institute,,,0,0,ok
-Creative Destruction Lab Neuro,CDL Toronto,,,0,0,http 404
 MedTech Innovator,MedTech Innovator,,,0,0,ok
 One Mind Accelerator,One Mind,,,0,0,ok
 Ontario Brain Institute entrepreneur programs,Ontario Brain Institute,,,0,0,ok
@@ -583,7 +577,6 @@ Los Angeles Cleantech Incubator,LACI,in person,page,0,5,ok
 Clean Energy Trust,Clean Energy Trust,,,0,0,ok
 Halliburton Labs,Halliburton,,,0,0,ok
 DOE Energy I-Corps,U.S. Department of Energy,,,0,0,error URLError
-CDL Climate Stream,Creative Destruction Lab,,,0,1,ok
 Greentown Labs Greentown Go Programs,Greentown Labs,hybrid,page,2,2,ok
 Third Derivative Climate Tech Accelerator,Third Derivative,,,0,0,ok
 New Energy Nexus Accelerators,New Energy Nexus,,,0,0,ok
@@ -629,10 +622,20 @@ Nucleate Activator for Nanobiotechnology Startups,Nucleate,hybrid,page,2,3,ok
 Activate Advanced Materials Entrepreneurship Fellowship,Activate,online,page,2,0,ok
 The Engine Tough Tech Founder Support,The Engine,in person,page,0,2,ok
 HAX Advanced Materials Hard Tech Accelerator,HAX / SOSV,,,1,0,ok
-CDL Advanced Materials and Deep Tech Programs,Creative Destruction Lab,,,0,0,ok
 NanoCar Race,"CNRS, Toulouse",online,page,2,1,ok
 NNCI Nano Image Contest and Outreach Challenges,NSF NNCI,,,0,0,ok
 MRS Student Poster Awards,Materials Research Society,online,page,3,0,ok
 Foresight Feynman Prizes,Foresight Institute,,,0,0,ok
 AVS short courses,American Vacuum Society,online,page,8,3,ok
 MSE in Nanotechnology,University of Pennsylvania,in person,page,0,3,ok
+Creative Destruction Lab – AI stream,Creative Destruction Lab,in person,page,0,1,ok
+Creative Destruction Lab – Compute stream,Creative Destruction Lab,in person,page,0,1,ok
+Creative Destruction Lab – Manufacturing stream,Creative Destruction Lab,in person,page,0,1,ok
+Creative Destruction Lab – Quantum stream,Creative Destruction Lab,hybrid,page,0,1,ok
+Creative Destruction Lab – Space stream,Creative Destruction Lab,in person,page,0,1,ok
+Creative Destruction Lab – Neuro stream,Creative Destruction Lab,in person,page,0,1,ok
+Creative Destruction Lab – Next Gen Computing stream,Creative Destruction Lab,in person,page,0,1,ok
+Creative Destruction Lab – Climate stream,Creative Destruction Lab,in person,page,0,1,ok
+Creative Destruction Lab – Energy stream,Creative Destruction Lab,in person,page,0,1,ok
+Creative Destruction Lab – Manufacturing stream,Creative Destruction Lab,in person,page,0,1,ok
+Creative Destruction Lab – BioTech stream,Creative Destruction Lab,in person,page,0,1,ok
