@@ -85,7 +85,7 @@ body.home { min-height: 100vh; display: flex; flex-direction: column; }
   .home-nav a { font-size: 14px; }
   .home-top .hdr-contribute { height: 30px; padding: 0 10px; font-size: 10px; }
   .home-top .right { display: none; } /* Contribute and About move to the footer on phones, so the four main links fit */
-  .home-nav a[href="/about/"] { display: none; }
+  .home-nav a[href="/about/"], .home-nav a[data-modal="waitlist"] { display: none; } /* both sit in the footer on phones */
   .home-main { padding: 22px 14px 56px; }
   .home-head h1 { font-size: 26px; }
   /* phones keep two columns, as Frontier List does: the title on the left, icons only on the right */
