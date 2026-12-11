@@ -29,27 +29,30 @@
   <section class="v1-hero">
     <p class="lede"><b>A free and open knowledge base of the fundamental concepts behind the frontier technologies.</b></p>
     <form class="v1-search" id="qf" role="search">
-      <label for="q">Search</label>
-      <input id="q" type="search" placeholder="transformer, error correction, robotics fellowship, Karpathy…" autocomplete="off" spellcheck="false">
+      <svg class="mag" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15.5 14h-.8l-.3-.3A6.5 6.5 0 1 0 14 15.5l.3.3v.8l5 5 1.5-1.5-5-5zm-6 0a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9z" fill="currentColor"/></svg>
+      <input id="q" type="search" placeholder="Search 4,338 lectures, papers, courses, programs and people" autocomplete="off" spellcheck="false" aria-label="Search">
       <button class="go" type="submit">Search</button>
     </form>
-    <p class="try" id="try"><span class="l">Try</span></p>
+    <div class="v1-tags">
+      <div class="trow"><span class="lab">Try</span><span id="try"></span></div>
+      <div class="trow"><span class="lab">Browse</span><span id="cats"></span></div>
+    </div>
   </section>
 
   <section class="v1-results" id="results" hidden></section>
 
   <div class="v1-below" id="below">
-    <section class="blk">
-      <div class="h"><span>Fields</span><span>Open a field</span></div>
-      <div class="fields" id="fields"></div>
+    <section class="grp">
+      <div class="gh"><span>Fields</span><span>Expand a field for its topics, open it for everything</span></div>
+      <div id="fields"></div>
     </section>
-    <section class="blk">
-      <div class="h"><span>Start here</span><span>The first must-read of each plan</span></div>
+    <section class="grp">
+      <div class="gh"><span>Start here</span><span>The first must-read of each plan</span></div>
       <div class="start" id="start"></div>
     </section>
-    <section class="blk">
-      <div class="h"><span>Lists</span><span>Across fields</span></div>
-      <table class="lists" id="across"><tbody></tbody></table>
+    <section class="grp">
+      <div class="gh"><span>Lists</span><span>Across fields</span></div>
+      <div id="across"></div>
     </section>
   </div>
 </main>

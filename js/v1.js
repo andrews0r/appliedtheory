@@ -1,5 +1,5 @@
-/* /v1/: a page that starts as a search box. The suggestions below come from data/home_picks.js (small);
-   the full index (data/search.js, 1.8 MB) loads only when the visitor starts typing, and results render in place. */
+/* /v1/: a page that starts as a search box. Below it, sections that expand in place or open as a page.
+   Suggestions come from data/home_picks.js (small); the full index (data/search.js) loads only when the visitor types. */
 (function () {
   'use strict';
   var P = window.FC_PICKS; if (!P) return;
@@ -7,21 +7,32 @@
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   var fmt = function (n) { return Number(n).toLocaleString('en-US'); };
   var TYPE_P = { video: 'Videos', course: 'Courses', program: 'Programs', research: 'Papers', explainer: 'Explainers', person: 'People' };
-  var TRY = [['transformer', 'transformer'], ['error correction', 'quantum error correction'], ['fellowship', 'fellowships'], ['Karpathy', 'Karpathy'], ['CRISPR', 'CRISPR'], ['orbital mechanics', 'orbital mechanics'], ['lithography', 'lithography']];
+  var TRY = ['transformer', 'quantum error correction', 'robotics fellowship', 'Karpathy', 'CRISPR', 'orbital mechanics', 'lithography', 'free course'];
+  var CATS = [['/videos/', 'Videos', P.counts.video], ['/programs/', 'Courses and programs', (P.counts.course || 0) + (P.counts.program || 0)], ['/research/', 'Papers', P.counts.research], ['/explainers/', 'Explainers', P.counts.explainer], ['/people/', 'People', P.counts.person], ['/plan/', 'Plan a curriculum', null]];
 
   function icon(ic) {
     if (!ic) return '<span class="ic mono">·</span>';
     if (ic.kind === 'mono') return '<span class="ic mono">' + esc(ic.text) + '</span>';
     return '<img class="ic ' + ic.kind + '" loading="lazy" src="' + esc(ic.src) + '" alt="" onerror="this.replaceWith(Object.assign(document.createElement(\'span\'),{className:\'ic mono\',textContent:\'·\'}))">';
   }
-  function a(e, cls) { return e.url ? '<a class="' + (cls || '') + '" href="' + esc(e.url) + '"' + (/^https?:/.test(e.url) ? ' target="_blank" rel="noopener"' : '') + '>' + esc(e.name) + '</a>' : '<span class="' + (cls || '') + '">' + esc(e.name) + '</span>'; }
+  function a(e) { return e.url ? '<a href="' + esc(e.url) + '"' + (/^https?:/.test(e.url) ? ' target="_blank" rel="noopener"' : '') + '>' + esc(e.name) + '</a>' : '<span>' + esc(e.name) + '</span>'; }
+  var inline = function (es, more, path) { return es.map(function (e) { return '<span class="e">' + icon(e.icon) + a(e) + '</span>'; }).join('') + (more > 0 ? '<a class="e more" href="' + esc(path) + '">+' + more + ' more</a>' : ''); };
+  var rows = function (es) { return '<div class="rows">' + es.map(function (e, i) { return '<div class="r"><span class="i">' + String(i + 1).padStart(2, '0') + '</span><span class="e">' + icon(e.icon) + a(e) + '</span><span class="by">' + esc(e.by || '') + '</span><span class="m">' + esc(e.meta || '') + '</span></div>'; }).join('') + '</div>'; };
 
-  // ------------------------------------------------------------ suggestions
-  $('#try').insertAdjacentHTML('beforeend', TRY.map(function (t) { return '<a href="#q=' + encodeURIComponent(t[0]) + '" data-q="' + esc(t[0]) + '">' + esc(t[1]) + '</a>'; }).join(' · '));
-  $('#fields').innerHTML = P.fields.map(function (f) { return '<a href="/f/' + f.slug + '/"><b>' + esc(f.label) + '</b><span>' + esc(f.name) + '</span><span class="n">' + fmt(f.n) + ' entries</span></a>'; }).join('');
-  $('#start').innerHTML = P.start.map(function (s) { return '<div class="row"><span class="f">' + esc(s.label) + '</span><span class="e">' + icon(s.icon) + a(s) + '</span><span class="by">' + esc(s.by) + (s.h ? ' · ' + s.h + ' h' : '') + '</span></div>'; }).join('');
-  $('#across tbody').innerHTML = P.across.map(function (l) {
-    return '<tr><td class="l"><a href="' + esc(l.path) + '">' + esc(l.title) + '</a></td><td class="inc">' + l.entries.map(function (e) { return '<span class="e">' + icon(e.icon) + a(e) + '</span>'; }).join('') + (l.n > 6 ? '<a class="e more" href="' + esc(l.path) + '">+' + (l.n - 6) + ' more</a>' : '') + '</td></tr>';
+  // ----------------------------------------------------------- tags
+  $('#try').innerHTML = TRY.map(function (t) { return '<a class="tq" href="#q=' + encodeURIComponent(t) + '" data-q="' + esc(t) + '">' + esc(t) + '</a>'; }).join('');
+  $('#cats').innerHTML = CATS.map(function (c) { return '<a class="tc" href="' + c[0] + '">' + esc(c[1]) + (c[2] ? ' <span>' + fmt(c[2]) + '</span>' : '') + '</a>'; }).join('');
+
+  // ---------------------------------------------------- expandable sections
+  $('#fields').innerHTML = P.fields.map(function (f) {
+    return '<details class="x"><summary><span class="t">' + esc(f.label === 'AI' ? 'AI' : f.name) + '</span><span class="sub">' + f.subfields.map(function (s) { return esc(s.title); }).join(' · ') + '</span><span class="n">' + fmt(f.n) + '</span><span class="tog" aria-hidden="true"></span></summary>' +
+      '<div class="body">' + f.subfields.map(function (s) { return '<div class="srow"><div class="sl"><a href="' + esc(s.path) + '">' + esc(s.title) + '</a><div class="topics">' + esc(s.topics.join(' · ')) + '</div></div><div class="inc">' + inline(s.entries, s.n - s.entries.length, s.path) + '</div></div>'; }).join('') +
+      '<p class="open"><a href="/f/' + f.slug + '/">Open ' + esc(f.label) + ' →</a> · <a href="/plan/#f=' + f.slug + '">Compile a plan →</a> · <a href="/search/#f=' + f.slug + '">Search within ' + esc(f.label) + ' →</a></p></div></details>';
+  }).join('');
+  $('#start').innerHTML = P.start.map(function (s) { return '<div class="r"><span class="f">' + esc(s.label) + '</span><span class="e">' + icon(s.icon) + a(s) + '</span><span class="by">' + esc(s.by) + (s.h ? ' · ' + s.h + ' h' : '') + '</span></div>'; }).join('');
+  $('#across').innerHTML = P.across.map(function (l) {
+    return '<details class="x"><summary><span class="t">' + esc(l.title) + '</span><span class="sub inc">' + inline(l.entries.slice(0, 5), 0) + '</span><span class="n">' + l.n + '</span><span class="tog" aria-hidden="true"></span></summary>' +
+      '<div class="body"><p class="why">' + esc(l.why) + '</p>' + rows(l.entries) + '<p class="open"><a href="' + esc(l.path) + '">Open the list →</a></p></div></details>';
   }).join('');
 
   // ------------------------------------------------------------ live search
@@ -35,13 +46,12 @@
   function prep() {
     var F = {}; D.fields.forEach(function (f) { F[f.slug] = f; });
     ITEMS = D.items;
-    var TYPES = ['video', 'course', 'program', 'research', 'explainer', 'person'];
     ITEMS.forEach(function (it) {
       if (it.t === 'video') { it.u = '/videos/#/w/' + it.v; it.g = 'https://i.ytimg.com/vi/' + it.v + '/default.jpg'; }
-      it.h = (it.n + ' ' + it.by + ' ' + it.d + ' ' + (it.k || '') + ' ' + (it.tp || '') + ' ' + it.f.map(function (f) { return F[f] ? F[f].label + ' ' + F[f].name : f; }).join(' ')).toLowerCase();
+      it.h = (it.n + ' ' + it.by + ' ' + it.d + ' ' + (it.k || '') + ' ' + (it.tp || '') + ' ' + (it.sl || '') + ' ' + it.f.map(function (f) { return F[f] ? F[f].label + ' ' + F[f].name : f; }).join(' ')).toLowerCase();
       it.hn2 = it.n.toLowerCase();
     });
-    TYPES.forEach(function (t) {
+    ['video', 'course', 'program', 'research', 'explainer', 'person'].forEach(function (t) {
       var xs = ITEMS.filter(function (i) { return i.t === t; });
       xs.sort(function (a, b) {
         if (t === 'video') return ((Math.log10(b.s + 1) + 1.2 * (b.qs || 0)) - (Math.log10(a.s + 1) + 1.2 * (a.qs || 0)));
@@ -59,25 +69,26 @@
     if (it.g) return '<img class="ic ' + (it.gk === 'face' ? 'face' : 'logo') + '" loading="lazy" src="' + esc(it.g) + '" alt="" onerror="this.replaceWith(Object.assign(document.createElement(\'span\'),{className:\'ic mono\',textContent:\'' + m() + '\'}))">';
     return '<span class="ic mono' + (it.gk === 'face' ? ' face' : '') + '">' + esc(m()) + '</span>';
   }
+  var TYPEF = '';
   function show(q) {
-    var ts = q.toLowerCase().split(/\s+/).filter(Boolean);
-    var hits = [];
+    var ts = q.toLowerCase().split(/\s+/).filter(Boolean), hits = [];
     for (var i = 0; i < ITEMS.length; i++) { var it = ITEMS[i], sc = score(it, ts); if (sc) { it.ms = sc; hits.push(it); } }
     hits.sort(function (a, b) { return b.ms - a.ms || a.p - b.p; });
     var byT = {}; hits.forEach(function (h) { byT[h.t] = (byT[h.t] || 0) + 1; });
-    var h = '<div class="v1-rbar"><span class="count">' + fmt(hits.length) + ' result' + (hits.length === 1 ? '' : 's') + ' for “' + esc(q) + '”</span><span class="types">' + Object.keys(byT).map(function (t) { return '<a href="/search/#q=' + encodeURIComponent(q) + '&t=' + t + '">' + TYPE_P[t] + ' <span>' + fmt(byT[t]) + '</span></a>'; }).join('') + '</span><a class="all" href="/search/#q=' + encodeURIComponent(q) + '">All results with filters →</a></div>';
-    if (!hits.length) { h += '<p class="v1-empty">Nothing matches. Try another word.</p>'; }
+    var shown = TYPEF ? hits.filter(function (h) { return h.t === TYPEF; }) : hits;
+    var h = '<div class="v1-rbar"><span class="count">' + fmt(hits.length) + ' result' + (hits.length === 1 ? '' : 's') + ' for “' + esc(q) + '”</span><span class="types"><a class="' + (TYPEF ? '' : 'on') + '" href="#" data-t="">All</a>' + Object.keys(byT).map(function (t) { return '<a class="' + (TYPEF === t ? 'on' : '') + '" href="#" data-t="' + t + '">' + TYPE_P[t] + ' <span>' + fmt(byT[t]) + '</span></a>'; }).join('') + '</span><a class="all" href="/search/#q=' + encodeURIComponent(q) + (TYPEF ? '&t=' + TYPEF : '') + '">Open in search with filters →</a></div>';
+    if (!shown.length) h += '<p class="v1-empty">Nothing matches. Try another word.</p>';
     else {
-      h += '<div class="v1-rows">' + hits.slice(0, 20).map(function (it) {
+      h += '<div class="v1-rows">' + shown.slice(0, 20).map(function (it) {
         var u = it.u || '';
         return '<div class="r"><span class="e">' + pic(it) + (u ? '<a href="' + esc(u) + '"' + (it.e ? ' target="_blank" rel="noopener"' : '') + '>' + esc(it.n) + '</a>' : esc(it.n)) + '</span><span class="tp">' + esc(D.types[it.t]) + (it.by ? ' · ' + esc(it.by) : '') + '</span><span class="d">' + esc(it.d || '') + '</span></div>';
       }).join('') + '</div>';
-      if (hits.length > 20) h += '<p class="v1-more"><a href="/search/#q=' + encodeURIComponent(q) + '">See all ' + fmt(hits.length) + ' in search →</a></p>';
+      if (shown.length > 20) h += '<p class="v1-more"><a href="/search/#q=' + encodeURIComponent(q) + (TYPEF ? '&t=' + TYPEF : '') + '">See all ' + fmt(shown.length) + ' in search →</a></p>';
     }
     $('#results').innerHTML = h; $('#results').hidden = false; $('#below').hidden = true;
     document.body.classList.add('searching');
   }
-  function clear() { $('#results').hidden = true; $('#results').innerHTML = ''; $('#below').hidden = false; document.body.classList.remove('searching'); }
+  function clear() { $('#results').hidden = true; $('#results').innerHTML = ''; $('#below').hidden = false; document.body.classList.remove('searching'); TYPEF = ''; }
   var typing;
   function onq(v) {
     v = v.trim();
@@ -88,7 +99,11 @@
   }
   $('#q').addEventListener('input', function (e) { clearTimeout(typing); var v = e.target.value; typing = setTimeout(function () { onq(v); }, 140); });
   $('#qf').addEventListener('submit', function (e) { e.preventDefault(); onq($('#q').value); });
-  document.addEventListener('click', function (e) { var t = e.target.closest('[data-q]'); if (!t) return; e.preventDefault(); $('#q').value = t.getAttribute('data-q'); onq($('#q').value); $('#q').focus(); });
+  document.addEventListener('click', function (e) {
+    var t = e.target.closest('[data-q]'); if (t) { e.preventDefault(); $('#q').value = t.getAttribute('data-q'); onq($('#q').value); $('#q').focus(); return; }
+    var tf = e.target.closest('[data-t]'); if (tf) { e.preventDefault(); TYPEF = tf.getAttribute('data-t'); show($('#q').value.trim()); return; }
+    if (e.target.closest('summary a')) e.stopPropagation(); // a link inside a summary opens the link, not the fold
+  });
   var m = (location.hash || '').match(/q=([^&]+)/);
   if (m) { $('#q').value = decodeURIComponent(m[1]); onq($('#q').value); }
   else if (!(window.matchMedia && matchMedia('(pointer: coarse)').matches)) $('#q').focus();

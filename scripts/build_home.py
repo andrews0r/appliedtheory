@@ -514,9 +514,16 @@ def main() -> None:
         if must:
             e = step_entry(must)
             start.append({"field": f, "label": cfg["label"], "name": e["name"], "url": e["url"], "by": e["by"], "icon": e["icon"], "h": must.get("h")})
-    across = [{"slug": l["slug"], "title": l["title"], "why": l["why"], "path": page_path(l), "n": len(l["entries"]),
-               "entries": [{"name": e["name"], "url": e["url"], "icon": e["icon"], "meta": e["meta"]} for e in l["entries"][:6]]} for l in lists if not l["field"]]
-    picks = {"generated": generated, "total": len(items), "fields": [dict(slug=f, label=c["label"], name=c["name"], n=per_field[f]) for f, c in FIELD_BY_SLUG.items()], "start": start, "across": across}
+    slim = lambda e: {"name": e["name"], "url": e["url"], "icon": e["icon"], "meta": e["meta"], "by": e.get("by", "")}  # noqa: E731
+    across = [{"slug": l["slug"], "title": l["title"], "why": l["why"], "path": page_path(l), "n": len(l["entries"]), "entries": [slim(e) for e in l["entries"]]} for l in lists if not l["field"]]
+    fields_out = []
+    for f, c in FIELD_BY_SLUG.items():
+        subs = [{"title": l["title"], "path": page_path(l), "topics": l.get("topics", []), "n": l.get("total", len(l["entries"])), "entries": [slim(e) for e in l["entries"][:6]]} for l in lists if l["field"] == f]
+        fields_out.append(dict(slug=f, label=c["label"], name=c["name"], n=per_field[f], subfields=subs))
+    counts = {}
+    for it in items:
+        counts[it["t"]] = counts.get(it["t"], 0) + 1
+    picks = {"generated": generated, "total": len(items), "counts": counts, "fields": fields_out, "start": start, "across": across}
     (DATA / "home_picks.js").write_text("window.FC_PICKS = " + json.dumps(picks, ensure_ascii=False, separators=(",", ":")) + ";\n")
     (DATA / "lists.json").write_text(json.dumps([{k: v for k, v in l.items() if k not in ("entries", "sections")} | {"n": l.get("total", len(l["entries"])), "inline": [e["name"] for e in l["entries"]],
                                                    "sections": [{"title": x["title"], "entries": [{"name": e["name"], "url": e["url"]} for e in x["entries"]]} for x in l.get("sections", [])]} for l in lists], ensure_ascii=False, indent=1))
