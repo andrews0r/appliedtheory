@@ -209,7 +209,16 @@ body.v5 { min-height: 100vh; display: flex; flex-direction: column; }
 /* ---------------------------------------------------- home: one question */
 /* the steps: one question at a time, in the catalogue's type */
 .plan-home { max-width: 1240px; padding-top: 0; }
-.steps { max-width: 720px; border-top: 1px solid var(--ink); padding: 18px 0 0; }
+/* the questions sit in the middle of the page until the plan opens */
+body:not(.has-plan) .plan-home .page-head { text-align: center; padding-top: 9vh; }
+body:not(.has-plan) .plan-home .page-head .blurb { margin-left: auto; margin-right: auto; }
+.steps { max-width: 640px; margin: 10px auto 0; padding: 18px 0 0; text-align: center; }
+.steps .eyebrow { justify-content: center; gap: 16px; }
+.steps .dots { justify-content: center; }
+.steps .opts { justify-content: center; }
+.steps .foot { justify-content: center; }
+.steps .res .rrow .chips { justify-content: center; flex-wrap: wrap; overflow: visible; }
+.steps .res .why { margin-left: auto; margin-right: auto; }
 .steps .eyebrow { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin: 0 0 10px; font-family: var(--mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
 .steps .eyebrow a { color: var(--ink-3); }
 .steps .eyebrow a:hover { color: var(--ink); }
@@ -226,7 +235,7 @@ body.v5 { min-height: 100vh; display: flex; flex-direction: column; }
 .steps .foot a.alt { color: var(--cardinal); }
 .steps .res h2 { margin-bottom: 6px; }
 .steps .res .why { margin: 0 0 16px; font-size: 13px; line-height: 1.5; color: var(--ink-2); max-width: 62ch; }
-.steps .res .rrow { display: grid; grid-template-columns: 120px minmax(0, 1fr); align-items: center; gap: 12px; min-height: 44px; border-top: 1px solid var(--line); }
+.steps .res .rrow { display: grid; grid-template-columns: 1fr; justify-items: center; align-items: center; gap: 4px; padding: 10px 0; border-top: 1px solid var(--line); }
 .steps .res .rrow .lab { font-family: var(--mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
 .steps .res .rrow .chips { padding: 4px 0; }
 .steps .res .go { display: inline-flex; align-items: center; height: 34px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--ink); background: var(--ink); color: var(--bg); font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; }
@@ -249,8 +258,6 @@ body.v5 { min-height: 100vh; display: flex; flex-direction: column; }
 .plan-home .plan .cpv-head { margin-top: 0; }
 @media (max-width: 900px) {
   .plan-home { padding: 0 14px 56px; }
-  .steps .res .rrow { grid-template-columns: 1fr; gap: 2px; padding: 8px 0; min-height: 0; }
-  .steps .res .rrow .chips { flex-wrap: wrap; overflow: visible; }
-  .steps .res .rrow .lab { white-space: nowrap; }
+  .steps .res .rrow { min-height: 0; }
   .plan-adjust .open-search { margin-left: 0; }
 }

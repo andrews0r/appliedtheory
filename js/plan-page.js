@@ -33,6 +33,7 @@
   }
   function steps() {
     var box = $('#steps'), h = '';
+    document.body.classList.toggle('has-plan', shown);
     if (shown) { box.hidden = true; return; }
     box.hidden = false;
     if (step === 0) {
