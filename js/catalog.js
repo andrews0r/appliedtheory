@@ -64,7 +64,7 @@
   // ------------------------------------------------------------------- tabs
   function renderTabs(s) {
     const tab = (href, label, active, n) => `<a class="chip ${active ? 'active' : ''}" href="${href}">${esc(label)}${n != null ? ` <span>${n}</span>` : ''}</a>`;
-    let html = `<div class="tabs-row"><a class="chip back" href="/" title="Frontier Concepts home">‹ Home</a>` + tab(link({ f: 'all', n: 0 }), 'All', s.f === 'all');
+    let html = `<div class="tabs-row"><a class="chip back" href="/" title="Applied Theory home">‹ Home</a>` + tab(link({ f: 'all', n: 0 }), 'All', s.f === 'all');
     for (const f of FIELDS) html += tab(link({ f: f.slug }), f.label, s.f === f.slug);
     html += '</div><div class="tabs-row secondary">';
     const ranked = SECTION === 'programs' && s.view === 'ranked';
@@ -255,7 +255,7 @@
     </header>`;
     html += ranked ? rankedTable(s) : LIB ? libraryTable(s) : mainTable(s);
     main.innerHTML = html;
-    document.title = `${TITLE[SECTION]}${f ? ' · ' + f.name : ''}${ranked ? ' · Ranked' : ''} · Frontier Concepts`;
+    document.title = `${TITLE[SECTION]}${f ? ' · ' + f.name : ''}${ranked ? ' · Ranked' : ''} · Applied Theory`;
     $('#search-input').value = s.q;
     if (!/[?&]n=/.test(location.hash)) window.scrollTo(0, 0);
   }

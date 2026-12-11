@@ -34,7 +34,7 @@ from datetime import datetime, timezone
 SITE = __import__("pathlib").Path(__file__).resolve().parent.parent
 OUT = SITE / "data" / "research_hn.csv"
 API = "https://hn.algolia.com/api/v1/search?"
-UA = {"User-Agent": "frontier-concepts paper miner (static site; contact via github.com/andrews0r/frontierconcepts)"}
+UA = {"User-Agent": "applied-theory paper miner (static site; contact via github.com/andrews0r/appliedtheory)"}
 
 PAPER_HOSTS = ("arxiv.org", "nature.com", "science.org", "sciencemag.org", "doi.org", "biorxiv.org", "medrxiv.org", "pnas.org", "cell.com",
                "ieeexplore.ieee.org", "dl.acm.org", "journals.aps.org", "link.aps.org", "pubs.acs.org", "onlinelibrary.wiley.com", "sciencedirect.com",

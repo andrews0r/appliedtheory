@@ -1,4 +1,4 @@
-/* Frontier Concepts — a small hash-routed YouTube-style viewer.
+/* Applied Theory — a small hash-routed YouTube-style viewer.
    Data comes from data/videos.js (window.FA_DATA) and data/providers.js
    (window.FA_PROVIDERS), both produced by scripts/fetch_videos.py. */
 (function () {
@@ -107,7 +107,7 @@
   // ----------------------------------------------------------------- sidebar
   function renderSidebar(active) {
     const tab = (href, label, key, extra = '') => `<a class="chip ${active === key ? 'active' : ''}" href="${href}">${esc(label)}${extra}</a>`;
-    let html = '<div class="tabs-row"><a class="chip back" href="/" title="Frontier Concepts home">‹ Home</a>' + tab('#/', 'All', 'home');
+    let html = '<div class="tabs-row"><a class="chip back" href="/" title="Applied Theory home">‹ Home</a>' + tab('#/', 'All', 'home');
     for (const d of DATA.directions) {
       if (SPECIAL.has(d.slug)) continue;
       html += tab(`#/p/${d.slug}`, d.label, d.slug);
@@ -185,7 +185,7 @@
     if (leaderPicks.length) {
       html += `<section class="section"><div class="section-head"><h2>${BUILDERS.title}</h2><a href="#/builders">All ${leaderPicks.length} ${BUILDERS.unit}</a></div><div class="row">${leaderPicks.slice(0, 12).map((v) => card(v)).join('')}</div></section>`;
     }
-    html += `<section class="section"><div class="section-head"><h2>${sort === 'new' ? 'Newest' : sort === 'views' ? 'Most viewed' : 'Best first'} across Frontier Concepts</h2>
+    html += `<section class="section"><div class="section-head"><h2>${sort === 'new' ? 'Newest' : sort === 'views' ? 'Most viewed' : 'Best first'} across Applied Theory</h2>
       <div class="sort">${SORT_CHIPS(sort, (k) => '#/?sort=' + k)}${viewToggle()}</div></div>
       ${renderVideos(all.slice(0, page), '')}
       ${page < all.length ? `<div class="more"><a class="pill-btn" href="#/?sort=${sort}&n=${page + 24}">Show more</a></div>` : ''}</section>`;
@@ -394,10 +394,10 @@
         <div class="prov-list">${p.providers.map((x) => x.videos ? `<a class="chip small" href="#/p/${d.slug}?prov=${encodeURIComponent(x.name)}">${esc(x.name)} <span>${x.videos}</span></a>` : `<span class="chip small" style="opacity:.55">${esc(x.name)}</span>`).join('')}</div></details>`;
     }).join('');
     return `<article class="about">
-      <h1>About Frontier Concepts</h1>
+      <h1>About Applied Theory</h1>
       <p class="lede">The lectures, talks and founder stories worth your time on the frontier technologies, with a lean-back TV mode. No ads, no accounts, no recommendation engine.</p>
       <h2>Where the videos come from</h2>
-      <p>Frontier Concepts is a restricted view of YouTube. Videos come from the organizations behind a curated list of frontier learning programs, from what Hacker News readers keep recommending, and from the channels of the companies building each field. Everything is filtered to lectures, talks, explainers and interviews; news, promos and entertainment are left out.</p>
+      <p>Applied Theory is a restricted view of YouTube. Videos come from the organizations behind a curated list of frontier learning programs, from what Hacker News readers keep recommending, and from the channels of the companies building each field. Everything is filtered to lectures, talks, explainers and interviews; news, promos and entertainment are left out.</p>
       <table class="dir-table">
         <thead><tr><th>Direction</th><th style="text-align:right">Videos</th><th>Top organizations</th></tr></thead>
         <tbody>${rows}</tbody>
@@ -505,7 +505,7 @@
         if (!b || !window.YT) return;
         b.innerHTML = state === YT.PlayerState.PLAYING ? svg('M6 19h4V5H6v14zm8-14v14h4V5h-4z', 22) : svg('M8 5v14l11-7z', 22);
       });
-      document.title = v.title + ' · Frontier Concepts';
+      document.title = v.title + ' · Applied Theory';
       recordWatch(v.id);
     }
     tvWake();
@@ -599,7 +599,7 @@
   // ------------------------------------------------------------------ router
   function setSeo(title, description, ld) {
     const d = $('meta[name="description"]'); if (d && description) d.setAttribute('content', description);
-    const ogt = $('meta[property="og:title"]'); if (ogt) ogt.setAttribute('content', title || 'Frontier Concepts');
+    const ogt = $('meta[property="og:title"]'); if (ogt) ogt.setAttribute('content', title || 'Applied Theory');
     const ogd = $('meta[property="og:description"]'); if (ogd && description) ogd.setAttribute('content', description);
     const el = $('#route-ld'); if (el) el.textContent = ld ? JSON.stringify(ld) : '';
   }
@@ -618,17 +618,17 @@
     if (params.get('p') && MERGE[params.get('p')]) { params.set('p', MERGE[params.get('p')]); location.replace(location.hash.split('?')[0] + '?' + params.toString()); return; }
     let html = '';
     let active = 'home';
-    document.title = 'Frontier Concepts';
+    document.title = 'Applied Theory';
     switch (head) {
       case '': html = viewHome(params); active = 'home'; break;
-      case 'p': html = viewPlaylist(parts[1], params); active = parts[1]; document.title = `${(dirOf(parts[1]) || {}).name || 'Playlist'} · Frontier Concepts`; break;
-      case 'w': destroyPlayer(); html = viewWatch(parts[1], params); active = params.get('p') || ''; { const v = findVideo(parts[1]); if (v) document.title = v.title + ' · Frontier Concepts'; } break;
+      case 'p': html = viewPlaylist(parts[1], params); active = parts[1]; document.title = `${(dirOf(parts[1]) || {}).name || 'Playlist'} · Applied Theory`; break;
+      case 'w': destroyPlayer(); html = viewWatch(parts[1], params); active = params.get('p') || ''; { const v = findVideo(parts[1]); if (v) document.title = v.title + ' · Applied Theory'; } break;
       case 'search': html = viewSearch(params); active = ''; $('#search-input').value = params.get('q') || ''; break;
       case 'leaders':
-      case 'builders': html = viewLeaders(params); active = 'leaders'; document.title = BUILDERS.nav + ' · Frontier Concepts'; break;
-      case 'hn': html = viewHN(params); active = 'hn'; document.title = 'Hacker News favorites · Frontier Concepts'; break;
+      case 'builders': html = viewLeaders(params); active = 'leaders'; document.title = BUILDERS.nav + ' · Applied Theory'; break;
+      case 'hn': html = viewHN(params); active = 'hn'; document.title = 'Hacker News favorites · Applied Theory'; break;
       case 'history': if (params.get('clear')) { store.set('fa-history', []); go('#/history'); return; } html = viewHistory(); active = 'history'; break;
-      case 'about': html = viewAbout(); active = 'about'; document.title = 'About · Frontier Concepts'; break;
+      case 'about': html = viewAbout(); active = 'about'; document.title = 'About · Applied Theory'; break;
       default: html = '<div class="empty"><h2>Page not found</h2><p><a href="#/">Back home</a></p></div>';
     }
     destroyPlayer();
@@ -637,12 +637,12 @@
     {
       const v = head === 'w' ? findVideo(parts[1]) : null;
       const d = head === 'p' ? dirOf(parts[1]) : null;
-      if (v) setSeo(document.title, `${v.title} — ${v.channel}. Watch on Frontier Concepts, a curated viewer for frontier technology lectures and talks.`, {
+      if (v) setSeo(document.title, `${v.title} — ${v.channel}. Watch on Applied Theory, a curated viewer for frontier technology lectures and talks.`, {
         '@context': 'https://schema.org', '@type': 'VideoObject', name: v.title, description: v.description || v.title,
         thumbnailUrl: thumb(v.id), uploadDate: v.published || undefined, duration: `PT${Math.floor(v.duration / 60)}M${v.duration % 60}S`,
         embedUrl: `https://www.youtube-nocookie.com/embed/${v.id}`, url: location.href, author: { '@type': 'Organization', name: v.channel },
       });
-      else if (d) setSeo(document.title, `${d.name} on Frontier Concepts: ${d.count} curated lectures, talks and explainers.`, { '@context': 'https://schema.org', '@type': 'CollectionPage', name: `${d.name} · Frontier Concepts`, url: `https://frontierconcepts.org/p/${d.slug}/` });
+      else if (d) setSeo(document.title, `${d.name} on Applied Theory: ${d.count} curated lectures, talks and explainers.`, { '@context': 'https://schema.org', '@type': 'CollectionPage', name: `${d.name} · Applied Theory`, url: `https://appliedtheory.si/p/${d.slug}/` });
       else setSeo(document.title, '', null);
     }
     if (head !== 'w') window.scrollTo(0, 0); else window.scrollTo(0, 0);

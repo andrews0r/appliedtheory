@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the Frontier Concepts video catalogue from the YouTube Data API.
+"""Build the Applied Theory video catalogue from the YouTube Data API.
 
 Reads the curated provider list (frontier_academy_programs_filtered_top20.csv),
 searches YouTube for the most viewed and most relevant videos in each of the nine

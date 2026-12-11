@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the crawlable side of Frontier Concepts from data/videos.json.
+"""Generate the crawlable side of Applied Theory from data/videos.json.
 
 The app itself is a hash-routed single page, which search engines and AI crawlers
 cannot index route by route. This script writes plain HTML pages that they can:
@@ -24,8 +24,8 @@ import re
 
 SITE = pathlib.Path(__file__).resolve().parent.parent
 DATA = SITE / "data"
-BASE = "https://frontierconcepts.org"
-NAME = "Frontier Concepts"
+BASE = "https://appliedtheory.si"
+NAME = "Applied Theory"
 TAGLINE = "A free and open knowledge base of the fundamental concepts behind the frontier technologies, built to advance understanding and make learning them more accessible and more social."
 TOPICS = "AI, robotics, quantum computing, space exploration, biotechnology, neurotechnology, semiconductors, advanced energy and nanotechnology"
 
@@ -118,7 +118,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, jsonld: 
 def brand(active: str = "") -> str:
     from fields import nav_html
     return (f'<header><a href="/" class="brand" aria-label="{NAME} home">'
-            f'<span class="brand-text">frontier<span class="brand-tv">concepts.</span></span></a>{nav_html(active)}<a class="hdr-contribute" href="#" data-modal="contribute">Contribute</a></header>')
+            f'<span class="brand-text">applied<span class="brand-tv">theory.</span></span></a>{nav_html(active)}<a class="hdr-contribute" href="#" data-modal="contribute">Contribute</a></header>')
 
 
 def playlist_page(d: dict, videos: list[dict], all_dirs: list[dict]) -> str:
@@ -276,7 +276,7 @@ def main():
         + "</urlset>\n")
 
     (SITE / "robots.txt").write_text(
-        "# Frontier Concepts welcomes search engines and AI crawlers.\n"
+        "# Applied Theory welcomes search engines and AI crawlers.\n"
         "User-agent: *\nAllow: /\nDisallow: /cache/\nDisallow: /scripts/\n\n"
         + "".join(f"User-agent: {bot}\nAllow: /\n\n" for bot in (
             "GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "anthropic-ai",

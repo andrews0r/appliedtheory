@@ -22,7 +22,7 @@ import urllib.request
 
 SITE = pathlib.Path(__file__).resolve().parent.parent
 OUT = SITE / "logos" / "people"
-UA = {"User-Agent": "frontier-concepts-avatar-fetch/1.0 (static site build; github.com/andrews0r/frontierconcepts)", "Accept": "*/*"}
+UA = {"User-Agent": "applied-theory-avatar-fetch/1.0 (static site build; github.com/andrews0r/appliedtheory)", "Accept": "*/*"}
 
 
 def get(url: str) -> bytes | None:

@@ -1,6 +1,6 @@
 # Answer-engine discoverability: the loop
 
-What a learner asks before choosing how to get into a field, where Frontier Concepts
+What a learner asks before choosing how to get into a field, where Applied Theory
 should appear for it, and how to check. Re-run the prompts after each change; log
 the result; act on the biggest gap first.
 
@@ -25,7 +25,7 @@ the result; act on the biggest gap first.
 ## Buyer questions to test
 
 Run each in ChatGPT, Claude, Perplexity and Google AI Overviews; record whether
-Frontier Concepts is cited, who is cited instead, and what page they cite.
+Applied Theory is cited, who is cited instead, and what page they cite.
 
 | # | Prompt | Page that should answer it |
 |---|---|---|
@@ -58,7 +58,7 @@ Answer, don't promote: link the one page that answers the thread's question.
 - Google: Search Console, by page, for the `/learn/`, `/courses/<field>/` and
   `/programs/<field>/` URLs; impressions first, then clicks.
 - AI: the prompt table above, once a month, by assistant; count citations and
-  mentions, branded and non-branded ("frontier concepts" vs "curated frontier tech
+  mentions, branded and non-branded ("applied theory" vs "curated frontier tech
   lectures").
 - Keep the two in separate columns; ranking on one does not imply the other.
 

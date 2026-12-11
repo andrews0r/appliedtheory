@@ -3,7 +3,7 @@
    in a new tab (contribute) or the message goes by mail (join), so nothing is lost before a backend exists. */
 (function () {
   'use strict';
-  var CFG = Object.assign({ endpoint: '', github: 'https://github.com/andrews0r/frontierconcepts/issues/new', mail: '' }, window.FC_FORMS || {});
+  var CFG = Object.assign({ endpoint: '', github: 'https://github.com/andrews0r/appliedtheory/issues/new', mail: '' }, window.FC_FORMS || {});
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   var FIELDS = [['', 'Field'], ['ai', 'AI'], ['robotics', 'Robotics'], ['quantum', 'Quantum'], ['space', 'Space'], ['biotech', 'Bio'], ['semiconductors', 'Hardware'], ['nanotech', 'Nanotech'], ['foundations', 'Foundations'], ['other', 'Other']];
   var pageField = (document.body.getAttribute('data-field') || (location.hash.match(/[#&?]f=([a-z]+)/) || [])[1] || (location.hash.match(/#\/p\/([a-z]+)/) || [])[1] || '');
@@ -67,7 +67,7 @@
     root = document.createElement('div'); root.className = 'fm-root';
     root.innerHTML = '<div class="fm-back" data-close></div><div class="fm" role="dialog" aria-modal="true" aria-labelledby="fm-title">' +
       '<button class="fm-x" type="button" data-close aria-label="Close">×</button>' +
-      '<p class="fm-kicker">Frontier Concepts</p><h2 id="fm-title">' + esc(f.title) + '</h2><p class="fm-lede">' + esc(f.lede) + '</p>' +
+      '<p class="fm-kicker">Applied Theory</p><h2 id="fm-title">' + esc(f.title) + '</h2><p class="fm-lede">' + esc(f.lede) + '</p>' +
       '<form class="fm-form" novalidate>' + f.body() + '<div class="fm-actions"><button class="fm-submit" type="submit">' + esc(f.submit) + '</button><span class="fm-note">No account needed.</span></div></form><p class="fm-done" hidden></p></div>';
     document.body.appendChild(root); document.body.classList.add('fm-open');
     if (window.matchMedia && matchMedia('(pointer: coarse)').matches) { scrollY0 = window.scrollY || 0; document.body.style.top = -scrollY0 + 'px'; document.body.classList.add('fm-lock'); }

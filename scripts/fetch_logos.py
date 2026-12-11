@@ -28,7 +28,7 @@ SOURCES = ["https://www.google.com/s2/favicons?domain={d}&sz=128", "https://icon
 
 def fetch(url: str) -> bytes | None:
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (frontier-concepts logo fetch)"})
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (applied-theory logo fetch)"})
         with urllib.request.urlopen(req, timeout=15) as r:
             return r.read()
     except Exception:  # noqa: BLE001

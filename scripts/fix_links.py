@@ -24,7 +24,7 @@ from urllib.parse import urlparse
 
 SITE = pathlib.Path(__file__).resolve().parent.parent
 DATA, CACHE = SITE / "data", SITE / "cache"
-UA = {"User-Agent": "frontier-concepts-catalogue/1.0 (link audit; github.com/andrews0r/frontierconcepts)", "Accept": "text/html,*/*;q=0.5"}
+UA = {"User-Agent": "applied-theory-catalogue/1.0 (link audit; github.com/andrews0r/appliedtheory)", "Accept": "text/html,*/*;q=0.5"}
 STOP = {"the", "and", "for", "of", "in", "a", "an", "to", "with", "on", "at", "by", "program", "programme", "course", "courses", "online", "university", "institute", "school", "lab", "laboratory"}
 BAD_HOSTS = ("youtube.com", "youtu.be", "facebook.com", "twitter.com", "x.com", "linkedin.com", "reddit.com", "wikipedia.org", "instagram.com", "tiktok.com", "quora.com", "medium.com", "coursera.org/search", "classcentral.com", "glassdoor", "indeed.com",
              # aggregators and guides that outrank the programme's own page when the entry has no provider domain

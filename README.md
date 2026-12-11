@@ -1,6 +1,6 @@
-# Frontier Concepts
+# Applied Theory
 
-**[frontierconcepts.org](https://frontierconcepts.org)**: a free and open knowledge base of the fundamental concepts behind the frontier technologies. AI, robotics, quantum computing, space, biotechnology and neurotechnology, semiconductors and energy, nanotechnology.
+**[appliedtheory.si](https://appliedtheory.si)**: a free and open knowledge base of the fundamental concepts behind the frontier technologies. AI, robotics, quantum computing, space, biotechnology and neurotechnology, semiconductors and energy, nanotechnology.
 
 Primary sources first: the lecture the lab published, the paper that started the subfield, the course the inventor teaches. A curated catalogue, not a search engine. No ads, accounts, tracking or recommendation engine.
 

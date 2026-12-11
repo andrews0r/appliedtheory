@@ -124,7 +124,7 @@ class Client:
     def ask(self, state: dict, questions: dict) -> dict:
         body = json.dumps({"model": MODEL, "state": state, "questions": questions}).encode()
         for attempt in range(6):
-            req = urllib.request.Request(API, data=body, method="POST", headers={"Authorization": "Bearer " + self.key, "Content-Type": "application/json", "User-Agent": "frontier-concepts-catalogue/1.0 (offline enrichment)"})
+            req = urllib.request.Request(API, data=body, method="POST", headers={"Authorization": "Bearer " + self.key, "Content-Type": "application/json", "User-Agent": "applied-theory-catalogue/1.0 (offline enrichment)"})
             try:
                 with urllib.request.urlopen(req, timeout=60) as r:
                     out = json.loads(r.read().decode())

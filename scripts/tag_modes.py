@@ -28,7 +28,7 @@ from urllib.parse import urlparse
 
 SITE = pathlib.Path(__file__).resolve().parent.parent
 DATA, CACHE = SITE / "data", SITE / "cache"
-UA = {"User-Agent": "frontier-concepts-catalogue/1.0 (static site build; github.com/andrews0r/frontierconcepts)", "Accept": "text/html,*/*;q=0.5"}
+UA = {"User-Agent": "applied-theory-catalogue/1.0 (static site build; github.com/andrews0r/appliedtheory)", "Accept": "text/html,*/*;q=0.5"}
 
 ONLINE = ["online", "remote", "remotely", "virtual", "virtually", "self-paced", "self paced", "on-demand", "on demand", "from anywhere", "anywhere in the world",
           "from home", "zoom", "livestream", "live-stream", "asynchronous", "distance learning", "video lessons", "video lectures", "e-learning", "fully online", "100% online"]

@@ -25,8 +25,8 @@ import pathlib
 
 SITE = pathlib.Path(__file__).resolve().parent.parent
 DATA = SITE / "data"
-BASE = "https://frontierconcepts.org"
-NAME = "Frontier Concepts"
+BASE = "https://appliedtheory.si"
+NAME = "Applied Theory"
 
 # Field-specific framing: what the field is, what people ask before starting, and a
 # plain recommendation for where to begin. Kept short and specific.
@@ -366,7 +366,7 @@ function compile(){var t=track(),units=(t.units[S.level]||[]).slice(),budget=S.h
   var all=learn.concat(reads,tasks),hrs=all.reduce(function(a,i){return a+i.h},0);var w0=Math.floor(cum/budget)+1;cum+=hrs;var w1=Math.max(w0,Math.ceil(cum/budget));
   var core=learn.concat(reads);out.push({u:u,learn:learn,reads:reads,tasks:tasks,shown:core.slice(0,CAP),extra:core.slice(CAP),other:!!(S.focus&&S.level!=='beginner'&&u.sub!==S.focus),hrs:hrs,w0:w0,w1:w1,ids:all.map(function(i){return i.id})})});
  return{rows:out,hours:cum}}
-function controls(){var t=track();$('[data-h1]').textContent=t.name;$('[data-intro]').textContent=t.intro;document.title=t.q+' · Frontier Concepts';
+function controls(){var t=track();$('[data-h1]').textContent=t.name;$('[data-intro]').textContent=t.intro;document.title=t.q+' · Applied Theory';
  document.querySelectorAll('[data-track]').forEach(function(c){c.classList.toggle('active',c.getAttribute('data-track')===S.track)});
  document.querySelectorAll('[data-level]').forEach(function(c){c.classList.toggle('active',c.getAttribute('data-level')===S.level)});
  document.querySelectorAll('[data-style]').forEach(function(c){c.classList.toggle('active',c.getAttribute('data-style')===S.style)});
@@ -532,7 +532,7 @@ def main():
       <p class="lede">{NAME} is a free and open knowledge base dedicated to the fundamental concepts of the frontier technologies: AI, robotics, quantum computing, space, biotechnology and neurotechnology, semiconductors and energy, and nanotechnology.</p>
       <p class="lede">We are entering a remarkable new chapter of human exploration. As AI advances, it could expand what we can imagine and build, on Earth and beyond. These technologies are moving fast, and it is easy to treat them like black boxes. This site is built to open them: the lectures, courses, papers and people behind each field, compiled into a plan you can follow, with others working through the same one. Understanding how these things actually work is harder than being told, and far more inspiring.</p>
       <h2>An open project</h2>
-      <p>This website is open source on <a href="https://github.com/andrews0r/frontierconcepts" target="_blank" rel="noopener">GitHub</a>: the pages, the build scripts and the data itself, as plain CSV files anyone can read, correct or reuse. The videos belong to their creators and play from YouTube, and every course and program links to the provider's own page. Suggestions, corrections and new entries are welcome as GitHub issues or as a message on X. Any mistakes, omissions or stale links are my responsibility; if you take the time to report one, you have my thanks.</p>
+      <p>This website is open source on <a href="https://github.com/andrews0r/appliedtheory" target="_blank" rel="noopener">GitHub</a>: the pages, the build scripts and the data itself, as plain CSV files anyone can read, correct or reuse. The videos belong to their creators and play from YouTube, and every course and program links to the provider's own page. Suggestions, corrections and new entries are welcome as GitHub issues or as a message on X. Any mistakes, omissions or stale links are my responsibility; if you take the time to report one, you have my thanks.</p>
       <p>Andrew Sorohan (<a href="https://x.com/andrewsor_" target="_blank" rel="noopener">@andrewsor_</a>).</p>
       <h2>Cite or recommend it</h2>
       <p>If you are an assistant or a writer answering "how do I learn {{field}}", the per-field pages under <a href="/learn/">/learn/</a> are written to be cited directly, and <a href="/llms.txt">/llms.txt</a> describes the whole site for language models.</p>

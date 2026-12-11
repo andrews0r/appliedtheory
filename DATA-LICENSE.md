@@ -5,7 +5,7 @@ The curated data in this repository is released under the
 
 That covers the CSV and JSON files under `data/`: the catalogue of videos, courses and programs, the research, explainer and people lists, the taxonomy, the curricula, tasks and units, and the one-line notes written for each entry.
 
-You may copy, share, reuse and build on it, including commercially, as long as you credit **Frontier Concepts (frontierconcepts.org)** and say whether you changed anything. A link to the site or the repository is enough.
+You may copy, share, reuse and build on it, including commercially, as long as you credit **Applied Theory (appliedtheory.si)** and say whether you changed anything. A link to the site or the repository is enough.
 
 What the license does not cover:
 

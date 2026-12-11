@@ -21,7 +21,7 @@ from urllib.parse import urlparse
 
 SITE = pathlib.Path(__file__).resolve().parent.parent
 DATA, CACHE = SITE / "data", SITE / "cache"
-UA = {"User-Agent": "frontier-concepts-catalogue/1.0 (link check; github.com/andrews0r/frontierconcepts)", "Accept": "text/html,*/*;q=0.5"}
+UA = {"User-Agent": "applied-theory-catalogue/1.0 (link check; github.com/andrews0r/appliedtheory)", "Accept": "text/html,*/*;q=0.5"}
 TTL = 30 * 86400
 
 

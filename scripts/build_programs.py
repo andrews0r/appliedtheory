@@ -24,7 +24,7 @@ from urllib.parse import urlparse
 
 SITE = pathlib.Path(__file__).resolve().parent.parent
 DATA = SITE / "data"
-BASE = "https://frontierconcepts.org"
+BASE = "https://appliedtheory.si"
 
 import sys as _sys
 _sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -424,13 +424,13 @@ PAGE = """<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title} · Frontier Concepts</title>
+<title>{title} · Applied Theory</title>
 <meta name="description" content="{description}">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="{base}/{section}/">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Frontier Concepts">
-<meta property="og:title" content="{title} · Frontier Concepts">
+<meta property="og:site_name" content="Applied Theory">
+<meta property="og:title" content="{title} · Applied Theory">
 <meta property="og:description" content="{description}">
 <meta property="og:url" content="{base}/{section}/">
 <meta property="og:image" content="{base}/og.png">
@@ -445,8 +445,8 @@ PAGE = """<!doctype html>
 <body data-section="{section}">
 <header class="topbar" id="topbar">
   <div class="topbar-left">
-    <a class="brand" href="/" aria-label="Frontier Concepts home">
-      <span class="brand-text">frontier<span class="brand-tv">concepts.</span></span>
+    <a class="brand" href="/" aria-label="Applied Theory home">
+      <span class="brand-text">applied<span class="brand-tv">theory.</span></span>
     </a>
     {nav}
   </div>
@@ -465,7 +465,7 @@ PAGE = """<!doctype html>
   </div>
 </header>
 <nav class="tabs" id="tabs" aria-label="Fields"></nav>
-<div class="layout"><main class="main" id="main" tabindex="-1"><noscript><p>This page needs JavaScript to filter the list. <a href="/">Frontier Concepts home</a>.</p></noscript></main></div>
+<div class="layout"><main class="main" id="main" tabindex="-1"><noscript><p>This page needs JavaScript to filter the list. <a href="/">Applied Theory home</a>.</p></noscript></main></div>
 {band}
 <footer class="footer">
   <a href="https://x.com/andrewsor_" target="_blank" rel="noopener">Created by @andrewsor_</a>
@@ -479,7 +479,7 @@ PAGE = """<!doctype html>
 """
 
 
-REDIRECT = """<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Programs · Frontier Concepts</title>
+REDIRECT = """<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Programs · Applied Theory</title>
 <meta name="robots" content="noindex"><link rel="canonical" href="{base}{to}"><meta http-equiv="refresh" content="0; url={to}{default}">
 <script>location.replace('{to}' + (location.hash || '{default}'));</script></head>
 <body style="font-family:sans-serif;padding:40px">Courses now live under <a href="{to}">Programs</a>.</body></html>

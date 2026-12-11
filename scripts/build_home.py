@@ -332,8 +332,8 @@ SITE_META = """<meta name="robots" content="index,follow,max-image-preview:large
 <meta name="author" content="Andrew Sorohan">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Frontier Concepts">
-<meta property="og:image" content="https://frontierconcepts.org/og.png">
+<meta property="og:site_name" content="Applied Theory">
+<meta property="og:image" content="https://appliedtheory.si/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -341,8 +341,8 @@ SITE_META = """<meta name="robots" content="index,follow,max-image-preview:large
 <meta name="twitter:creator" content="@andrewsor_">"""
 HOME_LD = """<script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
- {"@type":"WebSite","@id":"https://frontierconcepts.org/#website","url":"https://frontierconcepts.org/","name":"Frontier Concepts","description":"A free and open knowledge base of the fundamental concepts behind the frontier technologies: AI, robotics, quantum computing, space, biotech, neurotech, semiconductors, energy and nanotech.","inLanguage":"en","publisher":{"@id":"https://frontierconcepts.org/#person"}},
- {"@type":"Person","@id":"https://frontierconcepts.org/#person","name":"Andrew Sorohan","url":"https://x.com/andrewsor_","sameAs":["https://x.com/andrewsor_","https://github.com/andrews0r"]}
+ {"@type":"WebSite","@id":"https://appliedtheory.si/#website","url":"https://appliedtheory.si/","name":"Applied Theory","description":"A free and open knowledge base of the fundamental concepts behind the frontier technologies: AI, robotics, quantum computing, space, biotech, neurotech, semiconductors, energy and nanotech.","inLanguage":"en","publisher":{"@id":"https://appliedtheory.si/#person"}},
+ {"@type":"Person","@id":"https://appliedtheory.si/#person","name":"Andrew Sorohan","url":"https://x.com/andrewsor_","sameAs":["https://x.com/andrewsor_","https://github.com/andrews0r"]}
 ]}
 </script>"""
 
@@ -356,10 +356,10 @@ def shell(title: str, body: str, crumb: bool, path: str = "/", description: str 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
-<link rel="canonical" href="https://frontierconcepts.org{path}">
+<link rel="canonical" href="https://appliedtheory.si{path}">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
-<meta property="og:url" content="https://frontierconcepts.org{path}">
+<meta property="og:url" content="https://appliedtheory.si{path}">
 {SITE_META if not noindex else '<meta name="robots" content="noindex,nofollow">'}
 <meta name="theme-color" content="#e9e9e7">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -371,7 +371,7 @@ def shell(title: str, body: str, crumb: bool, path: str = "/", description: str 
 </head>
 <body class="home">
 <header class="home-top">
-  <a class="brand" href="/">frontier<em>concepts.</em></a>
+  <a class="brand" href="/">applied<em>theory.</em></a>
   <nav class="home-nav" aria-label="Sections">
     <a class="{'' if crumb else 'active'}" href="/">Home</a>
     <a href="/videos/">Videos</a>
@@ -387,7 +387,7 @@ def shell(title: str, body: str, crumb: bool, path: str = "/", description: str 
 </main>
 {join_band()}
 <footer class="home-foot">
-  <span><a href="/about/">About</a> · <a href="#" data-modal="contribute">Contribute</a> · <a href="#" data-modal="waitlist">Opportunities</a> · <a href="/search/">Search the whole catalogue</a> · <a href="https://github.com/andrews0r/frontierconcepts" target="_blank" rel="noopener">Open source</a></span>
+  <span><a href="/about/">About</a> · <a href="#" data-modal="contribute">Contribute</a> · <a href="#" data-modal="waitlist">Opportunities</a> · <a href="/search/">Search the whole catalogue</a> · <a href="https://github.com/andrews0r/appliedtheory" target="_blank" rel="noopener">Open source</a></span>
   <span><a href="https://x.com/andrewsor_" target="_blank" rel="noopener">Created by @andrewsor_</a></span>
 </footer>
 <script src="/js/forms.js"></script>
@@ -459,12 +459,12 @@ def chips(active: str) -> str:
 def home(lists: list, generated: str, total: int) -> str:
     body = f"""
 <div class="home-head">
-  <h1>Frontier Concepts</h1>
+  <h1>Applied Theory</h1>
   <p class="sub">A free and open knowledge base of the fundamental concepts behind the frontier technologies. By <a class="who" href="https://x.com/andrewsor_" target="_blank" rel="noopener"><img class="av" src="/logos/people/andrew-sorohan.jpg" alt="" width="20" height="20">@andrewsor_</a>.</p>
 </div>
 {chips('')}
 {table(lists, groups_of(lists), True)}"""
-    return shell("All fields and topics · Frontier Concepts", body, True, "/v1/", "", "", noindex=True)
+    return shell("All fields and topics · Applied Theory", body, True, "/v1/", "", "", noindex=True)
 
 
 def field_page(f: str, lists: list, generated: str) -> str:
@@ -479,7 +479,7 @@ def field_page(f: str, lists: list, generated: str) -> str:
 </div>
 {chips(f)}
 {table(mine, [cfg["label"]], False)}"""
-    return shell(f"{cfg['name']} · Frontier Concepts", body, True, f"/f/{f}/", f"{cfg['name']}: its subfields and topics, with the papers, lectures, courses, programs and people to learn each from.")
+    return shell(f"{cfg['name']} · Applied Theory", body, True, f"/f/{f}/", f"{cfg['name']}: its subfields and topics, with the papers, lectures, courses, programs and people to learn each from.")
 
 
 def entry_rows(entries: list, start: int) -> str:
@@ -515,7 +515,7 @@ def list_page(l: dict) -> str:
   <tbody>{''.join(body_rows)}</tbody>
 </table>
 {more}"""
-        return shell(f"{l['title']} · {FIELD_BY_SLUG[l['field']]['name']} · Frontier Concepts", body, True, page_path(l), f"{l['title']} in {FIELD_BY_SLUG[l['field']]['name'].lower()}: {l['why']}")
+        return shell(f"{l['title']} · {FIELD_BY_SLUG[l['field']]['name']} · Applied Theory", body, True, page_path(l), f"{l['title']} in {FIELD_BY_SLUG[l['field']]['name'].lower()}: {l['why']}")
     body = f"""
 <div class="home-head">
   <p class="crumb"><a href="/">‹ Home</a> · <a href="{('/f/' + l['field'] + '/') if l['field'] else '/#across-fields'}">{esc(l["group"])}</a></p>
@@ -525,7 +525,7 @@ def list_page(l: dict) -> str:
 </div>
 {catalogue_table(l["entries"])}
 {('<p class="more-link"><a href="' + esc(l["more"]) + '">Full list →</a></p>') if l.get("more") else ''}"""
-    return shell(f"{l['title']} · Frontier Concepts", body, True, page_path(l), l["why"])
+    return shell(f"{l['title']} · Applied Theory", body, True, page_path(l), l["why"])
 
 
 def catalogue_table(entries: list) -> str:

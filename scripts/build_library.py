@@ -23,7 +23,7 @@ from urllib.parse import urlparse
 
 SITE = pathlib.Path(__file__).resolve().parent.parent
 DATA = SITE / "data"
-BASE = "https://frontierconcepts.org"
+BASE = "https://appliedtheory.si"
 
 import sys as _sys
 _sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -157,12 +157,12 @@ SHELL_SRC = SITE / "programs" / "index.html"
 def page(section: str, items: list[dict], description: str) -> str:
     m = META[section]
     shell = SHELL_SRC.read_text()
-    title = f"{m['title']} · Frontier Concepts"
-    shell = shell.replace("<title>Programs · Frontier Concepts</title>", f"<title>{title}</title>")
+    title = f"{m['title']} · Applied Theory"
+    shell = shell.replace("<title>Programs · Applied Theory</title>", f"<title>{title}</title>")
     shell = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{esc(description)}">', shell)
     shell = re.sub(r'<meta property="og:description" content="[^"]*">', f'<meta property="og:description" content="{esc(description)}">', shell)
-    shell = shell.replace('content="Programs · Frontier Concepts"', f'content="{title}"')
-    shell = shell.replace("https://frontierconcepts.org/programs/", f"{BASE}/{section}/")
+    shell = shell.replace('content="Programs · Applied Theory"', f'content="{title}"')
+    shell = shell.replace("https://appliedtheory.si/programs/", f"{BASE}/{section}/")
     shell = shell.replace('<body data-section="programs">', f'<body data-section="{section}">')
     shell = shell.replace('<a class="active" href="/programs/">Programs</a>', '<a href="/programs/">Programs</a>')
     shell = shell.replace('placeholder="Search programs, courses, providers"', f'placeholder="{m["placeholder"]}"')
@@ -181,7 +181,7 @@ def page(section: str, items: list[dict], description: str) -> str:
         head = "<tr><th>Title</th><th>Authors</th><th>Format</th><th>Field</th><th>About</th><th>HN points</th></tr>"
         ld_items = [{"@type": "ListItem", "position": n, "item": {"@type": "ScholarlyArticle" if i["kind"] == "Paper" else "Book" if i["kind"] == "Textbook" else "CreativeWork", "name": i["name"], "url": i["url"], "author": i["authors"], "datePublished": str(i["year"])}} for n, i in enumerate(items, 1)]
     static = f'<header class="page-head"><h1>{m["title"]}</h1><p class="blurb">{esc(m["blurb"])}</p></header><div class="table-wrap"><table class="table"><thead>{head}</thead><tbody>{rows}</tbody></table></div>'
-    shell = shell.replace('<main class="main" id="main" tabindex="-1"><noscript><p>This page needs JavaScript to filter the list. <a href="/">Frontier Concepts home</a>.</p></noscript></main>',
+    shell = shell.replace('<main class="main" id="main" tabindex="-1"><noscript><p>This page needs JavaScript to filter the list. <a href="/">Applied Theory home</a>.</p></noscript></main>',
                           f'<main class="main" id="main" tabindex="-1">{static}</main>')
     ld = {"@context": "https://schema.org", "@type": "ItemList", "name": title, "url": f"{BASE}/{section}/", "numberOfItems": len(items), "itemListElement": ld_items}
     shell = shell.replace("</head>", f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n</head>')
