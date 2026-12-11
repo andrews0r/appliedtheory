@@ -17,8 +17,7 @@
   }
   function a(e) { return e.url ? '<a href="' + esc(e.url) + '"' + (/^https?:/.test(e.url) ? ' target="_blank" rel="noopener"' : '') + '>' + esc(e.name) + '</a>' : '<span>' + esc(e.name) + '</span>'; }
   var inline = function (es, more, path) { return es.map(function (e) { return '<span class="e">' + icon(e.icon) + a(e) + '</span>'; }).join('') + (more > 0 ? '<a class="e more" href="' + esc(path) + '">+' + more + ' more</a>' : ''); };
-  // the same table as a list page (home.css .entries), so a list reads the same expanded here and on its own page
-  var rows = function (es) { return '<table class="entries"><thead><tr><th></th><th>Entry</th><th>About</th><th class="m">Detail</th></tr></thead><tbody>' + es.map(function (e, i) { return '<tr><td class="i">' + String(i + 1).padStart(2, '0') + '</td><td class="who"><span class="e">' + icon(e.icon) + a(e) + '</span>' + (e.by ? '<span class="by">' + esc(e.by) + '</span>' : '') + '</td><td class="note">' + esc(e.note || '') + '</td><td class="m">' + esc(e.meta || '') + '</td></tr>'; }).join('') + '</tbody></table>'; };
+  var rows = function (es) { return '<div class="rows">' + es.map(function (e, i) { return '<div class="r"><span class="i">' + String(i + 1).padStart(2, '0') + '</span><span class="e">' + icon(e.icon) + a(e) + '</span><span class="by">' + esc(e.by || '') + '</span><span class="m">' + esc(e.meta || '') + '</span></div>'; }).join('') + '</div>'; };
 
   // ----------------------------------------------------------- tags
   $('#try').innerHTML = TRY.map(function (t) { return '<a class="tq" href="#q=' + encodeURIComponent(t) + '" data-q="' + esc(t) + '">' + esc(t) + '</a>'; }).join('');
