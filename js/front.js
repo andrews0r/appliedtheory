@@ -8,7 +8,7 @@
   var fmt = function (n) { return Number(n).toLocaleString('en-US'); };
   var TYPE_P = { video: 'Videos', course: 'Courses', program: 'Programs', research: 'Papers', explainer: 'Explainers', person: 'People' };
   var TRY = ['transformer', 'quantum error correction', 'robotics fellowship', 'Karpathy', 'CRISPR', 'orbital mechanics', 'lithography', 'free course'];
-  var CATS = [['/videos/', 'Videos', P.counts.video], ['/programs/', 'Courses and programs', (P.counts.course || 0) + (P.counts.program || 0)], ['/research/', 'Papers', P.counts.research], ['/explainers/', 'Explainers', P.counts.explainer], ['/people/', 'People', P.counts.person], ['/plan/', 'Plan a curriculum', null]];
+  var CATS = [['/videos/', 'Videos', P.counts.video], ['/programs/', 'Programs', (P.counts.course || 0) + (P.counts.program || 0)], ['/research/', 'Papers', P.counts.research], ['/explainers/', 'Explainers', P.counts.explainer], ['/people/', 'People', P.counts.person], ['/plan/', 'Plan a curriculum', null]];
 
   function icon(ic) {
     if (!ic) return '<span class="ic mono">·</span>';
