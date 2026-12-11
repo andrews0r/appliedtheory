@@ -55,6 +55,7 @@ body.searching .front-tags .trow:first-child { display: none; }
 details.x { border-bottom: 1px solid var(--line); }
 details.x summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 200px minmax(0, 1fr) 44px 20px; gap: 0 16px; align-items: center; padding: 12px 0; }
 details.x summary::-webkit-details-marker { display: none; }
+details.x.list summary { grid-template-columns: 200px minmax(0, 1fr) 20px; }
 details.x summary:hover .t { color: var(--cardinal); }
 details.x summary .t { font-size: 15px; font-weight: 500; letter-spacing: -.1px; }
 details.x summary .sub { font-family: var(--mono); font-size: 11px; line-height: 1.5; color: var(--ink-3); overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
@@ -105,6 +106,7 @@ details.x .open a { color: var(--cardinal); }
   .front-rows .e a { white-space: normal; }
   .front-rbar .all { margin-left: 0; }
   details.x summary { grid-template-columns: minmax(0, 1fr) 36px 18px; }
+  details.x.list summary { grid-template-columns: minmax(0, 1fr) 18px; }
   details.x summary .sub, details.x summary .sub.inc { display: none; }
   .srow { grid-template-columns: 1fr; gap: 6px; }
   .rows .r { grid-template-columns: 24px minmax(0, 1fr); }

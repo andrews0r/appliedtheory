@@ -31,7 +31,7 @@
   }).join('');
   if ($('#start')) $('#start').innerHTML = P.start.map(function (s) { return '<div class="r"><span class="f">' + esc(s.label) + '</span><span class="e">' + icon(s.icon) + a(s) + '</span><span class="by">' + esc(s.by) + (s.h ? ' · ' + s.h + ' h' : '') + '</span></div>'; }).join('');
   $('#across').innerHTML = P.across.map(function (l) {
-    return '<details class="x"><summary><span class="t">' + esc(l.title) + '</span><span class="sub inc">' + inline(l.entries.slice(0, 5), 0) + '</span><span class="n">' + l.n + '</span><span class="tog" aria-hidden="true"></span></summary>' +
+    return '<details class="x list"><summary><span class="t">' + esc(l.title) + '</span><span class="sub inc">' + inline(l.entries.slice(0, 5), 0) + '</span><span class="tog" aria-hidden="true"></span></summary>' +
       '<div class="body"><p class="why">' + esc(l.why) + '</p>' + rows(l.entries) + '<p class="open"><a href="' + esc(l.path) + '">Open the list →</a></p></div></details>';
   }).join('');
 
