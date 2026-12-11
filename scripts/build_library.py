@@ -164,6 +164,7 @@ def page(section: str, items: list[dict], description: str) -> str:
     shell = shell.replace('content="Programs · Frontier Concepts"', f'content="{title}"')
     shell = shell.replace("https://frontierconcepts.org/programs/", f"{BASE}/{section}/")
     shell = shell.replace('<body data-section="programs">', f'<body data-section="{section}">')
+    shell = shell.replace('<a class="active" href="/programs/">Programs</a>', '<a href="/programs/">Programs</a>')
     shell = shell.replace('placeholder="Search programs, courses, providers"', f'placeholder="{m["placeholder"]}"')
     shell = shell.replace('<script src="/data/programs.js"></script>', '<script src="/data/library.js"></script>')
     # Pre-rendered list for crawlers; catalog.js replaces it.

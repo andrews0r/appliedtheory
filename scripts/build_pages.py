@@ -113,9 +113,10 @@ def page_shell(title: str, description: str, canonical: str, body: str, jsonld: 
 """
 
 
-def brand() -> str:
+def brand(active: str = "") -> str:
+    from fields import nav_html
     return (f'<header><a href="/" class="brand" aria-label="{NAME} home">'
-            f'<span class="brand-text">frontier<span class="brand-tv">concepts.</span></span></a><a class="hdr-contribute" href="#" data-modal="contribute">Contribute</a></header>')
+            f'<span class="brand-text">frontier<span class="brand-tv">concepts.</span></span></a>{nav_html(active)}<a class="hdr-contribute" href="#" data-modal="contribute">Contribute</a></header>')
 
 
 def playlist_page(d: dict, videos: list[dict], all_dirs: list[dict]) -> str:

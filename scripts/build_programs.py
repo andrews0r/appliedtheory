@@ -28,7 +28,7 @@ BASE = "https://frontierconcepts.org"
 
 import sys as _sys
 _sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from fields import FIELDS as _FIELDS, MERGE, field_of  # noqa: E402
+from fields import FIELDS as _FIELDS, MERGE, field_of, nav_html  # noqa: E402
 import enrich  # noqa: E402
 
 # CSV direction names -> track slugs (the nine original fields); tracks fold into fields via the taxonomy.
@@ -447,6 +447,7 @@ PAGE = """<!doctype html>
     <a class="brand" href="/" aria-label="Frontier Concepts home">
       <span class="brand-text">frontier<span class="brand-tv">concepts.</span></span>
     </a>
+    {nav}
   </div>
   <form class="search" id="search-form" role="search">
     <input id="search-input" type="search" placeholder="{placeholder}" aria-label="Search" autocomplete="off">
@@ -592,7 +593,7 @@ def main():
     for section, meta in pages.items():
         d = SITE / section
         d.mkdir(exist_ok=True)
-        (d / "index.html").write_text(PAGE.format(section=section, base=BASE, **meta))
+        (d / "index.html").write_text(PAGE.format(section=section, base=BASE, nav=nav_html("Programs"), **meta))
     # /courses/ merged into /programs/: keep the address as a redirect that carries the filter hash.
     (SITE / "courses").mkdir(exist_ok=True)
     (SITE / "courses" / "index.html").write_text(REDIRECT.format(base=BASE, to="/programs/", default="#fmt=Course"))

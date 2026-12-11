@@ -84,3 +84,16 @@ def merge_videos(data: dict) -> dict:
     out["directions"] = [dict(d, count=counts[d["slug"]]) if "count" in d else d for d in dirs]
     out["videos"] = vids
     return out
+
+
+NAV_LINKS = [("Home", "/"), ("Videos", "/videos/"), ("Programs", "/programs/"), ("Search", "/search/"), ("Opportunities", "#"), ("About", "/about/")]
+
+
+def nav_html(active: str = "") -> str:
+    """The site nav, the same on every page: Home, Videos, Programs, Search, Opportunities, About."""
+    out = []
+    for label, href in NAV_LINKS:
+        attrs = ' data-modal="waitlist"' if label == "Opportunities" else ""
+        cls = ' class="active"' if label == active else ""
+        out.append(f'<a{cls} href="{href}"{attrs}>{label}</a>')
+    return '<nav class="home-nav" aria-label="Sections">' + "".join(out) + "</nav>"

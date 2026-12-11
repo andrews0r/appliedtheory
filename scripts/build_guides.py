@@ -139,9 +139,7 @@ def shell(title, description, canonical, body, jsonld, crumbs):
 
 def brand_nav(active=""):
     from build_pages import brand
-    links = [("Videos", "/videos/"), ("Programs", "/programs/"), ("Research", "/research/"), ("People", "/people/"), ("Explainers", "/explainers/"), ("About", "/about/")]
-    return brand() + '<nav class="chips" style="position:static">' + "".join(
-        f'<a class="chip small {"active" if l == active else ""}" href="{u}">{l}</a>' for l, u in links) + "</nav>"
+    return brand(active)  # the site nav lives in the header now; no second row of chips
 
 
 def table(rows, cols):
