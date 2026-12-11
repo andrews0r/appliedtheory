@@ -28,20 +28,17 @@
       }
     },
     join: {
-      title: 'Learn with others',
-      lede: 'A small group working through the same curriculum, with people a level ahead of you. Tell me where you are and I will write when a group forms.',
+      title: 'Explore with others',
+      lede: 'A community of students, professionals and researchers in the frontier fields. Leave an email and you will get the invite.',
       body: function () {
-        return '<div class="fm-row fm-2"><label>Field' + sel('field', FIELDS, pageField) + '</label>' +
-          '<label>Level' + sel('level', [['beginner', 'Beginner'], ['intermediate', 'Intermediate'], ['advanced', 'Advanced']], (location.hash.match(/level=(\w+)/) || [])[1] || 'beginner') + '</label></div>' +
-          '<div class="fm-row fm-2"><label>Your name<input type="text" name="name" autocomplete="name" required></label><label>Email<input type="email" name="email" autocomplete="email" required></label></div>' +
-          '<div class="fm-row"><label>What you want to build or get into<textarea name="goal" rows="3" placeholder="One or two sentences. A job, a project, a field you want to move into."></textarea></label></div>' +
-          '<div class="fm-row"><label>Hours a week you can give it' + sel('hours', [['2', '2'], ['4', '4'], ['6', '6'], ['10', '10'], ['15', '15+']], '6') + '</label></div>';
+        return '<div class="fm-row"><label>Email<input type="email" name="email" autocomplete="email" required></label></div>' +
+          '<div class="fm-row"><label>Field' + sel('field', FIELDS, pageField) + '</label></div>';
       },
       submit: 'Join',
-      done: 'Thank you. You will hear from me when a group forms for your field.',
+      done: 'Thank you. The invite will come by email.',
       fallback: function (d) {
-        if (!CFG.mail) { try { var all = JSON.parse(localStorage.getItem('fc-join') || '[]'); all.push(Object.assign({ at: new Date().toISOString() }, d)); localStorage.setItem('fc-join', JSON.stringify(all)); } catch (e) {} return 'Thank you. Your details are saved in this browser until sign-ups open; the community link on X has the news.'; }
-        location.href = 'mailto:' + CFG.mail + '?subject=' + encodeURIComponent('Join: ' + (d.field || '') + ' ' + (d.level || '')) + '&body=' + encodeURIComponent(Object.keys(d).map(function (k) { return k + ': ' + d[k]; }).join('\n'));
+        if (!CFG.mail) { try { var all = JSON.parse(localStorage.getItem('fc-join') || '[]'); all.push(Object.assign({ at: new Date().toISOString() }, d)); localStorage.setItem('fc-join', JSON.stringify(all)); } catch (e) {} return 'Thank you. The invite will come by email.'; }
+        location.href = 'mailto:' + CFG.mail + '?subject=' + encodeURIComponent('Join: ' + (d.field || '')) + '&body=' + encodeURIComponent(Object.keys(d).map(function (k) { return k + ': ' + d[k]; }).join('\n'));
         return 'Thank you. Your mail app opened with the details.';
       }
     },
