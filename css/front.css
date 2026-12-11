@@ -111,11 +111,14 @@ details.x .open a { color: var(--cardinal); }
   .start .by { grid-column: 2; }
 }
 
-/* join, at the bottom */
-.front-join { margin: 56px auto 0; padding: 28px 24px 30px; max-width: 560px; text-align: center; border: 1px solid var(--line); border-radius: 12px; background: var(--bg-elev); }
-.front-join .k { margin: 0 0 8px; font-family: var(--mono); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); }
-.front-join h2 { margin: 0 0 8px; font-size: 22px; letter-spacing: -.4px; font-weight: 600; }
-.front-join p { margin: 0 0 16px; font-size: 14px; line-height: 1.5; color: var(--ink-2); }
-.front-join .btn { display: inline-flex; align-items: center; height: 42px; padding: 0 22px; border-radius: 999px; background: var(--ink); color: var(--bg); font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
-.front-join .btn:hover { background: var(--cardinal); color: #fff; }
+/* join: a flat row like the sections above it, with the header's button style */
+.front-join { margin-top: 40px; }
+.front-join .row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 16px 32px; align-items: center; padding: 18px 0 22px; border-bottom: 1px solid var(--line); }
+.front-join h2 { margin: 0 0 6px; font-size: 20px; letter-spacing: -.3px; font-weight: 600; }
+.front-join p { margin: 0; font-size: 13.5px; line-height: 1.5; color: var(--ink-2); max-width: 62ch; }
+.front-join .btn { display: inline-flex; align-items: center; height: 40px; padding: 0 20px; border-radius: 999px; border: 1px solid var(--ink); color: var(--ink); font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
+.front-join .btn:hover { background: var(--ink); color: var(--bg); }
 body.searching .front-join { display: none; }
+@media (max-width: 800px) {
+  .front-join .row { grid-template-columns: 1fr; gap: 12px; }
+}
