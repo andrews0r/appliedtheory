@@ -564,7 +564,7 @@ def main() -> None:
         if must:
             e = step_entry(must)
             start.append({"field": f, "label": cfg["label"], "name": e["name"], "url": e["url"], "by": e["by"], "icon": e["icon"], "h": must.get("h")})
-    slim = lambda e: {"name": e["name"], "url": e["url"], "icon": e["icon"], "meta": e["meta"], "by": e.get("by", "")}  # noqa: E731
+    slim = lambda e: {"name": e["name"], "url": e["url"], "icon": e["icon"], "meta": e["meta"], "by": e.get("by", ""), "note": e.get("note", "")}  # noqa: E731
     across = [{"slug": l["slug"], "title": l["title"], "why": l["why"], "path": page_path(l), "n": len(l["entries"]), "entries": [slim(e) for e in l["entries"]]} for l in lists if not l["field"]]
     fields_out = []
     for f, c in FIELD_BY_SLUG.items():
