@@ -19,8 +19,25 @@
   var inline = function (es, more, path) { return es.map(function (e) { return '<span class="e">' + icon(e.icon) + a(e) + '</span>'; }).join('') + (more > 0 ? '<a class="e more" href="' + esc(path) + '">+' + more + ' more</a>' : ''); };
   var rows = function (es) { return '<div class="rows">' + es.map(function (e, i) { return '<div class="r"><span class="i">' + String(i + 1).padStart(2, '0') + '</span><span class="e">' + icon(e.icon) + a(e) + '</span><span class="by">' + esc(e.by || '') + '</span><span class="m">' + esc(e.meta || '') + '</span></div>'; }).join('') + '</div>'; };
 
-  // up to five logos from the entries, for the collapsed row on phones
-  var strip = function (es) { var out = [], seen = {}; es.forEach(function (e) { var ic = e.icon || {}; if (out.length < 5 && ic.kind === 'logo' && ic.src && !seen[ic.src]) { seen[ic.src] = 1; out.push('<img src="' + esc(ic.src) + '" alt="" loading="lazy">'); } }); return out.length ? '<span class="lg">' + out.join('') + '</span>' : ''; };
+  // up to five logos from the entries, for the collapsed row on phones. Up to ten candidates are
+  // rendered hidden; each is checked once it loads and only non-blank ones are shown, five at most.
+  var strip = function (es) { var out = [], seen = {}; es.forEach(function (e) { var ic = e.icon || {}; if (out.length < 10 && ic.kind === 'logo' && ic.src && !seen[ic.src]) { seen[ic.src] = 1; out.push('<img src="' + esc(ic.src) + '" alt="">'); } }); return out.length ? '<span class="lg">' + out.join('') + '</span>' : ''; };
+  var blank = function (img) {
+    try {
+      var c = document.createElement('canvas'), n = 16; c.width = c.height = n; var x = c.getContext('2d'); x.drawImage(img, 0, 0, n, n);
+      var d = x.getImageData(0, 0, n, n).data, ink = 0;
+      for (var i = 0; i < d.length; i += 4) { if (d[i + 3] > 40 && (d[i] * .3 + d[i + 1] * .59 + d[i + 2] * .11) < 235) ink++; }
+      return ink < n * n * .10; // under 10% of the pixels carry any ink: a white square, a dot, a hairline mark
+    } catch (e) { return false; }
+  };
+  var vet = function (img) {
+    var lg = img.parentNode; if (!lg || img.classList.contains('ok') || img.classList.contains('no')) return;
+    if (!img.naturalWidth || blank(img)) { img.classList.add('no'); return; }
+    if (lg.querySelectorAll('img.ok').length >= 5) { img.classList.add('no'); return; }
+    img.classList.add('ok');
+  };
+  document.addEventListener('load', function (e) { if (e.target.matches && e.target.matches('summary .lg img')) vet(e.target); }, true);
+  document.addEventListener('error', function (e) { if (e.target.matches && e.target.matches('summary .lg img')) e.target.classList.add('no'); }, true);
   // ----------------------------------------------------------- tags
   $('#try').innerHTML = TRY.map(function (t) { return '<a class="tq" href="#q=' + encodeURIComponent(t) + '" data-q="' + esc(t) + '">' + esc(t) + '</a>'; }).join('');
   $('#cats').innerHTML = CATS.map(function (c) { return '<a class="tc" href="' + c[0] + '">' + esc(c[1]) + (c[2] ? ' <span>' + fmt(c[2]) + '</span>' : '') + '</a>'; }).join('');
@@ -37,6 +54,8 @@
     return '<details class="x list"><summary><span class="t">' + esc(l.title) + strip(l.entries) + '</span><span class="sub inc">' + inline(l.entries.slice(0, 5), 0) + '</span><span class="tog" aria-hidden="true"></span></summary>' +
       '<div class="body"><p class="why">' + esc(l.why) + '</p>' + rows(l.entries) + '<p class="open"><a href="' + esc(l.path) + '">Open the list →</a></p></div></details>';
   }).join('');
+
+  [].slice.call(document.querySelectorAll('summary .lg img')).forEach(function (im) { if (im.complete) vet(im); });
 
   // ------------------------------------------------------------ live search
   var D = null, loading = null, ITEMS = [];
