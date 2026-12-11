@@ -229,36 +229,62 @@ def build_lists(items: list, tracks: list, ranked: list, hn_by_id: dict) -> list
                     lists.append({"group": g, "field": f, "slug": f"{f}-{slug}", "title": sf["name"], "why": why, "topics": topics, "entries": picks, "sections": sections, "total": total,
                                   "more": f"/search/#f={f}&sf={slug}"})
 
-    # ---- across fields
+    # ---- across fields, in the order they go on the home: the ones most likely to pull someone in first
     G = "Across fields"
+    prog_rank = lambda p_: -(p_["s"] + 3 * q(p_))  # noqa: E731
+    cs_rank = lambda c: -(c["s"] + 3 * q(c))  # noqa: E731
+    withurl = lambda xs: [x for x in xs if x.get("u")]  # noqa: E731
+
+    ai_research = sorted(withurl([p for p in progs if "ai" in p["f"] and p["k"] in ("Research", "Fellowship")]), key=prog_rank)
+    add(G, "top-ai-research-programs", "Top AI research programs", "Research fellowships, residencies and labs in AI with the strongest record, from the catalogue's ranking.",
+        [entry(p, p["k"].lower() + (" · " + p["sl"] if p.get("sl") else "")) for p in ai_research[:8]], "/programs/#f=ai&fmt=Research")
+    rob = sorted(withurl([p for p in progs if "robotics" in p["f"] and p["k"] in ("Research", "Degree", "Fellowship")]), key=prog_rank)
+    add(G, "top-robotics-labs", "Top robotics labs and programs", "The labs, degrees and fellowships where robotics work gets done.",
+        [entry(p, p["k"].lower()) for p in rob[:8]], "/programs/#f=robotics")
+    qc = sorted(withurl([c for c in courses if "quantum" in c["f"]]), key=cs_rank)
+    add(G, "best-quantum-computing-courses", "Best quantum computing courses", "The courses that take you from qubits to algorithms, free ones first where they are as good.",
+        [entry(c, c["sl"] or c["k"].lower()) for c in sorted(qc[:10], key=lambda c: c["sl"] != "free")[:8]], "/programs/#f=quantum&fmt=Course")
+    interns = sorted(withurl([p for p in progs if p["k"] == "Internship"]), key=prog_rank)
+    add(G, "internships-at-frontier-labs", "Internships at frontier labs", "Internships at the labs and companies doing the work, across every field.",
+        [entry(p, (p["f"] and F[p["f"][0]]["label"] or "") + (" · " + p["sl"] if p.get("sl") else "")) for p in interns[:8]], "/programs/#fmt=Internship")
+    elite = sorted(withurl([c for c in courses if c.get("sl") == "free" and re.search(r"\b(MIT|Stanford|Berkeley)\b", c["by"])]), key=cs_rank)
+    add(G, "free-courses-mit-stanford-berkeley", "Free courses from MIT, Stanford and Berkeley", "Full university courses, lectures and problem sets included, free to anyone.",
+        [entry(c, (c["f"] and F[c["f"][0]]["label"] or "") + " · free") for c in elite[:8]], "/search/#t=course&q=free")
+    million = sorted([v for v in vids if v["s"] >= 1_000_000 and q(v) >= 2], key=lambda v: -q(v))
+    add(G, "lectures-with-a-million-views", "Lectures with over a million views", "Teaching that a million people sat through, ranked by how much it explains rather than by the view count.",
+        [entry(v, f"{human(v['s'])} views") for v in million[:8]], "/search/#t=video&sort=rank")
     hn = sorted([v for v in vids if hn_by_id.get(v["v"], 0) >= 2], key=lambda v: (-hn_by_id[v["v"]], -v["s"]))
     add(G, "hacker-news-favourites", "Hacker News favourites", "Lectures and talks that Hacker News readers linked more than once, across every field.", [entry(v, f"HN ×{hn_by_id[v['v']]} · {human(v['s'])} views") for v in hn[:8]], "/videos/#/hn")
-    docs = sorted([v for v in vids if v.get("k") == "Documentary"], key=lambda v: -v["s"])
-    add(G, "documentaries", "Documentaries", "Long films on the people and machines behind each field, for an evening rather than a study session.", [entry(v, f"{human(v['s'])} views") for v in docs[:8]], "/search/#t=video&k=Documentary")
     founding = []
     for f in F:
-        xs = sorted([r for r in res if f in r["f"] and r["k"] == "Paper" and r["r"]], key=lambda r: r["r"])
+        xs = sorted([r for r in res if f in r["f"] and r["k"] in ("Paper", "Essay") and r["r"] and r.get("src") == "editorial"], key=lambda r: r["r"])
         if xs:
             founding.append(entry(xs[0], f"{F[f]['label']} · {xs[0]['y']}"))
     add(G, "the-paper-that-started-each-field", "The paper that started each field", "One paper per field: the result everything after it builds on. Read the original before any summary of it.", founding, "/search/#t=research&k=Paper")
+    recent = sorted([r for r in res if r.get("src") == "editorial" and r["k"] == "Paper" and str(r.get("y", "")).isdigit() and int(r["y"]) >= 2024], key=lambda r: (r["r"] or 99))
+    add(G, "papers-from-the-last-two-years", "Papers from the last two years", "The recent results the field is still arguing about, in editorial order.",
+        [entry(r, f"{F[r['f'][0]]['label'] if r['f'] else ''} · {r['y']}") for r in recent[:8]], "/search/#t=research&sort=newest")
     books = sorted([r for r in res if r["k"] == "Textbook"], key=lambda r: (r["r"] or 99, r["n"]))
-    add(G, "textbooks-people-finish", "Textbooks people finish", "The books each field keeps recommending, with the chapters that matter named in the plans.", [entry(r, f"{F[r['f'][0]]['label'] if r['f'] else ''} · {r['y']}") for r in books[:8]], "/search/#t=research&k=Textbook")
-    cats = [("Elite Fellowships & Networks", "fellowships-ranked", "Fellowships ranked by founder outcomes", "Fellowships whose alumni most often go on to found frontier companies, from the Frontier Programs index."),
-            ("Founder & Venture", "accelerators-ranked", "Accelerators ranked by founder outcomes", "Founder programs by the share of alumni who built a frontier company after them."),
-            ("Research & Science", "research-programs-ranked", "Research programs ranked by founder outcomes", "Labs, PhD programs and research fellowships whose alumni founded the most frontier companies."),
-            ("Industry & Professional Talent", "industry-programs-ranked", "Industry programs ranked by founder outcomes", "Rotation programs, residencies and early-career tracks that produce founders.")]
+    add(G, "the-textbooks", "The textbooks each field runs on", "The books each field keeps recommending, with the chapters that matter named in the plans.",
+        [entry(r, f"{F[r['f'][0]]['label'] if r['f'] else ''} · {r['y']}") for r in books[:8]], "/search/#t=research&k=Textbook")
+    docs = sorted([v for v in vids if v.get("k") == "Documentary"], key=lambda v: -v["s"])
+    add(G, "documentaries", "Documentaries", "Long films on the people and machines behind each field, for an evening rather than a study session.", [entry(v, f"{human(v['s'])} views") for v in docs[:8]], "/search/#t=video&k=Documentary")
+    sims = sorted([x for x in exp if x["k"] == "Simulation"], key=lambda x: x["r"] or 99)
+    add(G, "simulations", "Simulations you can run in a browser", "Circuits, orbits, folding proteins and qubits, live in the page.", [entry(x, F[x["f"][0]]["label"] if x["f"] and x["f"][0] in F else "") for x in sims[:8]], "/explainers/#fmt=Simulation")
+    cats = [("Elite Fellowships & Networks", "fellowships-that-produce-founders", "Fellowships that produce founders", "Ranked by the share of alumni who went on to found a frontier company, from the Frontier Programs index."),
+            ("Founder & Venture", "accelerators-that-produce-founders", "Accelerators that produce founders", "Founder programs ranked by the share of alumni who built a frontier company after them."),
+            ("Research & Science", "research-programs-that-produce-founders", "Research programs that produce founders", "Labs, PhD programs and research fellowships whose alumni founded the most frontier companies."),
+            ("Industry & Professional Talent", "industry-programs-that-produce-founders", "Industry programs that produce founders", "Rotation programs, residencies and early-career tracks whose alumni went on to found companies.")]
     prog_by_name = {p["n"].strip().lower(): p for p in progs}
     for cat, slug, title, why in cats:
         rs = sorted([r for r in ranked if r["category"] == cat], key=lambda r: r["rank"])
         es = []
         for r in rs[:8]:
-            p = prog_by_name.get(r["name"].strip().lower())
-            icon = {"kind": "logo", "src": r["logo"]} if r.get("logo") else icon_of(p) if p else {"kind": "mono", "text": r["name"][:2].upper()}
+            p_ = prog_by_name.get(r["name"].strip().lower())
+            icon = {"kind": "logo", "src": r["logo"]} if r.get("logo") else icon_of(p_) if p_ else {"kind": "mono", "text": r["name"][:2].upper()}
             es.append({"name": r["name"], "url": r.get("url", ""), "ext": True, "by": r.get("operator", ""), "note": ", ".join(r.get("examples", [])[:3]), "icon": icon,
                        "meta": f"#{r['rank']}", "type": "program", "fields": [], "lv": []})
         add(G, slug, title, why, es, "/programs/#view=ranked")
-    sims = sorted([x for x in exp if x["k"] == "Simulation"], key=lambda x: x["r"] or 99)
-    add(G, "simulations", "Simulations", "Browser simulators of the real systems: circuits, orbits, folding proteins, qubits.", [entry(x, F[x["f"][0]]["label"] if x["f"] and x["f"][0] in F else "") for x in sims[:8]], "/explainers/#fmt=Simulation")
     return lists
 
 
