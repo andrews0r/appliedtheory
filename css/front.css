@@ -110,3 +110,12 @@ details.x .open a { color: var(--cardinal); }
   .start .r { grid-template-columns: 70px minmax(0, 1fr); }
   .start .by { grid-column: 2; }
 }
+
+/* join, at the bottom */
+.front-join { margin: 56px auto 0; padding: 28px 24px 30px; max-width: 560px; text-align: center; border: 1px solid var(--line); border-radius: 12px; background: var(--bg-elev); }
+.front-join .k { margin: 0 0 8px; font-family: var(--mono); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); }
+.front-join h2 { margin: 0 0 8px; font-size: 22px; letter-spacing: -.4px; font-weight: 600; }
+.front-join p { margin: 0 0 16px; font-size: 14px; line-height: 1.5; color: var(--ink-2); }
+.front-join .btn { display: inline-flex; align-items: center; height: 42px; padding: 0 22px; border-radius: 999px; background: var(--ink); color: var(--bg); font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
+.front-join .btn:hover { background: var(--cardinal); color: #fff; }
+body.searching .front-join { display: none; }
