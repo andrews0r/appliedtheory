@@ -122,3 +122,13 @@ body.searching .front-join { display: none; }
 @media (max-width: 800px) {
   .front-join .row { grid-template-columns: 1fr; gap: 12px; }
 }
+
+/* challenges: the Start here rows plus a Try button */
+.chal .start .r { grid-template-columns: 90px minmax(0, 1.5fr) minmax(0, 1fr) auto; }
+.chal .start .e .t { font-family: var(--font); font-size: 13.5px; font-weight: 500; color: var(--ink); }
+.chal .start .try { display: inline-flex; align-items: center; height: 28px; padding: 0 12px; border: 1px solid var(--ink); border-radius: 999px; font-family: var(--mono); font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink); white-space: nowrap; }
+.chal .start .try:hover { background: var(--ink); color: var(--bg); }
+@media (max-width: 800px) {
+  .chal .start .r { grid-template-columns: 70px minmax(0, 1fr) auto; }
+  .chal .start .by { grid-column: 2 / 4; }
+}
