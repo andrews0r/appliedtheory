@@ -28,14 +28,14 @@
       }
     },
     join: {
-      title: 'Explore with others',
-      lede: 'A community of students, professionals and researchers in the frontier fields. Leave an email and you will get the invite.',
+      title: 'Explore the frontier together.',
+      lede: 'Meet people working on questions you\u2019re curious about. Free to join. Leave an email and the invite comes to you.',
       body: function () {
         return '<div class="fm-row"><label>Email<input type="email" name="email" autocomplete="email" required></label></div>' +
           '<div class="fm-row fm-2"><label>Field' + sel('field', FIELDS, pageField) + '</label><label>Organization<input type="text" name="org" placeholder="Optional" autocomplete="organization"></label></div>' +
           '<div class="fm-row"><label>Note<textarea name="note" rows="2" placeholder="Optional. What you are working on or looking for."></textarea></label></div>';
       },
-      submit: 'Join',
+      submit: 'Get an invite',
       done: 'Thank you. The invite will come by email.',
       fallback: function (d) {
         if (!CFG.mail) { try { var all = JSON.parse(localStorage.getItem('fc-join') || '[]'); all.push(Object.assign({ at: new Date().toISOString() }, d)); localStorage.setItem('fc-join', JSON.stringify(all)); } catch (e) {} return 'Thank you. The invite will come by email.'; }
