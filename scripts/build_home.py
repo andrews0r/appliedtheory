@@ -474,7 +474,7 @@ def field_page(f: str, lists: list, generated: str) -> str:
 <div class="home-head">
   <p class="crumb"><a href="/">‹ Home</a></p>
   <h1>{esc(cfg["name"])}</h1>
-  <p class="sub">{len(mine)} subfields of {esc(cfg["name"].lower())}, each with its topics and the suggested papers, lectures, courses, programs, people and explainers. <a href="/learn/{f}/">Compile a plan →</a></p>
+  <p class="sub">{len(mine)} subfields of {esc(cfg["name"].lower())}, each with its topics and the suggested papers, lectures, courses, programs, people and explainers. <a href="/learn/{f}/">Personalize →</a></p>
   <p class="meta">updated {generated} · <a href="/search/#f={f}">everything in {esc(cfg["label"])} →</a></p>
 </div>
 {chips(f)}
