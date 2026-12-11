@@ -79,10 +79,10 @@ body.home { min-height: 100vh; display: flex; flex-direction: column; }
 .home-foot a:hover { color: var(--ink); }
 
 @media (max-width: 800px) {
-  .home-top { gap: 14px; padding: 0 14px; height: 54px; }
-  .home-top .brand { font-size: 15px; }
-  .home-nav { gap: 14px; overflow: visible; }
-  .home-nav a { font-size: 14px; }
+  .home-top { gap: 12px; padding: 0 12px; height: 54px; }
+  .home-top .brand { font-size: 14px; }
+  .home-nav { gap: 11px; overflow-x: auto; }
+  .home-nav a { font-size: 13px; }
   .home-top .hdr-contribute { height: 30px; padding: 0 10px; font-size: 10px; }
   .home-top .right { display: none; } /* Contribute and About move to the footer on phones, so the four main links fit */
   .home-nav a[href="/about/"], .home-nav a[data-modal="waitlist"] { display: none; } /* both sit in the footer on phones */

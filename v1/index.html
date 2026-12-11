@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frontier Concepts</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#e9e9e7">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/styles.css">
+<link rel="stylesheet" href="/css/home.css">
+<link rel="stylesheet" href="/css/v1.css">
+<script>try { var t = localStorage.getItem('fa-theme'); t = t && t.replace(/"/g, ''); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}</script>
+</head>
+<body class="home v1">
+<header class="home-top">
+  <a class="brand" href="/">frontier<em>concepts.</em></a>
+  <nav class="home-nav" aria-label="Sections">
+    <a href="/">Home</a>
+    <a href="/videos/">Videos</a>
+    <a href="/programs/">Programs</a>
+    <a href="/search/">Search</a>
+    <a href="#" data-modal="waitlist">Opportunities</a>
+    <a href="/about/">About</a>
+  </nav>
+  <div class="right"><a class="hdr-contribute" href="#" data-modal="contribute">Contribute</a></div>
+</header>
+<main class="v1-main">
+  <section class="v1-hero">
+    <p class="lede"><b>A free and open knowledge base of the fundamental concepts behind the frontier technologies.</b></p>
+    <form class="v1-search" id="qf" role="search">
+      <label for="q">Search</label>
+      <input id="q" type="search" placeholder="transformer, error correction, robotics fellowship, Karpathy…" autocomplete="off" spellcheck="false">
+      <button class="go" type="submit">Search</button>
+    </form>
+    <p class="try" id="try"><span class="l">Try</span></p>
+  </section>
+
+  <section class="v1-results" id="results" hidden></section>
+
+  <div class="v1-below" id="below">
+    <section class="blk">
+      <div class="h"><span>Fields</span><span>Open a field</span></div>
+      <div class="fields" id="fields"></div>
+    </section>
+    <section class="blk">
+      <div class="h"><span>Start here</span><span>The first must-read of each plan</span></div>
+      <div class="start" id="start"></div>
+    </section>
+    <section class="blk">
+      <div class="h"><span>Lists</span><span>Across fields</span></div>
+      <table class="lists" id="across"><tbody></tbody></table>
+    </section>
+  </div>
+</main>
+<footer class="home-foot">
+  <span><a href="/about/">About</a> · <a href="#" data-modal="contribute">Contribute</a> · <a href="/search/">Search the whole catalogue</a> · <a href="https://github.com/andrews0r/frontierconcepts" target="_blank" rel="noopener">Open source</a></span>
+  <span><a href="https://x.com/andrewsor_" target="_blank" rel="noopener">Created by @andrewsor_</a></span>
+</footer>
+<script src="/data/home_picks.js"></script>
+<script src="/js/v1.js"></script>
+<script src="/js/forms.js"></script>
+</body>
+</html>

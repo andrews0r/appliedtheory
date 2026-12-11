@@ -504,6 +504,20 @@ def main() -> None:
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(field_page(f, lists, generated))
     (DATA / "home_pages.json").write_text(json.dumps([page_path(l) for l in lists] + [f"/f/{f}/" for f in FIELD_BY_SLUG]))
+    # a small file for pages that want the picks without the whole index: field counts, one must-read per field,
+    # the across-field lists with their first entries
+    per_field = {f: sum(1 for it in items if f in it["f"]) for f in FIELD_BY_SLUG}
+    start = []
+    for f, cfg in FIELD_BY_SLUG.items():
+        t = next((x for x in tracks if x["field"] == f), None)
+        must = next((i for u in (t["units"].get("beginner", []) if t else []) for i in u["items"] if i.get("must")), None)
+        if must:
+            e = step_entry(must)
+            start.append({"field": f, "label": cfg["label"], "name": e["name"], "url": e["url"], "by": e["by"], "icon": e["icon"], "h": must.get("h")})
+    across = [{"slug": l["slug"], "title": l["title"], "why": l["why"], "path": page_path(l), "n": len(l["entries"]),
+               "entries": [{"name": e["name"], "url": e["url"], "icon": e["icon"], "meta": e["meta"]} for e in l["entries"][:6]]} for l in lists if not l["field"]]
+    picks = {"generated": generated, "total": len(items), "fields": [dict(slug=f, label=c["label"], name=c["name"], n=per_field[f]) for f, c in FIELD_BY_SLUG.items()], "start": start, "across": across}
+    (DATA / "home_picks.js").write_text("window.FC_PICKS = " + json.dumps(picks, ensure_ascii=False, separators=(",", ":")) + ";\n")
     (DATA / "lists.json").write_text(json.dumps([{k: v for k, v in l.items() if k not in ("entries", "sections")} | {"n": l.get("total", len(l["entries"])), "inline": [e["name"] for e in l["entries"]],
                                                    "sections": [{"title": x["title"], "entries": [{"name": e["name"], "url": e["url"]} for e in x["entries"]]} for x in l.get("sections", [])]} for l in lists], ensure_ascii=False, indent=1))
     print(f"home: {len(lists)} lists, {sum(len(l['entries']) for l in lists)} entries inline -> index.html, f/<field>/, f/<field>/<subfield>/, l/<slug>/, data/lists.json")
