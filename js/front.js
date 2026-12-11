@@ -25,7 +25,7 @@
 
   // ---------------------------------------------------- expandable sections
   $('#fields').innerHTML = P.fields.map(function (f) {
-    return '<details class="x"><summary><span class="t">' + esc(f.label === 'AI' ? 'AI' : f.name) + '</span><span class="sub">' + f.subfields.map(function (s) { return esc(s.title); }).join(' · ') + '</span><span class="n">' + fmt(f.n) + '</span><span class="tog" aria-hidden="true"></span></summary>' +
+    return '<details class="x"><summary><span class="t">' + esc(f.label) + '</span><span class="sub">' + f.subfields.map(function (s) { return esc(s.title); }).join(' · ') + '</span><span class="n">' + fmt(f.n) + '</span><span class="tog" aria-hidden="true"></span></summary>' +
       '<div class="body">' + f.subfields.map(function (s) { return '<div class="srow"><div class="sl"><a href="' + esc(s.path) + '">' + esc(s.title) + '</a><div class="topics">' + esc(s.topics.join(' · ')) + '</div></div><div class="inc">' + inline(s.entries, s.n - s.entries.length, s.path) + '</div></div>'; }).join('') +
       '<p class="open"><a href="/f/' + f.slug + '/">Open ' + esc(f.label) + ' →</a> · <a href="/plan/#f=' + f.slug + '">Compile a plan →</a> · <a href="/search/#f=' + f.slug + '">Search within ' + esc(f.label) + ' →</a></p></div></details>';
   }).join('');
