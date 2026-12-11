@@ -298,7 +298,7 @@ def build_lists(items: list, tracks: list, ranked: list, hn_by_id: dict) -> list
             p_ = prog_by_name.get(r["name"].strip().lower())
             icon = {"kind": "logo", "src": r["logo"]} if r.get("logo") else icon_of(p_) if p_ else {"kind": "mono", "text": r["name"][:2].upper()}
             es.append({"name": r["name"], "url": r.get("url", ""), "ext": True, "by": r.get("operator", ""), "note": ", ".join(r.get("examples", [])[:3]), "icon": icon,
-                       "meta": f"#{r['rank']}", "type": "program", "fields": [], "lv": []})
+                       "meta": "", "type": "program", "fields": [], "lv": []})
         add(G, slug, title, why, es, "/programs/#view=ranked")
     # the order of the across-field lists on the home
     ORDER = ["top-accelerators", "interactive-simulations", "top-ai-research-programs", "top-robotics-programs", "best-quantum-computing-courses", "internships-at-frontier-labs",

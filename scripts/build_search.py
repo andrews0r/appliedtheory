@@ -97,7 +97,6 @@ def collect() -> dict:
     for it in items:
         r = ranked_by_name.get(it["n"].strip().lower()) if it["t"] == "program" else None
         if r:
-            it["sl"] = f"ranked #{r['rank']}"
             it["rk"] = r.get("category", "")
 
     for r in lib.get("research", []):
