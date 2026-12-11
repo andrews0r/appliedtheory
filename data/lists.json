@@ -4940,6 +4940,50 @@
  {
   "group": "Across fields",
   "field": "",
+  "slug": "top-accelerators",
+  "title": "Top accelerators",
+  "why": "Founder programs ranked by the share of alumni who built a frontier company after them.",
+  "more": "/programs/#view=ranked",
+  "total": 8,
+  "topics": [],
+  "n": 8,
+  "inline": [
+   "Y Combinator",
+   "Thiel Fellowship",
+   "Flagship Pioneering Fellows / Origination",
+   "South Park Commons — Founder Fellowship",
+   "a16z Speedrun",
+   "Conviction Embed",
+   "Neo",
+   "HF0"
+  ],
+  "sections": []
+ },
+ {
+  "group": "Across fields",
+  "field": "",
+  "slug": "interactive-simulations",
+  "title": "Interactive simulations",
+  "why": "Circuits, orbits, folding proteins and qubits, live in the page.",
+  "more": "/explainers/#fmt=Simulation",
+  "total": 8,
+  "topics": [],
+  "n": 8,
+  "inline": [
+   "Quantum Flytrap",
+   "Robot Explorer",
+   "NASA's Eyes",
+   "KinematicsLab",
+   "Interactive Semiconductor Demos",
+   "nanoHUB",
+   "Quirk",
+   "RobotForge"
+  ],
+  "sections": []
+ },
+ {
+  "group": "Across fields",
+  "field": "",
   "slug": "top-ai-research-programs",
   "title": "Top AI research programs",
   "why": "Research fellowships, residencies and labs in AI with the strongest record, from the catalogue's ranking.",
@@ -4962,8 +5006,8 @@
  {
   "group": "Across fields",
   "field": "",
-  "slug": "top-robotics-labs",
-  "title": "Top robotics labs",
+  "slug": "top-robotics-programs",
+  "title": "Top robotics programs",
   "why": "The labs, degrees and fellowships where robotics work gets done.",
   "more": "/programs/#f=robotics",
   "total": 8,
@@ -5155,28 +5199,6 @@
  {
   "group": "Across fields",
   "field": "",
-  "slug": "interactive-simulations",
-  "title": "Interactive simulations",
-  "why": "Circuits, orbits, folding proteins and qubits, live in the page.",
-  "more": "/explainers/#fmt=Simulation",
-  "total": 8,
-  "topics": [],
-  "n": 8,
-  "inline": [
-   "Quantum Flytrap",
-   "Robot Explorer",
-   "NASA's Eyes",
-   "KinematicsLab",
-   "Interactive Semiconductor Demos",
-   "nanoHUB",
-   "Quirk",
-   "RobotForge"
-  ],
-  "sections": []
- },
- {
-  "group": "Across fields",
-  "field": "",
   "slug": "top-graduate-scholarships",
   "title": "Top graduate scholarships",
   "why": "Ranked by the share of alumni who went on to found a frontier company, from the Frontier Programs index.",
@@ -5193,28 +5215,6 @@
    "Schwarzman Scholars",
    "Churchill Scholarship",
    "Mitchell Scholarship"
-  ],
-  "sections": []
- },
- {
-  "group": "Across fields",
-  "field": "",
-  "slug": "top-accelerators",
-  "title": "Top accelerators",
-  "why": "Founder programs ranked by the share of alumni who built a frontier company after them.",
-  "more": "/programs/#view=ranked",
-  "total": 8,
-  "topics": [],
-  "n": 8,
-  "inline": [
-   "Y Combinator",
-   "Thiel Fellowship",
-   "Flagship Pioneering Fellows / Origination",
-   "South Park Commons — Founder Fellowship",
-   "a16z Speedrun",
-   "Conviction Embed",
-   "Neo",
-   "HF0"
   ],
   "sections": []
  },

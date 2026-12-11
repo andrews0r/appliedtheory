@@ -256,7 +256,7 @@ def build_lists(items: list, tracks: list, ranked: list, hn_by_id: dict) -> list
     add(G, "top-ai-research-programs", "Top AI research programs", "Research fellowships, residencies and labs in AI with the strongest record, from the catalogue's ranking.",
         [entry(p, p["k"].lower() + (" · " + p["sl"] if p.get("sl") else "")) for p in ai_research[:8]], "/programs/#f=ai&fmt=Research")
     rob = sorted(withurl([p for p in progs if "robotics" in p["f"] and p["k"] in ("Research", "Degree", "Fellowship")]), key=prog_rank)
-    add(G, "top-robotics-labs", "Top robotics labs", "The labs, degrees and fellowships where robotics work gets done.",
+    add(G, "top-robotics-programs", "Top robotics programs", "The labs, degrees and fellowships where robotics work gets done.",
         [entry(p, p["k"].lower()) for p in rob[:8]], "/programs/#f=robotics")
     qc = sorted(withurl([c for c in courses if "quantum" in c["f"]]), key=cs_rank)
     add(G, "best-quantum-computing-courses", "Best quantum computing courses", "The courses that take you from qubits to algorithms, free ones first where they are as good.",
@@ -300,7 +300,14 @@ def build_lists(items: list, tracks: list, ranked: list, hn_by_id: dict) -> list
             es.append({"name": r["name"], "url": r.get("url", ""), "ext": True, "by": r.get("operator", ""), "note": ", ".join(r.get("examples", [])[:3]), "icon": icon,
                        "meta": f"#{r['rank']}", "type": "program", "fields": [], "lv": []})
         add(G, slug, title, why, es, "/programs/#view=ranked")
-    return lists
+    # the order of the across-field lists on the home
+    ORDER = ["top-accelerators", "interactive-simulations", "top-ai-research-programs", "top-robotics-programs", "best-quantum-computing-courses", "internships-at-frontier-labs",
+             "free-courses-mit-stanford-berkeley", "most-watched-lectures", "hacker-news-favourites", "founding-papers", "recent-papers", "essential-textbooks",
+             "top-graduate-scholarships", "top-research-fellowships", "top-early-career-programs"]
+    pos = {slug: i for i, slug in enumerate(ORDER)}
+    fielded = [l for l in lists if l["field"]]
+    across = sorted([l for l in lists if not l["field"]], key=lambda l: pos.get(l["slug"], 99))
+    return fielded + across
 
 
 # --------------------------------------------------------------------------------- html
