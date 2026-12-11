@@ -35,14 +35,14 @@ Every list is a CSV under `data/`. A script under `scripts/` turns it into a pag
 | `/research/`, `/people/`, `/explainers/` | `research.csv`, `people.csv`, `explainers.csv` | `build_library.py` |
 | `/learn/<field>/`, `/about/`, sitemap, `llms.txt` | `taxonomy.json`, `units.csv`, `curriculum.csv`, `tasks.csv` | `build_pages.py` |
 | `/search/` index and `/plan/` data | everything above, plus `enrich.csv` | `build_search.py` |
-| `/` home, `/f/<field>/`, `/f/<field>/<subfield>/`, `/l/<list>/` | the search index and the taxonomy | `build_home.py` |
+| `/f/<field>/`, `/f/<field>/<subfield>/`, `/l/<list>/`, `/v1/`, `data/home_picks.js` for the home | the search index and the taxonomy | `build_home.py` |
 | `/videos/` | YouTube Data API, Hacker News, `curated_library.csv`, `manual_adds.txt` | `fetch_hn.py`, then `fetch_videos.py` (needs `YOUTUBE_API_KEY` in `.env`) |
 
 Order: the section builders, then `build_pages.py`, `build_search.py`, `build_home.py`. `data/enrich.csv` holds a level, topic, teaching-quality score and video kind per entry from an offline pass with TypeSafe's Jev model (`scripts/enrich_jev.py`); it drives the Level and Topic filters, the Best-first video order and the home page's picks. Links are audited with `check_links.py`; hand-checked replacements go in `data/url_manual.csv`. The full pipeline is in [docs/architecture.md](docs/architecture.md).
 
 ## Pages
 
-- `/` the home: each field by its subfields, with the topics under each and the suggested content inline; `/f/ai/` one field, `/f/ai/deep-learning/` one subfield by topic, `/l/<list>/` the across-field lists.
+- `/` the home: a search box with results in place, then the fields, the first must-read of each plan and the across-field lists as rows that expand or open; `/f/ai/` one field, `/f/ai/deep-learning/` one subfield by topic, `/l/<list>/` the across-field lists, `/v1/` the fields-and-topics overview.
 - `/search/` every entry in one table with checkbox facets: type, field, topic, level, kind, mode, source.
 - `/plan/` the compiler: pick a field, level and hours, get the plan week by week; `/learn/<field>/` the same per field, with the introduction and FAQ.
 - `/videos/`, `/programs/`, `/research/`, `/people/`, `/explainers/` the catalogues, 30 at a time, each field's strongest entries first.

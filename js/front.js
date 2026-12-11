@@ -1,4 +1,4 @@
-/* /v1/: a page that starts as a search box. Below it, sections that expand in place or open as a page.
+/* The front page: a page that starts as a search box. Below it, sections that expand in place or open as a page.
    Suggestions come from data/home_picks.js (small); the full index (data/search.js) loads only when the visitor types. */
 (function () {
   'use strict';
@@ -76,14 +76,14 @@
     hits.sort(function (a, b) { return b.ms - a.ms || a.p - b.p; });
     var byT = {}; hits.forEach(function (h) { byT[h.t] = (byT[h.t] || 0) + 1; });
     var shown = TYPEF ? hits.filter(function (h) { return h.t === TYPEF; }) : hits;
-    var h = '<div class="v1-rbar"><span class="count">' + fmt(hits.length) + ' result' + (hits.length === 1 ? '' : 's') + ' for “' + esc(q) + '”</span><span class="types"><a class="' + (TYPEF ? '' : 'on') + '" href="#" data-t="">All</a>' + Object.keys(byT).map(function (t) { return '<a class="' + (TYPEF === t ? 'on' : '') + '" href="#" data-t="' + t + '">' + TYPE_P[t] + ' <span>' + fmt(byT[t]) + '</span></a>'; }).join('') + '</span><a class="all" href="/search/#q=' + encodeURIComponent(q) + (TYPEF ? '&t=' + TYPEF : '') + '">Open in search with filters →</a></div>';
-    if (!shown.length) h += '<p class="v1-empty">Nothing matches. Try another word.</p>';
+    var h = '<div class="front-rbar"><span class="count">' + fmt(hits.length) + ' result' + (hits.length === 1 ? '' : 's') + ' for “' + esc(q) + '”</span><span class="types"><a class="' + (TYPEF ? '' : 'on') + '" href="#" data-t="">All</a>' + Object.keys(byT).map(function (t) { return '<a class="' + (TYPEF === t ? 'on' : '') + '" href="#" data-t="' + t + '">' + TYPE_P[t] + ' <span>' + fmt(byT[t]) + '</span></a>'; }).join('') + '</span><a class="all" href="/search/#q=' + encodeURIComponent(q) + (TYPEF ? '&t=' + TYPEF : '') + '">Open in search with filters →</a></div>';
+    if (!shown.length) h += '<p class="front-empty">Nothing matches. Try another word.</p>';
     else {
-      h += '<div class="v1-rows">' + shown.slice(0, 20).map(function (it) {
+      h += '<div class="front-rows">' + shown.slice(0, 20).map(function (it) {
         var u = it.u || '';
         return '<div class="r"><span class="e">' + pic(it) + (u ? '<a href="' + esc(u) + '"' + (it.e ? ' target="_blank" rel="noopener"' : '') + '>' + esc(it.n) + '</a>' : esc(it.n)) + '</span><span class="tp">' + esc(D.types[it.t]) + (it.by ? ' · ' + esc(it.by) : '') + '</span><span class="d">' + esc(it.d || '') + '</span></div>';
       }).join('') + '</div>';
-      if (shown.length > 20) h += '<p class="v1-more"><a href="/search/#q=' + encodeURIComponent(q) + (TYPEF ? '&t=' + TYPEF : '') + '">See all ' + fmt(shown.length) + ' in search →</a></p>';
+      if (shown.length > 20) h += '<p class="front-more"><a href="/search/#q=' + encodeURIComponent(q) + (TYPEF ? '&t=' + TYPEF : '') + '">See all ' + fmt(shown.length) + ' in search →</a></p>';
     }
     $('#results').innerHTML = h; $('#results').hidden = false; $('#below').hidden = true;
     document.body.classList.add('searching');
@@ -94,7 +94,7 @@
     v = v.trim();
     history.replaceState(null, '', v ? '#q=' + encodeURIComponent(v) : location.pathname);
     if (v.length < 2) { clear(); return; }
-    $('#results').hidden = false; if (!D) $('#results').innerHTML = '<p class="v1-empty">Loading the catalogue…</p>';
+    $('#results').hidden = false; if (!D) $('#results').innerHTML = '<p class="front-empty">Loading the catalogue…</p>';
     load().then(function () { if ($('#q').value.trim() === v) show(v); });
   }
   $('#q').addEventListener('input', function (e) { clearTimeout(typing); var v = e.target.value; typing = setTimeout(function () { onq(v); }, 140); });

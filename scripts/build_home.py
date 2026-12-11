@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Build the home page: the catalogue as curated lists by field and subfield, with search one click away.
+"""Build the curated pages: fields, subfields by topic, the across-field lists, the overview at /v1/, and
+data/home_picks.js, which the front page (index.html, hand-written) reads for its suggestions.
 
 A home page of lists grouped by purpose (start here, watch, read, take, programs, people,
 explainers), each row showing the first few entries inline, each opening its own page.
@@ -285,7 +286,7 @@ HOME_LD = """<script type="application/ld+json">
 </script>"""
 
 
-def shell(title: str, body: str, crumb: bool, path: str = "/", description: str = "", extra_head: str = "") -> str:
+def shell(title: str, body: str, crumb: bool, path: str = "/", description: str = "", extra_head: str = "", noindex: bool = False) -> str:
     desc = description or "A free and open knowledge base of the fundamental concepts behind the frontier technologies: AI, robotics, quantum computing, space, biotech, neurotech, semiconductors, energy and nanotech."
     return f"""<!doctype html>
 <html lang="en" data-theme="light">
@@ -298,7 +299,7 @@ def shell(title: str, body: str, crumb: bool, path: str = "/", description: str 
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="https://frontierconcepts.org{path}">
-{SITE_META}
+{SITE_META if not noindex else '<meta name="robots" content="noindex,nofollow">'}
 <meta name="theme-color" content="#e9e9e7">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/og.png">
@@ -388,7 +389,7 @@ def groups_of(lists: list) -> list:
 
 
 def chips(active: str) -> str:
-    cs = [('/', 'All', active == '')] + [(f'/f/{f}/', cfg["label"], active == f) for f, cfg in FIELD_BY_SLUG.items()] + [('/#across-fields', 'Across fields', False)]
+    cs = [('/v1/', 'All', active == '')] + [(f'/f/{f}/', cfg["label"], active == f) for f, cfg in FIELD_BY_SLUG.items()] + [('/#across-fields', 'Across fields', False)]
     lv = '<nav class="home-chips lv" aria-label="Level"><span class="lab">Level</span>' + ''.join(f'<a class="chip small" href="#" data-lv="{l}">{t}</a>' for l, t in [("", "All"), ("beginner", "Beginner"), ("intermediate", "Intermediate"), ("advanced", "Advanced")]) + '</nav>'
     return '<nav class="home-chips" aria-label="Fields">' + ''.join(f'<a class="chip small{" active" if on else ""}" href="{h}">{esc(t)}</a>' for h, t, on in cs) + '</nav>' + lv
 
@@ -401,7 +402,7 @@ def home(lists: list, generated: str, total: int) -> str:
 </div>
 {chips('')}
 {table(lists, groups_of(lists), True)}"""
-    return shell("Frontier Concepts", body, False, "/", "", HOME_LD)
+    return shell("All fields and topics · Frontier Concepts", body, True, "/v1/", "", "", noindex=True)
 
 
 def field_page(f: str, lists: list, generated: str) -> str:
@@ -494,7 +495,8 @@ def main() -> None:
         BY_NAME.setdefault(slugify(it["n"]), it)
     lists = build_lists(items, tracks, progs.get("ranked", []), hn_by_id)
     generated = dt.date.today().isoformat()
-    (OUT / "index.html").write_text(home(lists, generated, len(items)))
+    (OUT / "v1").mkdir(exist_ok=True)
+    (OUT / "v1" / "index.html").write_text(home(lists, generated, len(items)))  # the lists overview, kept as an experiment
     for l in lists:
         d = OUT / page_path(l).strip("/")
         d.mkdir(parents=True, exist_ok=True)
@@ -527,7 +529,7 @@ def main() -> None:
     (DATA / "home_picks.js").write_text("window.FC_PICKS = " + json.dumps(picks, ensure_ascii=False, separators=(",", ":")) + ";\n")
     (DATA / "lists.json").write_text(json.dumps([{k: v for k, v in l.items() if k not in ("entries", "sections")} | {"n": l.get("total", len(l["entries"])), "inline": [e["name"] for e in l["entries"]],
                                                    "sections": [{"title": x["title"], "entries": [{"name": e["name"], "url": e["url"]} for e in x["entries"]]} for x in l.get("sections", [])]} for l in lists], ensure_ascii=False, indent=1))
-    print(f"home: {len(lists)} lists, {sum(len(l['entries']) for l in lists)} entries inline -> index.html, f/<field>/, f/<field>/<subfield>/, l/<slug>/, data/lists.json")
+    print(f"home: {len(lists)} lists, {sum(len(l['entries']) for l in lists)} entries inline -> v1/ (overview), f/<field>/, f/<field>/<subfield>/, l/<slug>/, data/home_picks.js, data/lists.json")
 
 
 if __name__ == "__main__":
