@@ -16,6 +16,7 @@ Run after scripts/fetch_videos.py (which calls this automatically when present).
 from __future__ import annotations
 
 import datetime as dt
+from fields import join_band
 import html
 import json
 import pathlib
@@ -106,6 +107,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, jsonld: 
 <body>
 <div class="page">
 {body}
+{join_band()}
 </div>
 <script src="/js/forms.js"></script>
 </body>

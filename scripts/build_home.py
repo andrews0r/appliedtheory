@@ -23,7 +23,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 DATA, OUT = ROOT / "data", ROOT
 sys.path.insert(0, str(ROOT / "scripts"))
 from build_search import apply_enrichment, collect  # noqa: E402
-from fields import FIELD_BY_SLUG, merge_videos  # noqa: E402
+from fields import FIELD_BY_SLUG, merge_videos, join_band  # noqa: E402
 import enrich  # noqa: E402
 
 INLINE = 6  # entries shown on the home row
@@ -374,6 +374,7 @@ def shell(title: str, body: str, crumb: bool, path: str = "/", description: str 
 <main class="home-main">
 {body}
 </main>
+{join_band()}
 <footer class="home-foot">
   <span><a href="/about/">About</a> · <a href="#" data-modal="contribute">Contribute</a> · <a href="#" data-modal="waitlist">Opportunities</a> · <a href="/search/">Search the whole catalogue</a> · <a href="https://github.com/andrews0r/frontierconcepts" target="_blank" rel="noopener">Open source</a></span>
   <span><a href="https://x.com/andrewsor_" target="_blank" rel="noopener">Created by @andrewsor_</a></span>

@@ -97,3 +97,11 @@ def nav_html(active: str = "") -> str:
         cls = ' class="active"' if label == active else ""
         out.append(f'<a{cls} href="{href}"{attrs}>{label}</a>')
     return '<nav class="home-nav" aria-label="Sections">' + "".join(out) + "</nav>"
+
+
+JOIN_BAND = '''<section class="join-band" aria-label="Community"><div class="jb"><div><h2>Explore with others.</h2><p>Students, professionals and researchers in the frontier fields. Free.</p></div><a class="btn" href="#" data-modal="join">Join the community</a></div></section>'''
+
+
+def join_band() -> str:
+    """The community call to action above the footer, the same on every page but the home."""
+    return JOIN_BAND

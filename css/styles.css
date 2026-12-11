@@ -660,3 +660,17 @@ body.fm-open.fm-lock { position: fixed; left: 0; right: 0; width: 100%; } /* iOS
   .page header .home-nav a { font-size: 13px; }
   .page header .home-nav a[href="/about/"], .page header .home-nav a[data-modal], .page header .hdr-contribute { display: none; }
 }
+
+/* the community call to action above the footer, on every page but the home (which has its own row) */
+.join-band { max-width: 1240px; margin: 48px auto 0; padding: 0 var(--gutter); }
+.join-band .jb { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 16px 32px; align-items: center; padding: 20px 0 22px; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--line); }
+.join-band h2 { margin: 0 0 6px; font-size: 20px; letter-spacing: -.3px; font-weight: 600; }
+.join-band p { margin: 0; font-size: 13.5px; line-height: 1.5; color: var(--ink-2); max-width: 62ch; }
+.join-band .btn { display: inline-flex; align-items: center; height: 40px; padding: 0 20px; border-radius: 999px; border: 1px solid var(--ink); color: var(--ink); font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
+.join-band .btn:hover { background: var(--ink); color: var(--bg); }
+.page .join-band { max-width: none; padding: 0; }
+body.searching .join-band { display: none; }
+@media (max-width: 700px) {
+  .join-band { margin-top: 36px; padding: 0 14px; }
+  .join-band .jb { grid-template-columns: 1fr; gap: 12px; }
+}
