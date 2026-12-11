@@ -24,11 +24,28 @@
   function ask() {
     $('#fields').innerHTML = P.fields.map(function (f) {
       var t = tracksFor(f.slug)[0], pr = t ? FC_PLAN.progress(t) : null;
-      return '<a href="#" role="listitem" class="' + (S.f === f.slug ? 'sel' : '') + '" data-f="' + f.slug + '">' + esc(f.label) + (pr && pr.done ? '<small>' + pr.done + '/' + pr.total + '</small>' : '') + '</a>';
+      return '<a href="#" class="chip' + (S.f === f.slug ? ' active' : '') + '" data-f="' + f.slug + '">' + esc(f.label) + (pr && pr.done ? '<small>' + pr.done + '/' + pr.total + '</small>' : '') + '</a>';
     }).join('');
-    $('#levels').innerHTML = LV.map(function (l) { return '<a href="#" class="' + (S.level === l ? 'on' : '') + '" data-level="' + l + '">' + l + '</a>'; }).join('');
+    $('#levels').innerHTML = LV.map(function (l) { return '<a href="#" class="chip' + (S.level === l ? ' active' : '') + '" data-level="' + l + '">' + l + '</a>'; }).join('');
     $('#hours-out').textContent = S.hours;
     document.body.classList.toggle('has-plan', !!S.f);
+  }
+  // the level quiz: four questions for the picked field; the answer sets level and style
+  var QA = [];
+  function quiz() {
+    var box = $('#quiz'), Qz = window.FC_QUIZ, qs = Qz && Qz.Q[S.f];
+    if (!qs) { box.hidden = true; return; }
+    var r = Qz.result(S.f, QA), f = FIELD[S.f];
+    box.innerHTML = '<div class="qh"><h2>Where are you in ' + esc(f.label) + '?</h2><a href="#" data-quiz-close>Close</a></div>' +
+      '<p class="note">Four questions. The answers pick a level and a style for the plan; change either afterwards.</p>' +
+      qs.map(function (q, i) {
+        return '<div class="q"><p><small>' + (i + 1) + ' / 4</small>' + esc(q.q) + '</p><div class="opts">' + q.a.map(function (a, j) {
+          return '<a href="#" class="chip small' + (QA[i] === j ? ' active' : '') + '" data-qa="' + i + ':' + j + '">' + esc(a[0]) + '</a>';
+        }).join('') + '</div></div>';
+      }).join('') +
+      '<div class="res">' + (r.done ? '<p>Your answers put you at <b>' + r.level + '</b>' + (r.style !== 'balanced' ? ', ' + (r.style === 'theory' ? 'theory first' : 'hands-on') : '') + '.</p>' : '<p class="hint">Answer all four to see a level.</p>') +
+      '<a href="#" class="go" data-quiz-go' + (r.done ? '' : ' aria-disabled="true"') + '>Use this plan</a></div>';
+    box.hidden = false;
   }
   // track, focus and style live inside the plan, as one row of adjustments
   function adjust(t) {
@@ -48,11 +65,19 @@
 
   document.addEventListener('click', function (e) {
     if (FC_PLAN.more(e)) return;
+    if (e.target.closest('[data-quiz]')) { e.preventDefault(); if (!S.f) { S.f = P.fields[0].slug; S.track = ''; S.focus = ''; plan(false); } QA = []; quiz(); $('#quiz').scrollIntoView({ behavior: 'smooth', block: 'start' }); return; }
+    if (e.target.closest('[data-quiz-close]')) { e.preventDefault(); $('#quiz').hidden = true; return; }
+    var qa = e.target.closest('[data-qa]');
+    if (qa) { e.preventDefault(); var ij = qa.getAttribute('data-qa').split(':'); QA[+ij[0]] = +ij[1]; quiz(); return; }
+    if (e.target.closest('[data-quiz-go]')) {
+      e.preventDefault(); var r = window.FC_QUIZ.result(S.f, QA); if (!r || !r.done) return;
+      S.level = r.level; S.style = r.style; S.focus = ''; $('#quiz').hidden = true; plan(true); return;
+    }
     var a = e.target.closest('[data-f],[data-track],[data-level],[data-style],[data-focus],[data-cp="level"]');
     if (a) {
       e.preventDefault();
       var first = !S.f;
-      if (a.hasAttribute('data-f')) { var f = a.getAttribute('data-f'); if (S.f !== f) { S.f = f; S.track = ''; S.focus = ''; } }
+      if (a.hasAttribute('data-f')) { var f = a.getAttribute('data-f'); if (S.f !== f) { S.f = f; S.track = ''; S.focus = ''; if (!$('#quiz').hidden) { QA = []; quiz(); } } }
       if (a.hasAttribute('data-track')) S.track = a.getAttribute('data-track');
       if (a.hasAttribute('data-level')) { S.level = a.getAttribute('data-level'); S.focus = ''; }
       if (a.getAttribute('data-cp') === 'level') { S.level = a.getAttribute('data-v'); S.focus = ''; }

@@ -27,15 +27,17 @@
   </nav>
   <div class="right"><a class="hdr-contribute" href="#" data-modal="contribute">Contribute</a></div>
 </header>
-<main class="plan-main plan-home">
-  <h1 class="ask-h">What do you want to learn?</h1>
-  <div class="ask-fields" id="fields" role="list"></div>
-  <p class="ask-line" id="ask-line">
-    <span>at</span><span class="picks" id="levels"></span>
-    <span>level,</span>
-    <span class="stepper"><button type="button" id="h-dn" aria-label="Fewer hours">−</button><b id="hours-out">6</b><button type="button" id="h-up" aria-label="More hours">+</button></span>
-    <span>hours a week.</span>
-  </p>
+<main class="home-main plan-main plan-home">
+  <header class="home-head">
+    <h1>Plan a curriculum</h1>
+    <p class="sub">Pick a field, your level and your hours a week. The plan lays out the lectures, papers and projects in order, week by week.</p>
+  </header>
+  <div class="plan-pick">
+    <div class="pk"><span class="lab">Field</span><nav class="chips" id="fields" aria-label="Field"></nav></div>
+    <div class="pk"><span class="lab">Level</span><span class="chips" id="levels"></span><a class="quiz-link" href="#" data-quiz>Not sure? Answer four questions →</a></div>
+    <div class="pk"><span class="lab">Hours a week</span><span class="stepper"><button type="button" id="h-dn" aria-label="Fewer hours">−</button><b id="hours-out">6</b><button type="button" id="h-up" aria-label="More hours">+</button></span></div>
+  </div>
+  <section class="quiz" id="quiz" hidden></section>
   <section class="plan" id="plan"></section>
 </main>
 <footer class="home-foot">
@@ -44,6 +46,7 @@
 </footer>
 <script src="/data/plan.js"></script>
 <script src="/js/plan.js"></script>
+<script src="/js/plan-quiz.js"></script>
 <script src="/js/forms.js"></script>
 <script src="/js/plan-page.js"></script>
 </body>
