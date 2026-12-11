@@ -19,19 +19,22 @@
   var inline = function (es, more, path) { return es.map(function (e) { return '<span class="e">' + icon(e.icon) + a(e) + '</span>'; }).join('') + (more > 0 ? '<a class="e more" href="' + esc(path) + '">+' + more + ' more</a>' : ''); };
   var rows = function (es) { return '<div class="rows">' + es.map(function (e, i) { return '<div class="r"><span class="i">' + String(i + 1).padStart(2, '0') + '</span><span class="e">' + icon(e.icon) + a(e) + '</span><span class="by">' + esc(e.by || '') + '</span><span class="m">' + esc(e.meta || '') + '</span></div>'; }).join('') + '</div>'; };
 
+  // up to five logos from the entries, for the collapsed row on phones
+  var strip = function (es) { var out = [], seen = {}; es.forEach(function (e) { var ic = e.icon || {}; if (out.length < 5 && ic.kind === 'logo' && ic.src && !seen[ic.src]) { seen[ic.src] = 1; out.push('<img src="' + esc(ic.src) + '" alt="" loading="lazy">'); } }); return out.length ? '<span class="lg">' + out.join('') + '</span>' : ''; };
   // ----------------------------------------------------------- tags
   $('#try').innerHTML = TRY.map(function (t) { return '<a class="tq" href="#q=' + encodeURIComponent(t) + '" data-q="' + esc(t) + '">' + esc(t) + '</a>'; }).join('');
   $('#cats').innerHTML = CATS.map(function (c) { return '<a class="tc" href="' + c[0] + '">' + esc(c[1]) + (c[2] ? ' <span>' + fmt(c[2]) + '</span>' : '') + '</a>'; }).join('');
 
   // ---------------------------------------------------- expandable sections
   $('#fields').innerHTML = P.fields.map(function (f) {
-    return '<details class="x"><summary><span class="t">' + esc(f.label) + '</span><span class="sub">' + f.subfields.map(function (s) { return esc(s.title); }).join(' · ') + '</span><span class="n">' + fmt(f.n) + '</span><span class="tog" aria-hidden="true"></span></summary>' +
+    var fes = []; f.subfields.forEach(function (s) { fes = fes.concat(s.entries); });
+    return '<details class="x"><summary><span class="t">' + esc(f.label) + strip(fes) + '</span><span class="sub">' + f.subfields.map(function (s) { return esc(s.title); }).join(' · ') + '</span><span class="n">' + fmt(f.n) + '</span><span class="tog" aria-hidden="true"></span></summary>' +
       '<div class="body">' + f.subfields.map(function (s) { return '<div class="srow"><div class="sl"><a href="' + esc(s.path) + '">' + esc(s.title) + '</a><div class="topics">' + esc(s.topics.join(' · ')) + '</div></div><div class="inc">' + inline(s.entries, s.n - s.entries.length, s.path) + '</div></div>'; }).join('') +
       '<p class="open"><a href="/f/' + f.slug + '/">Open ' + esc(f.label) + ' →</a> · <a href="/plan/#f=' + f.slug + '">Compile a plan →</a> · <a href="/search/#f=' + f.slug + '">Search within ' + esc(f.label) + ' →</a></p></div></details>';
   }).join('');
   if ($('#start')) $('#start').innerHTML = P.start.map(function (s) { return '<div class="r"><span class="f">' + esc(s.label) + '</span><span class="e">' + icon(s.icon) + a(s) + '</span><span class="by">' + esc(s.by) + (s.h ? ' · ' + s.h + ' h' : '') + '</span></div>'; }).join('');
   $('#across').innerHTML = P.across.map(function (l) {
-    return '<details class="x list"><summary><span class="t">' + esc(l.title) + '</span><span class="sub inc">' + inline(l.entries.slice(0, 5), 0) + '</span><span class="tog" aria-hidden="true"></span></summary>' +
+    return '<details class="x list"><summary><span class="t">' + esc(l.title) + strip(l.entries) + '</span><span class="sub inc">' + inline(l.entries.slice(0, 5), 0) + '</span><span class="tog" aria-hidden="true"></span></summary>' +
       '<div class="body"><p class="why">' + esc(l.why) + '</p>' + rows(l.entries) + '<p class="open"><a href="' + esc(l.path) + '">Open the list →</a></p></div></details>';
   }).join('');
 
