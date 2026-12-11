@@ -30,6 +30,14 @@ INLINE = 6  # entries shown on the home row
 esc = html.escape
 
 
+def dkey(name: str) -> str:
+    """One line per work: drop course codes, parentheticals and subtitles before comparing."""
+    n = re.sub(r"\(.*?\)", " ", name.lower())
+    n = re.sub(r"^\s*((cs|ee|me|ap|rob|aa|ece)\s?\d+[a-z]?|\d+\.\d+[a-z]?|\d+[a-z]?)\s*[:.-]?\s+", "", n)
+    n = n.split(":")[0].split(" | ")[0]
+    return re.sub(r"[^a-z0-9]+", " ", n).strip()
+
+
 def slugify(s: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
@@ -98,7 +106,16 @@ def build_lists(items: list, tracks: list, ranked: list, hn_by_id: dict) -> list
     best = lambda v: -(math.log10(v["s"] + 1) + 1.2 * q(v))  # noqa: E731
     lists = []
 
+    overrides = json.loads((DATA / "list_overrides.json").read_text()) if (DATA / "list_overrides.json").exists() else {}
+
     def add(group, slug, title, why, entries, more=None, field=""):
+        o = overrides.get(slug)  # data/list_overrides.json: hand edits to a list, remove by name and add entries
+        if o:
+            drop = {dkey(n) for n in o.get("remove", [])}
+            entries = [e for e in entries if dkey(e["name"]) not in drop]
+            for x in o.get("add", []):
+                entries.append({"name": x["name"], "url": x["url"], "ext": True, "by": x.get("by", ""), "note": x.get("note", ""), "meta": x.get("meta", ""),
+                                "icon": {"kind": "logo", "src": x["logo"]} if x.get("logo") else {"kind": "mono", "text": x["name"][:2].upper()}, "type": "program", "fields": [], "lv": []})
         if entries:
             lists.append({"group": group, "field": field, "slug": slug, "title": title, "why": why, "entries": entries, "more": more, "sections": [], "total": len(entries), "topics": []})
 

@@ -1,0 +1,31 @@
+{
+  "top-accelerators": {
+    "remove": [
+      "StartX",
+      "Entrepreneur First",
+      "Sequoia Arc"
+    ],
+    "add": [
+      {
+        "name": "Conviction Embed",
+        "url": "https://embed.conviction.com/",
+        "by": "Conviction",
+        "note": "Conviction's programme for early AI founders.",
+        "logo": "/logos/fav-embed.conviction.com.png"
+      },
+      {
+        "name": "Neo",
+        "url": "https://neo.com/",
+        "by": "Neo",
+        "note": "Ali Partovi's accelerator and scholars programme for founders and students.",
+        "logo": "/logos/fav-neo.com.png"
+      },
+      {
+        "name": "HF0",
+        "url": "https://www.hf0.com/",
+        "by": "HF0",
+        "note": "A founder residency in San Francisco."
+      }
+    ]
+  }
+}
