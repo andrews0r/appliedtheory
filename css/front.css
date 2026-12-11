@@ -129,6 +129,7 @@ body.searching .front-join { display: none; }
 .chal .start .try { display: inline-flex; align-items: center; height: 28px; padding: 0 12px; border: 1px solid var(--ink); border-radius: 999px; font-family: var(--mono); font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink); white-space: nowrap; }
 .chal .start .try:hover { background: var(--ink); color: var(--bg); }
 @media (max-width: 800px) {
-  .chal .start .r { grid-template-columns: 70px minmax(0, 1fr) auto; }
-  .chal .start .by { grid-column: 2 / 4; }
+  .chal .start .r { grid-template-columns: 70px minmax(0, 1fr) auto; align-items: start; }
+  .chal .start .try { grid-column: 3; grid-row: 1; margin-top: 2px; }
+  .chal .start .by { grid-column: 2 / 4; grid-row: 2; }
 }
