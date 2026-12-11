@@ -50,8 +50,8 @@ body.searching .front-tags .trow:first-child { display: none; }
 
 /* sections below: groups of expandable rows */
 .front-below .grp { margin-top: 40px; }
-.front-below .gh { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding-bottom: 8px; border-bottom: 1px solid var(--ink); font-family: var(--mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
-.front-below .gh span:last-child { color: var(--ink-3); text-transform: none; letter-spacing: .02em; text-align: right; }
+.front-below .gh, .front-join .gh { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding-bottom: 8px; border-bottom: 1px solid var(--ink); font-family: var(--mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+.front-below .gh span:last-child, .front-join .gh span:last-child { color: var(--ink-3); text-transform: none; letter-spacing: .02em; text-align: right; }
 details.x { border-bottom: 1px solid var(--line); }
 details.x summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 200px minmax(0, 1fr) 44px 20px; gap: 0 16px; align-items: center; padding: 12px 0; }
 details.x summary::-webkit-details-marker { display: none; }
