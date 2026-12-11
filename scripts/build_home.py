@@ -76,7 +76,8 @@ def levels_of(lv: str) -> list:
 def entry(it: dict, meta: str = "") -> dict:
     u = it.get("u") or (f"/videos/#/w/{it['v']}" if it["t"] == "video" else "")
     return {"name": it["n"], "url": u, "ext": bool(it.get("e")), "by": it.get("by", ""), "note": it.get("d", ""), "icon": icon_of(it), "meta": meta,
-            "type": it["t"], "fields": it["f"], "lv": levels_of(it.get("lv", ""))}
+            "type": it["t"], "fields": it["f"], "lv": levels_of(it.get("lv", "")),
+            "kind": it.get("k", ""), "kk": it.get("kk", ""), "mode": it.get("m", ""), "year": str(it.get("y", "") or ""), "cost": it.get("sl", "") if it["t"] in ("course", "program") else "", "len": it.get("l", 0)}
 
 
 BY_NAME: dict = {}  # normalised catalogue name -> item, so a curriculum step can borrow its logo
@@ -115,7 +116,8 @@ def build_lists(items: list, tracks: list, ranked: list, hn_by_id: dict) -> list
             entries = [e for e in entries if dkey(e["name"]) not in drop]
             for x in o.get("add", []):
                 entries.append({"name": x["name"], "url": x["url"], "ext": True, "by": x.get("by", ""), "note": x.get("note", ""), "meta": x.get("meta", ""),
-                                "icon": {"kind": "logo", "src": x["logo"]} if x.get("logo") else {"kind": "mono", "text": x["name"][:2].upper()}, "type": "program", "fields": [], "lv": []})
+                                "icon": {"kind": "logo", "src": x["logo"]} if x.get("logo") else {"kind": "mono", "text": x["name"][:2].upper()}, "type": "program", "fields": [], "lv": [],
+                                "kind": x.get("kind", "Accelerator"), "mode": x.get("mode", ""), "cost": x.get("cost", ""), "year": "", "len": 0})
         if entries:
             lists.append({"group": group, "field": field, "slug": slug, "title": title, "why": why, "entries": entries, "more": more, "sections": [], "total": len(entries), "topics": []})
 
@@ -298,7 +300,7 @@ def build_lists(items: list, tracks: list, ranked: list, hn_by_id: dict) -> list
             p_ = prog_by_name.get(r["name"].strip().lower())
             icon = {"kind": "logo", "src": r["logo"]} if r.get("logo") else icon_of(p_) if p_ else {"kind": "mono", "text": r["name"][:2].upper()}
             es.append({"name": r["name"], "url": r.get("url", ""), "ext": True, "by": r.get("operator", ""), "note": ", ".join(r.get("examples", [])[:3]), "icon": icon,
-                       "meta": "", "type": "program", "fields": [], "lv": []})
+                       "meta": "", "type": "program", "fields": [], "lv": [], "kind": (p_ or {}).get("k", "") or r.get("type", ""), "mode": (p_ or {}).get("m", ""), "cost": (p_ or {}).get("sl", ""), "year": "", "len": 0})
         add(G, slug, title, why, es, "/programs/#view=ranked")
     # the order of the across-field lists on the home
     ORDER = ["top-accelerators", "interactive-simulations", "top-ai-research-programs", "top-robotics-programs", "best-quantum-computing-courses", "internships-at-frontier-labs",
@@ -502,28 +504,54 @@ def list_page(l: dict) -> str:
 </table>
 {more}"""
         return shell(f"{l['title']} · {FIELD_BY_SLUG[l['field']]['name']} · Frontier Concepts", body, True, page_path(l), f"{l['title']} in {FIELD_BY_SLUG[l['field']]['name'].lower()}: {l['why']}")
-    rows = []
-    for i, e in enumerate(l["entries"], 1):
-        rows.append(f"""<tr data-lv="{" ".join(e.get("lv") or [])}">
-  <td class="i">{i:02d}</td>
-  <td class="who"><span class="e">{icon_html(e["icon"])}{link(e)}</span>{('<span class="by">' + esc(e["by"]) + '</span>') if e["by"] else ''}</td>
-  <td class="note">{esc(e["note"])}</td>
-  <td class="m">{esc(e["meta"])}</td>
-</tr>""")
-    more = f'<p class="more-link"><a href="{esc(l["more"])}">Everything behind this list →</a></p>' if l.get("more") else ""
     body = f"""
 <div class="home-head">
   <p class="crumb"><a href="/">‹ Home</a> · <a href="{('/f/' + l['field'] + '/') if l['field'] else '/#across-fields'}">{esc(l["group"])}</a></p>
-  <h1>{esc(l["title"])}{(' <span class="muted">· ' + esc(FIELD_BY_SLUG[l["field"]]["name"]) + '</span>') if l["field"] else ''}</h1>
+  <h1>{esc(l["title"])}</h1>
   <p class="sub">{esc(l["why"])}</p>
   <p class="meta">{len(l["entries"])} entries · in order</p>
 </div>
-<table class="entries">
-  <thead><tr><th></th><th>Entry</th><th>About</th><th class="m">Detail</th></tr></thead>
-  <tbody>{''.join(rows)}</tbody>
-</table>
-{more}"""
+{catalogue_table(l["entries"])}
+{('<p class="more-link"><a href="' + esc(l["more"]) + '">Everything behind this list →</a></p>') if l.get("more") else ''}"""
     return shell(f"{l['title']} · Frontier Concepts", body, True, page_path(l), l["why"])
+
+
+def catalogue_table(entries: list) -> str:
+    """The catalogue pages' table (styles.css .table), with the columns of whichever catalogue the entries come from."""
+    kinds = {}
+    for e in entries:
+        kinds[e["type"]] = kinds.get(e["type"], 0) + 1
+    t = max(kinds, key=kinds.get) if kinds else "program"
+    def cell_logo(e):
+        ic = e["icon"]
+        if ic["kind"] == "mono":
+            return f'<span class="logo sm"><span class="mono">{esc(ic["text"])}</span></span>'
+        return f'<span class="logo sm{" round" if ic["kind"] == "face" else ""}"><span class="mono">{esc((e["name"][:2]).upper())}</span><img loading="lazy" src="{esc(ic["src"])}" alt="" onload="this.classList.add(\'ok\')"></span>'
+    def name_cell(e):
+        a = f'<a href="{esc(e["url"])}"{" target=_blank rel=noopener" if e["ext"] else ""}>{esc(e["name"])}</a>' if e["url"] else esc(e["name"])
+        return f'<td class="name">{cell_logo(e)}{a}</td>'
+    def dur(sec):
+        if not sec:
+            return ""
+        m = round(sec / 60)
+        return f"{m // 60}h {m % 60}m" if m >= 60 else f"{m} min"
+    if t in ("program", "course"):
+        head = "<th>Name</th><th>Provider</th><th>Format</th><th>Mode</th><th>About</th>"
+        rows = [name_cell(e) + f'<td class="mono-cell">{esc(e["by"])}</td><td>{("<span class=tag>" + esc(e.get("kind", "")) + "</span>") if e.get("kind") else ""}{("<span class=kind>" + esc(e["kk"]) + "</span>") if e.get("kk") and e["kk"] != e.get("kind") else ""}</td><td class="mono-cell mode">{esc(e.get("mode", ""))}</td><td class="note wide">{esc(e["note"])}</td>' for e in entries]
+    elif t == "research":
+        head = "<th>Title</th><th>Authors</th><th>Year</th><th>About</th>"
+        rows = [name_cell(e) + f'<td class="mono-cell">{esc(e["by"])}</td><td class="mono-cell num">{esc(e.get("year", ""))}</td><td class="note wide">{esc(e["note"])}</td>' for e in entries]
+    elif t == "video":
+        head = "<th>Title</th><th>Channel</th><th>Length</th><th>About</th>"
+        rows = [name_cell(e) + f'<td class="mono-cell">{esc(e["by"])}</td><td class="mono-cell">{esc(dur(e.get("len", 0)))}{(" · " + esc(e["year"])) if e.get("year") else ""}</td><td class="note wide">{esc(e["note"])}</td>' for e in entries]
+    elif t == "person":
+        head = "<th>Person</th><th>Role</th><th>About</th>"
+        rows = [name_cell(e) + f'<td class="note">{esc(e["by"])}</td><td class="note wide">{esc(e["note"])}</td>' for e in entries]
+    else:
+        head = "<th>Name</th><th>By</th><th>Kind</th><th>About</th>"
+        rows = [name_cell(e) + f'<td class="mono-cell">{esc(e["by"])}</td><td>{("<span class=tag>" + esc(e.get("kind", "")) + "</span>") if e.get("kind") else ""}</td><td class="note wide">{esc(e["note"])}</td>' for e in entries]
+    body = "".join(f'<tr data-lv="{" ".join(e.get("lv") or [])}">{r}</tr>' for e, r in zip(entries, rows))
+    return f'<div class="table-wrap"><table class="table"><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>'
 
 
 def main() -> None:
