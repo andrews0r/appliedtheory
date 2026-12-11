@@ -52,7 +52,7 @@ body.searching .front-tags .trow:first-child { display: none; }
 .front-below .grp { margin-top: 40px; }
 .front-below .gh, .front-join .gh { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding-bottom: 8px; border-bottom: 1px solid var(--ink); font-family: var(--mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
 .front-below .gh span:last-child, .front-join .gh span:last-child { color: var(--ink-3); text-transform: none; letter-spacing: .02em; text-align: right; }
-details.x { border-bottom: 1px solid var(--line); }
+details.x { border: 0; border-bottom: 1px solid var(--line); border-radius: 0; padding: 0; margin: 0; background: none; } /* flat rows, not the site's default card */
 details.x summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 200px minmax(0, 1fr) 44px 20px; gap: 0 16px; align-items: center; padding: 12px 0; }
 details.x summary::-webkit-details-marker { display: none; }
 details.x summary:hover .t { color: var(--cardinal); }
@@ -103,7 +103,7 @@ details.x .open a { color: var(--cardinal); }
   .front-rows .e a { white-space: normal; }
   .front-rbar .all { margin-left: 0; }
   details.x summary { grid-template-columns: minmax(0, 1fr) 36px 18px; }
-  details.x summary .sub { display: none; }
+  details.x summary .sub, details.x summary .sub.inc { display: none; }
   .srow { grid-template-columns: 1fr; gap: 6px; }
   .rows .r { grid-template-columns: 24px minmax(0, 1fr); }
   .rows .by, .rows .m { grid-column: 2; text-align: left; }

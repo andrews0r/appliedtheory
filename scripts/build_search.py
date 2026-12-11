@@ -96,8 +96,8 @@ def collect() -> dict:
     ranked_by_name = {(r["name"].strip().lower()): r for r in progs.get("ranked", [])}
     for it in items:
         r = ranked_by_name.get(it["n"].strip().lower()) if it["t"] == "program" else None
-        if r and r.get("hit_rate") is not None:
-            it["sl"] = f"{r['hit_rate']}% founders"
+        if r:
+            it["sl"] = f"ranked #{r['rank']}"
             it["rk"] = r.get("category", "")
 
     for r in lib.get("research", []):

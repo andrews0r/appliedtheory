@@ -255,7 +255,7 @@ def build_lists(items: list, tracks: list, ranked: list, hn_by_id: dict) -> list
             p = prog_by_name.get(r["name"].strip().lower())
             icon = {"kind": "logo", "src": r["logo"]} if r.get("logo") else icon_of(p) if p else {"kind": "mono", "text": r["name"][:2].upper()}
             es.append({"name": r["name"], "url": r.get("url", ""), "ext": True, "by": r.get("operator", ""), "note": ", ".join(r.get("examples", [])[:3]), "icon": icon,
-                       "meta": f"#{r['rank']}" + (f" · {r['hit_rate']}% founders" if r.get("hit_rate") is not None else ""), "type": "program", "fields": [], "lv": []})
+                       "meta": f"#{r['rank']}", "type": "program", "fields": [], "lv": []})
         add(G, slug, title, why, es, "/programs/#view=ranked")
     sims = sorted([x for x in exp if x["k"] == "Simulation"], key=lambda x: x["r"] or 99)
     add(G, "simulations", "Simulations", "Browser simulators of the real systems: circuits, orbits, folding proteins, qubits.", [entry(x, F[x["f"][0]]["label"] if x["f"] and x["f"][0] in F else "") for x in sims[:8]], "/explainers/#fmt=Simulation")
