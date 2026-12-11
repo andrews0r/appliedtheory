@@ -445,7 +445,7 @@ PAGE = """<!doctype html>
 <header class="topbar" id="topbar">
   <div class="topbar-left">
     <a class="brand" href="/" aria-label="Frontier Concepts home">
-      <span class="brand-text">frontier <span class="brand-tv">concepts.</span></span>
+      <span class="brand-text">frontier<span class="brand-tv">concepts.</span></span>
     </a>
   </div>
   <form class="search" id="search-form" role="search">
@@ -548,6 +548,8 @@ def main():
         enrich.apply(it, "course" if it.get("section") == "courses" else "program", it["name"], it.get("provider") or "")
         if it.get("section") != "courses":
             it.pop("q", None)  # a programme is not graded on teaching
+        elif it.get("q") is not None and it.get("score", 0) > -100:
+            it["score"] = round(float(it["score"]) + 1.0 * float(it["q"]), 1)  # a course that teaches well edges one that merely exists; fellowships and degrees keep the lead
     # Majority mode per format among entries whose own page or notes settled it; then re-tag the rest as a guess.
     votes: dict[str, Counter] = {}
     for i in items:

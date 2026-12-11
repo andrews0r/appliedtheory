@@ -33,7 +33,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 DATA, CACHE = ROOT / "data", ROOT / "cache"
 sys.path.insert(0, str(ROOT / "scripts"))
-from build_v5 import collect  # noqa: E402
+from build_search import collect  # noqa: E402
 
 API = "https://api.typesafe.ai/v1/systemone"
 MODEL = "jev-1.14.0"

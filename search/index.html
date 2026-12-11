@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search · Frontier Concepts</title>
+<meta name="description" content="Search every lecture, course, program, paper, explainer and person in Frontier Concepts, across AI, robotics, quantum, space, bio, hardware and nanotech.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://frontierconcepts.org/search/">
+<meta name="theme-color" content="#e9e9e7">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/styles.css">
+<link rel="stylesheet" href="/css/home.css">
+<link rel="stylesheet" href="/css/search.css">
+<script>try { var t = localStorage.getItem('fa-theme'); t = t && t.replace(/"/g, ''); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}</script>
+</head>
+<body class="home search-page">
+<a class="skip" href="#results">Skip to results</a>
+<header class="home-top">
+  <a class="brand" href="/">frontier<em>concepts.</em></a>
+  <nav class="home-nav" aria-label="Sections">
+    <a href="/">Home</a>
+    <a href="/videos/">Videos</a>
+    <a href="/programs/">Programs</a>
+    <a class="active" href="/search/">Search</a>
+    <a href="/about/">About</a>
+  </nav>
+  <div class="right"><a class="hdr-contribute" href="#" data-modal="contribute">Contribute</a></div>
+</header>
+<div class="s-wrap">
+  <aside class="s-side" id="side" aria-label="Filters"></aside>
+  <main class="s-main">
+    <header class="page-head">
+      <h1 id="h1">Search</h1>
+      <p class="blurb" id="blurb"></p>
+    </header>
+    <form class="search s-search" id="qf" role="search">
+      <input id="q" type="search" placeholder="Search entries, people, providers: try transformer, error correction, fellowship" autocomplete="off" spellcheck="false" aria-label="Search">
+      <button class="search-btn" type="submit" aria-label="Search"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M15.5 14h-.8l-.3-.3A6.5 6.5 0 1 0 14 15.5l.3.3v.8l5 5 1.5-1.5-5-5zm-6 0a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9z" fill="currentColor"/></svg></button>
+    </form>
+    <div class="filter-row s-bar">
+      <button class="fbtn" id="fbtn" type="button">Filters</button>
+      <span class="filter-meta" id="count"></span>
+      <span class="active-f" id="active"></span>
+      <span class="s-sort" id="sort"></span>
+    </div>
+    <div id="results"></div>
+  </main>
+</div>
+<footer class="home-foot">
+  <span><a href="/about/">About</a> · <a href="#" data-modal="contribute">Contribute</a> · <a href="/">Home</a> · <a href="https://github.com/andrews0r/frontierconcepts" target="_blank" rel="noopener">Open source</a></span>
+  <span><a href="https://x.com/andrewsor_" target="_blank" rel="noopener">Created by @andrewsor_</a></span>
+</footer>
+<script src="/data/search.js"></script>
+<script src="/js/search.js"></script>
+<script src="/js/forms.js"></script>
+</body>
+</html>

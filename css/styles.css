@@ -9,7 +9,7 @@
   --radius: 6px;
   --radius-sm: 4px;
   --topbar-h: 56px;
-  --gutter: 24px;
+  --gutter: 28px; /* the same side padding as the home page */
   --shadow: 0 4px 24px rgba(0,0,0,.18);
 }
 
@@ -67,13 +67,14 @@ img { display: block; max-width: 100%; }
   position: sticky; top: 0; z-index: 20;
   height: var(--topbar-h);
   display: grid; grid-template-columns: 1fr minmax(0, 640px) 1fr; align-items: center;
-  padding: 0 16px; gap: 16px;
+  padding: 0 var(--gutter); gap: 16px;
   background: var(--bg);
 }
 .topbar-left { display: flex; align-items: center; gap: 12px; }
 .topbar-right { display: flex; align-items: center; gap: 6px; justify-content: flex-end; }
 .brand-mark { display: inline-flex; border-radius: 7px; }
 .brand { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 18px; letter-spacing: -.2px; white-space: nowrap; }
+.brand em, .brand .brand-tv { margin-left: .09em; } /* the two words of the wordmark almost touch */
 .brand-tv { font-weight: 700; color: var(--cardinal); }
 .icon-btn {
   width: 40px; height: 40px; border-radius: 50%;
@@ -113,10 +114,11 @@ img { display: block; max-width: 100%; }
 
 /* ----------------------------------------------------------------- layout */
 .layout { display: block; min-height: 60vh; }
-.main { max-width: 1480px; margin: 0 auto; padding: 8px var(--gutter) 48px; }
+.main { max-width: 1240px; margin: 0 auto; padding: 8px var(--gutter) 48px; }
 
 /* ------------------------------------------------------------------ chips */
-.tabs { position: sticky; top: var(--topbar-h); z-index: 10; background: var(--bg); border-bottom: 1px solid var(--line); padding: 4px 16px 6px; }
+.tabs { position: sticky; top: var(--topbar-h); z-index: 10; background: var(--bg); border-bottom: 1px solid var(--line); padding: 4px var(--gutter) 6px; }
+.tabs .tabs-row { max-width: 1184px; margin: 0 auto; } /* 1240 minus the gutters, so the tabs line up with the content */
 .tabs-row { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; padding: 2px 0; }
 .tabs-row::-webkit-scrollbar { display: none; }
 .tabs-row.secondary .chip { height: 28px; font-size: 11px; color: var(--ink-2); }
@@ -302,7 +304,7 @@ body.tv-on .topbar, body.tv-on .layout { display: none; }
 }
 @media (max-width: 600px) {
   /* Phones: the bar is search plus buttons; anything wider than the screen makes the browser zoom the whole page out. */
-  .topbar { grid-template-columns: minmax(0, 1fr) auto; gap: 8px; padding: 0 12px; }
+  .topbar { grid-template-columns: minmax(0, 1fr) auto; gap: 8px; padding: 0 14px; }
   .topbar-left { display: none; }
   .search { min-width: 0; }
   .search input { width: 0; padding: 0 12px; }
@@ -310,7 +312,7 @@ body.tv-on .topbar, body.tv-on .layout { display: none; }
   .topbar-right .hdr-contribute { height: 30px; padding: 0 10px; font-size: 10px; margin-right: 2px; }
   .topbar-right { gap: 2px; }
   .topbar-right .pill-btn, .topbar-right a.icon-btn[href="#/about"] { display: none; } /* TV mode and About (videos page): lean-back features, both still in the footer */
-  .main { padding: 0 12px 32px; }
+  .main { padding: 0 14px 32px; }
   .section-head { flex-wrap: wrap; gap: 6px 12px; }
   .section-head .sort { margin-left: 0; width: 100%; flex-wrap: wrap; }
   .grid { grid-template-columns: 1fr; gap: 24px; }
@@ -324,7 +326,7 @@ body.tv-on .topbar, body.tv-on .layout { display: none; }
 .chip.more-toggle { border-color: var(--line); color: var(--ink-2); }
 
 /* ------------------------------------------------------------------ footer */
-.footer { max-width: 1480px; margin: 0 auto; padding: 24px var(--gutter) 40px; display: flex; gap: 18px; flex-wrap: wrap; font-family: var(--mono); font-size: 11px; letter-spacing: .03em; text-transform: uppercase; color: var(--ink-3); border-top: 1px solid var(--line); }
+.footer { max-width: 1240px; margin: 0 auto; padding: 24px var(--gutter) 40px; display: flex; gap: 18px; flex-wrap: wrap; font-family: var(--mono); font-size: 11px; letter-spacing: .03em; text-transform: uppercase; color: var(--ink-3); border-top: 1px solid var(--line); }
 .footer a { color: var(--ink-2); }
 .footer a:hover { color: var(--ink); }
 body.tv-on .footer, body.tv-on .tabs { display: none; }

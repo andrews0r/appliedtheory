@@ -29,7 +29,7 @@ Every list is a CSV under `data/`, and a build script turns it into pages. Edit 
 | Change a curriculum | `data/units.csv`, `data/curriculum.csv`, `data/tasks.csv` | `python3 scripts/build_pages.py` |
 | Change the taxonomy | `data/taxonomy.json` | all three builders |
 
-Run `python3 scripts/build_pages.py` last; it rebuilds the field pages, the home counts, the sitemap and `llms.txt`. `python3 scripts/serve.py` serves the site at http://localhost:8765.
+Then `python3 scripts/build_pages.py`, `python3 scripts/build_search.py` and `python3 scripts/build_home.py`; they rebuild the field pages, the sitemap, `llms.txt`, the search index and the home page. `python3 scripts/serve.py` serves the site at http://localhost:8765.
 
 ## Links
 

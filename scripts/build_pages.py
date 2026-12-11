@@ -115,7 +115,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, jsonld: 
 
 def brand() -> str:
     return (f'<header><a href="/" class="brand" aria-label="{NAME} home">'
-            f'<span class="brand-text">frontier <span class="brand-tv">concepts.</span></span></a><a class="hdr-contribute" href="#" data-modal="contribute">Contribute</a></header>')
+            f'<span class="brand-text">frontier<span class="brand-tv">concepts.</span></span></a><a class="hdr-contribute" href="#" data-modal="contribute">Contribute</a></header>')
 
 
 def playlist_page(d: dict, videos: list[dict], all_dirs: list[dict]) -> str:
@@ -183,7 +183,9 @@ def main():
     dirs = data["directions"]
     videos = data["videos"]
     today = dt.date.today().isoformat()
-    urls = [(BASE + "/", "weekly", "1.0"), (BASE + "/videos/", "daily", "0.9"), (BASE + "/programs/", "weekly", "0.9"), (BASE + "/research/", "weekly", "0.9"), (BASE + "/people/", "weekly", "0.9"), (BASE + "/explainers/", "weekly", "0.9")]
+    urls = [(BASE + "/", "weekly", "1.0"), (BASE + "/search/", "weekly", "0.8"), (BASE + "/videos/", "daily", "0.9"), (BASE + "/programs/", "weekly", "0.9"), (BASE + "/research/", "weekly", "0.9"), (BASE + "/people/", "weekly", "0.9"), (BASE + "/explainers/", "weekly", "0.9")]
+    if (DATA / "home_pages.json").exists():  # field and subfield pages from build_home.py
+        urls += [(BASE + p, "weekly", "0.8" if p.count("/") == 3 else "0.7") for p in json.loads((DATA / "home_pages.json").read_text())]
 
     for d in dirs:
         vids = sorted([v for v in videos if d["slug"] in v["directions"]], key=lambda v: -v["views"])

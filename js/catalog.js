@@ -32,7 +32,7 @@
   function state() {
     const p = new URLSearchParams(location.hash.replace(/^#/, ''));
     const s = {}; for (const k of KEYS) s[k] = p.get(k) || '';
-    s.f = MERGE[s.f] || s.f || 'all'; s.n = +(p.get('n') || 100); s.q = s.q.trim();
+    s.f = MERGE[s.f] || s.f || 'all'; s.n = +(p.get('n') || 30); s.q = s.q.trim();
     return s;
   }
   function link(patch) {
@@ -97,6 +97,7 @@
       mode: (a, b) => (a.mode || 'zz').localeCompare(b.mode || 'zz') || a.rank - b.rank,
     }[s.sort] || ((a, b) => (b.score || 0) - (a.score || 0) || a.rank - b.rank || b.sources - a.sources);
     items.sort(cmp);
+    if (!s.sort && !s.q && s.f === 'all') items = interleave(items, (i) => i.field);
     if (s.dir === 'desc') items.reverse();
 
     const base = ITEMS.filter((i) => s.f === 'all' || (i.fields || [i.field]).includes(s.f));
@@ -125,7 +126,7 @@
         <thead><tr>${th('Name', 'name', s, 'name')}${th('Provider', 'provider', s)}${th('Format', 'format', s)}${th('Mode', 'mode', s)}<th>About</th></tr></thead>
         <tbody>${rows || '<tr><td colspan="5" class="empty-row">Nothing matches. Clear a filter or try another word.</td></tr>'}</tbody>
       </table></div>
-      ${items.length > s.n ? `<div class="more"><a class="pill-btn" href="${link({ n: s.n + 100 })}">Show more</a></div>` : ''}`;
+      ${items.length > s.n ? `<div class="more"><a class="pill-btn" href="${link({ n: s.n + 30 })}">Show more</a></div>` : ''}`;
   }
 
   // ----------------------------------------------------- people + research
@@ -147,6 +148,7 @@
       hn: (a, b) => (b.hn_points || 0) - (a.hn_points || 0) || byRank(a, b),
     }[s.sort] || byRank;
     items.sort(cmp);
+    if (!s.sort && !s.q && s.f === 'all') items = interleave(items, (i) => i.field);
     if (s.dir === 'desc') items.reverse();
     const base = ITEMS.filter((i) => s.f === 'all' || i.fields.includes(s.f));
     const filtered = !!(s.fmt || s.src || s.q || s.f !== 'all');
@@ -192,9 +194,19 @@
         <thead><tr>${head}</tr></thead>
         <tbody>${rows || `<tr><td colspan="${cols}" class="empty-row">Nothing matches. Clear a filter or try another word.</td></tr>`}</tbody>
       </table></div>
-      ${items.length > s.n ? `<div class="more"><a class="pill-btn" href="${link({ n: s.n + 100 })}">Show more</a></div>` : ''}`;
+      ${items.length > s.n ? `<div class="more"><a class="pill-btn" href="${link({ n: s.n + 30 })}">Show more</a></div>` : ''}`;
   }
   const fieldOrder = (slug) => { const i = FIELDS.findIndex((f) => f.slug === slug); return i < 0 ? 99 : i; };
+  // The All view: take the fields in turn, each in its own order, so the first page is each field's strongest
+  // entries rather than one field's long tail. Items keep their relative order within a field.
+  function interleave(items, fieldOf) {
+    const buckets = new Map();
+    for (const i of items) { const f = fieldOf(i); if (!buckets.has(f)) buckets.set(f, []); buckets.get(f).push(i); }
+    const order = [...buckets.keys()].sort((a, b) => fieldOrder(a) - fieldOrder(b));
+    const out = []; let left = items.length;
+    for (let k = 0; left > 0; k++) for (const f of order) { const b = buckets.get(f); if (k < b.length) { out.push(b[k]); left--; } }
+    return out;
+  }
 
   // ------------------------------------------------------------ ranked table
   function rankedTable(s) {

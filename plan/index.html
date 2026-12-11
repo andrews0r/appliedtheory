@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plan · Frontier Concepts</title>
+<meta name="robots" content="index,follow">
+<meta name="description" content="Compile a learning plan for a frontier field: pick AI, robotics, quantum, space, bio, hardware or nanotech, your level and your hours a week, and get the lectures, papers and projects week by week.">
+<link rel="canonical" href="https://frontierconcepts.org/plan/">
+<meta name="theme-color" content="#e9e9e7">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/styles.css">
+<link rel="stylesheet" href="/css/home.css">
+<link rel="stylesheet" href="/css/plan.css">
+<script>try { var t = localStorage.getItem('fa-theme'); t = t && t.replace(/"/g, ''); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}</script>
+</head>
+<body class="home plan-page">
+<header class="home-top">
+  <a class="brand" href="/">frontier<em>concepts.</em></a>
+  <nav class="home-nav" aria-label="Sections">
+    <a href="/">Home</a>
+    <a href="/videos/">Videos</a>
+    <a href="/programs/">Programs</a>
+    <a href="/search/">Search</a>
+    <a href="/about/">About</a>
+  </nav>
+  <div class="right"><a class="hdr-contribute" href="#" data-modal="contribute">Contribute</a></div>
+</header>
+<main class="plan-main plan-home">
+  <h1 class="ask-h">What do you want to learn?</h1>
+  <div class="ask-fields" id="fields" role="list"></div>
+  <p class="ask-line" id="ask-line">
+    <span>at</span><span class="picks" id="levels"></span>
+    <span>level,</span>
+    <span class="stepper"><button type="button" id="h-dn" aria-label="Fewer hours">−</button><b id="hours-out">6</b><button type="button" id="h-up" aria-label="More hours">+</button></span>
+    <span>hours a week.</span>
+  </p>
+  <section class="plan" id="plan"></section>
+</main>
+<footer class="home-foot">
+  <span><a href="/about/">About</a> · <a href="#" data-modal="contribute">Contribute</a> · <a href="/learn/">One page per field</a> · <a href="https://github.com/andrews0r/frontierconcepts" target="_blank" rel="noopener">Open source</a></span>
+  <span><a href="https://x.com/andrewsor_" target="_blank" rel="noopener">Created by @andrewsor_</a></span>
+</footer>
+<script src="/data/plan.js"></script>
+<script src="/js/plan.js"></script>
+<script src="/js/forms.js"></script>
+<script src="/js/plan-page.js"></script>
+</body>
+</html>

@@ -12220,7 +12220,7 @@
 {
 "id": "quantum-hn-quantum-algorithm-implementations-for-beginners",
 "name": "Quantum Algorithm Implementations for Beginners",
-"authors": "J. et al.",
+"authors": "Abhijith et al.",
 "year": 2018,
 "kind": "Paper",
 "kinds": [
@@ -12242,10 +12242,7 @@
 "hn_points": 191,
 "hn_comments": 20,
 "hn_id": "16817234",
-"mentions": 1,
-"level": "Beginner",
-"level_src": "jev",
-"q": 2.03
+"mentions": 1
 },
 {
 "id": "quantum-hn-perhaps-they-are-everywhere-undetectable-distributed-quantum",
