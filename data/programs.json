@@ -83209,6 +83209,42 @@
    ]
   },
   {
+   "id": "quantum-laboratory-program-haiqu-agenticos",
+   "name": "Haiqu AgenticOS",
+   "provider": "Haiqu",
+   "field": "quantum",
+   "track": "quantum",
+   "format": "Laboratory program",
+   "fmt": "Research",
+   "section": "programs",
+   "url": "https://haiqu.ai/agenticos",
+   "domain": "haiqu.ai",
+   "logo": "/logos/fav-haiqu.ai.png",
+   "rank": 1,
+   "sources": 1,
+   "cost": "",
+   "score": 38.0,
+   "level": "Advanced",
+   "access": "Research teams",
+   "selectivity": "application",
+   "note": "Teams of AI agents for quantum R&D: literature and code review, hypothesis design, analysis with Lean verification, prototyping and experiments on IBM, IonQ, IQM, Rigetti, OQC and Braket hardware through the Haiqu stack.",
+   "mode": "online",
+   "mode_src": "page",
+   "kind": "Lab",
+   "fields": [
+    "quantum"
+   ],
+   "tracks": [
+    "quantum"
+   ],
+   "fmts": [
+    "Research"
+   ],
+   "kinds": [
+    "Lab"
+   ]
+  },
+  {
    "id": "space-community-of-practice-claudestronomy",
    "name": "Claudestronomy",
    "provider": "macrogrants",

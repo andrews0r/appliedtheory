@@ -82,7 +82,7 @@ img { display: block; max-width: 100%; }
 .page header .home-nav a { font-size: 14px; }
 .topbar-right { display: flex; align-items: center; gap: 6px; justify-content: flex-end; }
 .brand-mark { display: inline-flex; border-radius: 7px; }
-.brand { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 18px; letter-spacing: -.2px; white-space: nowrap; }
+.brand { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 17px; letter-spacing: -.2px; white-space: nowrap; } /* one size on every page; home.css matches */
 .brand em, .brand .brand-tv { margin-left: .09em; } /* the two words of the wordmark almost touch */
 .brand-tv { font-weight: 700; color: var(--cardinal); }
 .icon-btn {
@@ -310,14 +310,15 @@ body.tv-on .topbar, body.tv-on .layout { display: none; }
 }
 @media (max-width: 900px) {
   .topbar { grid-template-columns: auto minmax(0, 1fr) auto; }
-  .topbar .brand-text { display: none; } /* only where the search bar needs the room; page headers keep the name */
+  .topbar .brand { font-size: 14px; } .page header .brand { font-size: 14px; } /* the name stays on phones, at the home's phone size */
   .pill-btn span { display: none; }
   .pill-btn { padding: 0 10px; }
 }
 @media (max-width: 600px) {
   /* Phones: the bar is search plus buttons; anything wider than the screen makes the browser zoom the whole page out. */
-  .topbar { grid-template-columns: minmax(0, 1fr) auto; gap: 8px; padding: 0 14px; }
-  .topbar-left { display: none; }
+  .topbar { grid-template-columns: auto minmax(0, 1fr) auto; gap: 8px; padding: 0 14px; }
+  .topbar-left { display: flex; gap: 0; } /* the name stays, as on the home; Contribute moves to the footer, as on the home */
+  .topbar-right .hdr-contribute { display: none; }
   .search { min-width: 0; }
   .search input { width: 0; padding: 0 12px; }
   .search-btn { width: 48px; }

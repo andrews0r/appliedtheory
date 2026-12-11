@@ -1724,10 +1724,11 @@
    "Running on real hardware",
    "Benchmarks and NISQ limits"
   ],
-  "total": 7,
+  "total": 8,
   "more": "/search/#f=quantum&sf=programming-and-tools",
-  "n": 7,
+  "n": 8,
   "inline": [
+   "Haiqu AgenticOS",
    "Quantum Supremacy Using a Programmable Superconducting Processor",
    "Quantum Computing in the NISQ Era and Beyond",
    "PennyLane Codebook",
@@ -1740,6 +1741,10 @@
    {
     "title": "Start with",
     "entries": [
+     {
+      "name": "Haiqu AgenticOS",
+      "url": "https://haiqu.ai/agenticos"
+     },
      {
       "name": "Quantum Supremacy Using a Programmable Superconducting Processor",
       "url": "https://doi.org/10.1038/s41586-019-1666-5"
@@ -5032,10 +5037,11 @@
   "title": "Best quantum computing courses",
   "why": "Quantum computing courses, from qubits to algorithms. Free ones first.",
   "more": "/programs/#f=quantum&fmt=Course",
-  "total": 8,
+  "total": 9,
   "topics": [],
-  "n": 8,
+  "n": 9,
   "inline": [
+   "Haiqu AgenticOS",
    "Qiskit Global Summer School",
    "PennyLane Codebook",
    "IBM Quantum Learning",

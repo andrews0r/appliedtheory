@@ -27,5 +27,35 @@
         "note": "A founder residency in San Francisco."
       }
     ]
+  },
+  "quantum-programming-and-tools": {
+    "add": [
+      {
+        "name": "Haiqu AgenticOS",
+        "url": "https://haiqu.ai/agenticos",
+        "by": "Haiqu",
+        "note": "AI agent teams for quantum R&D, from literature review to runs on real hardware. Free for academic researchers.",
+        "logo": "/logos/fav-haiqu.ai.png",
+        "kind": "Platform",
+        "mode": "online",
+        "cost": "free for academics",
+        "first": true
+      }
+    ]
+  },
+  "best-quantum-computing-courses": {
+    "add": [
+      {
+        "name": "Haiqu AgenticOS",
+        "url": "https://haiqu.ai/agenticos",
+        "by": "Haiqu",
+        "note": "AI agent teams for quantum R&D, from literature review to runs on real hardware. Free for academic researchers.",
+        "logo": "/logos/fav-haiqu.ai.png",
+        "kind": "Platform",
+        "mode": "online",
+        "cost": "free for academics",
+        "first": true
+      }
+    ]
   }
 }

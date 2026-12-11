@@ -109,15 +109,21 @@ def build_lists(items: list, tracks: list, ranked: list, hn_by_id: dict) -> list
 
     overrides = json.loads((DATA / "list_overrides.json").read_text()) if (DATA / "list_overrides.json").exists() else {}
 
-    def add(group, slug, title, why, entries, more=None, field=""):
-        o = overrides.get(slug)  # data/list_overrides.json: hand edits to a list, remove by name and add entries
+    def with_overrides(slug, entries):
+        """data/list_overrides.json: hand edits to a list, remove by name and add entries ("first": true puts one at the top)."""
+        o = overrides.get(slug)
         if o:
             drop = {dkey(n) for n in o.get("remove", [])}
             entries = [e for e in entries if dkey(e["name"]) not in drop]
             for x in o.get("add", []):
-                entries.append({"name": x["name"], "url": x["url"], "ext": True, "by": x.get("by", ""), "note": x.get("note", ""), "meta": x.get("meta", ""),
-                                "icon": {"kind": "logo", "src": x["logo"]} if x.get("logo") else {"kind": "mono", "text": x["name"][:2].upper()}, "type": "program", "fields": [], "lv": [],
-                                "kind": x.get("kind", "Accelerator"), "mode": x.get("mode", ""), "cost": x.get("cost", ""), "year": "", "len": 0})
+                e = {"name": x["name"], "url": x["url"], "ext": True, "by": x.get("by", ""), "note": x.get("note", ""), "meta": x.get("meta", ""),
+                     "icon": {"kind": "logo", "src": x["logo"]} if x.get("logo") else {"kind": "mono", "text": x["name"][:2].upper()}, "type": "program", "fields": [], "lv": [],
+                     "kind": x.get("kind", "Accelerator"), "mode": x.get("mode", ""), "cost": x.get("cost", ""), "year": "", "len": 0, "ov": True}
+                entries.insert(0, e) if x.get("first") else entries.append(e)
+        return entries
+
+    def add(group, slug, title, why, entries, more=None, field=""):
+        entries = with_overrides(slug, entries)
         if entries:
             lists.append({"group": group, "field": field, "slug": slug, "title": title, "why": why, "entries": entries, "more": more, "sections": [], "total": len(entries), "topics": []})
 
@@ -244,6 +250,11 @@ def build_lists(items: list, tracks: list, ranked: list, hn_by_id: dict) -> list
                     sections.append({"title": "Who to follow", "entries": [entry(p_, p_["k"].lower()) for p_ in [it for it in uniq if it["t"] == "person"][:4]]})
                 total = sum(len(x["entries"]) for x in sections)
                 why = f"{len(topics)} topics: {', '.join(topics)}."
+                picks = with_overrides(f"{f}-{slug}", picks)
+                ov = [e for e in picks if e.get("ov")]  # hand-added entries open the topic page as well
+                if ov and sections:
+                    sections[0]["entries"] = ov + [x for x in sections[0]["entries"] if dkey(x["name"]) not in {dkey(e["name"]) for e in ov}]
+                    total = sum(len(x["entries"]) for x in sections)
                 if picks or sections:
                     lists.append({"group": g, "field": f, "slug": f"{f}-{slug}", "title": sf["name"], "why": why, "topics": topics, "entries": picks, "sections": sections, "total": total,
                                   "more": f"/search/#f={f}&sf={slug}"})

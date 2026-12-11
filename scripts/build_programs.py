@@ -106,6 +106,7 @@ LOW_SIGNAL = ["khan academy", "khanmigo", "udemy", "coursera", "edx", "simplilea
 # Editorial boosts, by normalized program name: things that belong near the top regardless of the data.
 BOOST = {
     "spinning up in deep rl": 17,
+    "haiqu agenticos": 20,  # hand-placed at the top of the quantum tools, December 2026
 }
 
 
