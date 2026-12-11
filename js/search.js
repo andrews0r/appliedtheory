@@ -121,8 +121,8 @@
     var kinds = {}; ITEMS.forEach(function (i) { if (i.k && pass(i, 'k') && textOk(i)) kinds[i.k] = (kinds[i.k] || 0) + 1; });
     var kl = Object.keys(kinds).map(function (k) { return { v: k, l: k, n: kinds[k] }; }).sort(function (a, b) { return b.n - a.n; });
     S.k.forEach(function (k) { if (!kinds[k]) kl.push({ v: k, l: k, n: 0 }); });
-    if (kl.length) h += facet('Kind', 'k', kl, 10);
-    h += facet('Mode', 'm', ['online', 'in person', 'hybrid'].map(function (m) { return { v: m, l: m[0].toUpperCase() + m.slice(1), n: count('m', function (i) { return i.m === m; }) }; }));
+    if (kl.length) h += facet('Format', 'k', kl, 10);
+    h += facet('Where', 'm', ['online', 'in person', 'hybrid'].map(function (m) { return { v: m, l: m[0].toUpperCase() + m.slice(1), n: count('m', function (i) { return i.m === m; }) }; }));
     h += facet('Source', 'pr', [{ v: 'primary', l: 'Primary sources', n: count('pr', function (i) { return i.prc === 'primary'; }) }, { v: 'secondary', l: 'Secondary', n: count('pr', function (i) { return i.prc === 'secondary'; }) }]);
     $('#side').innerHTML = '<button class="s-close" id="sclose" type="button">Done</button>' + h;
   }
@@ -157,7 +157,7 @@
     $('#active').innerHTML = chipsActive();
     $('#sort').innerHTML = 'Sort ' + SORTS.map(function (s) { return '<a class="' + (S.sort === s[0] ? 'active' : '') + '" href="' + link({ sort: s[0], n: 100 }) + '">' + s[1] + '</a>'; }).join('');
     if (!rs.length) { $('#results').innerHTML = '<p class="s-empty">Nothing matches. Clear a filter or try another word.</p>'; return; }
-    var h = '<div class="table-wrap"><table class="table"><thead><tr><th>Entry</th><th>Field</th><th>By</th><th>Kind · Topic</th><th class="num">Signal</th></tr></thead><tbody>';
+    var h = '<div class="table-wrap"><table class="table"><thead><tr><th>Entry</th><th>Field</th><th>By</th><th>Format · Topic</th><th class="num">Signal</th></tr></thead><tbody>';
     for (var i = 0; i < Math.min(rs.length, S.n); i++) h += row(rs[i]);
     h += '</tbody></table></div>' + (rs.length > S.n ? '<div class="more"><a class="pill-btn" href="' + link({ n: S.n + 100 }) + '">Show more</a></div>' : '');
     $('#results').innerHTML = h;

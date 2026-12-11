@@ -537,7 +537,7 @@ def catalogue_table(entries: list) -> str:
         m = round(sec / 60)
         return f"{m // 60}h {m % 60}m" if m >= 60 else f"{m} min"
     if t in ("program", "course"):
-        head = "<th>Name</th><th>Provider</th><th>Format</th><th>Mode</th><th>About</th>"
+        head = "<th>Name</th><th>Provider</th><th>Format</th><th>Where</th><th>About</th>"
         rows = [name_cell(e) + f'<td class="mono-cell">{esc(e["by"])}</td><td>{("<span class=tag>" + esc(e.get("kind", "")) + "</span>") if e.get("kind") else ""}{("<span class=kind>" + esc(e["kk"]) + "</span>") if e.get("kk") and e["kk"] != e.get("kind") else ""}</td><td class="mono-cell mode">{esc(e.get("mode", ""))}</td><td class="note wide">{esc(e["note"])}</td>' for e in entries]
     elif t == "research":
         head = "<th>Title</th><th>Authors</th><th>Year</th><th>About</th>"
@@ -549,7 +549,7 @@ def catalogue_table(entries: list) -> str:
         head = "<th>Person</th><th>Role</th><th>About</th>"
         rows = [name_cell(e) + f'<td class="note">{esc(e["by"])}</td><td class="note wide">{esc(e["note"])}</td>' for e in entries]
     else:
-        head = "<th>Name</th><th>By</th><th>Kind</th><th>About</th>"
+        head = "<th>Name</th><th>By</th><th>Format</th><th>About</th>"
         rows = [name_cell(e) + f'<td class="mono-cell">{esc(e["by"])}</td><td>{("<span class=tag>" + esc(e.get("kind", "")) + "</span>") if e.get("kind") else ""}</td><td class="note wide">{esc(e["note"])}</td>' for e in entries]
     body = "".join(f'<tr data-lv="{" ".join(e.get("lv") or [])}">{r}</tr>' for e, r in zip(entries, rows))
     return f'<div class="table-wrap"><table class="table"><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>'

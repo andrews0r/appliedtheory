@@ -10,7 +10,7 @@
   const D = (LIB ? window.FC_LIBRARY : window.FC_PROGRAMS) || { fields: [], formats: { courses: [], programs: [], short: {} }, kinds: {}, courses: [], programs: [], people: [], research: [], ranked: [], rankedCategories: [] };
   const ITEMS = LIB ? (D[SECTION] || []) : [...(D.courses || []), ...(D.programs || [])];
   const KINDS = LIB ? (D.kinds[SECTION] || []) : D.formats.programs;
-  const FILTER_LABEL = { programs: 'Format', people: 'Kind', research: 'Type', explainers: 'Kind' }[SECTION];
+  const FILTER_LABEL = { programs: 'Format', people: 'Role', research: 'Format', explainers: 'Format' }[SECTION];
   const FIELDS = [...(D.fields || []), ...((D.sectionFields || {})[SECTION] || [])];
   const MERGE = D.merge || {};
   const $ = (s, el = document) => el.querySelector(s);
@@ -116,14 +116,14 @@
 
     return `
       <div class="filters">
-        <div class="filter-row"><span class="filter-label">Mode</span>${['online', 'in person', 'hybrid'].filter((x) => modeCount[x]).map((x) => chip(x, link({ mode: s.mode === x ? '' : x, n: 0 }), s.mode === x, modeCount[x])).join('')}</div>
+        <div class="filter-row"><span class="filter-label">Where</span>${['online', 'in person', 'hybrid'].filter((x) => modeCount[x]).map((x) => chip(x, link({ mode: s.mode === x ? '' : x, n: 0 }), s.mode === x, modeCount[x])).join('')}</div>
         ${['beginner', 'intermediate', 'advanced'].some((x) => lvCount[x]) ? `<div class="filter-row"><span class="filter-label">Level</span>${['beginner', 'intermediate', 'advanced'].filter((x) => lvCount[x]).map((x) => chip(x, link({ lv: s.lv === x ? '' : x, n: 0 }), s.lv === x, lvCount[x])).join('')}</div>` : ''}
         <div class="filter-row">
           <span class="filter-meta">${filtered ? `<a href="${link({ f: 'all', fmt: '', cost: '', mode: '', lv: '', q: '', n: 0 })}">Clear all</a> · ` : ''}${s.sort ? `<a href="${link({ sort: '', dir: '', n: 0 })}">Reset sort</a> · ` : ''}${Math.min(items.length, s.n)} of ${items.length} shown</span>
         </div>
       </div>
       <div class="table-wrap"><table class="table">
-        <thead><tr>${th('Name', 'name', s, 'name')}${th('Provider', 'provider', s)}${th('Format', 'format', s)}${th('Mode', 'mode', s)}<th>About</th></tr></thead>
+        <thead><tr>${th('Name', 'name', s, 'name')}${th('Provider', 'provider', s)}${th('Format', 'format', s)}${th('Where', 'mode', s)}<th>About</th></tr></thead>
         <tbody>${rows || '<tr><td colspan="5" class="empty-row">Nothing matches. Clear a filter or try another word.</td></tr>'}</tbody>
       </table></div>
       ${items.length > s.n ? `<div class="more"><a class="pill-btn" href="${link({ n: s.n + 30 })}">Show more</a></div>` : ''}`;
@@ -238,7 +238,7 @@
         <p class="filter-note">Programs ranked within each category by how often their alumni go on to found frontier companies, from the Frontier Programs index. Hit rate is the share of tracked alumni who founded one; alumni is the tracked population.</p>
       </div>
       <div class="table-wrap"><table class="table">
-        <thead><tr><th class="num">#</th>${th('Program', 'name', s, 'name')}${th('Operator', 'operator', s)}<th>Type</th><th>Alumni companies</th>${th('Hit rate', 'hit', s, 'num')}${th('Alumni', 'alumni', s, 'num')}</tr></thead>
+        <thead><tr><th class="num">#</th>${th('Program', 'name', s, 'name')}${th('Operator', 'operator', s)}<th>Format</th><th>Alumni companies</th>${th('Hit rate', 'hit', s, 'num')}${th('Alumni', 'alumni', s, 'num')}</tr></thead>
         <tbody>${rows || '<tr><td colspan="7" class="empty-row">Nothing matches.</td></tr>'}</tbody>
       </table></div>`;
   }

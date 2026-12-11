@@ -141,7 +141,7 @@
           <dt>Channel</dt><dd>${esc(v.channel)}</dd>
           ${sourceOf(v) ? `<dt>Source</dt><dd>${sourceOf(v)}</dd>` : ''}
           ${topics ? `<dt>Topic</dt><dd>${topics}</dd>` : ''}
-          ${v.kind || v.level ? `<dt>Kind</dt><dd>${[v.kind, v.level].filter(Boolean).map(esc).join(' · ')}</dd>` : ''}
+          ${v.kind || v.level ? `<dt>Format</dt><dd>${[v.kind, v.level].filter(Boolean).map(esc).join(' · ')}</dd>` : ''}
           <dt>Views</dt><dd>${fmtViews(v.views).replace(' views', '')} · ${(v.published || '').slice(0, 4)}</dd>
         </dl>
       </div>
@@ -258,7 +258,7 @@
             <a class="pill-btn" href="#/tv?p=${slug}">${svg(ICON_TV, 18)} Watch in TV mode</a>
             <div class="sort">${SORT_CHIPS(sort, (k) => `#/p/${slug}?sort=${k}${q ? '&prov=' + encodeURIComponent(q) : ''}${src ? '&src=' + src : ''}${kind ? '&kind=' + kind : ''}`)}${viewToggle()}</div>
           </div>
-          ${KINDS.some((k) => kindCount[k]) ? `<div class="kind-strip"><span class="tabs-label">Kind</span><a class="chip small ${!kind ? 'active' : ''}" href="#/p/${slug}?sort=${sort}${src ? '&src=' + src : ''}">All</a>${KINDS.filter((k) => kindCount[k]).map((k) => `<a class="chip small ${kind === k ? 'active' : ''}" href="#/p/${slug}?sort=${sort}&kind=${k}${src ? '&src=' + src : ''}">${k === 'Documentary' ? 'Documentaries' : k + 's'} <span>${kindCount[k]}</span></a>`).join('')}</div>` : ''}
+          ${KINDS.some((k) => kindCount[k]) ? `<div class="kind-strip"><span class="tabs-label">Format</span><a class="chip small ${!kind ? 'active' : ''}" href="#/p/${slug}?sort=${sort}${src ? '&src=' + src : ''}">All</a>${KINDS.filter((k) => kindCount[k]).map((k) => `<a class="chip small ${kind === k ? 'active' : ''}" href="#/p/${slug}?sort=${sort}&kind=${k}${src ? '&src=' + src : ''}">${k === 'Documentary' ? 'Documentaries' : k + 's'} <span>${kindCount[k]}</span></a>`).join('')}</div>` : ''}
           <div class="providers-strip collapsed">
             ${special ? `<a class="chip small ${!field ? 'active' : ''}" href="#/p/${slug}?sort=${sort}">All fields</a>${DATA.directions.filter((x) => fieldCount[x.slug]).map((x) => `<a class="chip small ${field === x.slug ? 'active' : ''}" href="#/p/${slug}?sort=${sort}&field=${x.slug}" style="color:${dirColor(x.slug)}">${esc(x.label)} <span>${fieldCount[x.slug]}</span></a>`).join('')}<span style="flex-basis:100%"></span>` : `<a class="chip small ${!src ? 'active' : ''}" href="#/p/${slug}?sort=${sort}">All sources</a>`}
             ${special ? '' : `<a class="chip small ${src === 'providers' ? 'active' : ''}" href="#/p/${slug}?sort=${sort}&src=providers">From organizations</a>
