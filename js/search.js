@@ -34,6 +34,17 @@
     });
     xs.forEach(function (x, k) { x.p = k / xs.length; });
   });
+  // The default order (no query): entries from names people know first, fellowships, internships and
+  // accelerators among them ahead, people last. With a query the text match takes over.
+  var BRAND = /anthropic|openai|deepmind|google|meta ai|apple|microsoft|nvidia|palantir|spacex|nasa|\besa\b|jpl|neuralink|anduril|tesla|boston dynamics|figure ai|darpa|arc prize|xprize|y combinator|a16z|andreessen|sequoia|founders fund|thiel|hertz|schmidt|rhodes|marshall|churchill|gates cambridge|knight-hennessy|fulbright|emergent ventures|\bmit\b|stanford|berkeley|caltech|harvard|princeton|oxford|cambridge|eth z|carnegie mellon|\bcmu\b|imperial|epfl|cern|broad institute|arc institute|jane street|ibm quantum|quantinuum|psiquantum|google quantum|tsmc|asml|intel|applied materials|3blue1brown|karpathy/i;
+  // Brand entries take turns by type: two programs, then a course, an explainer, a paper and a lecture, and round again.
+  var PER = { program: 2, course: 1, explainer: 1, research: 1, video: 1 }, OFF = { program: 0, course: 0.3, explainer: 0.5, research: 0.7, video: 0.9 };
+  var bk = {};
+  ITEMS.slice().sort(function (a, b) { return a.p - b.p; }).forEach(function (it) {
+    var brand = it.t !== 'person' && BRAND.test(it.n + ' ' + (it.by || ''));
+    if (brand) { bk[it.t] = (bk[it.t] || 0) + 1; it.dk = Math.floor((bk[it.t] - 1) / PER[it.t]) + OFF[it.t] - 1000; }
+    else it.dk = it.p + (it.t === 'person' ? 1 : 0);
+  });
 
   // ------------------------------------------------------------------ state
   function parse() {
@@ -89,6 +100,7 @@
       if (sort === 'az') return a.n.localeCompare(b.n);
       if (sort === 'newest') return ((b.y || '0') > (a.y || '0') ? 1 : (b.y || '0') < (a.y || '0') ? -1 : 0) || a.p - b.p;
       if (sort === 'relevant' && ts && b.ms !== a.ms) return b.ms - a.ms;
+      if (sort === 'relevant' && !ts) return a.dk - b.dk;
       return a.p - b.p;
     });
     return out;
