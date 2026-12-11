@@ -489,7 +489,7 @@ def list_page(l: dict) -> str:
             body_rows.append(f'<tr class="sec"><td colspan="4">{esc(sec["title"])}<span>{len(sec["entries"])}</span></td></tr>')
             body_rows.append(entry_rows(sec["entries"], n + 1))
             n += len(sec["entries"])
-        more = f'<p class="more-link"><a href="{esc(l["more"])}">Everything tagged with this subfield →</a></p>' if l.get("more") else ""
+        more = f'<p class="more-link"><a href="{esc(l["more"])}">Full list →</a></p>' if l.get("more") else ""
         body = f"""
 <div class="home-head">
   <p class="crumb"><a href="/">‹ Home</a> · <a href="/f/{l['field']}/">{esc(l["group"])}</a></p>
@@ -512,7 +512,7 @@ def list_page(l: dict) -> str:
   <p class="meta">{len(l["entries"])} entries · in order</p>
 </div>
 {catalogue_table(l["entries"])}
-{('<p class="more-link"><a href="' + esc(l["more"]) + '">Everything behind this list →</a></p>') if l.get("more") else ''}"""
+{('<p class="more-link"><a href="' + esc(l["more"]) + '">Full list →</a></p>') if l.get("more") else ''}"""
     return shell(f"{l['title']} · Frontier Concepts", body, True, page_path(l), l["why"])
 
 
