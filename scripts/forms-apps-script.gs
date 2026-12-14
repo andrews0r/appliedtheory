@@ -2,7 +2,7 @@
 // Deployed as a web app (execute as me, anyone can access). The site's js/forms.js posts each submission here as JSON.
 // Each form kind (join, waitlist, contribute) gets its own tab; a notification email goes to the sheet owner.
 
-var COLS = ['at', 'form', 'email', 'field', 'org', 'note', 'handle', 'url', 'why', 'page'];
+var COLS = ['at', 'form', 'name', 'email', 'field', 'org', 'note', 'handle', 'url', 'why', 'page'];
 var NOTIFY = Session.getEffectiveUser().getEmail();
 
 function doPost(e) {
