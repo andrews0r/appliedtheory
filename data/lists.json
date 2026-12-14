@@ -4945,28 +4945,6 @@
  {
   "group": "Across fields",
   "field": "",
-  "slug": "top-accelerators",
-  "title": "Top accelerators",
-  "why": "Accelerators and founder programs, ranked by how many alumni went on to start frontier companies.",
-  "more": "/programs/#view=ranked",
-  "total": 8,
-  "topics": [],
-  "n": 8,
-  "inline": [
-   "Y Combinator",
-   "Thiel Fellowship",
-   "Flagship Pioneering Fellows / Origination",
-   "South Park Commons — Founder Fellowship",
-   "a16z Speedrun",
-   "Conviction Embed",
-   "Neo",
-   "HF0"
-  ],
-  "sections": []
- },
- {
-  "group": "Across fields",
-  "field": "",
   "slug": "interactive-simulations",
   "title": "Interactive simulations",
   "why": "Simulators that run in the browser: circuits, orbits, proteins, qubits.",
@@ -5050,6 +5028,28 @@
    "Quantum Computing Since Democritus",
    "Quantum Information Science I-III",
    "Preskill Quantum Computation Lecture Notes"
+  ],
+  "sections": []
+ },
+ {
+  "group": "Across fields",
+  "field": "",
+  "slug": "top-accelerators",
+  "title": "Top accelerators",
+  "why": "Accelerators and founder programs, ranked by how many alumni went on to start frontier companies.",
+  "more": "/programs/#view=ranked",
+  "total": 8,
+  "topics": [],
+  "n": 8,
+  "inline": [
+   "Y Combinator",
+   "Thiel Fellowship",
+   "Flagship Pioneering Fellows / Origination",
+   "South Park Commons — Founder Fellowship",
+   "a16z Speedrun",
+   "Conviction Embed",
+   "Neo",
+   "HF0"
   ],
   "sections": []
  },

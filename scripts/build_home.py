@@ -314,7 +314,7 @@ def build_lists(items: list, tracks: list, ranked: list, hn_by_id: dict) -> list
                        "meta": "", "type": "program", "fields": [], "lv": [], "kind": (p_ or {}).get("k", "") or r.get("type", ""), "mode": (p_ or {}).get("m", ""), "cost": (p_ or {}).get("sl", ""), "year": "", "len": 0})
         add(G, slug, title, why, es, "/programs/#view=ranked")
     # the order of the across-field lists on the home
-    ORDER = ["top-accelerators", "interactive-simulations", "top-ai-research-programs", "top-robotics-programs", "best-quantum-computing-courses", "internships-at-frontier-labs",
+    ORDER = ["interactive-simulations", "top-ai-research-programs", "top-robotics-programs", "best-quantum-computing-courses", "top-accelerators", "internships-at-frontier-labs",
              "free-courses-mit-stanford-berkeley", "most-watched-lectures", "hacker-news-favourites", "founding-papers", "recent-papers", "essential-textbooks",
              "top-graduate-scholarships", "top-research-fellowships", "top-early-career-programs"]
     pos = {slug: i for i, slug in enumerate(ORDER)}
