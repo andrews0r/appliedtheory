@@ -267,9 +267,9 @@
    "Fine-tuning and RLHF",
    "Inference, serving and cost"
   ],
-  "total": 17,
+  "total": 16,
   "more": "/search/#f=ai&sf=transformers-and-language-models",
-  "n": 17,
+  "n": 16,
   "inline": [
    "Attention Is All You Need",
    "Hugging Face LLM Course",
@@ -345,15 +345,6 @@
      {
       "name": "Language Models are Few-Shot Learners",
       "url": "https://arxiv.org/abs/2005.14165"
-     }
-    ]
-   },
-   {
-    "title": "Fine-tuning and RLHF",
-    "entries": [
-     {
-      "name": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2501.12948"
      }
     ]
    },
@@ -5169,14 +5160,18 @@
   "title": "Recent papers",
   "why": "Important papers from the last two years.",
   "more": "/search/#t=research&sort=newest",
-  "total": 4,
+  "total": 8,
   "topics": [],
-  "n": 4,
+  "n": 8,
   "inline": [
-   "π0: A Vision-Language-Action Flow Model for General Robot Control",
+   "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
    "GR00T N1: An Open Foundation Model for Generalist Humanoid Robots",
-   "Achievement of Target Gain Larger than Unity in an Inertial Fusion Experiment",
-   "OpenVLA: An Open-Source Vision-Language-Action Model"
+   "Quantum error correction below the surface code threshold",
+   "DESI DR2 Results II: Measurements of Baryon Acoustic Oscillations and Cosmological Constraints",
+   "Evo 2: Genome modeling and design across all domains of life",
+   "AlphaEvolve: A coding agent for scientific and algorithmic discovery",
+   "π0.5: a Vision-Language-Action Model with Open-World Generalization",
+   "Interferometric single-shot parity measurement in InAs-Al hybrid devices"
   ],
   "sections": []
  },

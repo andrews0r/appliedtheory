@@ -291,9 +291,16 @@ def build_lists(items: list, tracks: list, ranked: list, hn_by_id: dict) -> list
         if xs:
             founding.append(entry(xs[0], f"{F[f]['label']} · {xs[0]['y']}"))
     add(G, "founding-papers", "Founding papers", "The paper each field started from. One per field.", founding, "/search/#t=research&k=Paper")
-    recent = sorted([r for r in res if r.get("src") == "editorial" and r["k"] == "Paper" and str(r.get("y", "")).isdigit() and int(r["y"]) >= 2024], key=lambda r: (r["r"] or 99))
+    recent = sorted([r for r in res if r.get("src") == "editorial" and r["k"] == "Paper" and str(r.get("y", "")).isdigit() and int(r["y"]) >= 2025], key=lambda r: (-int(r["y"]), r["r"] or 99))
+    by_f, picked = {}, []  # one paper per field per round, so no field crowds the others out
+    for r in recent:
+        by_f.setdefault(r["f"][0] if r["f"] else "", []).append(r)
+    while len(picked) < 8 and any(by_f.values()):
+        for f in list(F) + [""]:
+            if by_f.get(f) and len(picked) < 8:
+                picked.append(by_f[f].pop(0))
     add(G, "recent-papers", "Recent papers", "Important papers from the last two years.",
-        [entry(r, f"{F[r['f'][0]]['label'] if r['f'] else ''} · {r['y']}") for r in recent[:8]], "/search/#t=research&sort=newest")
+        [entry(r, f"{F[r['f'][0]]['label'] if r['f'] else ''} · {r['y']}") for r in picked], "/search/#t=research&sort=newest")
     books = sorted([r for r in res if r["k"] == "Textbook"], key=lambda r: (r["r"] or 99, r["n"]))
     add(G, "essential-textbooks", "Essential textbooks", "The standard textbook for each field.",
         [entry(r, f"{F[r['f'][0]]['label'] if r['f'] else ''} · {r['y']}") for r in books[:8]], "/search/#t=research&k=Textbook")
