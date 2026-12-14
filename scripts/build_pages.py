@@ -186,7 +186,7 @@ def main():
     dirs = data["directions"]
     videos = data["videos"]
     today = dt.date.today().isoformat()
-    urls = [(BASE + "/", "weekly", "1.0"), (BASE + "/search/", "weekly", "0.8"), (BASE + "/videos/", "daily", "0.9"), (BASE + "/programs/", "weekly", "0.9"), (BASE + "/research/", "weekly", "0.9"), (BASE + "/people/", "weekly", "0.9"), (BASE + "/explainers/", "weekly", "0.9")]
+    urls = [(BASE + "/", "weekly", "1.0"), (BASE + "/search/", "weekly", "0.8"), (BASE + "/videos/", "daily", "0.9"), (BASE + "/programs/", "weekly", "0.9"), (BASE + "/research/", "weekly", "0.9"), (BASE + "/people/", "weekly", "0.9"), (BASE + "/explainers/", "weekly", "0.9"), (BASE + "/plan/", "monthly", "0.7")]
     if (DATA / "home_pages.json").exists():  # field and subfield pages from build_home.py
         urls += [(BASE + p, "weekly", "0.8" if p.count("/") == 3 else "0.7") for p in json.loads((DATA / "home_pages.json").read_text())]
 

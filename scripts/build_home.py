@@ -346,6 +346,33 @@ HOME_LD = """<script type="application/ld+json">
 ]}
 </script>"""
 
+BASE = "https://appliedtheory.si"
+LD_TYPE = {"video": "VideoObject", "course": "Course", "program": "EducationalOccupationalProgram", "research": "ScholarlyArticle",
+           "paper": "ScholarlyArticle", "person": "Person", "explainer": "CreativeWork", "step": "CreativeWork", "collection": "CollectionPage"}
+
+
+def ld_json(crumbs: list, page: dict | None = None, items: list | None = None, kind: str = "ItemList") -> str:
+    """Structured data for a field, subfield or list page: BreadcrumbList, the page itself and, when given, an ItemList of
+    its entries (name and link only; capped so the head stays small). Google reads breadcrumbs and lists from this."""
+    graph = [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i, "name": n, "item": BASE + u} for i, (n, u) in enumerate(crumbs, 1)]}]
+    if page:
+        graph.append({"@type": kind, "isPartOf": {"@id": BASE + "/#website"}, **page})
+    if items:
+        els = []
+        for e in items[:80]:
+            u = e.get("url") or ""
+            if not u:
+                continue
+            if u.startswith("/"):
+                u = BASE + u
+            it = {"@type": LD_TYPE.get(e.get("type", ""), "CreativeWork"), "name": e["name"], "url": u}
+            if e.get("by"):
+                it["author" if it["@type"] != "Person" else "affiliation"] = e["by"]
+            els.append({"@type": "ListItem", "position": len(els) + 1, "item": it})
+        if els:
+            graph.append({"@type": "ItemList", "numberOfItems": len(els), "itemListElement": els})
+    return '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False) + "</script>"
+
 
 def shell(title: str, body: str, crumb: bool, path: str = "/", description: str = "", extra_head: str = "", noindex: bool = False) -> str:
     desc = description or "A free and open knowledge base of the fundamental concepts behind the frontier technologies: AI, robotics, quantum computing, space, biotech, neurotech, semiconductors, energy and nanotech."
@@ -479,7 +506,10 @@ def field_page(f: str, lists: list, generated: str) -> str:
 </div>
 {chips(f)}
 {table(mine, [cfg["label"]], False)}"""
-    return shell(f"{cfg['name']} · Applied Theory", body, True, f"/f/{f}/", f"{cfg['name']}: its subfields and topics, with the papers, lectures, courses, programs and people to learn each from.")
+    desc = f"{cfg['name']}: its subfields and topics, with the papers, lectures, courses, programs and people to learn each from."
+    ld = ld_json([("Home", "/"), (cfg["name"], f"/f/{f}/")], {"name": cfg["name"], "url": f"{BASE}/f/{f}/", "description": desc},
+                 [{"name": l["title"], "url": page_path(l), "type": "collection"} for l in mine], "CollectionPage")
+    return shell(f"{cfg['name']} · Applied Theory", body, True, f"/f/{f}/", desc, ld)
 
 
 def entry_rows(entries: list, start: int) -> str:
@@ -515,7 +545,11 @@ def list_page(l: dict) -> str:
   <tbody>{''.join(body_rows)}</tbody>
 </table>
 {more}"""
-        return shell(f"{l['title']} · {FIELD_BY_SLUG[l['field']]['name']} · Applied Theory", body, True, page_path(l), f"{l['title']} in {FIELD_BY_SLUG[l['field']]['name'].lower()}: {l['why']}")
+        cfg = FIELD_BY_SLUG[l["field"]]
+        desc = f"{l['title']} in {cfg['name'].lower()}: {l['why']}"
+        ld = ld_json([("Home", "/"), (cfg["name"], f"/f/{l['field']}/"), (l["title"], page_path(l))], {"name": f"{l['title']} · {cfg['name']}", "url": BASE + page_path(l), "description": desc},
+                     [e for sec in l["sections"] for e in sec["entries"]], "CollectionPage")
+        return shell(f"{l['title']} · {cfg['label']} · Applied Theory", body, True, page_path(l), desc, ld)
     body = f"""
 <div class="home-head">
   <p class="crumb"><a href="/">‹ Home</a> · <a href="{('/f/' + l['field'] + '/') if l['field'] else '/#across-fields'}">{esc(l["group"])}</a></p>
@@ -525,7 +559,8 @@ def list_page(l: dict) -> str:
 </div>
 {catalogue_table(l["entries"])}
 {('<p class="more-link"><a href="' + esc(l["more"]) + '">Full list →</a></p>') if l.get("more") else ''}"""
-    return shell(f"{l['title']} · Applied Theory", body, True, page_path(l), l["why"])
+    ld = ld_json([("Home", "/"), (l["title"], page_path(l))], {"name": l["title"], "url": BASE + page_path(l), "description": l["why"]}, l["entries"], "CollectionPage")
+    return shell(f"{l['title']} · Applied Theory", body, True, page_path(l), l["why"], ld)
 
 
 def catalogue_table(entries: list) -> str:
