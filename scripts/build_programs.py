@@ -474,6 +474,7 @@ PAGE = """<!doctype html>
 <script src="/data/programs.js"></script>
 <script src="/js/catalog.js"></script>
 <script src="/js/forms.js"></script>
+<script src="/js/analytics.js" defer></script>
 </body>
 </html>
 """

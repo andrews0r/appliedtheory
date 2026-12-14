@@ -110,6 +110,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, jsonld: 
 {join_band()}
 </div>
 <script src="/js/forms.js"></script>
+<script src="/js/analytics.js" defer></script>
 </body>
 </html>
 """
