@@ -12,7 +12,7 @@
   var FORMS = {
     contribute: {
       title: 'Contribute',
-      lede: 'Everything here is curated by hand, and the best entries came from readers. Send a link, or tell me what is wrong.',
+      lede: 'Send a link worth adding, an idea worth trying, or anything that needs fixing.',
       body: function () {
         return '<div class="fm-row"><label>Link<input type="url" name="url" placeholder="https://" autocomplete="off"></label></div>' +
           '<div class="fm-row"><label>Note<textarea name="why" rows="3" placeholder="What it is and where it belongs, or what is wrong and what is right." required></textarea></label></div>' +
