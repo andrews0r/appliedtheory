@@ -30,7 +30,7 @@
     },
     join: {
       title: 'Explore the frontier together.',
-      lede: 'Meet people working on questions you\u2019re curious about. Free to join. Leave an email and the invite comes to you.',
+      lede: 'Meet people in your field who want to push the frontier. Free to join. Leave an email and the invite comes to you.',
       body: function () {
         return '<div class="fm-row"><label>Email<input type="email" name="email" autocomplete="email" required></label></div>' +
           '<div class="fm-row fm-2"><label>Field' + sel('field', FIELDS, pageField) + '</label><label>Organization<input type="text" name="org" placeholder="Optional" autocomplete="organization"></label></div>' +
