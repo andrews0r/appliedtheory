@@ -1,9 +1,10 @@
 /* Contribute, Join and Waitlist pop-ups. Any element with data-modal="contribute", "join" or "waitlist" opens one.
-   Submission: POST JSON to window.FC_FORMS.endpoint when set; until then a prefilled GitHub issue opens
-   in a new tab (contribute) or the message goes by mail (join), so nothing is lost before a backend exists. */
+   Submission: POST JSON (sent as text/plain, so no preflight) to CFG.endpoint, a Google Apps Script web app
+   that appends to the 'Applied Theory signups' sheet and emails the owner (scripts/forms-apps-script.gs). If the post
+   fails, the fallback runs: a prefilled GitHub issue for Contribute, a local save for the others, so nothing is lost. */
 (function () {
   'use strict';
-  var CFG = Object.assign({ endpoint: '', github: 'https://github.com/andrews0r/appliedtheory/issues/new', mail: '' }, window.FC_FORMS || {});
+  var CFG = Object.assign({ endpoint: 'https://script.google.com/macros/s/AKfycbz7n0wwOmn6x_7VSypVpqbl87ZfHb5VH-gHQ3CnEliuTtQgLICI_xprkAkYtyMhwjXD/exec', github: 'https://github.com/andrews0r/appliedtheory/issues/new', mail: '' }, window.FC_FORMS || {});
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   var FIELDS = [['', 'Field'], ['ai', 'AI'], ['robotics', 'Robotics'], ['quantum', 'Quantum'], ['space', 'Space'], ['biotech', 'Bio'], ['semiconductors', 'Hardware'], ['nanotech', 'Nanotech'], ['foundations', 'Foundations'], ['other', 'Other']];
   var pageField = (document.body.getAttribute('data-field') || (location.hash.match(/[#&?]f=([a-z]+)/) || [])[1] || (location.hash.match(/#\/p\/([a-z]+)/) || [])[1] || '');
@@ -83,7 +84,7 @@
       d.page = location.href; d.form = kind;
       var finish = function (msg) { form.hidden = true; var p = root.querySelector('.fm-done'); p.textContent = msg; p.hidden = false; };
       if (CFG.endpoint) {
-        fetch(CFG.endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) })
+        fetch(CFG.endpoint, { method: 'POST', body: JSON.stringify(d), redirect: 'follow' })
           .then(function (r) { if (!r.ok) throw new Error(r.status); finish(f.done); })
           .catch(function () { finish(f.fallback(d)); });
       } else finish(f.fallback(d));
