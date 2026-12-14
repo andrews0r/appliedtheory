@@ -7,7 +7,7 @@
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   var fmt = function (n) { return Number(n).toLocaleString('en-US'); };
   var TYPE_P = { video: 'Videos', course: 'Courses', program: 'Programs', research: 'Papers', explainer: 'Explainers', person: 'People' };
-  var TRY = ['transformer', 'quantum error correction', 'robotics fellowship', 'Karpathy', 'CRISPR', 'orbital mechanics', 'lithography', 'free course'];
+  var TRY = ['Karpathy', 'humanoid robots', 'Anthropic fellowship', 'CRISPR', 'SpaceX internship', 'fusion energy', '3Blue1Brown', 'quantum error correction'];
   var CATS = [['/videos/', 'Videos', P.counts.video], ['/programs/', 'Programs', (P.counts.course || 0) + (P.counts.program || 0)], ['/research/', 'Papers', P.counts.research], ['/explainers/', 'Explainers', P.counts.explainer], ['/people/', 'People', P.counts.person], ['/plan/', 'Make a plan', null]];
 
   function icon(ic) {
