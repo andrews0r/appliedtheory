@@ -99,7 +99,7 @@ def nav_html(active: str = "") -> str:
     return '<nav class="home-nav" aria-label="Sections">' + "".join(out) + "</nav>"
 
 
-JOIN_BAND = '''<section class="join-band" aria-label="Community"><div class="jb"><div><h2>Explore the frontier together.</h2><p>Meet people working on questions you’re curious about. Free to join.</p></div><a class="btn" href="#" data-modal="join">Get an invite</a></div></section>'''
+JOIN_BAND = '''<section class="join-band" aria-label="Community"><div class="jb"><div><h2>Explore the frontier together.</h2><p>Meet people in your field who want to push the frontier. Free to join.</p></div><a class="btn" href="#" data-modal="join">Get an invite</a></div></section>'''
 
 
 def join_band() -> str:
