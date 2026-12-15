@@ -37,6 +37,7 @@
           '<div class="fm-row"><label>Note<textarea name="note" rows="2" placeholder="Optional. What you are working on or looking for."></textarea></label></div>';
       },
       submit: 'Get an invite',
+      who: ['Robotics founder', 'Quantum PhD student', 'ML researcher', 'Chip designer', 'Space systems engineer'],
       done: 'Thank you. The invite will come by email.',
       fallback: function (d) {
         if (!CFG.mail) { try { var all = JSON.parse(localStorage.getItem('fc-join') || '[]'); all.push(Object.assign({ at: new Date().toISOString() }, d)); localStorage.setItem('fc-join', JSON.stringify(all)); } catch (e) {} return 'Thank you. The invite will come by email.'; }
@@ -61,6 +62,17 @@
       }
     }
   };
+  // Illustrative avatars for the join pop-up: abstract head-and-shoulders marks in five tones, with example roles.
+  // No names and no photos, so they read as the kind of people here rather than as specific members.
+  var TONES = [['#d9d2c5', '#6b5e4e'], ['#cfd8d3', '#3f5a4e'], ['#e3cfcf', '#7a3b3b'], ['#d3d6e0', '#44506b'], ['#e2dcc8', '#6b6240']];
+  function avatar(i) {
+    var t = TONES[i % TONES.length], hr = [7, 6.5, 7.5, 6.8, 7.2][i % 5], hy = [13, 13.5, 12.5, 13, 13.2][i % 5];
+    return '<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="' + t[0] + '"/><circle cx="16" cy="' + hy + '" r="' + hr + '" fill="' + t[1] + '"/><path d="M4 32c1-7 6-10 12-10s11 3 12 10z" fill="' + t[1] + '"/></svg>';
+  }
+  function who(roles) {
+    if (!roles || !roles.length) return '';
+    return '<div class="fm-who"><span class="fm-avs">' + roles.map(function (_, i) { return avatar(i); }).join('') + '</span><span class="fm-roles"><span class="lab">Who you’ll meet</span>' + roles.map(esc).join(' · ') + '</span></div>';
+  }
   var root;
   function open(kind) {
     var f = FORMS[kind]; if (!f) return;
@@ -68,7 +80,7 @@
     root = document.createElement('div'); root.className = 'fm-root';
     root.innerHTML = '<div class="fm-back" data-close></div><div class="fm" role="dialog" aria-modal="true" aria-labelledby="fm-title">' +
       '<button class="fm-x" type="button" data-close aria-label="Close">×</button>' +
-      '<p class="fm-kicker">Applied Theory</p><h2 id="fm-title">' + esc(f.title) + '</h2><p class="fm-lede">' + esc(f.lede) + '</p>' +
+      '<p class="fm-kicker">Applied Theory</p><h2 id="fm-title">' + esc(f.title) + '</h2><p class="fm-lede">' + esc(f.lede) + '</p>' + who(f.who) +
       '<form class="fm-form" novalidate>' + f.body() + '<div class="fm-actions"><button class="fm-submit" type="submit">' + esc(f.submit) + '</button><span class="fm-note">No account needed.</span></div></form><p class="fm-done" hidden></p></div>';
     document.body.appendChild(root); document.body.classList.add('fm-open');
     if (window.matchMedia && matchMedia('(pointer: coarse)').matches) { scrollY0 = window.scrollY || 0; document.body.style.top = -scrollY0 + 'px'; document.body.classList.add('fm-lock'); }
