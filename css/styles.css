@@ -542,12 +542,6 @@ body.fm-open.fm-lock { position: fixed; left: 0; right: 0; width: 100%; } /* iOS
 .fm-kicker { margin: 0 0 6px; font-family: var(--mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
 .fm h2 { margin: 0 0 8px; font-size: 24px; letter-spacing: -.4px; }
 .fm-lede { margin: 0 0 18px; font-size: 14px; line-height: 1.55; color: var(--ink-2); }
-.fm-who { display: flex; align-items: center; gap: 12px; margin: -6px 0 18px; }
-.fm-avs { display: flex; flex-shrink: 0; }
-.fm-avs svg { width: 28px; height: 28px; border-radius: 999px; box-shadow: 0 0 0 2px var(--bg-elev); margin-left: -8px; }
-.fm-avs svg:first-child { margin-left: 0; }
-.fm-roles { font-size: 12px; line-height: 1.45; color: var(--ink-2); }
-.fm-roles .lab { display: block; font-family: var(--mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
 .fm-row { margin: 0 0 12px; }
 .fm-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .fm label { display: block; font-family: var(--mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
