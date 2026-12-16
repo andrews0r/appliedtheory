@@ -61,6 +61,13 @@
       }
     }
   };
+  // Phone catalogue rows: a tap anywhere on a row except a link unfolds it (css/styles.css, .table tbody tr.open).
+  document.addEventListener('click', function (e) {
+    if (!(window.matchMedia && matchMedia('(max-width: 600px)').matches)) return;
+    if (e.target.closest('a, button, input, select, textarea')) return;
+    var tr = e.target.closest('.table tbody tr'); if (!tr || tr.querySelector('td.empty-row')) return;
+    tr.classList.toggle('open');
+  });
   var root;
   function open(kind) {
     var f = FORMS[kind]; if (!f) return;

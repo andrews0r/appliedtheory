@@ -68,3 +68,10 @@
   .s-main .table td.sig { text-align: left; }
   .s-main .table td.by { max-width: none; }
 }
+@media (max-width: 600px) {
+  .s-main .table tbody tr:not(.open) .ent .sub, .s-main .table tbody tr:not(.open) .ent .tp { display: none; }
+  .s-main .table tbody tr:not(.open) td.kind .tag.topic { display: none; }
+  .s-main .table tbody tr:not(.open) .ent .ttl { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .s-main .table tbody tr:not(.open) td.name .ent { align-items: center; }
+  .s-main .table tbody tr.open td.sig { text-align: left; }
+}
