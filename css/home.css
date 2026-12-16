@@ -84,7 +84,9 @@ body.home { min-height: 100vh; display: flex; flex-direction: column; }
   .home-nav { gap: 11px; overflow-x: auto; }
   .home-nav a { font-size: 13px; }
   .home-top .hdr-contribute { height: 30px; padding: 0 10px; font-size: 10px; }
-  .home-top .right { display: none; } /* Contribute and About move to the footer on phones, so the four main links fit */
+  .home-top .right { display: none; } /* Contribute and About move to the footer on phones */
+  .home-top .home-nav { margin-left: auto; justify-content: flex-end; } /* the wordmark is the way home; Videos, Programs, Search sit flush right */
+  .home-top .home-nav a[href="/"] { display: none; }
   .home-nav a[href="/about/"], .home-nav a[data-modal="waitlist"] { display: none; } /* both sit in the footer on phones */
   .home-main { padding: 22px 14px 56px; }
   .home-head h1 { font-size: 26px; }
