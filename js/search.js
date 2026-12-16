@@ -152,9 +152,9 @@
     var when = it.t === 'video' ? dur(it.l) + (it.y ? ' · ' + it.y : '') : it.y || '';
     var sig = it.sl || (it.t === 'research' && it.r ? '<span class="soft">pick ' + it.r + '</span>' : '') || (it.r ? '<span class="soft">#' + it.r + '</span>' : '');
     return '<tr><td class="name"><div class="ent">' + pic(it) + '<div><div class="ttl">' + a + '<span class="tp">' + esc(D.types[it.t]) + (when ? ' · ' + esc(when) : '') + '</span></div>' + (it.d ? '<div class="sub" title="' + esc(it.d) + '">' + esc(it.d) + '</div>' : '') + '</div></div></td>' +
-      '<td class="f">' + it.f.map(function (f) { return '<a href="' + link(toggled('f', f)) + '">' + esc(FIELD[f] ? FIELD[f].label : f) + '</a>'; }).join(', ') + '</td>' +
+      '<td class="f">' + it.f.map(function (f) { return '<a data-f="' + esc(f) + '" href="' + link(toggled('f', f)) + '">' + esc(FIELD[f] ? FIELD[f].label : f) + '</a>'; }).join(', ') + '</td>' +
       '<td class="by" title="' + esc(it.by) + '">' + esc(it.by) + '</td>' +
-      '<td class="kind">' + (it.k ? '<a class="tag" href="' + link(toggled('k', it.k)) + '">' + esc(it.k) + '</a>' : '') + (it.sf ? ' <a class="tag topic" href="' + link(toggled('sf', it.sf)) + '" title="Topic">' + esc(SF[it.sf] || it.sf) + '</a>' : '') + '</td>' +
+      '<td class="kind">' + (it.k ? '<a class="tag" data-k="' + it.k.toLowerCase().replace(/[^a-z]+/g, '-') + '" href="' + link(toggled('k', it.k)) + '">' + esc(it.k) + '</a>' : '') + (it.sf ? ' <a class="tag topic" href="' + link(toggled('sf', it.sf)) + '" title="Topic">' + esc(SF[it.sf] || it.sf) + '</a>' : '') + '</td>' +
       '<td class="sig">' + sig + '</td></tr>';
   }
   function chipsActive() {

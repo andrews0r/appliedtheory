@@ -51,7 +51,11 @@
     const img = item.logo ? `<img loading="lazy" src="${esc(item.logo)}" alt="" onload="this.classList.add('ok')">` : '';
     return `<span class="logo sm ${item.logo ? 'has' : ''}" aria-hidden="true"><span class="mono">${esc(initials)}</span>${img}</span>`;
   }
-  const tag = (label, href) => href ? `<a class="tag" href="${href}">${esc(label)}</a>` : `<span class="tag">${esc(label)}</span>`;
+  const kslug = (label) => String(label || '').toLowerCase().replace(/[^a-z]+/g, '-');
+  const tag = (label, href) => href ? `<a class="tag" data-k="${kslug(label)}" href="${href}">${esc(label)}</a>` : `<span class="tag" data-k="${kslug(label)}">${esc(label)}</span>`;
+  // Phone rows only (hidden on desktop): one small circle per field, like the avatars in a team column.
+  const FD = { ai: 'AI', robotics: 'RO', quantum: 'QU', space: 'SP', biotech: 'BI', semiconductors: 'HW', nanotech: 'NA' };
+  const fdots = (i) => `<td class="fd">${(i.fields || [i.field]).filter((f) => FD[f]).slice(0, 3).map((f) => `<i class="fd-${f}" title="${esc((FIELDS.find((x) => x.slug === f) || {}).label || f)}">${FD[f]}</i>`).join('')}</td>`;
   const chip = (label, href, active, n) => `<a class="chip small ${active ? 'active' : ''}" href="${href}">${esc(label)}${n != null ? ` <span>${n}</span>` : ''}</a>`;
   function th(label, key, s, cls = '') {
     const active = s.sort === key;
@@ -111,7 +115,7 @@
         <td class="mono-cell" title="${esc(i.provider)}">${esc(i.provider)}</td>
         <td>${(i.fmts || [i.fmt]).map((x) => tag(x, link({ fmt: x, n: 0 }))).join('')}${(i.kinds || []).filter((k) => !(i.fmts || [i.fmt]).includes(k)).length ? `<span class="kind">${esc((i.kinds || []).filter((k) => !(i.fmts || [i.fmt]).includes(k)).join(', '))}</span>` : ''}</td>
         <td class="mono-cell mode ${i.mode_src === 'format' || i.mode_src === 'guess' ? 'derived' : ''}" title="${MODE_TITLE[i.mode_src] || ''}">${esc(i.mode || '')}</td>
-        <td class="note wide" title="${esc(i.note)}">${i.topic ? `<span class="tag topic">${esc(i.topic)}</span> ` : ''}${esc(i.note)}</td>
+        <td class="note wide" title="${esc(i.note)}">${i.topic ? `<span class="tag topic">${esc(i.topic)}</span> ` : ''}${esc(i.note)}</td>${fdots(i)}
       </tr>`).join('');
 
     return `
@@ -163,14 +167,14 @@
         <td class="name">${logo(i, i.name).replace('class="logo sm', 'class="logo sm round')}${ext(i.url, i.name)}</td>
         <td class="note" title="${esc(i.role)}${i.org ? ' · ' + esc(i.org) : ''}">${esc(i.role)}${i.org ? ` <span class="muted">· ${esc(i.org)}</span>` : ''}</td>
         <td class="note wide" title="${esc(i.note)}">${i.topic ? `<span class="tag topic">${esc(i.topic)}</span> ` : ''}${esc(i.note)}</td>
-        <td class="mono-cell">${follow(i)}</td>
+        <td class="mono-cell">${follow(i)}</td>${fdots(i)}
       </tr>`).join('');
     } else if (SECTION === 'explainers') {
       head = `${th('Name', 'name', s, 'name')}${th('By', 'org', s)}<th>About</th>`;
       rows = items.slice(0, s.n).map((i) => `<tr>
         <td class="name">${logo(i, i.name)}${ext(i.url, i.name)}</td>
         <td class="mono-cell" title="${esc(i.by)}">${esc(i.by)}</td>
-        <td class="note wide" title="${esc(i.note)}">${i.topic ? `<span class="tag topic">${esc(i.topic)}</span> ` : ''}${esc(i.note)}</td>
+        <td class="note wide" title="${esc(i.note)}">${i.topic ? `<span class="tag topic">${esc(i.topic)}</span> ` : ''}${esc(i.note)}</td>${fdots(i)}
       </tr>`).join('');
     } else {
       head = `${th('Title', 'name', s, 'name')}${th('Authors', 'authors', s)}${th('Year', 'year', s, 'num')}<th>About</th>${th('HN', 'hn', s, 'num')}`;
@@ -179,7 +183,7 @@
         <td class="mono-cell">${esc(i.authors)}</td>
         <td class="mono-cell num">${i.year}</td>
         <td class="note wide" title="${esc(i.note)}">${i.topic ? `<span class="tag topic">${esc(i.topic)}</span> ` : ''}${esc(i.note)}</td>
-        <td class="mono-cell num" data-l="HN">${hnCell(i)}</td>
+        <td class="mono-cell num" data-l="HN">${hnCell(i)}</td>${fdots(i)}
       </tr>`).join('');
     }
     const cols = SECTION === 'research' ? 5 : SECTION === 'people' ? 4 : 3;

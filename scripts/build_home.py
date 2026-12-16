@@ -582,6 +582,11 @@ def catalogue_table(entries: list) -> str:
         if ic["kind"] == "mono":
             return f'<span class="logo sm"><span class="mono">{esc(ic["text"])}</span></span>'
         return f'<span class="logo sm{" round" if ic["kind"] == "face" else ""}"><span class="mono">{esc((e["name"][:2]).upper())}</span><img loading="lazy" src="{esc(ic["src"])}" alt="" onload="this.classList.add(\'ok\')"></span>'
+    FD = {"ai": "AI", "robotics": "RO", "quantum": "QU", "space": "SP", "biotech": "BI", "semiconductors": "HW", "nanotech": "NA"}
+    def kslug(label):
+        return re.sub(r"[^a-z]+", "-", str(label or "").lower())
+    def fdots(e):  # phone rows only (hidden on desktop): one small circle per field
+        return '<td class="fd">' + "".join(f'<i class="fd-{f}" title="{esc(FIELD_BY_SLUG[f]["label"])}">{FD[f]}</i>' for f in (e.get("fields") or [])[:3] if f in FD) + "</td>"
     def name_cell(e):
         a = f'<a href="{esc(e["url"])}"{" target=_blank rel=noopener" if e["ext"] else ""}>{esc(e["name"])}</a>' if e["url"] else esc(e["name"])
         return f'<td class="name">{cell_logo(e)}{a}</td>'
@@ -592,19 +597,19 @@ def catalogue_table(entries: list) -> str:
         return f"{m // 60}h {m % 60}m" if m >= 60 else f"{m} min"
     if t in ("program", "course"):
         head = "<th>Name</th><th>Provider</th><th>Format</th><th>Where</th><th>About</th>"
-        rows = [name_cell(e) + f'<td class="mono-cell">{esc(e["by"])}</td><td>{("<span class=tag>" + esc(e.get("kind", "")) + "</span>") if e.get("kind") else ""}{("<span class=kind>" + esc(e["kk"]) + "</span>") if e.get("kk") and e["kk"] != e.get("kind") else ""}</td><td class="mono-cell mode">{esc(e.get("mode", ""))}</td><td class="note wide">{esc(e["note"])}</td>' for e in entries]
+        rows = [name_cell(e) + f'<td class="mono-cell">{esc(e["by"])}</td><td>{(f"<span class=tag data-k=\"{kslug(e.get('kind', ''))}\">" + esc(e.get("kind", "")) + "</span>") if e.get("kind") else ""}{("<span class=kind>" + esc(e["kk"]) + "</span>") if e.get("kk") and e["kk"] != e.get("kind") else ""}</td><td class="mono-cell mode">{esc(e.get("mode", ""))}</td><td class="note wide">{esc(e["note"])}</td>' + fdots(e) for e in entries]
     elif t == "research":
         head = "<th>Title</th><th>Authors</th><th>Year</th><th>About</th>"
-        rows = [name_cell(e) + f'<td class="mono-cell">{esc(e["by"])}</td><td class="mono-cell num">{esc(e.get("year", ""))}</td><td class="note wide">{esc(e["note"])}</td>' for e in entries]
+        rows = [name_cell(e) + f'<td class="mono-cell">{esc(e["by"])}</td><td class="mono-cell num">{esc(e.get("year", ""))}</td><td class="note wide">{esc(e["note"])}</td>' + fdots(e) for e in entries]
     elif t == "video":
         head = "<th>Title</th><th>Channel</th><th>Length</th><th>About</th>"
-        rows = [name_cell(e) + f'<td class="mono-cell">{esc(e["by"])}</td><td class="mono-cell">{esc(dur(e.get("len", 0)))}{(" · " + esc(e["year"])) if e.get("year") else ""}</td><td class="note wide">{esc(e["note"])}</td>' for e in entries]
+        rows = [name_cell(e) + f'<td class="mono-cell">{esc(e["by"])}</td><td class="mono-cell">{esc(dur(e.get("len", 0)))}{(" · " + esc(e["year"])) if e.get("year") else ""}</td><td class="note wide">{esc(e["note"])}</td>' + fdots(e) for e in entries]
     elif t == "person":
         head = "<th>Person</th><th>Role</th><th>About</th>"
-        rows = [name_cell(e) + f'<td class="note">{esc(e["by"])}</td><td class="note wide">{esc(e["note"])}</td>' for e in entries]
+        rows = [name_cell(e) + f'<td class="note">{esc(e["by"])}</td><td class="note wide">{esc(e["note"])}</td>' + fdots(e) for e in entries]
     else:
         head = "<th>Name</th><th>By</th><th>Format</th><th>About</th>"
-        rows = [name_cell(e) + f'<td class="mono-cell">{esc(e["by"])}</td><td>{("<span class=tag>" + esc(e.get("kind", "")) + "</span>") if e.get("kind") else ""}</td><td class="note wide">{esc(e["note"])}</td>' for e in entries]
+        rows = [name_cell(e) + f'<td class="mono-cell">{esc(e["by"])}</td><td>{(f"<span class=tag data-k=\"{kslug(e.get('kind', ''))}\">" + esc(e.get("kind", "")) + "</span>") if e.get("kind") else ""}</td><td class="note wide">{esc(e["note"])}</td>' + fdots(e) for e in entries]
     body = "".join(f'<tr data-lv="{" ".join(e.get("lv") or [])}">{r}</tr>' for e, r in zip(entries, rows))
     return f'<div class="table-wrap"><table class="table"><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>'
 

@@ -71,7 +71,12 @@
 @media (max-width: 600px) {
   .s-main .table tbody tr:not(.open) .ent .sub, .s-main .table tbody tr:not(.open) .ent .tp { display: none; }
   .s-main .table tbody tr:not(.open) td.kind .tag.topic { display: none; }
+  .s-main .table tbody tr:not(.open) td.f { order: 1; }
+  .s-main .table tbody tr:not(.open) td.f a { color: #fff; }
   .s-main .table tbody tr:not(.open) .ent .ttl { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .s-main .table tbody tr:not(.open) td.name .ent { align-items: center; }
   .s-main .table tbody tr.open td.sig { text-align: left; }
+  .s-main .table tbody tr.open td.f { display: block; order: 3; margin-top: 6px; }
+  .s-main .table tbody tr.open td.f a { display: inline; width: auto; height: auto; margin: 0 6px 0 0; border-radius: 0; box-shadow: none; font-size: 12px; font-weight: 400; color: var(--ink-2); background: none !important; }
+  .s-main .table tbody tr.open td.f a::before { content: none; }
 }

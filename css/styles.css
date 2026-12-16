@@ -437,6 +437,7 @@ body.tv-on .footer, body.tv-on .tabs { display: none; }
 .logo.round, .logo.round img { border-radius: 50%; }
 .logo.round img { object-fit: cover; padding: 0; }
 .logo.sm.round { width: 24px; height: 24px; }
+.table td.fd { display: none; }
 .table td.thumb-cell { width: 72px; padding-right: 8px; }
 .table td.thumb-cell img { width: 64px; aspect-ratio: 16/9; object-fit: cover; border-radius: 3px; display: block; border: 1px solid var(--line); }
 @media (max-width: 600px) {
@@ -449,21 +450,41 @@ body.tv-on .footer, body.tv-on .tabs { display: none; }
   .table thead th:not(:has(a)) { display: none; }
   .table thead tr:not(:has(a)) { display: none; } /* a table with nothing sortable (videos list) shows no sort row */
   /* Each entry folds to one line (logo, name, format tag, chevron); a tap on the row unfolds the other cells. */
-  .table tbody tr { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 0 8px; padding: 9px 26px 9px 0; border-bottom: 1px solid var(--line); cursor: pointer; }
+  .table tbody tr { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 0 8px; padding: 9px 30px 9px 10px; border-bottom: 1px solid var(--line); cursor: pointer; }
   .table tbody tr:hover { background: none; }
-  .table tbody tr::after { content: ''; position: absolute; right: 8px; top: 15px; width: 6px; height: 6px; border-right: 1.5px solid var(--ink-3); border-bottom: 1.5px solid var(--ink-3); transform: rotate(45deg); }
+  .table tbody tr::after { content: ''; position: absolute; right: 12px; top: 15px; width: 6px; height: 6px; border-right: 1.5px solid var(--ink-3); border-bottom: 1.5px solid var(--ink-3); transform: rotate(45deg); }
   .table tbody tr.open::after { transform: rotate(225deg); top: 18px; }
   .table td { display: none; border: 0; padding: 0; white-space: normal; max-width: none; text-align: left; }
-  .table td.name { display: block; flex: 1 1 0; min-width: 0; font-size: 14px; margin: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; line-height: 22px; }
-  .table td:has(> .tag:not(.topic)), .table td.kind { display: block; flex: 0 0 auto; max-width: 42%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .table td.name { display: block; flex: 1 1 0; min-width: 0; font-size: 13px; margin: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; line-height: 22px; }
+  .table td:has(> .tag:not(.topic)), .table td.kind { display: block; flex: 0 0 auto; max-width: 40%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  /* filled tags in a colour per family, as on a team list: learn, apply, build, read, play, meet, watch */
+  .table tbody tr .tag:not(.topic) { font-size: 9.5px; letter-spacing: .02em; text-transform: none; padding: 2px 6px; border-radius: 4px; background: var(--bg-chip); color: var(--ink-2); border: 1px solid transparent; }
+  .table tbody tr .tag:not(.topic)::before, .table tbody tr .tag:not(.topic)::after { content: none; }
+  .table tbody tr .tag[data-k="course"], .table tbody tr .tag[data-k="live-course"], .table tbody tr .tag[data-k="degree"], .table tbody tr .tag[data-k="textbook"], .table tbody tr .tag[data-k="lecture-notes"], .table tbody tr .tag[data-k="bootcamp"], .table tbody tr .tag[data-k="certification"] { background: #5f8a83; color: #fff; }
+  .table tbody tr .tag[data-k="fellowship"], .table tbody tr .tag[data-k="internship"], .table tbody tr .tag[data-k="research"], .table tbody tr .tag[data-k="residency"], .table tbody tr .tag[data-k="scholarship"] { background: #7a6a9e; color: #fff; }
+  .table tbody tr .tag[data-k="accelerator"], .table tbody tr .tag[data-k="founder-program"], .table tbody tr .tag[data-k="competition"], .table tbody tr .tag[data-k="hackathon"], .table tbody tr .tag[data-k="prize"] { background: #a0714f; color: #fff; }
+  .table tbody tr .tag[data-k="paper"], .table tbody tr .tag[data-k="essay"], .table tbody tr .tag[data-k="reference"], .table tbody tr .tag[data-k="explainer"], .table tbody tr .tag[data-k="collection"] { background: #6b7a8c; color: #fff; }
+  .table tbody tr .tag[data-k="simulation"], .table tbody tr .tag[data-k="tool"], .table tbody tr .tag[data-k="visualizer"], .table tbody tr .tag[data-k="game"], .table tbody tr .tag[data-k="demo"] { background: #5a8a5e; color: #fff; }
+  .table tbody tr .tag[data-k="community"], .table tbody tr .tag[data-k="researcher"], .table tbody tr .tag[data-k="builder"], .table tbody tr .tag[data-k="writer"] { background: transparent; color: var(--ink-2); border-color: var(--ink-3); }
+  .table tbody tr .tag[data-k="lecture"], .table tbody tr .tag[data-k="talk"], .table tbody tr .tag[data-k="interview"], .table tbody tr .tag[data-k="documentary"], .table tbody tr .tag[data-k="panel"] { background: #8c5a5a; color: #fff; }
+  /* field circles, overlapping like faces in a team column */
+  .table td.fd, .s-main .table td.f { display: flex; flex: 0 0 auto; align-items: center; padding: 0; margin: 0; }
+  .table td.fd i, .s-main .table td.f a { display: inline-grid; place-items: center; width: 18px; height: 18px; margin-left: -5px; border-radius: 999px; box-shadow: 0 0 0 1.5px var(--bg); font-family: var(--mono); font-style: normal; font-size: 7px; font-weight: 700; letter-spacing: 0; color: #fff; background: var(--ink-3); overflow: hidden; }
+  .table td.fd i:first-child, .s-main .table td.f a:first-child { margin-left: 0; }
+  .s-main .table td.f a { font-size: 0; }
+  .s-main .table td.f a::before { font-size: 7px; }
+  .s-main .table td.f a[data-f="ai"]::before { content: 'AI'; } .s-main .table td.f a[data-f="robotics"]::before { content: 'RO'; } .s-main .table td.f a[data-f="quantum"]::before { content: 'QU'; } .s-main .table td.f a[data-f="space"]::before { content: 'SP'; } .s-main .table td.f a[data-f="biotech"]::before { content: 'BI'; } .s-main .table td.f a[data-f="semiconductors"]::before { content: 'HW'; } .s-main .table td.f a[data-f="nanotech"]::before { content: 'NA'; }
+  .fd-ai, .s-main .table td.f a[data-f="ai"] { background: #4f5fc4 !important; } .fd-robotics, .s-main .table td.f a[data-f="robotics"] { background: #c0633a !important; } .fd-quantum, .s-main .table td.f a[data-f="quantum"] { background: #7a4fb3 !important; } .fd-space, .s-main .table td.f a[data-f="space"] { background: #2f6f9f !important; } .fd-biotech, .s-main .table td.f a[data-f="biotech"] { background: #3f8f5f !important; } .fd-semiconductors, .s-main .table td.f a[data-f="semiconductors"] { background: #8a7a2a !important; } .fd-nanotech, .s-main .table td.f a[data-f="nanotech"] { background: #a0486e !important; }
+  .table td.fd:empty { display: none; }
   .table td.mono-cell.rank { display: block; flex: 0 0 auto; padding-right: 2px; line-height: 22px; }
   /* rows with no format tag (people, papers, explainers) show the second cell instead: role, authors, maker */
-  .table tbody tr:not(.open):not(:has(> td > .tag:not(.topic))) > td:nth-child(2) { display: block; flex: 0 0 auto; max-width: 40%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-family: var(--mono); font-size: 11px; color: var(--ink-3); }
+  .table tbody tr:not(.open):not(:has(> td > .tag:not(.topic))) > td:nth-child(2) { display: block; flex: 0 0 auto; max-width: 36%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-family: var(--mono); font-size: 10px; color: var(--ink-3); }
   .table tbody tr:not(.open):not(:has(> td > .tag:not(.topic))) > td:nth-child(2) .muted { display: none; }
   .table td .kind { display: none; }
   .table tbody tr.open td { display: block; flex: 0 0 100%; max-width: none; white-space: normal; overflow: visible; }
   .table tbody tr.open td.name { white-space: normal; margin-bottom: 4px; }
   .table tbody tr.open td:has(> .tag:not(.topic)), .table tbody tr.open td.kind { order: 2; }
+  .table tbody tr.open td.fd { order: 3; margin-top: 6px; }
   .table tbody tr.open td.mono-cell { display: inline; flex: none; padding-right: 10px; font-size: 11.5px; }
   .table tbody tr.open td .kind { display: inline; margin-left: 6px; }
   .table tbody tr.open td.note { font-size: 12.5px; line-height: 1.4; margin-top: 4px; }
