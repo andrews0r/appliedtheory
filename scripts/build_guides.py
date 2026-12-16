@@ -557,9 +557,6 @@ def main():
       <p class="lede">The next several decades are likely to be among the most consequential in the history of science and engineering. Advances in artificial intelligence, robotics, biology, energy and computing will expand what humans can build, discover and understand.</p>
       <p>Much of the knowledge needed to take part is already public. It is scattered across university courses, research papers, technical lectures and the work of individual scientists and engineers. Applied Theory brings it together.</p>
       <p>The ambition is to make a world-class technical education available to anyone with the curiosity and the drive to pursue it.</p>
-      <div class="about-stats" aria-label="What is in the catalogue">
-        <span><b>{nv:,}</b> lectures</span><span><b>{nc + np_:,}</b> courses and programs</span><span><b>{n_res:,}</b> papers</span><span><b>{n_expl:,}</b> explainers</span><span><b>{n_ppl:,}</b> people</span>
-      </div>
       <h2>02 · Principles</h2>
       {"".join(f'<p class="pr"><b>{esc(h)}</b> {esc(t)}</p>' for h, t in PRINCIPLES)}
       <h2 class="faq-h">03 · Questions</h2>
@@ -568,6 +565,9 @@ def main():
       <p>Applied Theory started in November 2026 as a personal collection of the lectures and courses I kept recommending to others.</p>
       <p>It grew out of a longer interest in how people develop expertise, how technology changes what we can learn, and how more people can take part in scientific and technological progress.</p>
       <p>Created by <a href="https://x.com/andrewsor_" target="_blank" rel="noopener">Andrew Sorohan</a>. Open source on {GH}.</p>
+      <div class="about-stats" aria-label="What is in the catalogue">
+        <span><b>{nv:,}</b> lectures</span><span><b>{nc + np_:,}</b> courses and programs</span><span><b>{n_res:,}</b> papers</span><span><b>{n_expl:,}</b> explainers</span><span><b>{n_ppl:,}</b> people</span>
+      </div>
       </div>"""
     ld_about = {"@type": ["AboutPage", "FAQPage"], "name": f"About {NAME}", "url": url,
                 "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": strip(a)}} for q, a in FAQ]}
