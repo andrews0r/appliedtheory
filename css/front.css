@@ -129,7 +129,10 @@ details.x .open a { color: var(--cardinal); }
 .front-join .btn:hover { background: var(--ink); color: var(--bg); }
 body.searching .front-join { display: none; }
 @media (max-width: 800px) {
-  .front-join .row { grid-template-columns: 1fr; gap: 12px; }
+  .front-join .row { grid-template-columns: 1fr; gap: 14px; }
+  .front-join h2 { font-size: 17px; margin-bottom: 4px; }
+  .front-join p { font-size: 13px; }
+  .front-join .btn { justify-self: start; height: 36px; padding: 0 18px; background: var(--ink); color: var(--bg); }
 }
 
 /* challenges: the Start here rows plus a Try button */

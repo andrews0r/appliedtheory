@@ -706,5 +706,8 @@ body.fm-open.fm-lock { position: fixed; left: 0; right: 0; width: 100%; } /* iOS
 body.searching .join-band { display: none; }
 @media (max-width: 700px) {
   .join-band { margin-top: 36px; padding: 0 14px; }
-  .join-band .jb { grid-template-columns: 1fr; gap: 12px; }
+  .join-band .jb { grid-template-columns: 1fr; gap: 14px; padding: 18px 0 20px; }
+  .join-band h2 { font-size: 17px; margin-bottom: 4px; }
+  .join-band p { font-size: 13px; }
+  .join-band .btn { justify-self: start; height: 36px; padding: 0 18px; background: var(--ink); color: var(--bg); }
 }

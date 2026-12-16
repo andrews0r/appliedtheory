@@ -30,13 +30,13 @@
     },
     join: {
       title: 'Explore the frontier together.',
-      lede: 'Connect with people pushing it forward. Learn and build with them. Free to join. Leave an email and the invite comes to you.',
+      lede: 'Meet the people building at the frontier. Get invites to IRL events, fellowships, and other opportunities. Free to join. Leave an email and the invite comes to you.',
       body: function () {
         return '<div class="fm-row fm-2"><label>Name<input type="text" name="name" autocomplete="name" required></label><label>Email<input type="email" name="email" autocomplete="email" required></label></div>' +
           '<div class="fm-row fm-2"><label>Field' + sel('field', FIELDS, pageField) + '</label><label>Organization<input type="text" name="org" placeholder="Optional" autocomplete="organization"></label></div>' +
           '<div class="fm-row"><label>Note<textarea name="note" rows="2" placeholder="Optional. What you are working on or looking for."></textarea></label></div>';
       },
-      submit: 'Get an invite',
+      submit: 'Join the network',
       done: 'Thank you. The invite will come by email.',
       fallback: function (d) {
         if (!CFG.mail) { try { var all = JSON.parse(localStorage.getItem('fc-join') || '[]'); all.push(Object.assign({ at: new Date().toISOString() }, d)); localStorage.setItem('fc-join', JSON.stringify(all)); } catch (e) {} return 'Thank you. The invite will come by email.'; }

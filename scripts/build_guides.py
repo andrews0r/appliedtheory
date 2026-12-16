@@ -460,7 +460,7 @@ def main():
         lib_n = lambda key: sum(1 for i in lib.get(key, []) if slug in i.get("fields", [i.get("field")]))  # noqa: E731
         n_expl, n_res, n_ppl = lib_n("explainers"), lib_n("research"), lib_n("people")
         body = brand_nav() + compiler_page(slug, payload) + f"""
-          <div class="cur-community"><div><b>Explore the frontier together.</b> Connect with people pushing it forward. Learn and build with them. Free to join.</div><a class="cur-join" href="#" data-modal="join">Get an invite →</a></div>
+          <div class="cur-community"><div><b>Explore the frontier together.</b> Meet the people building at the frontier. Get invites to IRL events, fellowships, and other opportunities. Free to join.</div><a class="cur-join" href="#" data-modal="join">Join the network →</a></div>
           <h2 class="cur-h2">Questions people ask before starting</h2>
           <div class="faq" data-faq></div>
           <h2 class="cur-h2">More in {esc(d['name'].lower())}</h2>
