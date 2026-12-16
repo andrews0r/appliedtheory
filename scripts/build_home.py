@@ -411,7 +411,7 @@ def shell(title: str, body: str, crumb: bool, path: str = "/", description: str 
     <a href="/videos/">Videos</a>
     <a href="/programs/">Programs</a>
     <a href="/search/">Search</a>
-    <a href="#" data-modal="waitlist">Opportunities</a>
+    <a href="#" data-modal="waitlist">Opportunities <span class="soon">soon</span></a>
     <a href="/about/">About</a>
   </nav>
   <div class="right"><a class="hdr-contribute" href="#" data-modal="contribute">Contribute</a></div>
@@ -421,7 +421,7 @@ def shell(title: str, body: str, crumb: bool, path: str = "/", description: str 
 </main>
 {join_band()}
 <footer class="home-foot">
-  <span><a href="/about/">About</a> · <a href="#" data-modal="contribute">Contribute</a> · <a href="#" data-modal="waitlist">Opportunities</a> · <a href="/search/">Search</a> · <a href="https://github.com/andrews0r/appliedtheory" target="_blank" rel="noopener">Open source</a></span>
+  <span><a href="/about/">About</a> · <a href="#" data-modal="contribute">Contribute</a> · <a href="#" data-modal="waitlist">Opportunities <span class="soon">soon</span></a> · <a href="/search/">Search</a> · <a href="https://github.com/andrews0r/appliedtheory" target="_blank" rel="noopener">Open source</a></span>
   <span><a href="https://x.com/andrewsor_" target="_blank" rel="noopener">Created by @andrewsor_</a></span>
 </footer>
 <script src="/js/forms.js"></script>

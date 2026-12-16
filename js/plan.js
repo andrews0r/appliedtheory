@@ -70,7 +70,8 @@ window.FC_PLAN = (function () {
     if (input.checked) done[id] = 1; else delete done[id];
     setDone(t, done); li.classList.toggle('done', input.checked);
     var root = li.closest('.plan, #results') || document, head = root.querySelector('.cpv-head');
-    if (head) { var all = root.querySelectorAll('.cp-it').length, n = root.querySelectorAll('.cp-it.done').length; head.querySelector('.n').innerHTML = n + '<small> / ' + all + ' done</small>'; head.querySelector('.bar i').style.width = (all ? Math.round(100 * n / all) : 0) + '%'; }
+    if (head) { var all = root.querySelectorAll('.cp-it').length, n = root.querySelectorAll('.cp-it.done').length; head.querySelector('.n').innerHTML = n + '<small> / ' + all + ' done</small>'; head.querySelector('.bar i').style.width = (all ? Math.round(100 * n / all) : 0) + '%';
+      root.querySelectorAll('.cpv-prog .lv a[data-v]').forEach(function (a) { var l = a.getAttribute('data-v'), xs = []; (t.units[l] || []).forEach(function (u) { u.items.forEach(function (i) { xs.push(i.id); }); }); a.textContent = l + ' ' + xs.filter(function (i) { return done[i]; }).length + '/' + xs.length; }); }
     return true;
   }
   function more(e) { var a = e.target.closest('[data-more]'); if (!a) return false; e.preventDefault(); a.closest('.cp-unit').classList.toggle('open'); return true; }

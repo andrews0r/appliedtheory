@@ -40,7 +40,7 @@
   document.addEventListener('error', function (e) { if (e.target.matches && e.target.matches('summary .lg img')) e.target.classList.add('no'); }, true);
   // ----------------------------------------------------------- tags
   $('#try').innerHTML = TRY.map(function (t) { return '<a class="tq" href="#q=' + encodeURIComponent(t) + '" data-q="' + esc(t) + '">' + esc(t) + '</a>'; }).join('');
-  $('#cats').innerHTML = CATS.map(function (c) { return '<a class="tc" href="' + c[0] + '">' + esc(c[1]) + (c[2] ? ' <span>' + fmt(c[2]) + '</span>' : '') + '</a>'; }).join('');
+  $('#cats').innerHTML = CATS.map(function (c) { return '<a class="tc' + (c[0] === '/plan/' ? ' hi' : '') + '" href="' + c[0] + '">' + esc(c[1]) + (c[2] ? ' <span>' + fmt(c[2]) + '</span>' : '') + '</a>'; }).join('');
 
   // ---------------------------------------------------- expandable sections
   $('#fields').innerHTML = P.fields.map(function (f) {

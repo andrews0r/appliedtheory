@@ -83,13 +83,18 @@
 
   // -------------------------------------------------------------- main table
   function mainTable(s) {
-    let items = ITEMS.slice();
-    if (s.f !== 'all') items = items.filter((i) => (i.fields || [i.field]).includes(s.f));
-    if (s.fmt) items = items.filter((i) => (i.fmts || [i.fmt]).includes(s.fmt));
-    if (s.cost) items = items.filter((i) => i.cost === s.cost);
-    if (s.mode) items = items.filter((i) => i.mode === s.mode);
-    if (s.lv) items = items.filter((i) => (i.level || '').toLowerCase().includes(s.lv));
-    if (s.q) { const terms = s.q.toLowerCase().split(/\s+/); items = items.filter((i) => { const hay = (i.name + ' ' + i.provider + ' ' + i.note + ' ' + i.fmt + ' ' + (i.topic || '') + ' ' + (i.level || '') + ' ' + fieldLabel(i.field)).toLowerCase(); return terms.every((t) => hay.includes(t)); }); }
+    // the same chain filters the table and, with one facet left out, counts that facet's chips
+    const filt = (skip) => {
+      let xs = ITEMS.slice();
+      if (s.f !== 'all') xs = xs.filter((i) => (i.fields || [i.field]).includes(s.f));
+      if (s.fmt) xs = xs.filter((i) => (i.fmts || [i.fmt]).includes(s.fmt));
+      if (s.cost) xs = xs.filter((i) => i.cost === s.cost);
+      if (s.mode && skip !== 'mode') xs = xs.filter((i) => i.mode === s.mode);
+      if (s.lv && skip !== 'lv') xs = xs.filter((i) => (i.level || '').toLowerCase().includes(s.lv));
+    if (s.q) { const terms = s.q.toLowerCase().split(/\s+/); xs = xs.filter((i) => { const hay = (i.name + ' ' + i.provider + ' ' + i.note + ' ' + i.fmt + ' ' + (i.topic || '') + ' ' + (i.level || '') + ' ' + fieldLabel(i.field)).toLowerCase(); return terms.every((t) => hay.includes(t)); }); }
+      return xs;
+    };
+    let items = filt();
     const cmp = {
       rank: (a, b) => a.rank - b.rank || b.sources - a.sources,
       name: (a, b) => a.name.localeCompare(b.name),
@@ -104,9 +109,8 @@
     if (!s.sort && !s.q && s.f === 'all') items = interleave(items, (i) => i.field);
     if (s.dir === 'desc') items.reverse();
 
-    const base = ITEMS.filter((i) => s.f === 'all' || (i.fields || [i.field]).includes(s.f));
-    const modeCount = {}; for (const i of base) if (i.mode) modeCount[i.mode] = (modeCount[i.mode] || 0) + 1;
-    const lvCount = {}; for (const i of base) for (const x of ['beginner', 'intermediate', 'advanced']) if ((i.level || '').toLowerCase().includes(x)) lvCount[x] = (lvCount[x] || 0) + 1;
+    const modeCount = {}; for (const i of filt('mode')) if (i.mode) modeCount[i.mode] = (modeCount[i.mode] || 0) + 1;
+    const lvCount = {}; for (const i of filt('lv')) for (const x of ['beginner', 'intermediate', 'advanced']) if ((i.level || '').toLowerCase().includes(x)) lvCount[x] = (lvCount[x] || 0) + 1;
     const filtered = !!(s.fmt || s.cost || s.mode || s.lv || s.q || s.f !== 'all');
     const MODE_TITLE = { text: 'Stated in the source notes', page: "Read from the program's own page", domain: 'Hosted on an online platform', format: 'Derived from the format; not verified', guess: 'Assumed from what most entries of this format turned out to be; not verified' };
 
@@ -115,7 +119,7 @@
         <td class="mono-cell" title="${esc(i.provider)}">${esc(i.provider)}</td>
         <td>${(i.fmts || [i.fmt]).map((x) => tag(x, link({ fmt: x, n: 0 }))).join('')}${(i.kinds || []).filter((k) => !(i.fmts || [i.fmt]).includes(k)).length ? `<span class="kind">${esc((i.kinds || []).filter((k) => !(i.fmts || [i.fmt]).includes(k)).join(', '))}</span>` : ''}</td>
         <td class="mono-cell mode ${i.mode_src === 'format' || i.mode_src === 'guess' ? 'derived' : ''}" title="${MODE_TITLE[i.mode_src] || ''}">${esc(i.mode || '')}</td>
-        <td class="note wide" title="${esc(i.note)}">${i.topic ? `<span class="tag topic">${esc(i.topic)}</span> ` : ''}${esc(i.note)}</td>${fdots(i)}
+        <td class="note wide" title="${esc(i.note)}">${i.level || i.cost ? `<span class="meta">${esc([i.level, i.cost].filter(Boolean).join(' · '))}</span> ` : ''}${i.topic ? `<span class="tag topic">${esc(i.topic)}</span> ` : ''}${esc(i.note)}</td>${fdots(i)}
       </tr>`).join('');
 
     return `

@@ -1,6 +1,6 @@
 # Contributing
 
-Everything here is curated by hand, and the best entries came from readers. If something is missing, wrong or stale, say so: the Contribute button on any page opens a prefilled GitHub issue, or open one directly. Any mistake, omission or dead link is a bug.
+Send a link worth adding, an idea worth trying, or anything that needs fixing. The Contribute button on any page sends it straight to the maintainer; a GitHub issue or pull request works too. Any mistake, omission or dead link is a bug.
 
 ## What belongs
 

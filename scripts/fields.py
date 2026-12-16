@@ -95,7 +95,8 @@ def nav_html(active: str = "") -> str:
     for label, href in NAV_LINKS:
         attrs = ' data-modal="waitlist"' if label == "Opportunities" else ""
         cls = ' class="active"' if label == active else ""
-        out.append(f'<a{cls} href="{href}"{attrs}>{label}</a>')
+        text = 'Opportunities <span class="soon">soon</span>' if label == "Opportunities" else label  # not open yet; the link opens the waitlist
+        out.append(f'<a{cls} href="{href}"{attrs}>{text}</a>')
     return '<nav class="home-nav" aria-label="Sections">' + "".join(out) + "</nav>"
 
 

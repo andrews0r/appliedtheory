@@ -418,13 +418,18 @@ body.tv-on .footer, body.tv-on .tabs { display: none; }
 .table td.name { font-weight: 500; color: var(--ink); max-width: 360px; overflow: hidden; text-overflow: ellipsis; }
 .table td.name a { color: var(--ink); }
 .table td.name a:hover { text-decoration: underline; }
-.table td.mono-cell { font-family: var(--mono); font-size: 11.5px; letter-spacing: .01em; color: var(--ink-2); max-width: 220px; overflow: hidden; text-overflow: ellipsis; }
+.table td.mono-cell { font-family: var(--mono); font-size: 12px; letter-spacing: .01em; color: var(--ink-2); max-width: 220px; overflow: hidden; text-overflow: ellipsis; }
 .table td.mono-cell a { color: var(--ink-2); }
 .table td.mono-cell a:hover { color: var(--ink); text-decoration: underline; }
 .table td.num, .table th.num { text-align: right; padding-right: 14px; }
-.table td.note { color: var(--ink-2); max-width: 340px; overflow: hidden; text-overflow: ellipsis; font-size: 12px; }
+.table td.note { color: var(--ink-2); max-width: 340px; overflow: hidden; text-overflow: ellipsis; font-size: 13px; }
 .table td.note.wide { max-width: 560px; white-space: normal; line-height: 1.35; }
 .table td.empty-row { color: var(--ink-3); padding: 24px 0; white-space: normal; }
+.table td.note .meta { font-family: var(--mono); font-size: 11px; letter-spacing: .02em; color: var(--ink-2); white-space: nowrap; margin-right: 4px; }
+/* links that leave the site say so */
+.table td.name a[target="_blank"]::after, .srow .e a[target="_blank"]::after, .front-rows .e a[target="_blank"]::after, .cp-it .t a[target="_blank"]::after, .entries .e a[target="_blank"]::after, .ent .ttl a[target="_blank"]::after { content: "↗"; margin-left: 4px; font-size: .78em; color: var(--ink-3); }
+/* nav: sections that are not open yet */
+.soon { display: inline-block; vertical-align: middle; margin-left: 4px; padding: 1px 4px; border: 1px solid var(--line); border-radius: 3px; font-family: var(--mono); font-size: 8.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); line-height: 1.3; }
 .table .tag { font-size: 10.5px; }
 .table .tag.topic { color: var(--ink-2); border-color: var(--line); margin-right: 2px; }
 .table .tag + .tag { margin-left: 2px; }

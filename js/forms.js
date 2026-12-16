@@ -30,7 +30,7 @@
     },
     join: {
       title: 'Explore the frontier together.',
-      lede: 'Meet the people building at the frontier. Get invites to IRL events, fellowships, and other opportunities. Free to join. Leave an email and the invite comes to you.',
+      lede: 'Meet the people building at the frontier. Get invites to IRL events, fellowships, and other opportunities. Free to join.',
       body: function () {
         return '<div class="fm-row fm-2"><label>Name<input type="text" name="name" autocomplete="name" required></label><label>Email<input type="email" name="email" autocomplete="email" required></label></div>' +
           '<div class="fm-row fm-2"><label>Field' + sel('field', FIELDS, pageField) + '</label><label>Organization<input type="text" name="org" placeholder="Optional" autocomplete="organization"></label></div>' +
@@ -45,7 +45,7 @@
       }
     },
     waitlist: {
-      title: 'Opportunities',
+      title: 'Opportunities · Coming soon',
       lede: 'Jobs, paid challenges and model evals from the labs and companies at the frontier. It is in the works. Leave an email and you will be first to try it.',
       body: function () {
         return '<div class="fm-row"><label>Email<input type="email" name="email" autocomplete="email" required></label></div>' +
