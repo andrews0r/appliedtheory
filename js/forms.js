@@ -68,6 +68,24 @@
     var tr = e.target.closest('.table tbody tr'); if (!tr || tr.querySelector('td.empty-row')) return;
     tr.classList.toggle('open');
   });
+  // Phone menu: a button at the right of the header opens every section link plus Contribute, since the
+  // narrow header shows only three. Built from the page's own nav so the active page stays marked.
+  (function () {
+    var nav = document.querySelector('.home-nav'); if (!nav) return;
+    var header = nav.closest('header'); if (!header) return;
+    var links = [].slice.call(nav.querySelectorAll('a')).map(function (a) { return '<a href="' + a.getAttribute('href') + '"' + (a.classList.contains('active') ? ' class="active"' : '') + (a.hasAttribute('data-modal') ? ' data-modal="' + a.getAttribute('data-modal') + '"' : '') + '>' + a.innerHTML + '</a>'; });
+    links.push('<span class="sep"></span><a href="#" data-modal="contribute">Contribute</a><a href="#" data-modal="join">Join the network</a>');
+    var btn = document.createElement('button'); btn.className = 'nav-more'; btn.type = 'button'; btn.setAttribute('aria-label', 'Menu'); btn.setAttribute('aria-expanded', 'false');
+    btn.innerHTML = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" fill="none"/></svg>';
+    var menu = document.createElement('div'); menu.className = 'nav-menu'; menu.hidden = true; menu.innerHTML = links.join('');
+    var slot = header.querySelector('.topbar-right'); if (slot) slot.insertBefore(btn, slot.firstChild); else header.appendChild(btn);
+    header.appendChild(menu);
+    function set(on) { menu.hidden = !on; btn.setAttribute('aria-expanded', on ? 'true' : 'false'); btn.classList.toggle('on', on); }
+    btn.addEventListener('click', function (e) { e.stopPropagation(); set(menu.hidden); });
+    document.addEventListener('click', function (e) { if (!menu.hidden && !menu.contains(e.target)) set(false); });
+    menu.addEventListener('click', function (e) { if (e.target.closest('a')) set(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
+  })();
   var root;
   function open(kind) {
     var f = FORMS[kind]; if (!f) return;
