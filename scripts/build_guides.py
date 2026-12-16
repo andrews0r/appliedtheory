@@ -494,7 +494,7 @@ def main():
               <p class="lede">{len(items)} entries from the {NAME} list, ordered by signal: agreement between research passes, format, and the standing of the provider. <a href="/{section}/#f={slug}">Filter and sort them in the app</a> · <a href="/learn/{slug}/">{esc(g['q'])}</a></p>
               {table([course_row(i) for i in items[:80]], ["Name", "Provider", "Format", "About"])}
               {f'<p class="lede">Showing the top 80 of {len(items)}; <a href="/{section}/#f={slug}">the app lists all of them</a>.</p>' if len(items) > 80 else ''}
-              <p class="lede"><a href="/">{NAME} home</a> · <a href="/learn/{slug}/">How to learn {esc(d['label'].lower())}</a></p>
+              <p class="lede"><a href="/">{NAME} home</a> · <a href="/plan/#f={slug}">Make a plan</a></p>
             """
             out2 = SITE / section / slug / "index.html"
             out2.parent.mkdir(parents=True, exist_ok=True)

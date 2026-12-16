@@ -177,7 +177,7 @@
   function head() {
     var f = S.f.length === 1 ? FIELD[S.f[0]] : null;
     $('#h1').textContent = (S.t.length === 1 ? TYPE_P[S.t[0]] : 'Search') + (f ? ' · ' + f.name : '');
-    $('#blurb').textContent = 'Every lecture, course, program, paper, explainer and person in the catalogue: ' + fmt(ITEMS.length) + ' entries. Filters combine; counts update as you narrow.';
+    $('#blurb').textContent = 'Every lecture, course, program, paper, explainer and person: ' + fmt(ITEMS.length) + ' entries. Filters combine.';
     document.title = (S.q ? S.q + ' · ' : '') + (f ? f.name + ' · ' : '') + 'Search · Applied Theory';
     var inp = $('#q'); if (inp.value !== S.q) inp.value = S.q;
   }

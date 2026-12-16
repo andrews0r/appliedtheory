@@ -39,11 +39,11 @@ EXPLAINER_KINDS = ["Explainer", "Simulation", "Course", "Visualizer", "Collectio
 EXPLAINER_FIELDS = [("foundations", "Foundations: maths, physics, computing", "Foundations"), ("tools", "Tools for building explainers", "Tools")]
 
 META = {
-    "people": {"title": "People", "blurb": "Who to follow and learn from in each field: the researchers, builders and writers whose work is the primary source.",
+    "people": {"title": "People", "blurb": "Researchers, builders and writers worth following in each field, and where to find them.",
                "placeholder": "Search people, organizations"},
-    "research": {"title": "Research", "blurb": "The papers, textbooks, lecture notes and essays each field is built on, plus the papers Hacker News readers upvoted most in each field.",
+    "research": {"title": "Research", "blurb": "The papers, textbooks and essays each field is built on, plus what Hacker News readers upvoted most.",
                  "placeholder": "Search papers, authors"},
-    "explainers": {"title": "Interactive explainers", "blurb": "Simulations, visual essays, interactive textbooks and visualizers: the places where a frontier idea can be touched rather than read about, plus the tools they are built with.",
+    "explainers": {"title": "Interactive explainers", "blurb": "Simulations, visual essays and interactive textbooks. Play with an idea instead of reading about it.",
                    "placeholder": "Search explainers, makers"},
 }
 

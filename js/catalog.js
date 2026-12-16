@@ -19,10 +19,10 @@
   const store = { get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
   const TITLE = { programs: 'Programs', people: 'People', research: 'Research', explainers: 'Interactive explainers' };
   const BLURB = {
-    programs: 'Everything you take or join to learn a field: courses and self-study texts, live courses and bootcamps, degrees, fellowships and residencies, internships, research training and labs, accelerators, competitions and communities.',
-    people: 'Who to follow and learn from: the researchers, builders and writers whose work is the primary source. In editorial order within each field, with where to find them.',
-    explainers: 'Where a frontier idea can be touched rather than read about: simulations, visual essays, interactive textbooks and visualizers, in editorial order within each field, plus the foundations they rest on and the tools they are built with.',
-    research: 'What each field is built on: the papers, textbooks, lecture notes and essays to read before the summaries of them: editorial picks first, then the papers Hacker News readers upvoted most, with the discussion a click away.',
+    programs: 'Courses, degrees, fellowships, internships, accelerators and competitions. Pick a field and a format.',
+    people: 'Researchers, builders and writers worth following in each field, and where to find them.',
+    explainers: 'Simulations, visual essays and interactive textbooks. Play with an idea instead of reading about it.',
+    research: 'The papers, textbooks and essays each field is built on, plus what Hacker News readers upvoted most.',
   };
   const field = (slug) => FIELDS.find((f) => f.slug === slug);
   const fieldLabel = (slug) => (field(slug) || {}).label || slug;
@@ -256,7 +256,7 @@
     const ranked = SECTION === 'programs' && s.view === 'ranked';
     let html = `<header class="page-head">
       <h1>${TITLE[SECTION]}${f ? ' <span class="muted">·</span> ' + esc(f.name) : ''}</h1>
-      <p class="blurb">${BLURB[SECTION]}${f ? ` · <a href="/learn/${f.slug}/">How to learn ${esc(f.label.toLowerCase())} →</a>` : ' · <a href="/learn/">How to learn each field →</a>'}</p>
+      <p class="blurb">${BLURB[SECTION]} <a href="/plan/${f ? '#f=' + f.slug : ''}">Make a plan →</a></p>
     </header>`;
     html += ranked ? rankedTable(s) : LIB ? libraryTable(s) : mainTable(s);
     main.innerHTML = html;
