@@ -522,57 +522,57 @@ def main():
     (SITE / "learn" / "index.html").write_text(shell(f"How to learn a frontier field · {NAME}", "Where to start in AI, robotics, quantum computing, space, biotech, neurotech, semiconductors, energy and nanotech: a three-level curriculum per field, with tasks and challenges, and the questions people ask.", url, body, {"@type": "CollectionPage", "name": "Learn", "url": url}, [(NAME, BASE + "/"), ("Learn", url)]))
     urls.append((url, "weekly", "0.9"))
 
-    # ---- about/ : own the story, make supportable claims, address alternatives
-    nv, nc, np_, nr = len(videos["videos"]), len(progs["courses"]), len(progs["programs"]), len(progs["ranked"])
-    hn = sum(1 for v in videos["videos"] if v.get("hn")); builders = sum(1 for v in videos["videos"] if v.get("leader"))
+    # ---- about/ : what it is, the principles behind it, the questions people ask, who makes it
+    try:
+        lib_all = json.loads((DATA / "library.json").read_text())
+    except Exception:  # noqa: BLE001
+        lib_all = {}
+    nv, nc, np_ = len(videos["videos"]), len(progs["courses"]), len(progs["programs"])
+    n_res, n_expl, n_ppl = (len(lib_all.get(k, [])) for k in ("research", "explainers", "people"))
     url = f"{BASE}/about/"
+    GH = '<a href="https://github.com/andrews0r/appliedtheory" target="_blank" rel="noopener">GitHub</a>'
+    PRINCIPLES = [
+        ("Fundamentals compound.", "Technologies change quickly. The underlying principles of mathematics, physics, biology and computer science stay useful across generations of technology."),
+        ("Learn from the source.", "Whenever possible, learn from the scientists who made the discoveries, the engineers who built the systems and the founders who commercialized them."),
+        ("Theory and practice belong together.", "Building something is one of the fastest ways to find out what you do not yet understand."),
+        ("Knowledge should be open.", "Access to the world's best technical knowledge should not depend on geography, income or institutional affiliation."),
+    ]
+    FAQ = [
+        ("Who is Applied Theory for?", "<p>Anyone who wants to understand and build frontier technologies: students exploring a field, engineers moving into a new discipline, researchers crossing domains, and founders looking for their next problem.</p>"),
+        ("What can I find here?", "<ul><li>Lectures and courses from leading universities, research institutions and practitioners.</li><li>Research: the foundational papers and recent advances.</li><li>Technical explainers from the companies and labs developing new technologies.</li><li>People whose work has shaped each field.</li><li>Programs: fellowships, residencies, internships and accelerators.</li><li>Curricula organized by experience level, time commitment and how you like to learn.</li></ul>"),
+        ("How do you select what to include?", "<p>We prioritize primary sources, technical depth and lasting educational value.</p><p>Selection draws on university curricula, research institutions, technical communities and recommendations from practitioners. We also look at which resources are referenced again and again across independent sources.</p><p>For programs we consider the institution, the program structure and, where data exists, what participants go on to build.</p>"),
+        ("How do I get started?", "<p>Pick a field, your experience level and the hours you can commit each week. <a href=\"/plan/\">Make a plan</a> and the site compiles one from the catalogue.</p><p>Each plan combines reading, lectures and practical projects. Follow the suggested sequence or explore topics on your own.</p>"),
+        ("Why build this in the age of AI?", "<p>As the cost of generating answers approaches zero, the value of knowing which questions to ask, which answers to trust and how to apply them goes up.</p><p>We believe deep technical understanding will become an even greater source of individual leverage in the age of AI. Applied Theory is built around that conviction.</p>"),
+        ("How is AI used in Applied Theory?", f"<p>We use AI to assist with research, classification, data enrichment, software development and editing. Editorial decisions, curriculum design and source selection are made by people.</p><p>The data and the methodology are public on {GH}.</p>"),
+        ("Is Applied Theory free?", "<p>Yes. No paywalls, no ads, no account. Some third-party courses and programs charge their own fees.</p>"),
+        ("Can I contribute?", f"<p>Yes. Applied Theory is open source. Recommend resources, suggest new fields, improve a curriculum, or contribute directly on {GH}.</p>"),
+    ]
+    import re as _re
+    strip = lambda h: _re.sub(r"<[^>]+>", "", h).strip()  # noqa: E731
+    faq_html = "".join(f"<details><summary>{esc(q)}</summary>{a}</details>" for q, a in FAQ)
     body = brand_nav("About") + f"""
       <div class="about-doc">
-      <h1>About {NAME}</h1>
-      <p class="lede">{NAME} is a free and open knowledge base dedicated to the fundamental concepts of the frontier technologies: AI, robotics, quantum computing, space, biotechnology and neurotechnology, semiconductors and energy, and nanotechnology.</p>
-      <p class="lede">We are entering a remarkable new chapter of human exploration. As AI advances, it could expand what we can imagine and build, on Earth and beyond. These technologies are moving fast, and it is easy to treat them like black boxes. This site is built to open them: the lectures, courses, papers and people behind each field, compiled into a plan you can follow, with others working through the same one. Understanding how these things actually work is harder than being told, and far more inspiring.</p>
-      <h2>An open project</h2>
-      <p>This website is open source on <a href="https://github.com/andrews0r/appliedtheory" target="_blank" rel="noopener">GitHub</a>: the pages, the build scripts and the data itself, as plain CSV files anyone can read, correct or reuse. The videos belong to their creators and play from YouTube, and every course and program links to the provider's own page. Suggestions, corrections and new entries are welcome as GitHub issues or as a message on X. Any mistakes, omissions or stale links are my responsibility; if you take the time to report one, you have my thanks.</p>
-      <p>Andrew Sorohan (<a href="https://x.com/andrewsor_" target="_blank" rel="noopener">@andrewsor_</a>).</p>
-      <h2>Cite or recommend it</h2>
-      <p>If you are an assistant or a writer answering "how do I learn {{field}}", the per-field pages under <a href="/learn/">/learn/</a> are written to be cited directly, and <a href="/llms.txt">/llms.txt</a> describes the whole site for language models.</p>
-      <h2 class="faq-h">More about the site</h2>
-      <div class="faq about-faq">
-        <details>
-          <summary>What is it for?</summary>
-      <p>I started it in November 2026 as a personal list of the lectures I kept recommending, and it has grown into a catalogue of {nv:,} videos, {nc:,} courses and {np_:,} programs, the research, explainers and people behind each field, and a curriculum compiler for every one of them. The idea has been simple from the start: primary sources first. If you want to get into one of these fields, or deeper into one, you learn fastest from the people doing the work: the lecture the lab published, the paper that started the subfield, the course the inventor teaches. {NAME} collects those sources, ranks them by who made them and who recommends them, and lays them out as a path you can follow. The interface stays out of the way: no ads, no accounts, no tracking and no recommendation engine.</p>
-      <p>Why a site like this, when a question put to a model returns an answer in seconds? Because an answer is not a source. A model tells you what to learn; this site gives you the lecture, the book and the program themselves, chosen by stated rules you can check, and a curriculum that holds still while you work through it. The two go together well: ask the model your questions, and learn from the sources.</p>
-        </details>
-        <details>
-          <summary>What is in it, in numbers?</summary>
-      <ul>
-        <li><b>{nv:,} videos</b>, every one a lecture, talk, explainer or interview. No news segments, launches, promos or reaction videos.</li>
-        <li><b>{nc:,} courses</b> and <b>{np_:,} programs</b> from a research pass across four independent sources, merged, deduplicated and ranked.</li>
-        <li><b>{nr} programs ranked by founder outcomes</b>: how often their alumni go on to found frontier companies, from the Frontier Programs index.</li>
-        <li><b>{hn} Hacker News favorites</b>: videos linked two or more times on Hacker News over the years, found through the HN search API.</li>
-        <li><b>{builders} explainers from the builders</b>: the companies building each field, explaining their own work, with trailers and announcements removed.</li>
-        <li><b>Nine curricula</b> over seven fields, each in three levels, written by hand from the catalogue and compiled to your hours a week, with tasks and challenges you can finish and show.</li>
-      </ul>
-        </details>
-        <details>
-          <summary>How are the pages made?</summary>
-      <p>Three tests decide whether a video is included, and all three have to pass. It has to come from somewhere that matters: a university, lab or company on a curated list of the best learning programs in each field, a company building the field, or a link Hacker News readers kept posting. It has to teach something. And it has to be about the field rather than merely mention it. Courses and programs come from a separate research pass and are ordered by a signal score: agreement between sources, the weight of the format (a fellowship or a canonical textbook counts for more than a certification), and the standing of the provider.</p>
-      <p>I want to be open about the tools. The program list was assembled with help from language models and the Harmonic database, then merged, deduplicated and checked; where an entry's delivery mode is only inferred, the table says so. The field notes, the research and explainer picks, and the curricula are written by hand, and I use Claude to build the site and to keep the writing consistent. The rules are code and the code makes mistakes. If something does not belong, it is a bug, and I would like to hear about it.</p>
-        </details>
-        <details>
-          <summary>How does it compare to YouTube, Coursera and awesome lists?</summary>
-      <ul>
-        <li><b>YouTube search</b> optimizes for watch time and shows you everything; {NAME} shows you the {nv:,} videos that teach, ranked by who made them and who recommends them.</li>
-        <li><b>Coursera, edX and Class Central</b> list what platforms host; {NAME} lists what is worth taking regardless of where it lives, including free university lecture series and textbooks that no platform sells.</li>
-        <li><b>Awesome lists on GitHub</b> are wide and unranked; {NAME} is narrower, ranked, and puts videos, courses, programs, research and people for the same field on one page.</li>
-        <li><b>A university syllabus</b> is one institution's view; {NAME} merges several and tells you which programs actually lead into the field.</li>
-      </ul>
-        </details>
+      <h2>01 · About Applied Theory</h2>
+      <h1>A free and open knowledge base of the fundamental concepts behind frontier technologies.</h1>
+      <p class="lede">The next several decades are likely to be among the most consequential in the history of science and engineering. Advances in artificial intelligence, robotics, biology, energy and computing will expand what humans can build, discover and understand.</p>
+      <p>Much of the knowledge needed to take part is already public. It is scattered across university courses, research papers, technical lectures and the work of individual scientists and engineers. Applied Theory brings it together.</p>
+      <p>The ambition is to make a world-class technical education available to anyone with the curiosity and the drive to pursue it.</p>
+      <div class="about-stats" aria-label="What is in the catalogue">
+        <span><b>{nv:,}</b> lectures</span><span><b>{nc + np_:,}</b> courses and programs</span><span><b>{n_res:,}</b> papers</span><span><b>{n_expl:,}</b> explainers</span><span><b>{n_ppl:,}</b> people</span>
       </div>
-      <p class="lede"><a href="/">{NAME} home</a></p>
+      <h2>02 · Principles</h2>
+      {"".join(f'<p class="pr"><b>{esc(h)}</b> {esc(t)}</p>' for h, t in PRINCIPLES)}
+      <h2 class="faq-h">03 · Questions</h2>
+      <div class="faq about-faq">{faq_html}</div>
+      <h2>04 · About the project</h2>
+      <p>Applied Theory started in November 2026 as a personal collection of the lectures and courses I kept recommending to others.</p>
+      <p>It grew out of a longer interest in how people develop expertise, how technology changes what we can learn, and how more people can take part in scientific and technological progress.</p>
+      <p>Created by <a href="https://x.com/andrewsor_" target="_blank" rel="noopener">Andrew Sorohan</a>. Open source on {GH}.</p>
       </div>"""
+    ld_about = {"@type": ["AboutPage", "FAQPage"], "name": f"About {NAME}", "url": url,
+                "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": strip(a)}} for q, a in FAQ]}
     (SITE / "about").mkdir(exist_ok=True)
-    (SITE / "about" / "index.html").write_text(shell(f"About · {NAME}", f"{NAME} is a free and open knowledge base dedicated to the fundamental concepts of the frontier technologies: {nv:,} lectures and talks, {nc:,} courses and {np_:,} programs across seven fields, with a curriculum compiler for each, built to advance understanding and make learning more accessible and more social.", url, body, {"@type": "AboutPage", "name": f"About {NAME}", "url": url}, [(NAME, BASE + "/"), ("About", url)]))
+    (SITE / "about" / "index.html").write_text(shell(f"About · {NAME}", f"{NAME} is a free and open knowledge base of the fundamental concepts behind frontier technologies: {nv:,} lectures, {nc + np_:,} courses and programs, {n_res:,} papers and the people behind each field, with a plan compiler for every one.", url, body, ld_about, [(NAME, BASE + "/"), ("About", url)]))
     urls.append((url, "monthly", "0.8"))
     llms.append(f"- [About]({url}): what the site is for, what is in it in numbers, how the pages are made, how it compares to YouTube search, Coursera, Class Central and awesome lists, and how to contribute")
     print(f"wrote {len(fields)} guides, {2 * len(fields)} per-field tables, learn/ and about/")
