@@ -181,7 +181,7 @@
     document.title = (S.q ? S.q + ' · ' : '') + (f ? f.name + ' · ' : '') + 'Search · Applied Theory';
     var inp = $('#q'); if (inp.value !== S.q) inp.value = S.q;
   }
-  function render() { S = parse(); TS = terms(); head(); sidebar(); main(); if (!/[#&]n=/.test(location.hash)) window.scrollTo(0, 0); }
+  function render() { var y0 = window.scrollY || 0; S = parse(); TS = terms(); head(); sidebar(); main(); if (/[#&]n=/.test(location.hash)) window.scrollTo(0, y0); else window.scrollTo(0, 0); } // Show more keeps the reader where they were
 
   // ----------------------------------------------------------------- events
   var typing;

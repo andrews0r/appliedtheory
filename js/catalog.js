@@ -249,6 +249,7 @@
 
   // ----------------------------------------------------------------- render
   function render() {
+    const y0 = window.scrollY || 0;
     const s = state();
     renderTabs(s);
     const f = s.f !== 'all' ? field(s.f) : null;
@@ -261,7 +262,7 @@
     main.innerHTML = html;
     document.title = `${TITLE[SECTION]}${f ? ' · ' + f.name : ''}${ranked ? ' · Ranked' : ''} · Applied Theory`;
     $('#search-input').value = s.q;
-    if (!/[?&]n=/.test(location.hash)) window.scrollTo(0, 0);
+    if (/[#&]n=/.test(location.hash)) window.scrollTo(0, y0); else window.scrollTo(0, 0); // Show more keeps the reader where they were
   }
 
   // ----------------------------------------------------------------- events

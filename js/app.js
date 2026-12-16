@@ -605,6 +605,7 @@
   }
 
   function route() {
+    const y0 = window.scrollY || 0;
     const { parts, params } = parseHash();
     const head = parts[0] || '';
     if (head === 'tv') {
@@ -645,7 +646,7 @@
       else if (d) setSeo(document.title, `${d.name} on Applied Theory: ${d.count} curated lectures, talks and explainers.`, { '@context': 'https://schema.org', '@type': 'CollectionPage', name: `${d.name} · Applied Theory`, url: `https://appliedtheory.si/p/${d.slug}/` });
       else setSeo(document.title, '', null);
     }
-    if (head !== 'w') window.scrollTo(0, 0); else window.scrollTo(0, 0);
+    if (/[?&]n=\d/.test(location.hash)) window.scrollTo(0, y0); else window.scrollTo(0, 0); // Show more keeps the reader where they were
     if (head === 'w') {
       const v = findVideo(parts[1]);
       const pl = params.get('p') || (v && v.directions[0]);
