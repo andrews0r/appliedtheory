@@ -591,7 +591,7 @@ def main():
 
     pages = {
         "programs": {"title": "Programs", "placeholder": "Search programs, courses, providers",
-                     "description": f"{len(items)} ways to learn a frontier field: courses and self-study texts, live courses and bootcamps, degrees, fellowships, internships, research training, accelerators, competitions and communities across AI, robotics, quantum, space, biotech, neurotech, semiconductors, energy and nanotech, plus the programs ranked by founder outcomes."},
+                     "description": f"{len(items)} courses, degrees, fellowships, internships, accelerators and competitions in AI, robotics, quantum, space, biotech, hardware and nanotech."},
     }
     for section, meta in pages.items():
         d = SITE / section

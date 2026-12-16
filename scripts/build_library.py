@@ -204,9 +204,9 @@ def main():
     (DATA / "library.js").write_text("window.FC_LIBRARY = " + json.dumps(lib, ensure_ascii=False) + ";\n")
     fields_txt = "AI, robotics, quantum, space, biotech, neurotech, semiconductors, energy and nanotech"
     for section, items, desc in (
-        ("people", P, f"{len(P)} people to follow and learn from across {fields_txt}: researchers, builders and writers, with where to find their work."),
-        ("research", R, f"{len(R)} papers, textbooks, lecture notes and essays across {fields_txt}: {sum(1 for r in R if r['source'] == 'editorial')} editorial picks with why each matters, and the papers Hacker News readers upvoted most in each field."),
-        ("explainers", X, f"{len(X)} interactive explainers, simulations, visual essays, interactive textbooks and visualizers across {fields_txt}, plus foundations and the tools they are built with."),
+        ("people", P, f"{len(P)} researchers, builders and writers worth following in {fields_txt}, and where to find them."),
+        ("research", R, f"{len(R)} papers, textbooks and essays each frontier field is built on, plus what Hacker News readers upvoted most."),
+        ("explainers", X, f"{len(X)} simulations, visual essays and interactive textbooks for {fields_txt}."),
     ):
         d = SITE / section
         d.mkdir(exist_ok=True)
