@@ -719,7 +719,7 @@ body.fm-open.fm-lock { position: fixed; left: 0; right: 0; width: 100%; } /* iOS
   .page header .home-nav a[href="/about/"], .page header .home-nav a[data-modal], .page header .hdr-contribute { display: none; }
   /* phones: the wordmark is the way home, the three section links sit flush right */
   .page header .home-nav { justify-content: flex-end; margin-right: 0; }
-  .page header .home-nav a[href="/"], .page header .home-nav a[href="/search/"] { display: none; } /* the menu carries Search */
+  .page header .home-nav a[href="/"], .page header .home-nav a[href="/programs/"] { display: none; } /* the menu carries Home and Programs */
 }
 
 /* the community call to action above the footer, on every page but the home (which has its own row) */
