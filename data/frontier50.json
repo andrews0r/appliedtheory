@@ -382,12 +382,12 @@
      "logo": "/logos/fav-0g.ai.png"
     },
     {
-     "name": "a16z Speedrun Alpha",
-     "url": "https://speedrun.a16z.com/alpha",
+     "name": "a16z Speedrun",
+     "url": "https://speedrun.a16z.com/",
      "by": "a16z",
      "kind": "Accelerator",
      "mode": "",
-     "note": "Early-career engineers can join a startup or develop a company idea before assembling a team.",
+     "note": "Early-stage startups join a twelve-week program with investment and support from the a16z speedrun team.",
      "logo": "/logos/andreessen-horowitz.png"
     },
     {
@@ -418,13 +418,13 @@
      "logo": "/logos/conviction-sarah-guo.png"
     },
     {
-     "name": "Databricks Startup Challenge",
-     "url": "https://www.databricks.com/blog/announcing-2026-built-databricks-startup-challenge",
-     "by": "Databricks",
-     "kind": "Competition",
-     "mode": "",
-     "note": "Early-stage teams demonstrate a data or AI product built on Databricks and compete for investment.",
-     "logo": "/logos/databricks.svg"
+     "name": "HF0",
+     "url": "https://www.hf0.com/",
+     "by": "HF0",
+     "kind": "Residency",
+     "mode": "San Francisco",
+     "note": "Technical founders live and build together for twelve weeks in a San Francisco residency, with investment on entry.",
+     "logo": "/logos/fav-hf0.com.png"
     },
     {
      "name": "Kernel Labs Grants",
@@ -463,13 +463,13 @@
      "logo": "/logos/south-park-commons.png"
     },
     {
-     "name": "Vercel AI Accelerator",
-     "url": "https://vercel.com/blog/2026-vercel-ai-accelerator-cohort",
-     "by": "Vercel",
-     "kind": "Accelerator",
-     "mode": "",
-     "note": "Build and demonstrate an AI application with infrastructure credits and technical support.",
-     "logo": "/logos/fav-vercel.com.png"
+     "name": "The Residency",
+     "url": "https://www.livetheresidency.com/",
+     "by": "The Residency",
+     "kind": "Residency",
+     "mode": "San Francisco",
+     "note": "Young builders live together in a shared house for several weeks and work on their own project full time.",
+     "logo": "/logos/fav-livetheresidency.com.png"
     },
     {
      "name": "Y Combinator",
