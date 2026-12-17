@@ -25,7 +25,6 @@ body.home { min-height: 100vh; display: flex; flex-direction: column; }
 .home-head .crumb a:hover { color: var(--ink); }
 
 /* a list page in groups (The Frontier 50): a heading and its lede over each table */
-.home-head .sub.note { margin-top: 8px; font-size: 13px; color: var(--ink-3); }
 .lsec { margin: 26px 0 0; scroll-margin-top: 70px; }
 .lsec h2 { margin: 0 0 4px; font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--cardinal); font-weight: 500; }
 .lsec h2 .muted { margin-left: 8px; color: var(--ink-3); letter-spacing: .02em; }

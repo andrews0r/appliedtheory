@@ -318,7 +318,6 @@ def build_lists(items: list, tracks: list, ranked: list, hn_by_id: dict) -> list
             if len(f50_inline) < 8 and i < len(sec["entries"]):
                 f50_inline.append(sec["entries"][i])
     add(G, "the-frontier-50", f50["title"], f50["why"], f50_inline, None, sections=f50_sections)
-    lists[-1]["note"] = f50.get("note", "")
     sims = sorted([x for x in exp if x["k"] == "Simulation"], key=lambda x: x["r"] or 99)
     add(G, "interactive-simulations", "Interactive simulations", "Simulators that run in the browser: circuits, orbits, proteins, qubits.", [entry(x, F[x["f"][0]]["label"] if x["f"] and x["f"][0] in F else "") for x in sims[:8]], "/explainers/#fmt=Simulation")
     cats = [("Elite Fellowships & Networks", "top-graduate-scholarships", "Top graduate scholarships", "Graduate scholarships, ranked by how many alumni went on to start frontier companies."),
@@ -553,13 +552,11 @@ def list_page(l: dict) -> str:
         secs = "".join(f'<section class="lsec" id="{slugify(sec["title"])}"><h2>{esc(sec["title"])} <span class="muted">{len(sec["entries"])}</span></h2>' + (f'<p class="lede">{esc(sec["lede"])}</p>' if sec.get("lede") else "")
                        + catalogue_table(sec["entries"]) + "</section>" for sec in l["sections"])
         n = sum(len(sec["entries"]) for sec in l["sections"])
-        note = f'<p class="meta">{n} programs · {len(l["sections"])} groups</p>' + (f'<p class="sub note">{esc(l["note"])}</p>' if l.get("note") else "")
         body = f"""
 <div class="home-head">
   <p class="crumb"><a href="/">‹ Home</a> · <a href="/#across-fields">{esc(l["group"])}</a></p>
   <h1>{esc(l["title"])}</h1>
   <p class="sub">{esc(l["why"])}</p>
-  {note}
 </div>
 <nav class="home-chips" aria-label="Groups">{''.join(f'<a class="chip small" href="#{slugify(sec["title"])}">{esc(sec["title"])}</a>' for sec in l["sections"])}</nav>
 {secs}"""
