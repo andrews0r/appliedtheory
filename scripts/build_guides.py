@@ -535,7 +535,7 @@ def main():
         ("Fundamentals compound.", "Technologies change quickly. The underlying principles of mathematics, physics, biology and computer science stay useful across generations of technology."),
         ("Learn from the source.", "Whenever possible, learn from the scientists who made the discoveries, the engineers who built the systems and the founders who commercialized them."),
         ("Theory and practice belong together.", "Building something is one of the fastest ways to find out what you do not yet understand."),
-        ("Knowledge should be open.", "Access to the world's best technical knowledge should not depend on geography, income or institutional affiliation."),
+        ("Open by design.", "Everything we curate is public, free to explore and open to contribution."),
     ]
     FAQ = [
         ("Who is Applied Theory for?", "<p>Anyone who wants to understand and build frontier technologies: students exploring a field, engineers moving into a new discipline, researchers crossing domains, and founders looking for their next problem.</p>"),
