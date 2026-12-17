@@ -122,10 +122,11 @@ def build_lists(items: list, tracks: list, ranked: list, hn_by_id: dict) -> list
                 entries.insert(0, e) if x.get("first") else entries.append(e)
         return entries
 
-    def add(group, slug, title, why, entries, more=None, field=""):
+    def add(group, slug, title, why, entries, more=None, field="", sections=None):
         entries = with_overrides(slug, entries)
         if entries:
-            lists.append({"group": group, "field": field, "slug": slug, "title": title, "why": why, "entries": entries, "more": more, "sections": [], "total": len(entries), "topics": []})
+            lists.append({"group": group, "field": field, "slug": slug, "title": title, "why": why, "entries": entries, "more": more, "sections": sections or [],
+                          "total": sum(len(x["entries"]) for x in sections) if sections else len(entries), "topics": []})
 
     vids, res, courses, progs, people, exp = (by_type.get(k, []) for k in ("video", "research", "course", "program", "person", "explainer"))
     APPLY = ("Fellowship", "Research", "Internship", "Accelerator", "Competition")
@@ -304,6 +305,20 @@ def build_lists(items: list, tracks: list, ranked: list, hn_by_id: dict) -> list
     books = sorted([r for r in res if r["k"] == "Textbook"], key=lambda r: (r["r"] or 99, r["n"]))
     add(G, "essential-textbooks", "Essential textbooks", "The standard textbook for each field.",
         [entry(r, f"{F[r['f'][0]]['label'] if r['f'] else ''} · {r['y']}") for r in books[:8]], "/search/#t=research&k=Textbook")
+    # The Frontier 50: a hand-picked list kept in data/frontier50.json, in sections by what the program is for
+    f50 = json.loads((DATA / "frontier50.json").read_text())
+    f50_sections = []
+    for sec in f50["sections"]:
+        es = [{"name": x["name"], "url": x["url"], "ext": True, "by": x.get("by", ""), "note": x.get("note", ""), "meta": sec["title"], "icon": {"kind": "logo", "src": x["logo"]} if x.get("logo") else {"kind": "mono", "text": x["name"][:2].upper()},
+               "type": "program", "fields": [], "lv": [], "kind": x.get("kind", ""), "mode": x.get("mode", ""), "cost": "", "year": "", "len": 0} for x in sec["entries"]]
+        f50_sections.append({"title": sec["title"], "lede": sec.get("lede", ""), "entries": es})
+    f50_inline = []  # the home row: one or two from each section, so the row shows the range
+    for i in range(3):
+        for sec in f50_sections:
+            if len(f50_inline) < 8 and i < len(sec["entries"]):
+                f50_inline.append(sec["entries"][i])
+    add(G, "the-frontier-50", f50["title"], f50["why"], f50_inline, None, sections=f50_sections)
+    lists[-1]["note"] = f50.get("note", "")
     sims = sorted([x for x in exp if x["k"] == "Simulation"], key=lambda x: x["r"] or 99)
     add(G, "interactive-simulations", "Interactive simulations", "Simulators that run in the browser: circuits, orbits, proteins, qubits.", [entry(x, F[x["f"][0]]["label"] if x["f"] and x["f"][0] in F else "") for x in sims[:8]], "/explainers/#fmt=Simulation")
     cats = [("Elite Fellowships & Networks", "top-graduate-scholarships", "Top graduate scholarships", "Graduate scholarships, ranked by how many alumni went on to start frontier companies."),
@@ -321,7 +336,7 @@ def build_lists(items: list, tracks: list, ranked: list, hn_by_id: dict) -> list
                        "meta": "", "type": "program", "fields": [], "lv": [], "kind": (p_ or {}).get("k", "") or r.get("type", ""), "mode": (p_ or {}).get("m", ""), "cost": (p_ or {}).get("sl", ""), "year": "", "len": 0})
         add(G, slug, title, why, es, "/programs/#view=ranked")
     # the order of the across-field lists on the home
-    ORDER = ["interactive-simulations", "top-ai-research-programs", "top-robotics-programs", "best-quantum-computing-courses", "top-accelerators", "internships-at-frontier-labs",
+    ORDER = ["the-frontier-50", "interactive-simulations", "top-ai-research-programs", "top-robotics-programs", "best-quantum-computing-courses", "top-accelerators", "internships-at-frontier-labs",
              "free-courses-mit-stanford-berkeley", "most-watched-lectures", "hacker-news-favourites", "founding-papers", "recent-papers", "essential-textbooks",
              "top-graduate-scholarships", "top-research-fellowships", "top-early-career-programs"]
     pos = {slug: i for i, slug in enumerate(ORDER)}
@@ -534,6 +549,22 @@ def entry_rows(entries: list, start: int) -> str:
 
 
 def list_page(l: dict) -> str:
+    if l.get("sections") and not l.get("field"):
+        secs = "".join(f'<section class="lsec" id="{slugify(sec["title"])}"><h2>{esc(sec["title"])} <span class="muted">{len(sec["entries"])}</span></h2>' + (f'<p class="lede">{esc(sec["lede"])}</p>' if sec.get("lede") else "")
+                       + catalogue_table(sec["entries"]) + "</section>" for sec in l["sections"])
+        n = sum(len(sec["entries"]) for sec in l["sections"])
+        note = f'<p class="meta">{n} programs · {len(l["sections"])} groups</p>' + (f'<p class="sub note">{esc(l["note"])}</p>' if l.get("note") else "")
+        body = f"""
+<div class="home-head">
+  <p class="crumb"><a href="/">‹ Home</a> · <a href="/#across-fields">{esc(l["group"])}</a></p>
+  <h1>{esc(l["title"])}</h1>
+  <p class="sub">{esc(l["why"])}</p>
+  {note}
+</div>
+<nav class="home-chips" aria-label="Groups">{''.join(f'<a class="chip small" href="#{slugify(sec["title"])}">{esc(sec["title"])}</a>' for sec in l["sections"])}</nav>
+{secs}"""
+        ld = ld_json([("Home", "/"), (l["title"], page_path(l))], {"name": l["title"], "url": BASE + page_path(l), "description": l["why"]}, [e for sec in l["sections"] for e in sec["entries"]], "CollectionPage")
+        return shell(f"{l['title']} · Applied Theory", body, True, page_path(l), l["why"], ld)
     if l.get("sections"):
         n, body_rows = 0, []
         for sec in l["sections"]:

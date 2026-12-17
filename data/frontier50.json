@@ -1,0 +1,487 @@
+{
+ "title": "The Frontier 50",
+ "why": "50 exceptional programs for researchers, engineers and founders working at the frontier of science and technology.",
+ "note": "The 2026 selection includes past cohorts. Check each provider’s site for the next application window.",
+ "sections": [
+  {
+   "title": "AI Research",
+   "lede": "Investigate how models learn, measure what they can do, or study how they change work.",
+   "entries": [
+    {
+     "name": "Anthropic Fellows Program",
+     "url": "https://alignment.anthropic.com/2025/anthropic-fellows-program-2026/",
+     "by": "Anthropic",
+     "kind": "Fellowship",
+     "mode": "",
+     "note": "Investigate an AI safety question with an Anthropic mentor and a dedicated compute budget.",
+     "logo": "/logos/anthropic.svg"
+    },
+    {
+     "name": "Anthropic Residency",
+     "url": "https://alignment.anthropic.com/2026/anthropic-residency/",
+     "by": "Anthropic",
+     "kind": "Residency",
+     "mode": "",
+     "note": "Experienced engineers, academics and technical founders join a research team for a fixed-term AI project.",
+     "logo": "/logos/anthropic.svg"
+    },
+    {
+     "name": "DoorDash AI Research Fellowship",
+     "url": "https://careersatdoordash.com/jobs/ai-research-fellowship-summer-and-fall-2026/7848317/",
+     "by": "DoorDash",
+     "kind": "Fellowship",
+     "mode": "",
+     "note": "Tackle an applied machine learning problem in local commerce and publish the findings or deploy the result.",
+     "logo": "/logos/fav-doordash.com.png"
+    },
+    {
+     "name": "Iliad Research Fellowship",
+     "url": "https://www.iliad.ac/fellowship",
+     "by": "Iliad",
+     "kind": "Fellowship",
+     "mode": "",
+     "note": "Study the mathematics of AI alignment in an intensive course, then tackle a research problem with a mentor.",
+     "logo": "/logos/fav-iliad.ac.png"
+    },
+    {
+     "name": "MATS Research Fellowship",
+     "url": "https://www.matsprogram.org/",
+     "by": "MATS",
+     "kind": "Fellowship",
+     "mode": "Berkeley · London",
+     "note": "Work with a research mentor on a specific problem in AI alignment, interpretability or security.",
+     "logo": "/logos/mats.svg"
+    },
+    {
+     "name": "Mercor Research Fellowship — APEX",
+     "url": "https://www.linkedin.com/posts/mercor-ai_today-were-introducing-the-mercor-research-activity-7498468932824018944-jUDd",
+     "by": "Mercor",
+     "kind": "Fellowship",
+     "mode": "",
+     "note": "Build benchmarks that measure how well AI systems perform tasks from professional practice.",
+     "logo": "/logos/fav-mercor.com.png"
+    },
+    {
+     "name": "Microsoft AI Economy Institute Senior Fellows",
+     "url": "https://www.microsoft.com/en-us/research/group/aiei/",
+     "by": "Microsoft Research",
+     "kind": "Fellowship",
+     "mode": "",
+     "note": "Established researchers study how AI affects jobs, team structure and productivity.",
+     "logo": "/logos/microsoft-research.png"
+    },
+    {
+     "name": "OpenAI Safety Fellowship",
+     "url": "https://openai.com/safety-alignment/safety-fellowship/",
+     "by": "OpenAI",
+     "kind": "Fellowship",
+     "mode": "",
+     "note": "Pursue an independent safety or alignment research question with mentorship and compute support.",
+     "logo": "/logos/openai.png"
+    },
+    {
+     "name": "Perplexity Research Fellowship",
+     "url": "https://jobs.ashbyhq.com/perplexity/ab076e26-adf1-414f-a006-7b1bdc9247c8",
+     "by": "Perplexity",
+     "kind": "Fellowship",
+     "mode": "",
+     "note": "Early-career STEM researchers move into full-time work on AI models, algorithms and evaluations.",
+     "logo": "/logos/fav-perplexity.ai.png"
+    },
+    {
+     "name": "Schmidt Sciences AI Center Fellow in Residence",
+     "url": "https://jobs.lever.co/schmidt-entities/?department=Schmidt+Sciences",
+     "by": "Schmidt Sciences",
+     "kind": "Fellowship",
+     "mode": "",
+     "note": "Recent PhDs combine independent AI research with evaluating scientific projects for funding.",
+     "logo": "/logos/schmidt-sciences.svg"
+    },
+    {
+     "name": "Stanford Digital Economy Lab Postdoctoral Fellowship",
+     "url": "https://digitaleconomy.stanford.edu/about/careers-and-opportunities/full-time-postdoctoral-fellow/",
+     "by": "Stanford",
+     "kind": "Fellowship",
+     "mode": "Stanford",
+     "note": "Study how AI changes the tasks people do at work using evidence such as worker interviews and job postings.",
+     "logo": "/logos/stanford.png"
+    },
+    {
+     "name": "Thinking Machines Lab Interactivity Research Grants",
+     "url": "https://thinkingmachines.ai/news/interactivity-research-grants/",
+     "by": "Thinking Machines Lab",
+     "kind": "Grant",
+     "mode": "",
+     "note": "Design experiments that test how people and AI models collaborate on a task.",
+     "logo": "/logos/fav-thinkingmachines.ai.png"
+    },
+    {
+     "name": "Vals AI Fellowship",
+     "url": "https://www.linkedin.com/posts/vals-ai_pitch-us-a-benchmark-or-eval-technique-well-activity-7464836476925739008-ZIT3",
+     "by": "Vals AI",
+     "kind": "Fellowship",
+     "mode": "",
+     "note": "Design evaluation tasks and run model comparisons with access to APIs and GPUs.",
+     "logo": "/logos/fav-vals.ai.png"
+    }
+   ]
+  },
+  {
+   "title": "Engineering & Open Source",
+   "lede": "Contribute to an open-source project, deepen your programming skills or deploy AI in an organization.",
+   "entries": [
+    {
+     "name": "a16z Forward Deployed Engineering Fellowship",
+     "url": "https://build.a16z.com/fellowships/fde",
+     "by": "a16z",
+     "kind": "Fellowship",
+     "mode": "",
+     "note": "Compare approaches to deploying AI inside customer organizations with engineers doing similar work.",
+     "logo": "/logos/andreessen-horowitz.png"
+    },
+    {
+     "name": "a16z Ops Engineering Fellowship",
+     "url": "https://build.a16z.com/fellowships/ops-engineer",
+     "by": "a16z",
+     "kind": "Fellowship",
+     "mode": "",
+     "note": "Internal tools engineers and operators share ways to put AI into everyday business processes.",
+     "logo": "/logos/andreessen-horowitz.png"
+    },
+    {
+     "name": "Claude Corps",
+     "url": "https://www.anthropic.com/claude-corps/fellow",
+     "by": "Anthropic",
+     "kind": "Fellowship",
+     "mode": "",
+     "note": "Early-career technologists spend a year building AI tools for nonprofits with training and mentorship.",
+     "logo": "/logos/anthropic.svg"
+    },
+    {
+     "name": "Google Summer of Code",
+     "url": "https://summerofcode.withgoogle.com/how-it-works",
+     "by": "Google",
+     "kind": "Program",
+     "mode": "online",
+     "note": "Work with open-source maintainers to propose, implement and document a contribution to an existing codebase.",
+     "logo": "/logos/google.png"
+    },
+    {
+     "name": "Recurse Center",
+     "url": "https://www.recurse.com/",
+     "by": "Recurse Center",
+     "kind": "Retreat",
+     "mode": "Brooklyn · online",
+     "note": "Choose a programming problem and spend six or twelve weeks working on it with peers, online or in Brooklyn.",
+     "logo": "/logos/recurse-center-nyc.png"
+    },
+    {
+     "name": "Shopify Dev Degree",
+     "url": "https://devdegree.ca/pages/program",
+     "by": "Shopify",
+     "kind": "Degree",
+     "mode": "Canada",
+     "note": "Earn a computer science degree while working on Shopify engineering teams for academic credit.",
+     "logo": "/logos/fav-shopify.com.png"
+    }
+   ]
+  },
+  {
+   "title": "Independent Projects & Education",
+   "lede": "Find time, funding or mentorship to pursue your own project or degree.",
+   "entries": [
+    {
+     "name": "Afore Grants",
+     "url": "https://grants.afore.vc/",
+     "by": "Afore Capital",
+     "kind": "Grant",
+     "mode": "North America",
+     "note": "Builders aged 21 or younger in North America can fund a first project and get advice from founders.",
+     "logo": "/logos/fav-afore.vc.png"
+    },
+    {
+     "name": "Amplify Writing Fellowship",
+     "url": "https://www.amplifypartners.com/writing-fellowship",
+     "by": "Amplify Partners",
+     "kind": "Fellowship",
+     "mode": "",
+     "note": "Investigate a technical subject in depth and publish an essay with editorial support.",
+     "logo": "/logos/fav-amplifypartners.com.png"
+    },
+    {
+     "name": "Da Vinci Fellowship",
+     "url": "https://davincifellowship.com/",
+     "by": "Da Vinci Fellowship",
+     "kind": "Fellowship",
+     "mode": "Paris",
+     "note": "Young European builders live together in Paris for six months and develop a project with equity-free funding.",
+     "logo": "/logos/fav-davincifellowship.com.png"
+    },
+    {
+     "name": "Founders, Inc. Artifact",
+     "url": "https://f.inc/artifact/details",
+     "by": "Founders, Inc.",
+     "kind": "Residency",
+     "mode": "San Francisco",
+     "note": "Spend five weeks at Fort Mason in San Francisco building a prototype people can try.",
+     "logo": "/logos/fav-f.inc.png"
+    },
+    {
+     "name": "Horowitz Andreessen Academy",
+     "url": "https://www.theacademysf.com/",
+     "by": "The Academy",
+     "kind": "Program",
+     "mode": "San Francisco",
+     "note": "Recent high school graduates work on projects with mentors and attend lectures by scientists and founders in San Francisco.",
+     "logo": "/logos/fav-theacademysf.com.png"
+    },
+    {
+     "name": "Knight-Hennessy Scholars",
+     "url": "https://knight-hennessy.stanford.edu/",
+     "by": "Stanford",
+     "kind": "Scholarship",
+     "mode": "Stanford",
+     "note": "Fund graduate study at Stanford, including a science or engineering degree, alongside interdisciplinary leadership training.",
+     "logo": "/logos/fav-knight-hennessy.stanford.edu.png"
+    },
+    {
+     "name": "Lux Capital f(Lux) Fellowship",
+     "url": "https://www.luxcapital.com/fellowship",
+     "by": "Lux Capital",
+     "kind": "Fellowship",
+     "mode": "",
+     "note": "Undergraduates get funding and mentorship for independent experiments in the physical, computational or life sciences.",
+     "logo": "/logos/fav-luxcapital.com.png"
+    },
+    {
+     "name": "Thiel Fellowship",
+     "url": "https://thielfellowship.org/",
+     "by": "Thiel Foundation",
+     "kind": "Fellowship",
+     "mode": "",
+     "note": "Young people take two years away from formal education to pursue a project or company full time.",
+     "logo": "/logos/fav-thielfellowship.org.png"
+    },
+    {
+     "name": "Thrive Capital Summer Fellowship",
+     "url": "https://fellows.thrivecap.com/",
+     "by": "Thrive Capital",
+     "kind": "Fellowship",
+     "mode": "",
+     "note": "College students spend a paid summer pursuing a project of their own design.",
+     "logo": "/logos/fav-thrivecap.com.png"
+    }
+   ]
+  },
+  {
+   "title": "Science & Deep Tech",
+   "lede": "Run experiments, develop hardware or take a discovery from the lab into a company.",
+   "entries": [
+    {
+     "name": "1517 Fund Flux Capacitor",
+     "url": "https://1517.substack.com/p/flux-capacitor-2026-applications",
+     "by": "1517 Fund",
+     "kind": "Grant",
+     "mode": "",
+     "note": "Scientists can raise early capital to turn a research idea into an independent company.",
+     "logo": "/logos/fav-1517fund.com.png"
+    },
+    {
+     "name": "Activate Fellowship",
+     "url": "https://activate.org/the-fellowship",
+     "by": "Activate",
+     "kind": "Fellowship",
+     "mode": "US",
+     "note": "Spend two years developing a lab discovery into a product with research funding and a living stipend.",
+     "logo": "/logos/activate-org.svg"
+    },
+    {
+     "name": "Carnegie Mellon AI4BIO Fellows Program",
+     "url": "https://www.cmu.edu/ai4bio/apply/index.html",
+     "by": "Carnegie Mellon",
+     "kind": "Fellowship",
+     "mode": "Pittsburgh",
+     "note": "Postdoctoral scientists develop an independent research project that uses machine learning to answer a question in biology or medicine.",
+     "logo": "/logos/carnegie-mellon-university.svg"
+    },
+    {
+     "name": "Claudestronomy",
+     "url": "https://claudestronomy.com/",
+     "by": "Claudestronomy",
+     "kind": "Project",
+     "mode": "online",
+     "note": "Use AI to search public telescope archives for previously unidentified objects. Amateur astronomers can participate.",
+     "logo": "/logos/fav-claudestronomy.com.png"
+    },
+    {
+     "name": "Flagship Pioneering Fellowship",
+     "url": "https://www.flagshippioneering.com/join/fellows",
+     "by": "Flagship Pioneering",
+     "kind": "Fellowship",
+     "mode": "Cambridge, MA",
+     "note": "Doctoral researchers spend a summer testing scientific hypotheses that could support new companies.",
+     "logo": "/logos/fav-flagshippioneering.com.png"
+    },
+    {
+     "name": "Foresight Institute AI for Science & Safety Nodes",
+     "url": "https://foresight.org/grants/ai-science-safety-nodes-rfp/",
+     "by": "Foresight Institute",
+     "kind": "Grant",
+     "mode": "",
+     "note": "Access compute, workspace and funding for open research in areas such as neuroscience and nanotechnology.",
+     "logo": "/logos/foresight-institute.png"
+    },
+    {
+     "name": "Founders, Inc. Blueprint",
+     "url": "https://f.inc/blueprint",
+     "by": "Founders, Inc.",
+     "kind": "Residency",
+     "mode": "San Francisco",
+     "note": "Build and test physical prototypes in a San Francisco hardware lab alongside other founding teams.",
+     "logo": "/logos/fav-f.inc.png"
+    },
+    {
+     "name": "NASA Hubble Fellowship Program",
+     "url": "https://www.stsci.edu/stsci-research/fellowships/nasa-hubble-fellowship-program",
+     "by": "NASA · STScI",
+     "kind": "Fellowship",
+     "mode": "US",
+     "note": "Design and pursue an independent postdoctoral research program in astrophysics at a US host institution.",
+     "logo": "/logos/fav-stsci.edu.png"
+    },
+    {
+     "name": "Pace Research Fellowship",
+     "url": "https://pacefellows.com/",
+     "by": "Pace",
+     "kind": "Fellowship",
+     "mode": "",
+     "note": "Spend four weeks producing a public research project on the economics or physical constraints of computing infrastructure.",
+     "logo": "/logos/fav-pacefellows.com.png"
+    },
+    {
+     "name": "Schmidt AI in Science Fellowship",
+     "url": "https://www.schmidtsciences.org/ai-in-science/",
+     "by": "Schmidt Sciences",
+     "kind": "Fellowship",
+     "mode": "",
+     "note": "Postdocs learn machine learning methods and apply them to open questions in their own scientific discipline.",
+     "logo": "/logos/schmidt-sciences.svg"
+    }
+   ]
+  },
+  {
+   "title": "Startups & Accelerators",
+   "lede": "Explore a company idea, find early customers or fund a technical startup.",
+   "entries": [
+    {
+     "name": "0G Apollo Accelerator",
+     "url": "https://apollo.0g.ai/",
+     "by": "0G",
+     "kind": "Accelerator",
+     "mode": "",
+     "note": "Develop a startup that uses decentralized infrastructure for AI workloads.",
+     "logo": "/logos/fav-0g.ai.png"
+    },
+    {
+     "name": "a16z Speedrun Alpha",
+     "url": "https://speedrun.a16z.com/alpha",
+     "by": "a16z",
+     "kind": "Accelerator",
+     "mode": "",
+     "note": "Early-career engineers can join a startup or develop a company idea before assembling a team.",
+     "logo": "/logos/andreessen-horowitz.png"
+    },
+    {
+     "name": "Betaworks AI Camp",
+     "url": "https://www.betaworks.com/camp",
+     "by": "Betaworks",
+     "kind": "Accelerator",
+     "mode": "New York",
+     "note": "Join a cohort of startups building around one technical theme, such as infrastructure for AI agents.",
+     "logo": "/logos/fav-betaworks.com.png"
+    },
+    {
+     "name": "Constellation Founders Residency",
+     "url": "https://constellation.org/programs/founders",
+     "by": "Constellation",
+     "kind": "Residency",
+     "mode": "Berkeley",
+     "note": "Founding teams spend six months in Berkeley starting an organization focused on AI safety or security.",
+     "logo": "/logos/fav-constellation.org.png"
+    },
+    {
+     "name": "Conviction Embed",
+     "url": "https://embed.conviction.com/",
+     "by": "Conviction",
+     "kind": "Accelerator",
+     "mode": "",
+     "note": "Early AI teams get compute credits, investment and support as they develop a first product.",
+     "logo": "/logos/conviction-sarah-guo.png"
+    },
+    {
+     "name": "Databricks Startup Challenge",
+     "url": "https://www.databricks.com/blog/announcing-2026-built-databricks-startup-challenge",
+     "by": "Databricks",
+     "kind": "Competition",
+     "mode": "",
+     "note": "Early-stage teams demonstrate a data or AI product built on Databricks and compete for investment.",
+     "logo": "/logos/databricks.svg"
+    },
+    {
+     "name": "Kernel Labs Grants",
+     "url": "https://www.kernellabs.ai/grants",
+     "by": "Kernel Labs",
+     "kind": "Grant",
+     "mode": "",
+     "note": "Get compute credits and equity financing to build tools that reduce the cost or latency of AI inference.",
+     "logo": "/logos/fav-kernellabs.ai.png"
+    },
+    {
+     "name": "OpenAI Grove",
+     "url": "https://openai.com/index/openai-grove/",
+     "by": "OpenAI",
+     "kind": "Program",
+     "mode": "",
+     "note": "Explore a first AI company with other technical founders before settling on a problem or product.",
+     "logo": "/logos/openai.png"
+    },
+    {
+     "name": "Palantir Startup Fellowship",
+     "url": "https://www.linkedin.com/posts/palantir-technologies_the-future-is-here-launching-a-wave-of-activity-7317897604179128320-eUGA",
+     "by": "Palantir",
+     "kind": "Fellowship",
+     "mode": "",
+     "note": "Startup teams work with Palantir engineers to build an application on its AI platform.",
+     "logo": "/logos/fav-palantir.com.png"
+    },
+    {
+     "name": "South Park Commons Founder Fellowship",
+     "url": "https://www.southparkcommons.com/founder-fellowship",
+     "by": "South Park Commons",
+     "kind": "Fellowship",
+     "mode": "San Francisco · New York",
+     "note": "Technologists explore problems with peers and secure early funding to start a company.",
+     "logo": "/logos/south-park-commons.png"
+    },
+    {
+     "name": "Vercel AI Accelerator",
+     "url": "https://vercel.com/blog/2026-vercel-ai-accelerator-cohort",
+     "by": "Vercel",
+     "kind": "Accelerator",
+     "mode": "",
+     "note": "Build and demonstrate an AI application with infrastructure credits and technical support.",
+     "logo": "/logos/fav-vercel.com.png"
+    },
+    {
+     "name": "Y Combinator",
+     "url": "https://www.ycombinator.com/apply",
+     "by": "Y Combinator",
+     "kind": "Accelerator",
+     "mode": "San Francisco",
+     "note": "Founders work toward a product launch, early customer adoption and a fundraising round.",
+     "logo": "/logos/y-combinator.png"
+    }
+   ]
+  }
+ ]
+}

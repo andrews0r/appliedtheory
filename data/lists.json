@@ -4936,6 +4936,255 @@
  {
   "group": "Across fields",
   "field": "",
+  "slug": "the-frontier-50",
+  "title": "The Frontier 50",
+  "why": "50 exceptional programs for researchers, engineers and founders working at the frontier of science and technology.",
+  "more": null,
+  "total": 50,
+  "topics": [],
+  "note": "The 2026 selection includes past cohorts. Check each provider’s site for the next application window.",
+  "n": 50,
+  "inline": [
+   "Anthropic Fellows Program",
+   "a16z Forward Deployed Engineering Fellowship",
+   "Afore Grants",
+   "1517 Fund Flux Capacitor",
+   "0G Apollo Accelerator",
+   "Anthropic Residency",
+   "a16z Ops Engineering Fellowship",
+   "Amplify Writing Fellowship"
+  ],
+  "sections": [
+   {
+    "title": "AI Research",
+    "entries": [
+     {
+      "name": "Anthropic Fellows Program",
+      "url": "https://alignment.anthropic.com/2025/anthropic-fellows-program-2026/"
+     },
+     {
+      "name": "Anthropic Residency",
+      "url": "https://alignment.anthropic.com/2026/anthropic-residency/"
+     },
+     {
+      "name": "DoorDash AI Research Fellowship",
+      "url": "https://careersatdoordash.com/jobs/ai-research-fellowship-summer-and-fall-2026/7848317/"
+     },
+     {
+      "name": "Iliad Research Fellowship",
+      "url": "https://www.iliad.ac/fellowship"
+     },
+     {
+      "name": "MATS Research Fellowship",
+      "url": "https://www.matsprogram.org/"
+     },
+     {
+      "name": "Mercor Research Fellowship — APEX",
+      "url": "https://www.linkedin.com/posts/mercor-ai_today-were-introducing-the-mercor-research-activity-7498468932824018944-jUDd"
+     },
+     {
+      "name": "Microsoft AI Economy Institute Senior Fellows",
+      "url": "https://www.microsoft.com/en-us/research/group/aiei/"
+     },
+     {
+      "name": "OpenAI Safety Fellowship",
+      "url": "https://openai.com/safety-alignment/safety-fellowship/"
+     },
+     {
+      "name": "Perplexity Research Fellowship",
+      "url": "https://jobs.ashbyhq.com/perplexity/ab076e26-adf1-414f-a006-7b1bdc9247c8"
+     },
+     {
+      "name": "Schmidt Sciences AI Center Fellow in Residence",
+      "url": "https://jobs.lever.co/schmidt-entities/?department=Schmidt+Sciences"
+     },
+     {
+      "name": "Stanford Digital Economy Lab Postdoctoral Fellowship",
+      "url": "https://digitaleconomy.stanford.edu/about/careers-and-opportunities/full-time-postdoctoral-fellow/"
+     },
+     {
+      "name": "Thinking Machines Lab Interactivity Research Grants",
+      "url": "https://thinkingmachines.ai/news/interactivity-research-grants/"
+     },
+     {
+      "name": "Vals AI Fellowship",
+      "url": "https://www.linkedin.com/posts/vals-ai_pitch-us-a-benchmark-or-eval-technique-well-activity-7464836476925739008-ZIT3"
+     }
+    ]
+   },
+   {
+    "title": "Engineering & Open Source",
+    "entries": [
+     {
+      "name": "a16z Forward Deployed Engineering Fellowship",
+      "url": "https://build.a16z.com/fellowships/fde"
+     },
+     {
+      "name": "a16z Ops Engineering Fellowship",
+      "url": "https://build.a16z.com/fellowships/ops-engineer"
+     },
+     {
+      "name": "Claude Corps",
+      "url": "https://www.anthropic.com/claude-corps/fellow"
+     },
+     {
+      "name": "Google Summer of Code",
+      "url": "https://summerofcode.withgoogle.com/how-it-works"
+     },
+     {
+      "name": "Recurse Center",
+      "url": "https://www.recurse.com/"
+     },
+     {
+      "name": "Shopify Dev Degree",
+      "url": "https://devdegree.ca/pages/program"
+     }
+    ]
+   },
+   {
+    "title": "Independent Projects & Education",
+    "entries": [
+     {
+      "name": "Afore Grants",
+      "url": "https://grants.afore.vc/"
+     },
+     {
+      "name": "Amplify Writing Fellowship",
+      "url": "https://www.amplifypartners.com/writing-fellowship"
+     },
+     {
+      "name": "Da Vinci Fellowship",
+      "url": "https://davincifellowship.com/"
+     },
+     {
+      "name": "Founders, Inc. Artifact",
+      "url": "https://f.inc/artifact/details"
+     },
+     {
+      "name": "Horowitz Andreessen Academy",
+      "url": "https://www.theacademysf.com/"
+     },
+     {
+      "name": "Knight-Hennessy Scholars",
+      "url": "https://knight-hennessy.stanford.edu/"
+     },
+     {
+      "name": "Lux Capital f(Lux) Fellowship",
+      "url": "https://www.luxcapital.com/fellowship"
+     },
+     {
+      "name": "Thiel Fellowship",
+      "url": "https://thielfellowship.org/"
+     },
+     {
+      "name": "Thrive Capital Summer Fellowship",
+      "url": "https://fellows.thrivecap.com/"
+     }
+    ]
+   },
+   {
+    "title": "Science & Deep Tech",
+    "entries": [
+     {
+      "name": "1517 Fund Flux Capacitor",
+      "url": "https://1517.substack.com/p/flux-capacitor-2026-applications"
+     },
+     {
+      "name": "Activate Fellowship",
+      "url": "https://activate.org/the-fellowship"
+     },
+     {
+      "name": "Carnegie Mellon AI4BIO Fellows Program",
+      "url": "https://www.cmu.edu/ai4bio/apply/index.html"
+     },
+     {
+      "name": "Claudestronomy",
+      "url": "https://claudestronomy.com/"
+     },
+     {
+      "name": "Flagship Pioneering Fellowship",
+      "url": "https://www.flagshippioneering.com/join/fellows"
+     },
+     {
+      "name": "Foresight Institute AI for Science & Safety Nodes",
+      "url": "https://foresight.org/grants/ai-science-safety-nodes-rfp/"
+     },
+     {
+      "name": "Founders, Inc. Blueprint",
+      "url": "https://f.inc/blueprint"
+     },
+     {
+      "name": "NASA Hubble Fellowship Program",
+      "url": "https://www.stsci.edu/stsci-research/fellowships/nasa-hubble-fellowship-program"
+     },
+     {
+      "name": "Pace Research Fellowship",
+      "url": "https://pacefellows.com/"
+     },
+     {
+      "name": "Schmidt AI in Science Fellowship",
+      "url": "https://www.schmidtsciences.org/ai-in-science/"
+     }
+    ]
+   },
+   {
+    "title": "Startups & Accelerators",
+    "entries": [
+     {
+      "name": "0G Apollo Accelerator",
+      "url": "https://apollo.0g.ai/"
+     },
+     {
+      "name": "a16z Speedrun Alpha",
+      "url": "https://speedrun.a16z.com/alpha"
+     },
+     {
+      "name": "Betaworks AI Camp",
+      "url": "https://www.betaworks.com/camp"
+     },
+     {
+      "name": "Constellation Founders Residency",
+      "url": "https://constellation.org/programs/founders"
+     },
+     {
+      "name": "Conviction Embed",
+      "url": "https://embed.conviction.com/"
+     },
+     {
+      "name": "Databricks Startup Challenge",
+      "url": "https://www.databricks.com/blog/announcing-2026-built-databricks-startup-challenge"
+     },
+     {
+      "name": "Kernel Labs Grants",
+      "url": "https://www.kernellabs.ai/grants"
+     },
+     {
+      "name": "OpenAI Grove",
+      "url": "https://openai.com/index/openai-grove/"
+     },
+     {
+      "name": "Palantir Startup Fellowship",
+      "url": "https://www.linkedin.com/posts/palantir-technologies_the-future-is-here-launching-a-wave-of-activity-7317897604179128320-eUGA"
+     },
+     {
+      "name": "South Park Commons Founder Fellowship",
+      "url": "https://www.southparkcommons.com/founder-fellowship"
+     },
+     {
+      "name": "Vercel AI Accelerator",
+      "url": "https://vercel.com/blog/2026-vercel-ai-accelerator-cohort"
+     },
+     {
+      "name": "Y Combinator",
+      "url": "https://www.ycombinator.com/apply"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Across fields",
+  "field": "",
   "slug": "interactive-simulations",
   "title": "Interactive simulations",
   "why": "Simulators that run in the browser: circuits, orbits, proteins, qubits.",
