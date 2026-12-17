@@ -423,8 +423,8 @@ def shell(title: str, body: str, crumb: bool, path: str = "/", description: str 
   <nav class="home-nav" aria-label="Sections">
     <a class="{'' if crumb else 'active'}" href="/">Home</a>
     <a href="/videos/">Videos</a>
-    <a href="/programs/">Programs</a>
     <a href="/search/">Library</a>
+    <a href="/programs/">Programs</a>
     <a href="/plan/">Plan</a>
     <a href="#" data-modal="waitlist">Opportunities <span class="soon">soon</span></a>
     <a href="/about/">About</a>

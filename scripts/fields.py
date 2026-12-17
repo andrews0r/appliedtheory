@@ -86,7 +86,7 @@ def merge_videos(data: dict) -> dict:
     return out
 
 
-NAV_LINKS = [("Home", "/"), ("Videos", "/videos/"), ("Programs", "/programs/"), ("Library", "/search/"), ("Plan", "/plan/"), ("Opportunities", "#"), ("About", "/about/")]
+NAV_LINKS = [("Home", "/"), ("Videos", "/videos/"), ("Library", "/search/"), ("Programs", "/programs/"), ("Plan", "/plan/"), ("Opportunities", "#"), ("About", "/about/")]
 
 
 def nav_html(active: str = "") -> str:
