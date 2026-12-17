@@ -4940,9 +4940,9 @@
   "title": "The Frontier 50",
   "why": "50 exceptional programs in 2026 for researchers, engineers and founders working at the frontier of science and technology.",
   "more": null,
-  "total": 50,
+  "total": 51,
   "topics": [],
-  "n": 50,
+  "n": 51,
   "inline": [
    "Anthropic Fellows Program",
    "a16z Forward Deployed Engineering Fellowship",
@@ -5156,6 +5156,10 @@
      {
       "name": "Kernel Labs Grants",
       "url": "https://www.kernellabs.ai/grants"
+     },
+     {
+      "name": "Neo",
+      "url": "https://neo.com/"
      },
      {
       "name": "OpenAI Grove",

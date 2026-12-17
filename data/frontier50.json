@@ -436,6 +436,15 @@
      "logo": "/logos/fav-kernellabs.ai.png"
     },
     {
+     "name": "Neo",
+     "url": "https://neo.com/",
+     "by": "Neo",
+     "kind": "Accelerator",
+     "mode": "San Francisco",
+     "note": "Student technologists and early founders get mentorship, a community and investment through Neo's scholars and accelerator programs.",
+     "logo": "/logos/fav-neo.com.png"
+    },
+    {
      "name": "OpenAI Grove",
      "url": "https://openai.com/index/openai-grove/",
      "by": "OpenAI",
