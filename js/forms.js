@@ -6,7 +6,7 @@
    answers {ok:true}; only that answer counts as a success, for the visitor and for analytics. On any other outcome the
    details are kept in this browser, the form stays open with an error line, and the visitor can try again.
    Analytics (docs/analytics.md): <form>_open, <form>_start, <form>_success, <form>_error, where <form> is opportunities,
-   waitlist, network (the join form), deadlines or contribute. Start and success fire once per opening; success once per form per browser session.
+   waitlist, network (the join form), deadlines, newsletter or contribute. Start and success fire once per opening; success once per form per browser session.
    Event parameters never carry email, name or free text. */
 (function () {
   'use strict';
@@ -62,6 +62,14 @@
       done: 'Thank you. Deadline alerts will come by email.',
       fallback: keepLocal
     },
+    newsletter: {
+      title: 'The newsletter.',
+      lede: 'Every two weeks, a concise selection of lectures, papers, tools and other resources worth exploring across AI, robotics, quantum computing, space and beyond.',
+      body: function () { return email(); },
+      submit: 'Subscribe →',
+      done: 'Thank you. The next issue will come to your inbox.',
+      fallback: keepLocal
+    },
     contribute: {
       title: 'Contribute',
       lede: 'Send a link worth adding, an idea worth trying, or anything that needs fixing.',
@@ -107,7 +115,7 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
   })();
   // ---- analytics: one event per step of each form, deduplicated. Names and parameters: docs/analytics.md.
-  var EVENT_FORM = { join: 'network', waitlist: 'waitlist', contribute: 'contribute', opportunities: 'opportunities', deadlines: 'deadlines' };
+  var EVENT_FORM = { join: 'network', waitlist: 'waitlist', contribute: 'contribute', opportunities: 'opportunities', deadlines: 'deadlines', newsletter: 'newsletter' };
   var uid = function () { return Date.now().toString(36) + Math.random().toString(36).slice(2, 8); };
   var ss = function (k, v) { try { if (v === undefined) return sessionStorage.getItem(k); sessionStorage.setItem(k, v); } catch (e) {} return null; };
   var tracker = (function () {
@@ -155,6 +163,55 @@
     return 'page';
   };
   var ERR_TEXT = 'This could not be sent. Please check your connection and try again.';
+  // Wire a form (the pop-up's, or an inline one on the page) to the backend: validation, one request at a time, the
+  // backend's ok as the only success, an error line with retry, and the analytics events. Returns the start handler.
+  function bind(form, kind, source, ui) {
+    var f = FORMS[kind] || {};
+    var onStart = function () { tracker.start(kind); };
+    form.addEventListener('input', onStart); form.addEventListener('change', onStart);
+    var busy = false, label = ui.btn.textContent;
+    var setErr = function (msg) { ui.err.textContent = msg || ''; ui.err.hidden = !msg; };
+    var keep = function (d) { try { var k = 'fc-' + kind, all = JSON.parse(localStorage.getItem(k) || '[]'); all.push(Object.assign({ at: new Date().toISOString() }, d)); localStorage.setItem(k, JSON.stringify(all.slice(-20))); } catch (e) {} };
+    var finish = function (msg) { form.hidden = true; ui.done.textContent = msg; ui.done.hidden = false; };
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (busy) return; // a second click while the first request is in flight
+      var d = {}; new FormData(form).forEach(function (v, k) { d[k] = String(v).trim(); });
+      var req = form.querySelectorAll('[required]'); for (var i = 0; i < req.length; i++) if (!req[i].value.trim()) { req[i].focus(); return; }
+      var em = form.querySelector('input[type=email]'); if (em && em.value && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em.value.trim())) { em.focus(); setErr('That email address does not look right.'); return; }
+      setErr('');
+      d.page = location.href; d.form = kind; d.sid = tracker.sid(kind); d.source = source || 'unknown';
+      Object.assign(d, attribution());
+      var fail = function (type) {
+        tracker.error(kind, type); busy = false; ui.btn.disabled = false; ui.btn.textContent = label;
+        if (kind === 'contribute') { finish(f.fallback(d)); return; } // contribute has a real alternative: a prefilled GitHub issue
+        keep(d); setErr(ERR_TEXT);
+      };
+      if (!CFG.endpoint) { fail('no_endpoint'); return; }
+      busy = true; ui.btn.disabled = true; ui.btn.textContent = 'Sending…';
+      tracker.attempt(kind);
+      var ctl = typeof AbortController === 'function' ? new AbortController() : null, timer = ctl && setTimeout(function () { ctl.abort(); }, 15000);
+      fetch(CFG.endpoint, { method: 'POST', body: JSON.stringify(d), redirect: 'follow', signal: ctl ? ctl.signal : undefined })
+        .then(function (r) { if (!r.ok) throw { type: 'http_' + r.status }; return r.text().then(function (t) { var j = null; try { j = JSON.parse(t); } catch (e) {} if (!j || j.ok !== true) throw { type: 'bad_response' }; return j; }); })
+        .then(function () { clearTimeout(timer); tracker.success(kind); busy = false; finish(f.done || 'Thank you.'); })
+        .catch(function (err) { clearTimeout(timer); fail(err && err.type ? err.type : (err && err.name === 'AbortError' ? 'timeout' : 'network')); });
+    });
+    return onStart;
+  }
+  // Inline forms on the page (the home newsletter field): <form data-inline="newsletter" data-source="band-home">. The
+  // open event fires on the first focus, since there is nothing to open; the rest is the same as a pop-up.
+  function bindInline() {
+    [].slice.call(document.querySelectorAll('form[data-inline]')).forEach(function (form) {
+      var kind = form.getAttribute('data-inline'), source = form.getAttribute('data-source') || 'inline', opened = false;
+      var wrap = form.parentNode;
+      // the open event: on focus, on the first keystroke, or on submit, whichever comes first (autofill and a background
+      // tab can skip focus). Registered before bind() so it runs ahead of the start and submit handlers.
+      var ensureOpen = function () { if (!opened) { opened = true; tracker.open(kind, source); } };
+      ['focusin', 'input', 'change', 'submit'].forEach(function (ev) { form.addEventListener(ev, ensureOpen); });
+      bind(form, kind, source, { btn: form.querySelector('button[type=submit]'), err: wrap.querySelector('.fm-err'), done: wrap.querySelector('.fm-done') });
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', bindInline); else bindInline();
   var root;
   function open(kind, source) {
     var f = FORMS[kind]; if (!f) return;
@@ -175,36 +232,7 @@
     });
     var form = root.querySelector('form');
     tracker.open(kind, source);
-    var onStart = function () { tracker.start(kind); };
-    form.addEventListener('input', onStart); form.addEventListener('change', onStart);
-    var busy = false;
-    var btn = form.querySelector('.fm-submit'), errEl = root.querySelector('.fm-err');
-    var setErr = function (msg) { errEl.textContent = msg || ''; errEl.hidden = !msg; };
-    var keep = function (d) { try { var k = 'fc-' + kind, all = JSON.parse(localStorage.getItem(k) || '[]'); all.push(Object.assign({ at: new Date().toISOString() }, d)); localStorage.setItem(k, JSON.stringify(all.slice(-20))); } catch (e) {} };
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      if (busy) return; // a second click while the first request is in flight
-      var d = {}; new FormData(form).forEach(function (v, k) { d[k] = String(v).trim(); });
-      var req = form.querySelectorAll('[required]'); for (var i = 0; i < req.length; i++) if (!req[i].value.trim()) { req[i].focus(); return; }
-      var em = form.querySelector('input[type=email]'); if (em && em.value && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em.value.trim())) { em.focus(); setErr('That email address does not look right.'); return; }
-      setErr('');
-      d.page = location.href; d.form = kind; d.sid = tracker.sid(kind); d.source = source || 'unknown';
-      Object.assign(d, attribution());
-      var finish = function (msg) { form.hidden = true; var p = root.querySelector('.fm-done'); p.textContent = msg; p.hidden = false; };
-      var fail = function (type) {
-        tracker.error(kind, type); busy = false; btn.disabled = false; btn.textContent = f.submit;
-        if (kind === 'contribute') { finish(f.fallback(d)); return; } // contribute has a real alternative: a prefilled GitHub issue
-        keep(d); setErr(ERR_TEXT);
-      };
-      if (!CFG.endpoint) { fail('no_endpoint'); return; }
-      busy = true; btn.disabled = true; btn.textContent = 'Sending…';
-      tracker.attempt(kind);
-      var ctl = typeof AbortController === 'function' ? new AbortController() : null, timer = ctl && setTimeout(function () { ctl.abort(); }, 15000);
-      fetch(CFG.endpoint, { method: 'POST', body: JSON.stringify(d), redirect: 'follow', signal: ctl ? ctl.signal : undefined })
-        .then(function (r) { if (!r.ok) throw { type: 'http_' + r.status }; return r.text().then(function (t) { var j = null; try { j = JSON.parse(t); } catch (e) {} if (!j || j.ok !== true) throw { type: 'bad_response' }; return j; }); })
-        .then(function () { clearTimeout(timer); tracker.success(kind); busy = false; finish(f.done); })
-        .catch(function (err) { clearTimeout(timer); fail(err && err.type ? err.type : (err && err.name === 'AbortError' ? 'timeout' : 'network')); });
-    });
+    var onStart = bind(form, kind, source, { btn: form.querySelector('.fm-submit'), err: root.querySelector('.fm-err'), done: root.querySelector('.fm-done') });
     // Autofocus only with a mouse or keyboard: on a phone it raises the keyboard and shifts the sheet before anything is read.
     var first = form.querySelector('input:not([type=hidden]), select, textarea'); if (first && !(window.matchMedia && matchMedia('(pointer: coarse)').matches)) first.focus();
   }

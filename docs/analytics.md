@@ -1,8 +1,8 @@
 # Analytics: forms, attribution, reconciliation
 
-The site has five pop-up forms, all built by `js/forms.js`, all writing to the same "Applied Theory signups" sheet, one
+The site has six forms, all driven by `js/forms.js` (five pop-ups and the inline newsletter field on the home page), all writing to the same "Applied Theory signups" sheet, one
 tab per form: `opportunities` (Get opportunities), `waitlist` (Get early access to paid challenges and evals), `network`
-(Find your peers; kind `join` in the code and the sheet), `deadlines` (Get deadline alerts) and `contribute`. Each page
+(Find your peers; kind `join` in the code and the sheet), `deadlines` (Get deadline alerts), `newsletter` (the inline Subscribe field on the home page, where `_open` fires on the first focus of the field) and `contribute`. Each page
 kind carries one band at its foot that opens the pop-up for that page (home, library, research, explainers and field
 pages: opportunities; videos, plan, people: network; programs: deadlines; about: contribute), with the source
 `band-<page>`. The pop-ups post to the Apps Script backend (`scripts/forms-apps-script.gs`).
@@ -11,7 +11,7 @@ stream appliedtheory.si, measurement ID G-V4WVDTKZ6V, loaded through the Google 
 
 ## Events
 
-Four events per form. `<form>` is `opportunities`, `waitlist`, `network`, `deadlines` or `contribute`.
+Four events per form. `<form>` is `opportunities`, `waitlist`, `network`, `deadlines`, `newsletter` or `contribute`.
 
 | Event | Fires | Deduplication |
 |---|---|---|
@@ -30,7 +30,7 @@ Parameters on every event:
 
 | Parameter | Values |
 |---|---|
-| `form` | `opportunities`, `waitlist`, `network`, `deadlines`, `contribute` |
+| `form` | `opportunities`, `waitlist`, `network`, `deadlines`, `newsletter`, `contribute` |
 | `sid` | random id made when the pop-up opened, e.g. `mj4k2x1a7q3b`; the same id goes to the sheet |
 | `source` | where the click came from: `data-source` of the trigger if set (`band-<page>` for the page bands, `home-challenges` for the early-access line under the home challenges, `plan-result` under a compiled plan, `search-results` under the Library results, `list-end` under an across-fields list, `field-list-end` under a field topic list), otherwise inferred: `nav`, `menu`, `footer`, `band`, `challenges`, `form`, `page`, `script` |
 | `page_path` | `location.pathname`, e.g. `/programs/` |

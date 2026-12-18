@@ -128,9 +128,27 @@ details.x .open a { color: var(--cardinal); }
 .front-join p { margin: 0; font-size: 13.5px; line-height: 1.5; color: var(--ink-2); max-width: 62ch; }
 .front-join .btn { display: inline-flex; align-items: center; height: 40px; padding: 0 20px; border-radius: 999px; border: 1px solid var(--ink); color: var(--ink); font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
 .front-join .btn:hover { background: var(--ink); color: var(--bg); }
+.front-join .two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 40px; border-bottom: 1px solid var(--line); }
+.front-join .two .col { padding: 18px 0 22px; }
+.front-join .two .col + .col { border-left: 1px solid var(--line); padding-left: 40px; }
+.front-join .two p { margin-bottom: 14px; }
+.front-join .nl-form { display: flex; gap: 8px; max-width: 420px; }
+.front-join .nl-form input { flex: 1; min-width: 0; height: 40px; padding: 0 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--bg); color: var(--ink); font: inherit; font-size: 14px; }
+.front-join .nl-form input:focus { outline: 0; border-color: var(--ink); }
+.front-join .btn.fill { background: var(--ink); color: var(--bg); }
+.front-join .btn.fill:hover { background: var(--cardinal); }
+.front-join .btn:disabled { opacity: .55; cursor: default; }
+.front-join .nl .note { margin: 10px 0 0; font-family: var(--mono); font-size: 10px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
+.front-join .nl .fm-err { margin: 10px 0 0; font-size: 13px; color: var(--cardinal); }
+.front-join .nl .fm-done { margin: 0; font-size: 14px; line-height: 1.5; color: var(--ink); }
 body.searching .front-join { display: none; }
 @media (max-width: 800px) {
   .front-join .row { grid-template-columns: 1fr; gap: 14px; }
+  .front-join .two { grid-template-columns: 1fr; gap: 0; }
+  .front-join .two .col + .col { border-left: 0; padding-left: 0; border-top: 1px solid var(--line); }
+  .front-join .two .col { padding: 16px 0 18px; }
+  .front-join .nl-form { max-width: none; }
+  .front-join .nl-form input { height: 36px; font-size: 16px; }
   .front-join h2 { font-size: 17px; margin-bottom: 4px; }
   .front-join p { font-size: 13px; }
   .front-join .btn { justify-self: start; height: 36px; padding: 0 18px; background: var(--ink); color: var(--bg); }

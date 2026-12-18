@@ -27,8 +27,12 @@ test('every page kind carries its own band, opening its own pop-up', () => {
     const html = read(file);
     assert.ok(html.includes(`<h2>${title}</h2>`), `${file}: band title`);
     assert.ok(html.includes(`data-modal="${modal}" data-source="${source}"`), `${file}: band opens ${modal} from ${source}`);
-    assert.equal(html.split('data-source="band-').length, 2, `${file}: exactly one band`);
+    assert.equal(html.split('data-source="band-').length, file === 'index.html' ? 3 : 2, `${file}: one band (home: the newsletter field and the opportunities button)`);
   }
+  // the home band also carries the inline newsletter field, posting as its own kind
+  const home = read('index.html');
+  assert.ok(home.includes('<form class="nl-form" data-inline="newsletter" data-source="band-home" novalidate>'), 'inline newsletter form');
+  assert.ok(!home.includes('Opens a short form'), 'no helper line under the opportunities button');
   // the home challenges line offers early access to the waitlist
   assert.ok(read('index.html').includes('data-modal="waitlist" data-source="home-challenges">Get early access →'));
 });
@@ -64,7 +68,7 @@ test('the analytics tag is not loaded on localhost and forms.js never posts to a
 
 test('docs/analytics.md names every event the code can emit', () => {
   const doc = read('docs/analytics.md');
-  for (const f of ['network', 'waitlist', 'contribute', 'opportunities', 'deadlines']) { assert.ok(doc.includes(`\`${f}\``), `doc names ${f}`); for (const s of ['open', 'start', 'success', 'error']) assert.ok(doc.includes(`\`<form>_${s}\``) || doc.includes(`${f}_${s}`), `${f}_${s}`); }
+  for (const f of ['network', 'waitlist', 'contribute', 'opportunities', 'deadlines', 'newsletter']) { assert.ok(doc.includes(`\`${f}\``), `doc names ${f}`); for (const s of ['open', 'start', 'success', 'error']) assert.ok(doc.includes(`\`<form>_${s}\``) || doc.includes(`${f}_${s}`), `${f}_${s}`); }
   for (const t of ['http_<status>', 'bad_response', 'timeout', 'network', 'no_endpoint']) assert.ok(doc.includes(t), t);
 });
 
