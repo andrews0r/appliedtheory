@@ -49,7 +49,11 @@ Every list is a CSV under `data/`. A script under `scripts/` turns it into pages
 
 Run them in that order after a data change. Levels, topics and teaching-quality scores come from an offline pass (`data/enrich.csv`). Links are audited with `check_links.py`; hand-checked replacements go in `data/url_manual.csv`. The pipeline in full: [docs/architecture.md](docs/architecture.md).
 
-The site forms (opportunities, waitlist for early access, join for peers, deadline alerts, the newsletter field and contribute) post to a Google Apps Script web app that writes to a sheet and sends an email; its source is `scripts/forms-apps-script.gs`. Their analytics events, the utm conventions and how to reconcile the sheet with GA are in [docs/analytics.md](docs/analytics.md). Tests: `node --test tests/` (Node 20 or later, nothing to install).
+The site forms (opportunities, waitlist for early access, join for peers, deadline alerts and contribute) post to a Google Apps Script web app that writes to a sheet and sends an email; its source is `scripts/forms-apps-script.gs`. Their analytics events, the utm conventions and how to reconcile the sheet with GA are in [docs/analytics.md](docs/analytics.md). Tests: `node --test tests/` (Node 20 or later, nothing to install).
+
+## Newsletter
+
+The newsletter is on Substack. Links use `/newsletter` (footer, and any link for reading issues) and `/subscribe` (subscribe buttons). `newsletter/index.html` forwards to https://appliedtheorysi.substack.com/ and `subscribe/index.html` to https://appliedtheorysi.substack.com/subscribe, keeping the query string and hash. GitHub Pages cannot send server-side redirects, so both are small pages that forward in the browser; the slash-less paths first get GitHub's own 301 to the trailing-slash ones, which keeps the query.
 
 ## Deploy
 

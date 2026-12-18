@@ -469,6 +469,7 @@ PAGE = """<!doctype html>
 {band}
 <footer class="footer">
   <a href="https://x.com/andrewsor_" target="_blank" rel="noopener">Created by @andrewsor_</a>
+  <a href="/newsletter">Newsletter</a>
   <span>Links go to each provider's own site.</span>
 </footer>
 <script src="/data/programs.js"></script>

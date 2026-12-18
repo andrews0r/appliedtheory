@@ -27,11 +27,12 @@ test('every page kind carries its own band, opening its own pop-up', () => {
     const html = read(file);
     assert.ok(html.includes(`<h2>${title}</h2>`), `${file}: band title`);
     assert.ok(html.includes(`data-modal="${modal}" data-source="${source}"`), `${file}: band opens ${modal} from ${source}`);
-    assert.equal(html.split('data-source="band-').length, file === 'index.html' ? 3 : 2, `${file}: one band (home: the newsletter field and the opportunities button)`);
+    assert.equal(html.split('data-source="band-').length, 2, `${file}: one band`);
   }
-  // the home band also carries the inline newsletter field, posting as its own kind
+  // the home band's newsletter half is a Subscribe link to /subscribe (Substack), not a form; tests/newsletter.test.mjs
   const home = read('index.html');
-  assert.ok(home.includes('<form class="nl-form" data-inline="newsletter" data-source="band-home" novalidate>'), 'inline newsletter form');
+  assert.ok(home.includes('<a class="btn" href="/subscribe">Subscribe →</a>'), 'Subscribe goes to /subscribe');
+  assert.ok(!home.includes('data-inline="newsletter"'), 'no inline newsletter form');
   assert.ok(!home.includes('Opens a short form'), 'no helper line under the opportunities button');
   // the home challenges line offers early access to the waitlist
   assert.ok(read('index.html').includes('data-modal="waitlist" data-source="home-challenges">Get early access →'));

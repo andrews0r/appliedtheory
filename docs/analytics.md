@@ -1,11 +1,14 @@
 # Analytics: forms, attribution, reconciliation
 
-The site has six forms, all driven by `js/forms.js` (five pop-ups and the inline newsletter field on the home page), all writing to the same "Applied Theory signups" sheet, one
+The site has five forms, all pop-ups driven by `js/forms.js`, all writing to the same "Applied Theory signups" sheet, one
 tab per form: `opportunities` (Get opportunities), `waitlist` (Get early access to paid challenges and evals), `network`
-(Find your peers; kind `join` in the code and the sheet), `deadlines` (Get deadline alerts), `newsletter` (the inline Subscribe field on the home page, where `_open` fires on the first focus of the field) and `contribute`. Each page
+(Find your peers; kind `join` in the code and the sheet), `deadlines` (Get deadline alerts), `newsletter` (kept in the code for an inline field, which no page carries since the newsletter moved to Substack) and `contribute`. Each page
 kind carries one band at its foot that opens the pop-up for that page (home, library, research, explainers and field
 pages: opportunities; videos, plan, people: network; programs: deadlines; about: contribute), with the source
 `band-<page>`. The pop-ups post to the Apps Script backend (`scripts/forms-apps-script.gs`).
+The newsletter lives on Substack. Links on the site use `/subscribe` (the home Subscribe button) and `/newsletter` (every
+footer); GitHub Pages answers those with a 301 to `/subscribe/` and `/newsletter/`, keeping the query, and those are pages that forward in the browser to https://appliedtheorysi.substack.com/subscribe and https://appliedtheorysi.substack.com/,
+with the query string kept, so `utm_*` on a shared `appliedtheory.si/subscribe` link reach Substack.
 Google Analytics 4 is loaded by `js/analytics.js` on every page except localhost (property "Applied Theory",
 stream appliedtheory.si, measurement ID G-V4WVDTKZ6V, loaded through the Google tag GTM-M7XFMLFF).
 
