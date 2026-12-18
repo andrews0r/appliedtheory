@@ -155,7 +155,7 @@ body.searching .front-join { display: none; }
 /* challenges: the Start here rows plus a Try button */
 .chal .start .r { grid-template-columns: 90px minmax(0, 1.5fr) minmax(0, 1fr) auto; }
 .chal .start .e .t { font-family: var(--font); font-size: 13.5px; font-weight: 500; color: var(--ink); }
-.front-below .chal .start .r a.try { display: inline-flex; align-items: center; height: 28px; padding: 0 12px; color: var(--cta); border: 1px solid var(--cta); border-radius: 999px; font-family: var(--mono); font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink); white-space: nowrap; }
+.front-below .chal .start .r a.try { display: inline-flex; align-items: center; height: 28px; padding: 0 12px; color: var(--cta); border: 1px solid var(--cta); border-radius: 999px; font-family: var(--mono); font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
 .front-below .chal .start .r a.try:hover { background: var(--cta); color: var(--cta-ink); }
 @media (max-width: 800px) {
   .chal .start .r { grid-template-columns: 70px minmax(0, 1fr) auto; align-items: start; }
