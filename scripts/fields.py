@@ -113,6 +113,16 @@ def waitlist_cta(source: str, text: str = "Jobs, paid challenges and model evals
     return WAITLIST_CTA.format(cls=" band" if band else "", text=text, source=source)
 
 
+JOIN_CTA = ('<p class="jn-cta{cls}"><span class="k">Network</span><span>{text}</span> '
+            '<a href="#" data-modal="join" data-source="{source}">Join the network →</a></p>')
+
+
+def join_cta(source: str, text: str = "Meet the people building at the frontier. Invites to IRL events, fellowships and other opportunities, by email. Free.", after_table: bool = True) -> str:
+    """The network offer at the point of value: one line under a list or a result, with a link that opens the join pop-up.
+    data-source names the placement for the analytics events (docs/analytics.md)."""
+    return JOIN_CTA.format(cls=" after-table" if after_table else "", text=text, source=source)
+
+
 def join_band() -> str:
     """The community call to action above the footer, the same on every page but the home."""
     return JOIN_BAND

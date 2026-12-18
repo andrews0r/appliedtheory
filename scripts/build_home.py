@@ -23,7 +23,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 DATA, OUT = ROOT / "data", ROOT
 sys.path.insert(0, str(ROOT / "scripts"))
 from build_search import apply_enrichment, collect  # noqa: E402
-from fields import FIELD_BY_SLUG, merge_videos, join_band  # noqa: E402
+from fields import FIELD_BY_SLUG, merge_videos, join_band, join_cta  # noqa: E402
 import enrich  # noqa: E402
 
 INLINE = 6  # entries shown on the home row
@@ -559,7 +559,8 @@ def list_page(l: dict) -> str:
   <p class="sub">{esc(l["why"])}</p>
 </div>
 <nav class="home-chips" aria-label="Groups">{''.join(f'<a class="chip small" href="#{slugify(sec["title"])}">{esc(sec["title"])}</a>' for sec in l["sections"])}</nav>
-{secs}"""
+{secs}
+{join_cta("list-end", "Meet the people behind programs like these. Invites to IRL events, fellowships and other opportunities, by email. Free.")}"""
         ld = ld_json([("Home", "/"), (l["title"], page_path(l))], {"name": l["title"], "url": BASE + page_path(l), "description": l["why"]}, [e for sec in l["sections"] for e in sec["entries"]], "CollectionPage")
         return shell(f"{l['title']} · Applied Theory", body, True, page_path(l), l["why"], ld)
     if l.get("sections"):
@@ -581,6 +582,7 @@ def list_page(l: dict) -> str:
   <thead><tr><th></th><th>Entry</th><th>About</th><th class="m">Detail</th></tr></thead>
   <tbody>{''.join(body_rows)}</tbody>
 </table>
+{join_cta("field-list-end", f"Meet the people learning and building in {FIELD_BY_SLUG[l['field']]['name'].lower()}. Invites to IRL events, fellowships and other opportunities, by email. Free.")}
 {more}"""
         cfg = FIELD_BY_SLUG[l["field"]]
         desc = f"{l['title']} in {cfg['name'].lower()}: {l['why']}"
@@ -595,6 +597,7 @@ def list_page(l: dict) -> str:
   <p class="meta">{len(l["entries"])} entries · in order</p>
 </div>
 {catalogue_table(l["entries"])}
+{join_cta("list-end", "Meet the people behind lists like this one. Invites to IRL events, fellowships and other opportunities, by email. Free.")}
 {('<p class="more-link"><a href="' + esc(l["more"]) + '">Full list →</a></p>') if l.get("more") else ''}"""
     ld = ld_json([("Home", "/"), (l["title"], page_path(l))], {"name": l["title"], "url": BASE + page_path(l), "description": l["why"]}, l["entries"], "CollectionPage")
     return shell(f"{l['title']} · Applied Theory", body, True, page_path(l), l["why"], ld)

@@ -610,15 +610,18 @@ body.fm-open.fm-lock { position: fixed; left: 0; right: 0; width: 100%; } /* iOS
 .fm-submit:disabled { opacity: .55; cursor: default; }
 .fm-submit:disabled:hover { background: var(--ink); color: var(--bg); }
 /* The opportunities waitlist, offered where it is relevant (home challenges, programs, plan). One line, apart from the network band. */
-.wl-cta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin: 14px 0 0; font-size: 13.5px; line-height: 1.5; color: var(--ink-2); }
-.wl-cta .k { font-family: var(--mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+.wl-cta, .jn-cta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin: 14px 0 0; font-size: 13.5px; line-height: 1.5; color: var(--ink-2); }
+.wl-cta .k, .jn-cta .k { font-family: var(--mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
 .wl-cta .k .soon { margin-left: 4px; }
-.wl-cta a { color: var(--cardinal); font-weight: 500; white-space: nowrap; }
-.wl-cta a:hover { text-decoration: underline; }
+.wl-cta a, .jn-cta a { color: var(--cardinal); font-weight: 500; white-space: nowrap; }
+.wl-cta a:hover, .jn-cta a:hover { text-decoration: underline; }
+.jn-cta.after-table { margin: 18px 0 0; padding-top: 14px; border-top: 1px solid var(--line); }
+.plan .jn-cta { margin: -6px 0 22px; }
+#results .jn-cta { margin: 18px 0 0; }
 .wl-cta.band { max-width: 1240px; margin: 32px auto 0; padding: 14px var(--gutter) 0; border-top: 1px solid var(--line); }
 .page .wl-cta.band, .plan-main .wl-cta.band { max-width: none; padding-left: 0; padding-right: 0; }
 body.searching .wl-cta.band { display: none; }
-@media (max-width: 600px) { .wl-cta { font-size: 13px; } .wl-cta.band { margin-top: 24px; padding-left: 14px; padding-right: 14px; } .page .wl-cta.band, .plan-main .wl-cta.band { padding-left: 0; padding-right: 0; } }
+@media (max-width: 600px) { .wl-cta, .jn-cta { font-size: 13px; } .wl-cta.band { margin-top: 24px; padding-left: 14px; padding-right: 14px; } .page .wl-cta.band, .plan-main .wl-cta.band { padding-left: 0; padding-right: 0; } }
 .chip.contribute { color: var(--cardinal); }
 .hdr-contribute { margin-left: auto; display: inline-flex; align-items: center; height: 32px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--ink); color: var(--ink); font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
 .hdr-contribute:hover { background: var(--ink); color: var(--bg); }

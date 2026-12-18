@@ -47,6 +47,8 @@ window.FC_PLAN = (function () {
       '<p class="set"><b>' + C.rows.length + ' topics</b> · <b>' + Math.round(C.hours) + ' h</b> at ' + S.hours + ' h a week · about <b>' + weeks + ' week' + (weeks === 1 ? '' : 's') + '</b> · ' + S.style.replace('hands', 'hands-on').replace('theory', 'theory first') + (S.level === 'beginner' ? '' : ' · builds on ' + (S.level === 'advanced' ? 'intermediate' : 'beginner')) + '</p></div>' +
       '<div class="cpv-prog"><div class="n">' + n + '<small> / ' + ids.length + ' done</small></div><div class="bar"><i style="width:' + (ids.length ? Math.round(100 * n / ids.length) : 0) + '%"></i></div><div class="lv">' + lvDone + '</div></div></div>';
     if (!C.rows.length) return h + '<p class="plan-empty">Nothing at this level yet.</p>';
+    // the network, offered once there is a plan: the reader has just spent minutes here and named a field
+    h += '<p class="jn-cta"><span class="k">Network</span><span>Meet the people learning and building in ' + esc(t.name.toLowerCase()) + '. Invites to IRL events, fellowships and other opportunities, by email. Free.</span> <a href="#" data-modal="join" data-source="plan-result">Join the network →</a></p>';
     h += '<div class="cp-head"><span>Topic</span><span>Do</span></div>';
     C.rows.forEach(function (r, i) {
       var u = r.u;

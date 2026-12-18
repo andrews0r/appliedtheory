@@ -172,6 +172,8 @@
     var h = '<div class="table-wrap"><table class="table"><thead><tr><th>Entry</th><th>Field</th><th>By</th><th>Format · Topic</th><th class="num">Signal</th></tr></thead><tbody>';
     for (var i = 0; i < Math.min(rs.length, S.n); i++) h += row(rs[i]);
     h += '</tbody></table></div>' + (rs.length > S.n ? '<div class="more"><a class="pill-btn" href="' + link({ n: S.n + 100 }) + '">Show more</a></div>' : '');
+    var jf = S.f.length === 1 && FIELD[S.f[0]] ? FIELD[S.f[0]].name.toLowerCase() : '';
+    h += '<p class="jn-cta after-table"><span class="k">Network</span><span>' + (jf ? 'Meet the people learning and building in ' + esc(jf) + '.' : 'Meet the people building at the frontier.') + ' Invites to IRL events, fellowships and other opportunities, by email. Free.</span> <a href="#" data-modal="join" data-source="search-results">Join the network →</a></p>';
     $('#results').innerHTML = h;
   }
   function head() {

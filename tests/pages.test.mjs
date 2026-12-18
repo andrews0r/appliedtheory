@@ -51,3 +51,16 @@ test('docs/analytics.md names every event the code can emit', () => {
   for (const f of ['network', 'waitlist', 'contribute']) for (const s of ['open', 'start', 'success', 'error']) assert.ok(doc.includes(`\`<form>_${s}\``) || doc.includes(`${f}_${s}`), `${f}_${s}`);
   for (const t of ['http_<status>', 'bad_response', 'timeout', 'network', 'no_endpoint']) assert.ok(doc.includes(t), t);
 });
+
+test('the network offer sits at the points of value, each with its own source', () => {
+  assert.ok(read('js/plan.js').includes('data-modal="join" data-source="plan-result"'), 'plan: under the compiled plan');
+  assert.ok(read('js/search.js').includes('data-modal="join" data-source="search-results"'), 'search: under the results');
+  const JN = /<a href="#" data-modal="join" data-source="([a-z-]+)">Join the network →<\/a>/g;
+  for (const [file, source] of Object.entries({ 'l/the-frontier-50/index.html': 'list-end', 'l/top-accelerators/index.html': 'list-end', 'f/ai/deep-learning/index.html': 'field-list-end' })) {
+    const html = read(file);
+    assert.deepEqual([...html.matchAll(JN)].map(m => m[1]), [source], `${file}: one offer, source ${source}`);
+    assert.ok(html.indexOf('class="jn-cta') > html.indexOf('<table'), `${file}: the offer comes after the table`);
+  }
+  // the offer's text never includes a count or a name that the data does not hold
+  for (const f of ['js/plan.js', 'js/search.js', 'scripts/fields.py', 'scripts/build_home.py']) assert.ok(!/\d+ (people|members) (from|in)/.test(read(f)), `${f}: no invented numbers`);
+});

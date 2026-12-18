@@ -29,7 +29,7 @@ Parameters on every event:
 |---|---|
 | `form` | `network`, `waitlist`, `contribute` |
 | `sid` | random id made when the pop-up opened, e.g. `mj4k2x1a7q3b`; the same id goes to the sheet |
-| `source` | where the click came from: `data-source` of the trigger if set (`home-challenges`, `programs`, `plan`), otherwise inferred: `nav`, `menu`, `footer`, `band`, `challenges`, `form`, `page`, `script` |
+| `source` | where the click came from: `data-source` of the trigger if set (waitlist: `home-challenges`, `programs`, `plan`; network: `plan-result` under a compiled plan, `search-results` under the Library results, `list-end` under an across-fields list, `field-list-end` under a field topic list), otherwise inferred: `nav`, `menu`, `footer`, `band`, `challenges`, `form`, `page`, `script` |
 | `page_path` | `location.pathname`, e.g. `/programs/` |
 | `field` | the page's field slug (`ai`, `robotics`, ...) or `(none)` |
 | `attempt` | on success and error: the attempt number within the opening, from 1 |
