@@ -23,7 +23,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 DATA, OUT = ROOT / "data", ROOT
 sys.path.insert(0, str(ROOT / "scripts"))
 from build_search import apply_enrichment, collect  # noqa: E402
-from fields import FIELD_BY_SLUG, merge_videos, join_band, join_cta  # noqa: E402
+from fields import FIELD_BY_SLUG, merge_videos, join_band, cta_line  # noqa: E402
 import enrich  # noqa: E402
 
 INLINE = 6  # entries shown on the home row
@@ -395,7 +395,7 @@ def ld_json(crumbs: list, page: dict | None = None, items: list | None = None, k
     return '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False) + "</script>"
 
 
-def shell(title: str, body: str, crumb: bool, path: str = "/", description: str = "", extra_head: str = "", noindex: bool = False) -> str:
+def shell(title: str, body: str, crumb: bool, path: str = "/", description: str = "", extra_head: str = "", noindex: bool = False, band: str = "home") -> str:
     desc = description or "A free and open knowledge base of the fundamental concepts behind the frontier technologies: AI, robotics, quantum computing, space, biotech, neurotech, semiconductors, energy and nanotech."
     return f"""<!doctype html>
 <html lang="en" data-theme="light">
@@ -434,7 +434,7 @@ def shell(title: str, body: str, crumb: bool, path: str = "/", description: str 
 <main class="home-main">
 {body}
 </main>
-{join_band()}
+{join_band(band)}
 <footer class="home-foot">
   <span><a href="/about/">About</a> · <a href="#" data-modal="contribute">Contribute</a> · <a href="#" data-modal="waitlist">Opportunities <span class="soon">soon</span></a> · <a href="/search/">Library</a> · <a href="https://github.com/andrews0r/appliedtheory" target="_blank" rel="noopener">Open source</a></span>
   <span><a href="https://x.com/andrewsor_" target="_blank" rel="noopener">Created by @andrewsor_</a></span>
@@ -532,7 +532,7 @@ def field_page(f: str, lists: list, generated: str) -> str:
     desc = f"{cfg['name']}: its subfields and topics, with the papers, lectures, courses, programs and people to learn each from."
     ld = ld_json([("Home", "/"), (cfg["name"], f"/f/{f}/")], {"name": cfg["name"], "url": f"{BASE}/f/{f}/", "description": desc},
                  [{"name": l["title"], "url": page_path(l), "type": "collection"} for l in mine], "CollectionPage")
-    return shell(f"{cfg['name']} · Applied Theory", body, True, f"/f/{f}/", desc, ld)
+    return shell(f"{cfg['name']} · Applied Theory", body, True, f"/f/{f}/", desc, ld, band=f)
 
 
 def entry_rows(entries: list, start: int) -> str:
@@ -560,7 +560,7 @@ def list_page(l: dict) -> str:
 </div>
 <nav class="home-chips" aria-label="Groups">{''.join(f'<a class="chip small" href="#{slugify(sec["title"])}">{esc(sec["title"])}</a>' for sec in l["sections"])}</nav>
 {secs}
-{join_cta("list-end", "Meet the people behind programs like these. Invites to IRL events, fellowships and other opportunities, by email. Free.")}"""
+{cta_line("list-end", "Fellowships, research openings, grants, competitions and events, matched to your interests.")}"""
         ld = ld_json([("Home", "/"), (l["title"], page_path(l))], {"name": l["title"], "url": BASE + page_path(l), "description": l["why"]}, [e for sec in l["sections"] for e in sec["entries"]], "CollectionPage")
         return shell(f"{l['title']} · Applied Theory", body, True, page_path(l), l["why"], ld)
     if l.get("sections"):
@@ -582,13 +582,13 @@ def list_page(l: dict) -> str:
   <thead><tr><th></th><th>Entry</th><th>About</th><th class="m">Detail</th></tr></thead>
   <tbody>{''.join(body_rows)}</tbody>
 </table>
-{join_cta("field-list-end", f"Meet the people learning and building in {FIELD_BY_SLUG[l['field']]['name'].lower()}. Invites to IRL events, fellowships and other opportunities, by email. Free.")}
+{cta_line("field-list-end", f"Fellowships, research openings, competitions and events in {FIELD_BY_SLUG[l['field']]['name'].lower()}.")}
 {more}"""
         cfg = FIELD_BY_SLUG[l["field"]]
         desc = f"{l['title']} in {cfg['name'].lower()}: {l['why']}"
         ld = ld_json([("Home", "/"), (cfg["name"], f"/f/{l['field']}/"), (l["title"], page_path(l))], {"name": f"{l['title']} · {cfg['name']}", "url": BASE + page_path(l), "description": desc},
                      [e for sec in l["sections"] for e in sec["entries"]], "CollectionPage")
-        return shell(f"{l['title']} · {cfg['label']} · Applied Theory", body, True, page_path(l), desc, ld)
+        return shell(f"{l['title']} · {cfg['label']} · Applied Theory", body, True, page_path(l), desc, ld, band=l["field"])
     body = f"""
 <div class="home-head">
   <p class="crumb"><a href="/">‹ Home</a> · <a href="{('/f/' + l['field'] + '/') if l['field'] else '/#across-fields'}">{esc(l["group"])}</a></p>
@@ -597,7 +597,7 @@ def list_page(l: dict) -> str:
   <p class="meta">{len(l["entries"])} entries · in order</p>
 </div>
 {catalogue_table(l["entries"])}
-{join_cta("list-end", "Meet the people behind lists like this one. Invites to IRL events, fellowships and other opportunities, by email. Free.")}
+{cta_line("list-end", "Fellowships, research openings, grants, competitions and events, matched to your interests.")}
 {('<p class="more-link"><a href="' + esc(l["more"]) + '">Full list →</a></p>') if l.get("more") else ''}"""
     ld = ld_json([("Home", "/"), (l["title"], page_path(l))], {"name": l["title"], "url": BASE + page_path(l), "description": l["why"]}, l["entries"], "CollectionPage")
     return shell(f"{l['title']} · Applied Theory", body, True, page_path(l), l["why"], ld)

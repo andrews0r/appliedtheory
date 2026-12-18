@@ -48,7 +48,7 @@ window.FC_PLAN = (function () {
       '<div class="cpv-prog"><div class="n">' + n + '<small> / ' + ids.length + ' done</small></div><div class="bar"><i style="width:' + (ids.length ? Math.round(100 * n / ids.length) : 0) + '%"></i></div><div class="lv">' + lvDone + '</div></div></div>';
     if (!C.rows.length) return h + '<p class="plan-empty">Nothing at this level yet.</p>';
     // the network, offered once there is a plan: the reader has just spent minutes here and named a field
-    h += '<p class="jn-cta"><span class="k">Network</span><span>Meet the people learning and building in ' + esc(t.name.toLowerCase()) + '. Invites to IRL events, fellowships and other opportunities, by email. Free.</span> <a href="#" data-modal="join" data-source="plan-result">Join the network →</a></p>';
+    h += '<p class="jn-cta"><span class="k">Peers</span><span>Find people pursuing similar goals in ' + esc(t.name.toLowerCase()) + ', exchange ideas and build together.</span> <a href="#" data-modal="join" data-source="plan-result">Find your peers →</a></p>';
     h += '<div class="cp-head"><span>Topic</span><span>Do</span></div>';
     C.rows.forEach(function (r, i) {
       var u = r.u;

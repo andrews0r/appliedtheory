@@ -1,14 +1,17 @@
 # Analytics: forms, attribution, reconciliation
 
-The site has three forms, all pop-ups built by `js/forms.js`: **network** (the "Join the network" form, kind `join` in the
-code and the sheet), **waitlist** (the opportunities waitlist) and **contribute**. Each posts to the Apps Script backend
-(`scripts/forms-apps-script.gs`), which writes a row to the "Applied Theory signups" sheet, one tab per form.
+The site has five pop-up forms, all built by `js/forms.js`, all writing to the same "Applied Theory signups" sheet, one
+tab per form: `opportunities` (Get opportunities), `waitlist` (Get early access to paid challenges and evals), `network`
+(Find your peers; kind `join` in the code and the sheet), `deadlines` (Get deadline alerts) and `contribute`. Each page
+kind carries one band at its foot that opens the pop-up for that page (home, library, research, explainers and field
+pages: opportunities; videos, plan, people: network; programs: deadlines; about: contribute), with the source
+`band-<page>`. The pop-ups post to the Apps Script backend (`scripts/forms-apps-script.gs`).
 Google Analytics 4 is loaded by `js/analytics.js` on every page except localhost (property "Applied Theory",
 stream appliedtheory.si, measurement ID G-V4WVDTKZ6V, loaded through the Google tag GTM-M7XFMLFF).
 
 ## Events
 
-Four events per form. `<form>` is `network`, `waitlist` or `contribute`.
+Four events per form. `<form>` is `opportunities`, `waitlist`, `network`, `deadlines` or `contribute`.
 
 | Event | Fires | Deduplication |
 |---|---|---|
@@ -27,9 +30,9 @@ Parameters on every event:
 
 | Parameter | Values |
 |---|---|
-| `form` | `network`, `waitlist`, `contribute` |
+| `form` | `opportunities`, `waitlist`, `network`, `deadlines`, `contribute` |
 | `sid` | random id made when the pop-up opened, e.g. `mj4k2x1a7q3b`; the same id goes to the sheet |
-| `source` | where the click came from: `data-source` of the trigger if set (waitlist: `home-challenges`, `programs`, `plan`; network: `plan-result` under a compiled plan, `search-results` under the Library results, `list-end` under an across-fields list, `field-list-end` under a field topic list), otherwise inferred: `nav`, `menu`, `footer`, `band`, `challenges`, `form`, `page`, `script` |
+| `source` | where the click came from: `data-source` of the trigger if set (`band-<page>` for the page bands, `home-challenges` for the early-access line under the home challenges, `plan-result` under a compiled plan, `search-results` under the Library results, `list-end` under an across-fields list, `field-list-end` under a field topic list), otherwise inferred: `nav`, `menu`, `footer`, `band`, `challenges`, `form`, `page`, `script` |
 | `page_path` | `location.pathname`, e.g. `/programs/` |
 | `field` | the page's field slug (`ai`, `robotics`, ...) or `(none)` |
 | `attempt` | on success and error: the attempt number within the opening, from 1 |
@@ -69,7 +72,7 @@ tags or whose session dropped the event. Compare them in aggregate, by day and b
    which is set to the same zone, otherwise shift one). `=COUNTIFS(A:A,">="&D2,A:A,"<"&D2+1)` with a date in D2, or
    a pivot table on `at` by day.
 2. GA: Reports > Engagement > Events, or Explore > free form with Event name as a row and Date as a column, filtered
-   to `network_success`, `waitlist_success`, `contribute_success`. Add `source` and `error_type` as custom
+   to the `*_success` events (`opportunities_success`, `waitlist_success`, `network_success`, `deadlines_success`, `contribute_success`). Add `source` and `error_type` as custom
    dimensions in Admin > Custom definitions to break them down; until registered they are not in reports but are
    stored from the day of registration onwards.
 3. The ratio GA successes / sheet rows per day is the tracking coverage. Expect it to sit between about 0.6 and 0.9
@@ -96,12 +99,12 @@ Limitations:
 
 ## Remaining steps in GA (not done by code)
 
-- Admin > Events: mark `network_success` and `waitlist_success` as key events (and `contribute_success` if
-  wanted). Key events can only be marked once the event name has been seen at least once; submit one real
+- Admin > Events: mark `opportunities_success`, `network_success`, `waitlist_success` and `deadlines_success` as key
+  events (and `contribute_success` if wanted). Key events can only be marked once the event name has been seen at least once; submit one real
   entry from the live site, or use DebugView with the `debug_mode` parameter, then mark them.
 - Admin > Custom definitions: register event-scoped dimensions `form`, `source`, `field`, `error_type`,
   `sid` and a metric or dimension for `attempt`, so the breakdowns above exist in reports.
 - Admin > Data settings > Data retention: set to 14 months so Explore can compare quarters.
-- The Apps Script needs a new deployment version for the new columns and the `sid` dedupe (Deploy > Manage
+- The Apps Script needs a new deployment version whenever its columns change (last: `types` for deadline alerts) (Deploy > Manage
   deployments > edit > New version); the URL does not change. Until then the live backend still answers
   `{ok:true}` and stores the old columns, so the site keeps working; `sid` and attribution are simply dropped.

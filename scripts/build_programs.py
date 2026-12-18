@@ -28,7 +28,7 @@ BASE = "https://appliedtheory.si"
 
 import sys as _sys
 _sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from fields import FIELDS as _FIELDS, MERGE, field_of, nav_html, join_band, waitlist_cta  # noqa: E402
+from fields import FIELDS as _FIELDS, MERGE, field_of, nav_html, join_band  # noqa: E402
 import enrich  # noqa: E402
 
 # CSV direction names -> track slugs (the nine original fields); tracks fold into fields via the taxonomy.
@@ -466,7 +466,6 @@ PAGE = """<!doctype html>
 </header>
 <nav class="tabs" id="tabs" aria-label="Fields"></nav>
 <div class="layout"><main class="main" id="main" tabindex="-1"><noscript><p>This page needs JavaScript to filter the list. <a href="/">Applied Theory home</a>.</p></noscript></main></div>
-{wl}
 {band}
 <footer class="footer">
   <a href="https://x.com/andrewsor_" target="_blank" rel="noopener">Created by @andrewsor_</a>
@@ -597,7 +596,7 @@ def main():
     for section, meta in pages.items():
         d = SITE / section
         d.mkdir(exist_ok=True)
-        (d / "index.html").write_text(PAGE.format(section=section, base=BASE, nav=nav_html("Programs"), band=join_band(), wl=waitlist_cta("programs", "Openings, paid challenges and model evals from the labs and companies on this page, matched to your field."), **meta))
+        (d / "index.html").write_text(PAGE.format(section=section, base=BASE, nav=nav_html("Programs"), band=join_band("programs"), **meta))
     # /courses/ merged into /programs/: keep the address as a redirect that carries the filter hash.
     (SITE / "courses").mkdir(exist_ok=True)
     (SITE / "courses" / "index.html").write_text(REDIRECT.format(base=BASE, to="/programs/", default="#fmt=Course"))

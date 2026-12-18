@@ -1,6 +1,7 @@
 // Applied Theory form backend. Lives in the Apps Script project attached to the "Applied Theory signups" Google Sheet.
 // Deployed as a web app (execute as me, anyone can access). The site's js/forms.js posts each submission here as JSON.
-// Each form kind (join, waitlist, contribute) gets its own tab; a notification email goes to the sheet owner.
+// Each form kind (opportunities, waitlist, join, deadlines, contribute) gets its own tab; a notification email goes to the owner.
+// 'field' may hold several slugs, comma-joined; 'types' is the program types a deadline alert asked for.
 //
 // Columns: the fields of the three forms, then the attribution the client sends with every submission (docs/analytics.md):
 //   sid         a random id made when the pop-up opened; the same id is on the analytics events, so a row and a
@@ -14,7 +15,7 @@
 // After editing: Deploy > Manage deployments > edit > New version. The URL stays the same.
 
 var COLS = ['at', 'form', 'name', 'email', 'field', 'org', 'note', 'handle', 'url', 'why', 'page',
-            'sid', 'source', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'ref'];
+            'sid', 'source', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'ref', 'types'];
 var NOTIFY = Session.getEffectiveUser().getEmail();
 var MAX = 2000; // characters kept per cell
 

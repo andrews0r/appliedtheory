@@ -1,11 +1,12 @@
-/* Contribute, Join and Waitlist pop-ups. Any element with data-modal="contribute", "join" or "waitlist" opens one;
+/* The pop-ups: opportunities, waitlist (early access to challenges), join (peers), deadlines and contribute. Any element with
+   data-modal="<kind>" opens one;
    data-source on it names where the click came from (nav, footer, band, challenges, ...), for the analytics events.
    Submission: POST JSON (sent as text/plain, so no preflight) to CFG.endpoint, a Google Apps Script web app
    that appends to the 'Applied Theory signups' sheet and emails the owner (scripts/forms-apps-script.gs). The backend
    answers {ok:true}; only that answer counts as a success, for the visitor and for analytics. On any other outcome the
    details are kept in this browser, the form stays open with an error line, and the visitor can try again.
-   Analytics (docs/analytics.md): <form>_open, <form>_start, <form>_success, <form>_error, where <form> is network,
-   waitlist or contribute. Start and success fire once per opening; success once per form per browser session.
+   Analytics (docs/analytics.md): <form>_open, <form>_start, <form>_success, <form>_error, where <form> is opportunities,
+   waitlist, network (the join form), deadlines or contribute. Start and success fire once per opening; success once per form per browser session.
    Event parameters never carry email, name or free text. */
 (function () {
   'use strict';
@@ -13,8 +14,54 @@
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   var FIELDS = [['', 'Field'], ['ai', 'AI'], ['robotics', 'Robotics'], ['quantum', 'Quantum'], ['space', 'Space'], ['biotech', 'Bio'], ['semiconductors', 'Hardware'], ['nanotech', 'Nanotech'], ['foundations', 'Foundations'], ['other', 'Other']];
   var pageField = (document.body.getAttribute('data-field') || (location.hash.match(/[#&?]f=([a-z]+)/) || [])[1] || (location.hash.match(/#\/p\/([a-z]+)/) || [])[1] || '');
+  var keepLocal = function () { return 'This could not be sent. Your details are saved in this browser; please try again in a moment.'; };
   var sel = function (name, opts, val) { return '<select name="' + name + '">' + opts.map(function (o) { return '<option value="' + o[0] + '"' + (o[0] === val ? ' selected' : '') + '>' + esc(o[1]) + '</option>'; }).join('') + '</select>'; };
+  var PICK = FIELDS.filter(function (o) { return o[0] && o[0] !== 'foundations'; });
+  var TYPES = [['fellowship', 'Fellowship'], ['residency', 'Residency'], ['accelerator', 'Accelerator'], ['research', 'Research program'], ['internship', 'Internship'], ['grant', 'Grant'], ['degree', 'Degree']];
+  // a row of chips where several can be on; the hidden input carries the comma-joined values
+  var multi = function (name, label, opts, on) {
+    return '<div class="fm-row"><label>' + esc(label) + '</label><div class="fm-chips" data-multi>' + opts.map(function (o) { return '<a href="#" class="chip small' + (on.indexOf(o[0]) >= 0 ? ' active' : '') + '" data-v="' + o[0] + '">' + esc(o[1]) + '</a>'; }).join('') + '<input type="hidden" name="' + name + '" value="' + esc(on.join(',')) + '"></div></div>';
+  };
+  var email = function () { return '<div class="fm-row"><label>Email<input type="email" name="email" autocomplete="email" required></label></div>'; };
   var FORMS = {
+    opportunities: {
+      title: 'Opportunities at the frontier.',
+      lede: 'A curated selection of fellowships, research openings, grants, competitions and events, matched to your interests.',
+      body: function () { return email() + multi('field', 'Fields of interest', PICK, pageField ? [pageField] : []); },
+      submit: 'Get opportunities →',
+      done: 'Thank you. Opportunities in your fields will come by email.',
+      fallback: keepLocal
+    },
+    waitlist: {
+      title: 'Put your expertise to work.',
+      lede: 'We’re bringing paid challenges, research tasks and model evaluations from frontier labs and companies to Applied Theory.',
+      body: function () {
+        return email() + '<div class="fm-row fm-2"><label>Field of expertise' + sel('field', FIELDS, pageField) + '</label><label>LinkedIn or X<input type="text" name="handle" placeholder="Optional" autocomplete="off"></label></div>';
+      },
+      submit: 'Get early access →',
+      done: 'Thank you. You are on the list; you will hear from me when the first challenges go out.',
+      fallback: keepLocal
+    },
+    join: {
+      title: 'Meet people working on what interests you.',
+      lede: 'Find others studying the same subjects, tackling similar problems or looking for collaborators.',
+      body: function () {
+        return '<div class="fm-row fm-2"><label>Name<input type="text" name="name" autocomplete="name" required></label><label>Email<input type="email" name="email" autocomplete="email" required></label></div>' +
+          multi('field', 'Fields of interest', PICK, pageField ? [pageField] : []) +
+          '<div class="fm-row"><label>What are you working on?<textarea name="note" rows="2" placeholder="Optional"></textarea></label></div>';
+      },
+      submit: 'Join the matching waitlist →',
+      done: 'Thank you. You will hear from me by email when there is someone worth meeting.',
+      fallback: keepLocal
+    },
+    deadlines: {
+      title: 'Be early to the next cohort.',
+      lede: 'Get upcoming application deadlines for selective fellowships, residencies, accelerators and research programs.',
+      body: function () { return email() + multi('types', 'Program types', TYPES, []) + multi('field', 'Fields of interest', PICK, pageField ? [pageField] : []); },
+      submit: 'Get deadline alerts →',
+      done: 'Thank you. Deadline alerts will come by email.',
+      fallback: keepLocal
+    },
     contribute: {
       title: 'Contribute',
       lede: 'Send a link worth adding, an idea worth trying, or anything that needs fixing.',
@@ -31,38 +78,6 @@
         var body = ['**Link:** ' + (d.url || '-'), '**Field:** ' + (d.field || '-'), '', d.why || '', '', 'Page: ' + location.href].join('\n');
         window.open(CFG.github + '?title=' + encodeURIComponent(title) + '&body=' + encodeURIComponent(body), '_blank', 'noopener');
         return 'Thank you. A prefilled GitHub issue opened in a new tab; submit it there and it will be added with credit.';
-      }
-    },
-    join: {
-      title: 'Explore the frontier together.',
-      lede: 'Meet the people building at the frontier. Get invites to IRL events, fellowships, and other opportunities. Free to join.',
-      body: function () {
-        return '<div class="fm-row fm-2"><label>Name<input type="text" name="name" placeholder="Optional" autocomplete="name"></label><label>Email<input type="email" name="email" autocomplete="email" required></label></div>' +
-          '<div class="fm-row fm-2"><label>Field' + sel('field', FIELDS, pageField) + '</label><label>Organization<input type="text" name="org" placeholder="Optional" autocomplete="organization"></label></div>' +
-          '<div class="fm-row"><label>Note<textarea name="note" rows="2" placeholder="Optional. What you are working on or looking for."></textarea></label></div>';
-      },
-      submit: 'Join the network',
-      done: 'Thank you. The invite will come by email.',
-      fallback: function (d) {
-        if (!CFG.mail) { try { var all = JSON.parse(localStorage.getItem('fc-join') || '[]'); all.push(Object.assign({ at: new Date().toISOString() }, d)); localStorage.setItem('fc-join', JSON.stringify(all)); } catch (e) {} return 'This could not be sent. Your details are saved in this browser; please try again in a moment.'; }
-        location.href = 'mailto:' + CFG.mail + '?subject=' + encodeURIComponent('Join: ' + (d.field || '')) + '&body=' + encodeURIComponent(Object.keys(d).map(function (k) { return k + ': ' + d[k]; }).join('\n'));
-        return 'Thank you. Your mail app opened with the details.';
-      }
-    },
-    waitlist: {
-      title: 'Opportunities · Coming soon',
-      lede: 'Jobs, paid challenges and model evals from the labs and companies at the frontier. It is in the works. Leave an email and you will be first to try it.',
-      body: function () {
-        return '<div class="fm-row"><label>Email<input type="email" name="email" autocomplete="email" required></label></div>' +
-          '<div class="fm-row"><label>X or LinkedIn<input type="text" name="handle" placeholder="Optional" autocomplete="off"></label></div>' +
-          '<input type="hidden" name="field" value="' + esc(pageField) + '">';
-      },
-      submit: 'Join the waitlist',
-      done: 'Thank you. You are on the list; you will hear from me when the first opportunities go out.',
-      fallback: function (d) {
-        if (!CFG.mail) { try { var all = JSON.parse(localStorage.getItem('fc-waitlist') || '[]'); all.push(Object.assign({ at: new Date().toISOString() }, d)); localStorage.setItem('fc-waitlist', JSON.stringify(all)); } catch (e) {} return 'This could not be sent. Your details are saved in this browser; please try again in a moment.'; }
-        location.href = 'mailto:' + CFG.mail + '?subject=' + encodeURIComponent('Waitlist') + '&body=' + encodeURIComponent(Object.keys(d).map(function (k) { return k + ': ' + d[k]; }).join('\n'));
-        return 'Thank you. Your mail app opened with the details.';
       }
     }
   };
@@ -92,7 +107,7 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
   })();
   // ---- analytics: one event per step of each form, deduplicated. Names and parameters: docs/analytics.md.
-  var EVENT_FORM = { join: 'network', waitlist: 'waitlist', contribute: 'contribute' };
+  var EVENT_FORM = { join: 'network', waitlist: 'waitlist', contribute: 'contribute', opportunities: 'opportunities', deadlines: 'deadlines' };
   var uid = function () { return Date.now().toString(36) + Math.random().toString(36).slice(2, 8); };
   var ss = function (k, v) { try { if (v === undefined) return sessionStorage.getItem(k); sessionStorage.setItem(k, v); } catch (e) {} return null; };
   var tracker = (function () {
@@ -148,10 +163,13 @@
     root.innerHTML = '<div class="fm-back" data-close></div><div class="fm" role="dialog" aria-modal="true" aria-labelledby="fm-title">' +
       '<button class="fm-x" type="button" data-close aria-label="Close">×</button>' +
       '<p class="fm-kicker">Applied Theory</p><h2 id="fm-title">' + esc(f.title) + '</h2><p class="fm-lede">' + esc(f.lede) + '</p>' +
-      '<form class="fm-form" novalidate>' + f.body() + '<div class="fm-actions"><button class="fm-submit" type="submit">' + esc(f.submit) + '</button><span class="fm-note">No account needed.</span></div><p class="fm-err" role="alert" hidden></p></form><p class="fm-done" hidden></p></div>';
+      '<form class="fm-form" novalidate>' + f.body() + '<div class="fm-actions"><button class="fm-submit" type="submit">' + esc(f.submit) + '</button><span class="fm-note">' + (kind === 'contribute' ? 'No account needed.' : 'Free. Unsubscribe anytime.') + '</span></div><p class="fm-err" role="alert" hidden></p></form><p class="fm-done" hidden></p></div>';
     document.body.appendChild(root); document.body.classList.add('fm-open');
     if (window.matchMedia && matchMedia('(pointer: coarse)').matches) { scrollY0 = window.scrollY || 0; document.body.style.top = -scrollY0 + 'px'; document.body.classList.add('fm-lock'); }
     root.querySelectorAll('[data-close]').forEach(function (el) { el.addEventListener('click', close); });
+    root.querySelectorAll('[data-multi]').forEach(function (g) {
+      g.addEventListener('click', function (e) { var a = e.target.closest('a'); if (!a) return; e.preventDefault(); a.classList.toggle('active'); g.querySelector('input[type=hidden]').value = [].slice.call(g.querySelectorAll('a.active')).map(function (x) { return x.getAttribute('data-v'); }).join(','); onStart(); });
+    });
     root.querySelectorAll('[data-pick]').forEach(function (g) {
       g.addEventListener('click', function (e) { var a = e.target.closest('a'); if (!a) return; e.preventDefault(); g.querySelectorAll('a').forEach(function (x) { x.classList.toggle('active', x === a); }); g.parentNode.querySelector('input[type=hidden]').value = a.getAttribute('data-v'); });
     });

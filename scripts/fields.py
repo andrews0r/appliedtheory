@@ -100,29 +100,44 @@ def nav_html(active: str = "") -> str:
     return '<nav class="home-nav" aria-label="Sections">' + "".join(out) + "</nav>"
 
 
-JOIN_BAND = '''<section class="join-band" aria-label="Community"><div class="jb"><div><h2>Explore the frontier together.</h2><p>Meet the people building at the frontier. Get invites to IRL events, fellowships, and other opportunities. Free to join.</p></div><a class="btn" href="#" data-modal="join">Join the network</a></div></section>'''
+# The page CTAs: one band per page kind, each opening one of the pop-ups in js/forms.js (opportunities, waitlist = early
+# access, join = peers, deadlines, contribute). Every pop-up writes to the same signups sheet; data-source names the page.
+BANDS = {
+    "home": ("Discover your next opportunity.", "Get fellowships, research opportunities, paid challenges and events across frontier technologies.", "Get opportunities →", "opportunities"),
+    "videos": ("Go beyond the lectures.", "Find people learning the same concepts and putting them into practice.", "Find your peers →", "join"),
+    "library": ("Put your knowledge to work.", "Discover programs, research projects and opportunities in the fields you’re exploring.", "Get opportunities →", "opportunities"),
+    "programs": ("Never miss an application deadline.", "Get upcoming deadlines and new openings for selective fellowships, residencies and accelerators.", "Get deadline alerts →", "deadlines"),
+    "plan": ("Don’t learn alone.", "Find people pursuing similar learning goals, exchange ideas and build together.", "Find your peers →", "join"),
+    "research": ("Get involved in research.", "Discover research residencies, open problems and opportunities to contribute to scientific work.", "Get research opportunities →", "opportunities"),
+    "explainers": ("Take your curiosity further.", "Discover courses, programs and hands-on opportunities related to what you’re learning.", "Get opportunities →", "opportunities"),
+    "people": ("Find your future collaborators.", "Meet researchers, engineers and founders exploring the same questions.", "Find your peers →", "join"),
+    "about": ("Help build Applied Theory.", "Share the resources, ideas and people that shaped your understanding of a field.", "Contribute →", "contribute"),
+}
 
 
-WAITLIST_CTA = ('<p class="wl-cta{cls}"><span class="k">Opportunities <span class="soon">soon</span></span>'
-                '<span>{text}</span> <a href="#" data-modal="waitlist" data-source="{source}">Join the waitlist →</a></p>')
+def band_copy(variant: str = "home") -> tuple:
+    """(title, text, button, pop-up) for a page kind, or for a field slug: 'Opportunities in <field>.'"""
+    if variant in BANDS:
+        return BANDS[variant]
+    if variant in FIELD_BY_SLUG:
+        return (f"Opportunities in {FIELD_BY_SLUG[variant]['name']}.", "Get relevant fellowships, research openings, competitions and events in your field.", "Get opportunities →", "opportunities")
+    return BANDS["home"]
 
 
-def waitlist_cta(source: str, text: str = "Jobs, paid challenges and model evals from the labs and companies at the frontier, matched to your field.", band: bool = True) -> str:
-    """The opportunities waitlist offer: one line with the kicker, a sentence for the page it sits on, and a link that opens the
-    waitlist pop-up (js/forms.js). data-source names the page for the analytics events. Separate from the network band."""
-    return WAITLIST_CTA.format(cls=" band" if band else "", text=text, source=source)
+def join_band(variant: str = "home") -> str:
+    """The band at the foot of a page: title, one sentence and a button that opens the pop-up for that page kind."""
+    title, text, button, modal = band_copy(variant)
+    return (f'<section class="join-band" aria-label="{"Contribute" if modal == "contribute" else "Opportunities"}"><div class="jb"><div><h2>{title}</h2><p>{text}</p></div>'
+            f'<a class="btn" href="#" data-modal="{modal}" data-source="band-{variant}">{button}</a></div></section>')
 
 
-JOIN_CTA = ('<p class="jn-cta{cls}"><span class="k">Network</span><span>{text}</span> '
-            '<a href="#" data-modal="join" data-source="{source}">Join the network →</a></p>')
+CTA_LINE = ('<p class="jn-cta{cls}"><span class="k">{kicker}</span><span>{text}</span> '
+            '<a href="#" data-modal="{modal}" data-source="{source}">{button}</a></p>')
 
 
-def join_cta(source: str, text: str = "Meet the people building at the frontier. Invites to IRL events, fellowships and other opportunities, by email. Free.", after_table: bool = True) -> str:
-    """The network offer at the point of value: one line under a list or a result, with a link that opens the join pop-up.
-    data-source names the placement for the analytics events (docs/analytics.md)."""
-    return JOIN_CTA.format(cls=" after-table" if after_table else "", text=text, source=source)
+def cta_line(source: str, text: str, button: str = "Get opportunities →", modal: str = "opportunities", kicker: str = "Opportunities", after_table: bool = True) -> str:
+    """A one-line offer at a point of value (under a list, under results): kicker, a sentence for the place, and the button
+    of the page's pop-up. data-source names the placement for the analytics events (docs/analytics.md)."""
+    return CTA_LINE.format(cls=" after-table" if after_table else "", kicker=kicker, text=text, button=button, modal=modal, source=source)
 
 
-def join_band() -> str:
-    """The community call to action above the footer, the same on every page but the home."""
-    return JOIN_BAND

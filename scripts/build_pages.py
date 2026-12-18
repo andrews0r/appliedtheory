@@ -65,7 +65,7 @@ def fmt_views(n: int) -> str:
     return f"{n} views"
 
 
-def page_shell(title: str, description: str, canonical: str, body: str, jsonld: dict | None) -> str:
+def page_shell(title: str, description: str, canonical: str, body: str, jsonld: dict | None, band: str = "videos") -> str:
     ld = f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>' if jsonld else ""
     return f"""<!doctype html>
 <html lang="en" data-theme="light">
@@ -107,7 +107,7 @@ def page_shell(title: str, description: str, canonical: str, body: str, jsonld: 
 <body>
 <div class="page">
 {body}
-{join_band()}
+{join_band(band)}
 </div>
 <script src="/js/forms.js"></script>
 <script src="/js/analytics.js" defer></script>

@@ -31,9 +31,9 @@ test('open, start, success fire once per opening and success once per session', 
 test('event names use network for the join form and keep waitlist and contribute apart', () => {
   const w = loadForms();
   const T = w.FCForms.tracker;
-  T.open('waitlist', 'plan'); T.open('contribute', 'menu'); T.open('join', 'band');
-  assert.deepEqual(plain(w.FC_EVENTS.map(e => e.event)), ['waitlist_open', 'contribute_open', 'network_open']);
-  assert.deepEqual(plain(w.FC_EVENTS.map(e => e.source)), ['plan', 'menu', 'band']);
+  T.open('waitlist', 'plan'); T.open('contribute', 'menu'); T.open('join', 'band'); T.open('opportunities', 'band-home'); T.open('deadlines', 'band-programs');
+  assert.deepEqual(plain(w.FC_EVENTS.map(e => e.event)), ['waitlist_open', 'contribute_open', 'network_open', 'opportunities_open', 'deadlines_open']);
+  assert.deepEqual(plain(w.FC_EVENTS.map(e => e.source)), ['plan', 'menu', 'band', 'band-home', 'band-programs']);
   assert.notEqual(w.FC_EVENTS[0].sid, w.FC_EVENTS[2].sid);
 });
 

@@ -8,16 +8,29 @@ import { ROOT } from './_dom.mjs';
 const read = p => fs.readFileSync(path.join(ROOT, p), 'utf8');
 const WL = /<a href="#" data-modal="waitlist" data-source="([a-z-]+)">Join the waitlist →<\/a>/g;
 
-test('Home, Programs and Plan carry an explicit waitlist offer with its own source', () => {
-  const want = { 'index.html': 'home-challenges', 'programs/index.html': 'programs', 'plan/index.html': 'plan' };
-  for (const [file, source] of Object.entries(want)) {
+test('every page kind carries its own band, opening its own pop-up', () => {
+  const want = {
+    'index.html': ['Discover your next opportunity.', 'opportunities', 'band-home'],
+    'videos/index.html': ['Go beyond the lectures.', 'join', 'band-videos'],
+    'search/index.html': ['Put your knowledge to work.', 'opportunities', 'band-library'],
+    'programs/index.html': ['Never miss an application deadline.', 'deadlines', 'band-programs'],
+    'plan/index.html': ['Don’t learn alone.', 'join', 'band-plan'],
+    'research/index.html': ['Get involved in research.', 'opportunities', 'band-research'],
+    'explainers/index.html': ['Take your curiosity further.', 'opportunities', 'band-explainers'],
+    'people/index.html': ['Find your future collaborators.', 'join', 'band-people'],
+    'about/index.html': ['Help build Applied Theory.', 'contribute', 'band-about'],
+    'f/quantum/index.html': ['Opportunities in Quantum computing.', 'opportunities', 'band-quantum'],
+    'learn/robotics/index.html': ['Opportunities in Robotics.', 'opportunities', 'band-robotics'],
+    'l/the-frontier-50/index.html': ['Discover your next opportunity.', 'opportunities', 'band-home'],
+  };
+  for (const [file, [title, modal, source]] of Object.entries(want)) {
     const html = read(file);
-    const sources = [...html.matchAll(WL)].map(m => m[1]);
-    assert.deepEqual(sources, [source], `${file}: one waitlist offer, source ${source}`);
-    assert.ok(/class="wl-cta[^"]*"/.test(html), `${file}: the offer uses the shared .wl-cta style`);
-    assert.ok(html.includes('data-modal="join"'), `${file}: the network offer is still there, separate`);
-    assert.ok(html.indexOf('data-modal="join"') !== html.indexOf('data-modal="waitlist"'));
+    assert.ok(html.includes(`<h2>${title}</h2>`), `${file}: band title`);
+    assert.ok(html.includes(`data-modal="${modal}" data-source="${source}"`), `${file}: band opens ${modal} from ${source}`);
+    assert.equal(html.split('data-source="band-').length, 2, `${file}: exactly one band`);
   }
+  // the home challenges line offers early access to the waitlist
+  assert.ok(read('index.html').includes('data-modal="waitlist" data-source="home-challenges">Get early access →'));
 });
 
 test('every page loads forms.js before analytics.js, and both once', () => {
@@ -30,13 +43,16 @@ test('every page loads forms.js before analytics.js, and both once', () => {
   }
 });
 
-test('the forms ask for the minimum: email on network and waitlist, a note on contribute', () => {
+test('required fields per pop-up: email everywhere, name for peers, a note for contribute', () => {
   const src = read('js/forms.js');
   const body = kind => src.slice(src.indexOf(`    ${kind}: {`), src.indexOf('      submit:', src.indexOf(`    ${kind}: {`)));
   const required = s => [...s.matchAll(/name="([a-z]+)"[^>]*\brequired\b/g)].map(m => m[1]);
-  assert.deepEqual(required(body('join')), ['email']);
-  assert.deepEqual(required(body('waitlist')), ['email']);
+  assert.ok(src.includes("var email = function () { return '<div class=\"fm-row\"><label>Email<input type=\"email\" name=\"email\" autocomplete=\"email\" required>"), 'the shared email field is required');
+  for (const k of ['opportunities', 'waitlist', 'deadlines']) assert.ok(body(k).includes('email()'), `${k} asks for email`);
+  assert.deepEqual(required(body('join')), ['name', 'email']);
   assert.deepEqual(required(body('contribute')), ['why']);
+  for (const k of ['opportunities', 'join', 'deadlines']) assert.ok(body(k).includes("multi('field'"), `${k} has fields of interest`);
+  assert.ok(body('deadlines').includes("multi('types'"), 'deadlines has program types');
 });
 
 test('the analytics tag is not loaded on localhost and forms.js never posts to analytics itself', () => {
@@ -48,14 +64,14 @@ test('the analytics tag is not loaded on localhost and forms.js never posts to a
 
 test('docs/analytics.md names every event the code can emit', () => {
   const doc = read('docs/analytics.md');
-  for (const f of ['network', 'waitlist', 'contribute']) for (const s of ['open', 'start', 'success', 'error']) assert.ok(doc.includes(`\`<form>_${s}\``) || doc.includes(`${f}_${s}`), `${f}_${s}`);
+  for (const f of ['network', 'waitlist', 'contribute', 'opportunities', 'deadlines']) { assert.ok(doc.includes(`\`${f}\``), `doc names ${f}`); for (const s of ['open', 'start', 'success', 'error']) assert.ok(doc.includes(`\`<form>_${s}\``) || doc.includes(`${f}_${s}`), `${f}_${s}`); }
   for (const t of ['http_<status>', 'bad_response', 'timeout', 'network', 'no_endpoint']) assert.ok(doc.includes(t), t);
 });
 
-test('the network offer sits at the points of value, each with its own source', () => {
-  assert.ok(read('js/plan.js').includes('data-modal="join" data-source="plan-result"'), 'plan: under the compiled plan');
-  assert.ok(read('js/search.js').includes('data-modal="join" data-source="search-results"'), 'search: under the results');
-  const JN = /<a href="#" data-modal="join" data-source="([a-z-]+)">Join the network →<\/a>/g;
+test('the offer lines sit at the points of value, each with its own source', () => {
+  assert.ok(read('js/plan.js').includes('data-modal="join" data-source="plan-result">Find your peers →'), 'plan: peers under the compiled plan');
+  assert.ok(read('js/search.js').includes('data-modal="opportunities" data-source="search-results">Get opportunities →'), 'search: opportunities under the results');
+  const JN = /<a href="#" data-modal="opportunities" data-source="([a-z-]+)">Get opportunities →<\/a>/g;
   for (const [file, source] of Object.entries({ 'l/the-frontier-50/index.html': 'list-end', 'l/top-accelerators/index.html': 'list-end', 'f/ai/deep-learning/index.html': 'field-list-end' })) {
     const html = read(file);
     assert.deepEqual([...html.matchAll(JN)].map(m => m[1]), [source], `${file}: one offer, source ${source}`);

@@ -120,7 +120,7 @@ document.addEventListener('click',function(e){var a=e.target.closest('[data-trac
 document.addEventListener('change',function(e){if(e.target.matches('[data-hours]')){S.hours=+e.target.value;save();dirty(true)}if(e.target.matches('.cp-it input')){var id=e.target.closest('.cp-it').getAttribute('data-id');if(e.target.checked)done[id]=1;else delete done[id];save();progress()}});
 document.addEventListener('input',function(e){if(e.target.matches('[data-hours]'))$('[data-hours-out]').textContent=e.target.value});
 controls();plan()})();</script>
-<section class="join-band" aria-label="Community"><div class="jb"><div><h2>Explore the frontier together.</h2><p>Meet the people building at the frontier. Get invites to IRL events, fellowships, and other opportunities. Free to join.</p></div><a class="btn" href="#" data-modal="join">Join the network</a></div></section>
+<section class="join-band" aria-label="Opportunities"><div class="jb"><div><h2>Opportunities in Artificial intelligence.</h2><p>Get relevant fellowships, research openings, competitions and events in your field.</p></div><a class="btn" href="#" data-modal="opportunities" data-source="band-ai">Get opportunities →</a></div></section>
 </div>
 <script src="/js/forms.js"></script>
 <script src="/js/analytics.js" defer></script>

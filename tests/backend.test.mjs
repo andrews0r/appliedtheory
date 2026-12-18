@@ -59,7 +59,7 @@ test('a tab from the previous version keeps its columns and gains the new ones o
   const b = load({ join: old });
   b.post({ form: 'join', email: 'new@x.y', name: 'N', sid: 'sid2', source: 'nav', ref: 'news.ycombinator.com' });
   assert.deepEqual(old.rows[0].slice(0, OLD.length), OLD);
-  assert.deepEqual(old.rows[0].slice(OLD.length), ['sid', 'source', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'ref']);
+  assert.deepEqual(old.rows[0].slice(OLD.length), ['sid', 'source', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'ref', 'types']);
   const h = old.rows[0], last = old.rows[2];
   assert.equal(last[h.indexOf('email')], 'new@x.y');
   assert.equal(last[h.indexOf('sid')], 'sid2');

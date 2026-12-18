@@ -128,13 +128,13 @@ def esc(s):
     return str(s or "").replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;")
 
 
-def shell(title, description, canonical, body, jsonld, crumbs):
+def shell(title, description, canonical, body, jsonld, crumbs, band="home"):
     from build_pages import page_shell  # same shell as the playlist pages
     ld = {"@context": "https://schema.org", "@graph": [jsonld, {
         "@type": "BreadcrumbList",
         "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(crumbs)],
     }]}
-    return page_shell(title, description, canonical, body, ld)
+    return page_shell(title, description, canonical, body, ld, band)
 
 
 def brand_nav(active=""):
@@ -480,7 +480,7 @@ def main():
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for t in tracks for q, a in [(FIELD_GUIDE[t]["q"], FIELD_GUIDE[t]["start"])] + FIELD_GUIDE[t]["faq"]]}
         out = SITE / "learn" / slug / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(shell(title, desc, url, body, ld, [(NAME, BASE + "/"), ("Learn", BASE + "/learn/"), (d["name"], url)]).replace("<body>", f'<body data-field="{slug}">', 1))
+        out.write_text(shell(title, desc, url, body, ld, [(NAME, BASE + "/"), ("Learn", BASE + "/learn/"), (d["name"], url)], band=slug).replace("<body>", f'<body data-field="{slug}">', 1))
         urls.append((url, "weekly", "0.9"))
         llms.append(f"- [{field_q}]({url}): where to start, a curriculum compiler over {cur_total} steps and tasks in three levels, and the questions people ask")
 
@@ -498,7 +498,7 @@ def main():
             """
             out2 = SITE / section / slug / "index.html"
             out2.parent.mkdir(parents=True, exist_ok=True)
-            out2.write_text(shell(title2, desc2, url2, body2, list_ld(title2, url2, items[:80], "EducationalOccupationalProgram"), [(NAME, BASE + "/"), (label, f"{BASE}/{section}/"), (d["name"], url2)]))
+            out2.write_text(shell(title2, desc2, url2, body2, list_ld(title2, url2, items[:80], "EducationalOccupationalProgram"), [(NAME, BASE + "/"), (label, f"{BASE}/{section}/"), (d["name"], url2)], band=slug))
             urls.append((url2, "weekly", "0.8"))
             llms.append(f"- [{d['name']} courses and programs]({url2}): {len(items)} entries, ranked")
             red = SITE / "courses" / slug / "index.html"
@@ -572,7 +572,7 @@ def main():
     ld_about = {"@type": ["AboutPage", "FAQPage"], "name": f"About {NAME}", "url": url,
                 "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": strip(a)}} for q, a in FAQ]}
     (SITE / "about").mkdir(exist_ok=True)
-    (SITE / "about" / "index.html").write_text(shell(f"About · {NAME}", f"{NAME} is a free and open knowledge base of the fundamental concepts behind frontier technologies: {nv:,} lectures, {nc + np_:,} courses and programs, {n_res:,} papers and the people behind each field, with a plan compiler for every one.", url, body, ld_about, [(NAME, BASE + "/"), ("About", url)]))
+    (SITE / "about" / "index.html").write_text(shell(f"About · {NAME}", f"{NAME} is a free and open knowledge base of the fundamental concepts behind frontier technologies: {nv:,} lectures, {nc + np_:,} courses and programs, {n_res:,} papers and the people behind each field, with a plan compiler for every one.", url, body, ld_about, [(NAME, BASE + "/"), ("About", url)], band="about"))
     urls.append((url, "monthly", "0.8"))
     llms.append(f"- [About]({url}): what the site is for, what is in it in numbers, how the pages are made, how it compares to YouTube search, Coursera, Class Central and awesome lists, and how to contribute")
     print(f"wrote {len(fields)} guides, {2 * len(fields)} per-field tables, learn/ and about/")

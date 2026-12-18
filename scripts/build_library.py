@@ -27,7 +27,7 @@ BASE = "https://appliedtheory.si"
 
 import sys as _sys
 _sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from fields import FIELDS, MERGE, field_of, merge_fields  # noqa: E402
+from fields import FIELDS, MERGE, field_of, merge_fields, join_band  # noqa: E402
 import enrich  # noqa: E402
 
 LABEL = {s: l for s, _, l in FIELDS}
@@ -164,6 +164,7 @@ def page(section: str, items: list[dict], description: str) -> str:
     shell = shell.replace('content="Programs · Applied Theory"', f'content="{title}"')
     shell = shell.replace("https://appliedtheory.si/programs/", f"{BASE}/{section}/")
     shell = shell.replace('<body data-section="programs">', f'<body data-section="{section}">')
+    shell = re.sub(r'<section class="join-band".*?</section>', lambda m: join_band(section), shell, count=1, flags=re.S)  # the page's own CTA
     shell = shell.replace('<a class="active" href="/programs/">Programs</a>', '<a href="/programs/">Programs</a>')
     shell = shell.replace('placeholder="Search programs, courses, providers"', f'placeholder="{m["placeholder"]}"')
     shell = shell.replace('<script src="/data/programs.js"></script>', '<script src="/data/library.js"></script>')
