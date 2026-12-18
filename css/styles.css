@@ -5,6 +5,9 @@
   --mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
   --accent: #8C1515;
   --cardinal: #8C1515; /* Stanford cardinal red, for the wordmark */
+  --cta: #0B5D3B; /* the calls to action: a forest green; hover one step darker */
+  --cta-hover: #084A2F;
+  --cta-ink: #ffffff;
   --accent-ink: #ffffff;
   --radius: 6px;
   --radius-sm: 4px;
@@ -15,6 +18,9 @@
 
 :root[data-theme="dark"] {
   --cardinal: #B1040E; /* Stanford's brighter red variant, legible on dark */
+  --cta: #1E8A5A;
+  --cta-hover: #27A06A;
+  --cta-ink: #ffffff;
   --bg: #0f0f0f;
   --bg-elev: #181818;
   --bg-hover: #272727;
@@ -602,18 +608,18 @@ body.fm-open.fm-lock { position: fixed; left: 0; right: 0; width: 100%; } /* iOS
 .fm-chips { display: flex; flex-wrap: wrap; gap: 2px; margin-top: 6px; }
 .fm-chips .chip.small { height: 28px; font-size: 11px; }
 .fm-actions { display: flex; align-items: center; gap: 14px; margin-top: 18px; }
-.fm-submit { height: 38px; padding: 0 20px; border: 0; border-radius: 999px; background: var(--ink); color: var(--bg); font-family: var(--mono); font-size: 12px; letter-spacing: .05em; text-transform: uppercase; cursor: pointer; }
-.fm-submit:hover { background: var(--cardinal); color: #fff; }
+.fm-submit { height: 38px; padding: 0 20px; border: 0; border-radius: 999px; background: var(--cta); color: var(--cta-ink); font-family: var(--mono); font-size: 12px; letter-spacing: .05em; text-transform: uppercase; cursor: pointer; }
+.fm-submit:hover { background: var(--cta-hover); color: var(--cta-ink); }
 .fm-note { font-family: var(--mono); font-size: 10px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
 .fm-done { margin: 8px 0 0; font-size: 15px; line-height: 1.5; color: var(--ink); }
 .fm-err { margin: 10px 0 0; font-size: 13px; line-height: 1.5; color: var(--cardinal); }
 .fm-submit:disabled { opacity: .55; cursor: default; }
-.fm-submit:disabled:hover { background: var(--ink); color: var(--bg); }
+.fm-submit:disabled:hover { background: var(--cta); color: var(--cta-ink); }
 /* The opportunities waitlist, offered where it is relevant (home challenges, programs, plan). One line, apart from the network band. */
 .wl-cta, .jn-cta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin: 14px 0 0; font-size: 13.5px; line-height: 1.5; color: var(--ink-2); }
 .wl-cta .k, .jn-cta .k { font-family: var(--mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
 .wl-cta .k .soon { margin-left: 4px; }
-.wl-cta a, .jn-cta a { color: var(--cardinal); font-weight: 500; white-space: nowrap; }
+.wl-cta a, .jn-cta a { color: var(--cta); font-weight: 500; white-space: nowrap; }
 .wl-cta a:hover, .jn-cta a:hover { text-decoration: underline; }
 .jn-cta.after-table { margin: 18px 0 0; padding-top: 14px; border-top: 1px solid var(--line); }
 .plan .jn-cta { margin: -6px 0 22px; }
@@ -743,8 +749,8 @@ body.searching .wl-cta.band { display: none; }
 .join-band .jb { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 16px 32px; align-items: center; padding: 20px 0 22px; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--line); }
 .join-band h2 { margin: 0 0 6px; font-size: 20px; letter-spacing: -.3px; font-weight: 600; }
 .join-band p { margin: 0; font-size: 13.5px; line-height: 1.5; color: var(--ink-2); max-width: 62ch; }
-.join-band .btn { display: inline-flex; align-items: center; height: 40px; padding: 0 20px; border-radius: 999px; border: 1px solid var(--ink); color: var(--ink); font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
-.join-band .btn:hover { background: var(--ink); color: var(--bg); }
+.join-band .btn { display: inline-flex; align-items: center; height: 40px; padding: 0 20px; border-radius: 999px; border: 1px solid var(--cta); background: var(--cta); color: var(--cta-ink); font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
+.join-band .btn:hover { background: var(--cta-hover); border-color: var(--cta-hover); color: var(--cta-ink); }
 .page .join-band { max-width: none; padding: 0; }
 body.searching .join-band { display: none; }
 @media (max-width: 700px) {
@@ -752,5 +758,5 @@ body.searching .join-band { display: none; }
   .join-band .jb { grid-template-columns: 1fr; gap: 14px; padding: 18px 0 20px; }
   .join-band h2 { font-size: 17px; margin-bottom: 4px; }
   .join-band p { font-size: 13px; }
-  .join-band .btn { justify-self: start; height: 36px; padding: 0 18px; background: var(--ink); color: var(--bg); }
+  .join-band .btn { justify-self: start; height: 36px; padding: 0 18px; }
 }

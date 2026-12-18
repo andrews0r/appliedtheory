@@ -126,8 +126,8 @@ details.x .open a { color: var(--cardinal); }
 .front-join .row { display: grid; grid-auto-flow: row; grid-auto-columns: auto; overflow: visible; scroll-snap-type: none; grid-template-columns: minmax(0, 1fr) auto; gap: 16px 32px; align-items: center; padding: 18px 0 22px; border-bottom: 1px solid var(--line); } /* styles.css gives every .row the video carousel's column flow */
 .front-join h2 { margin: 0 0 6px; font-size: 20px; letter-spacing: -.3px; font-weight: 600; }
 .front-join p { margin: 0; font-size: 13.5px; line-height: 1.5; color: var(--ink-2); max-width: 62ch; }
-.front-join .btn { display: inline-flex; align-items: center; height: 40px; padding: 0 20px; border-radius: 999px; border: 1px solid var(--ink); color: var(--ink); font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
-.front-join .btn:hover { background: var(--ink); color: var(--bg); }
+.front-join .btn { display: inline-flex; align-items: center; height: 40px; padding: 0 20px; border-radius: 999px; border: 1px solid var(--cta); background: var(--cta); color: var(--cta-ink); font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
+.front-join .btn:hover { background: var(--cta-hover); border-color: var(--cta-hover); color: var(--cta-ink); }
 .front-join .two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 40px; border-bottom: 1px solid var(--line); }
 .front-join .two .col { padding: 18px 0 22px; }
 .front-join .two .col + .col { border-left: 1px solid var(--line); padding-left: 40px; }
@@ -135,8 +135,6 @@ details.x .open a { color: var(--cardinal); }
 .front-join .nl-form { display: flex; gap: 8px; max-width: 420px; }
 .front-join .nl-form input { flex: 1; min-width: 0; height: 40px; padding: 0 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--bg); color: var(--ink); font: inherit; font-size: 14px; }
 .front-join .nl-form input:focus { outline: 0; border-color: var(--ink); }
-.front-join .btn.fill { background: var(--ink); color: var(--bg); }
-.front-join .btn.fill:hover { background: var(--cardinal); }
 .front-join .btn:disabled { opacity: .55; cursor: default; }
 .front-join .nl .note { margin: 10px 0 0; font-family: var(--mono); font-size: 10px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
 .front-join .nl .fm-err { margin: 10px 0 0; font-size: 13px; color: var(--cardinal); }
@@ -151,14 +149,14 @@ body.searching .front-join { display: none; }
   .front-join .nl-form input { height: 36px; font-size: 16px; }
   .front-join h2 { font-size: 17px; margin-bottom: 4px; }
   .front-join p { font-size: 13px; }
-  .front-join .btn { justify-self: start; height: 36px; padding: 0 18px; background: var(--ink); color: var(--bg); }
+  .front-join .btn { justify-self: start; height: 36px; padding: 0 18px; }
 }
 
 /* challenges: the Start here rows plus a Try button */
 .chal .start .r { grid-template-columns: 90px minmax(0, 1.5fr) minmax(0, 1fr) auto; }
 .chal .start .e .t { font-family: var(--font); font-size: 13.5px; font-weight: 500; color: var(--ink); }
-.chal .start .try { display: inline-flex; align-items: center; height: 28px; padding: 0 12px; border: 1px solid var(--ink); border-radius: 999px; font-family: var(--mono); font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink); white-space: nowrap; }
-.chal .start .try:hover { background: var(--ink); color: var(--bg); }
+.front-below .chal .start .r a.try { display: inline-flex; align-items: center; height: 28px; padding: 0 12px; color: var(--cta); border: 1px solid var(--cta); border-radius: 999px; font-family: var(--mono); font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink); white-space: nowrap; }
+.front-below .chal .start .r a.try:hover { background: var(--cta); color: var(--cta-ink); }
 @media (max-width: 800px) {
   .chal .start .r { grid-template-columns: 70px minmax(0, 1fr) auto; align-items: start; }
   .chal .start .try { grid-column: 3; grid-row: 1; margin-top: 2px; }
