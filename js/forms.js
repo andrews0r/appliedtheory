@@ -1,7 +1,12 @@
-/* Contribute, Join and Waitlist pop-ups. Any element with data-modal="contribute", "join" or "waitlist" opens one.
+/* Contribute, Join and Waitlist pop-ups. Any element with data-modal="contribute", "join" or "waitlist" opens one;
+   data-source on it names where the click came from (nav, footer, band, challenges, ...), for the analytics events.
    Submission: POST JSON (sent as text/plain, so no preflight) to CFG.endpoint, a Google Apps Script web app
-   that appends to the 'Applied Theory signups' sheet and emails the owner (scripts/forms-apps-script.gs). If the post
-   fails, the fallback runs: a prefilled GitHub issue for Contribute, a local save for the others, so nothing is lost. */
+   that appends to the 'Applied Theory signups' sheet and emails the owner (scripts/forms-apps-script.gs). The backend
+   answers {ok:true}; only that answer counts as a success, for the visitor and for analytics. On any other outcome the
+   details are kept in this browser, the form stays open with an error line, and the visitor can try again.
+   Analytics (docs/analytics.md): <form>_open, <form>_start, <form>_success, <form>_error, where <form> is network,
+   waitlist or contribute. Start and success fire once per opening; success once per form per browser session.
+   Event parameters never carry email, name or free text. */
 (function () {
   'use strict';
   var CFG = Object.assign({ endpoint: 'https://script.google.com/macros/s/AKfycbz7n0wwOmn6x_7VSypVpqbl87ZfHb5VH-gHQ3CnEliuTtQgLICI_xprkAkYtyMhwjXD/exec', github: 'https://github.com/andrews0r/appliedtheory/issues/new', mail: '' }, window.FC_FORMS || {});
@@ -32,14 +37,14 @@
       title: 'Explore the frontier together.',
       lede: 'Meet the people building at the frontier. Get invites to IRL events, fellowships, and other opportunities. Free to join.',
       body: function () {
-        return '<div class="fm-row fm-2"><label>Name<input type="text" name="name" autocomplete="name" required></label><label>Email<input type="email" name="email" autocomplete="email" required></label></div>' +
+        return '<div class="fm-row fm-2"><label>Name<input type="text" name="name" placeholder="Optional" autocomplete="name"></label><label>Email<input type="email" name="email" autocomplete="email" required></label></div>' +
           '<div class="fm-row fm-2"><label>Field' + sel('field', FIELDS, pageField) + '</label><label>Organization<input type="text" name="org" placeholder="Optional" autocomplete="organization"></label></div>' +
           '<div class="fm-row"><label>Note<textarea name="note" rows="2" placeholder="Optional. What you are working on or looking for."></textarea></label></div>';
       },
       submit: 'Join the network',
       done: 'Thank you. The invite will come by email.',
       fallback: function (d) {
-        if (!CFG.mail) { try { var all = JSON.parse(localStorage.getItem('fc-join') || '[]'); all.push(Object.assign({ at: new Date().toISOString() }, d)); localStorage.setItem('fc-join', JSON.stringify(all)); } catch (e) {} return 'Thank you. The invite will come by email.'; }
+        if (!CFG.mail) { try { var all = JSON.parse(localStorage.getItem('fc-join') || '[]'); all.push(Object.assign({ at: new Date().toISOString() }, d)); localStorage.setItem('fc-join', JSON.stringify(all)); } catch (e) {} return 'This could not be sent. Your details are saved in this browser; please try again in a moment.'; }
         location.href = 'mailto:' + CFG.mail + '?subject=' + encodeURIComponent('Join: ' + (d.field || '')) + '&body=' + encodeURIComponent(Object.keys(d).map(function (k) { return k + ': ' + d[k]; }).join('\n'));
         return 'Thank you. Your mail app opened with the details.';
       }
@@ -55,7 +60,7 @@
       submit: 'Join the waitlist',
       done: 'Thank you. You are on the list; you will hear from me when the first opportunities go out.',
       fallback: function (d) {
-        if (!CFG.mail) { try { var all = JSON.parse(localStorage.getItem('fc-waitlist') || '[]'); all.push(Object.assign({ at: new Date().toISOString() }, d)); localStorage.setItem('fc-waitlist', JSON.stringify(all)); } catch (e) {} return 'Thank you. Your details are saved in this browser until the list opens; the community link on X has the news.'; }
+        if (!CFG.mail) { try { var all = JSON.parse(localStorage.getItem('fc-waitlist') || '[]'); all.push(Object.assign({ at: new Date().toISOString() }, d)); localStorage.setItem('fc-waitlist', JSON.stringify(all)); } catch (e) {} return 'This could not be sent. Your details are saved in this browser; please try again in a moment.'; }
         location.href = 'mailto:' + CFG.mail + '?subject=' + encodeURIComponent('Waitlist') + '&body=' + encodeURIComponent(Object.keys(d).map(function (k) { return k + ': ' + d[k]; }).join('\n'));
         return 'Thank you. Your mail app opened with the details.';
       }
@@ -86,15 +91,64 @@
     menu.addEventListener('click', function (e) { if (e.target.closest('a')) set(false); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
   })();
+  // ---- analytics: one event per step of each form, deduplicated. Names and parameters: docs/analytics.md.
+  var EVENT_FORM = { join: 'network', waitlist: 'waitlist', contribute: 'contribute' };
+  var uid = function () { return Date.now().toString(36) + Math.random().toString(36).slice(2, 8); };
+  var ss = function (k, v) { try { if (v === undefined) return sessionStorage.getItem(k); sessionStorage.setItem(k, v); } catch (e) {} return null; };
+  var tracker = (function () {
+    var state = {};
+    var buf = window.FC_EVENTS = window.FC_EVENTS || [];
+    function emit(name, params) { buf.push(Object.assign({ event: name }, params)); if (typeof window.gtag === 'function') window.gtag('event', name, params); return true; }
+    function base(k) { var s = state[k]; return { form: EVENT_FORM[k] || k, sid: s.sid, source: s.source, page_path: location.pathname, field: pageField || '(none)' }; }
+    function name(k, step) { return (EVENT_FORM[k] || k) + '_' + step; }
+    return {
+      open: function (k, source) { state[k] = { sid: uid(), source: source || 'unknown', started: false, done: false, attempt: 0 }; return emit(name(k, 'open'), base(k)); },
+      start: function (k) { var s = state[k]; if (!s || s.started) return false; s.started = true; return emit(name(k, 'start'), base(k)); },
+      attempt: function (k) { var s = state[k]; return s ? ++s.attempt : 0; },
+      success: function (k) {
+        var s = state[k]; if (!s || s.done) return false; s.done = true;
+        if (ss('fc-done-' + k)) return false; // a second confirmed submission of the same form in this session: counted once
+        ss('fc-done-' + k, s.sid);
+        return emit(name(k, 'success'), Object.assign(base(k), { attempt: s.attempt }));
+      },
+      error: function (k, type) { var s = state[k]; if (!s) return false; return emit(name(k, 'error'), Object.assign(base(k), { attempt: s.attempt, error_type: type })); },
+      sid: function (k) { return state[k] ? state[k].sid : ''; },
+      _reset: function () { state = {}; }
+    };
+  })();
+  // ---- attribution: the utm_* parameters of the first page of the session and the referring site, sent to the sheet
+  // with each submission (never to analytics, which records them itself). First touch wins for the session.
+  var attribution = function () {
+    var saved = null; try { saved = JSON.parse(ss('fc-utm') || 'null'); } catch (e) {}
+    if (saved) return saved;
+    var q = {}; String(location.search || '').replace(/^\?/, '').split('&').forEach(function (kv) { var i = kv.indexOf('='); if (i > 0) { try { q[decodeURIComponent(kv.slice(0, i))] = decodeURIComponent(kv.slice(i + 1).replace(/\+/g, ' ')); } catch (e) {} } });
+    var a = {};
+    ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'].forEach(function (k) { if (q[k]) a[k] = String(q[k]).slice(0, 80); });
+    try { var r = document.referrer && new URL(document.referrer).hostname; if (r && r !== location.hostname) a.ref = r; } catch (e) {}
+    ss('fc-utm', JSON.stringify(a));
+    return a;
+  };
+  var sourceOf = function (el) {
+    if (!el) return 'script';
+    var s = el.getAttribute('data-source'); if (s) return s;
+    if (el.closest('.nav-menu')) return 'menu';
+    if (el.closest('.home-nav')) return 'nav';
+    if (el.closest('footer')) return 'footer';
+    if (el.closest('.join-band, .front-join')) return 'band';
+    if (el.closest('.chal')) return 'challenges';
+    if (el.closest('.fm')) return 'form';
+    return 'page';
+  };
+  var ERR_TEXT = 'This could not be sent. Please check your connection and try again.';
   var root;
-  function open(kind) {
+  function open(kind, source) {
     var f = FORMS[kind]; if (!f) return;
     close();
     root = document.createElement('div'); root.className = 'fm-root';
     root.innerHTML = '<div class="fm-back" data-close></div><div class="fm" role="dialog" aria-modal="true" aria-labelledby="fm-title">' +
       '<button class="fm-x" type="button" data-close aria-label="Close">×</button>' +
       '<p class="fm-kicker">Applied Theory</p><h2 id="fm-title">' + esc(f.title) + '</h2><p class="fm-lede">' + esc(f.lede) + '</p>' +
-      '<form class="fm-form" novalidate>' + f.body() + '<div class="fm-actions"><button class="fm-submit" type="submit">' + esc(f.submit) + '</button><span class="fm-note">No account needed.</span></div></form><p class="fm-done" hidden></p></div>';
+      '<form class="fm-form" novalidate>' + f.body() + '<div class="fm-actions"><button class="fm-submit" type="submit">' + esc(f.submit) + '</button><span class="fm-note">No account needed.</span></div><p class="fm-err" role="alert" hidden></p></form><p class="fm-done" hidden></p></div>';
     document.body.appendChild(root); document.body.classList.add('fm-open');
     if (window.matchMedia && matchMedia('(pointer: coarse)').matches) { scrollY0 = window.scrollY || 0; document.body.style.top = -scrollY0 + 'px'; document.body.classList.add('fm-lock'); }
     root.querySelectorAll('[data-close]').forEach(function (el) { el.addEventListener('click', close); });
@@ -102,17 +156,36 @@
       g.addEventListener('click', function (e) { var a = e.target.closest('a'); if (!a) return; e.preventDefault(); g.querySelectorAll('a').forEach(function (x) { x.classList.toggle('active', x === a); }); g.parentNode.querySelector('input[type=hidden]').value = a.getAttribute('data-v'); });
     });
     var form = root.querySelector('form');
+    tracker.open(kind, source);
+    var onStart = function () { tracker.start(kind); };
+    form.addEventListener('input', onStart); form.addEventListener('change', onStart);
+    var busy = false;
+    var btn = form.querySelector('.fm-submit'), errEl = root.querySelector('.fm-err');
+    var setErr = function (msg) { errEl.textContent = msg || ''; errEl.hidden = !msg; };
+    var keep = function (d) { try { var k = 'fc-' + kind, all = JSON.parse(localStorage.getItem(k) || '[]'); all.push(Object.assign({ at: new Date().toISOString() }, d)); localStorage.setItem(k, JSON.stringify(all.slice(-20))); } catch (e) {} };
     form.addEventListener('submit', function (e) {
       e.preventDefault();
+      if (busy) return; // a second click while the first request is in flight
       var d = {}; new FormData(form).forEach(function (v, k) { d[k] = String(v).trim(); });
       var req = form.querySelectorAll('[required]'); for (var i = 0; i < req.length; i++) if (!req[i].value.trim()) { req[i].focus(); return; }
-      d.page = location.href; d.form = kind;
+      var em = form.querySelector('input[type=email]'); if (em && em.value && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em.value.trim())) { em.focus(); setErr('That email address does not look right.'); return; }
+      setErr('');
+      d.page = location.href; d.form = kind; d.sid = tracker.sid(kind); d.source = source || 'unknown';
+      Object.assign(d, attribution());
       var finish = function (msg) { form.hidden = true; var p = root.querySelector('.fm-done'); p.textContent = msg; p.hidden = false; };
-      if (CFG.endpoint) {
-        fetch(CFG.endpoint, { method: 'POST', body: JSON.stringify(d), redirect: 'follow' })
-          .then(function (r) { if (!r.ok) throw new Error(r.status); finish(f.done); })
-          .catch(function () { finish(f.fallback(d)); });
-      } else finish(f.fallback(d));
+      var fail = function (type) {
+        tracker.error(kind, type); busy = false; btn.disabled = false; btn.textContent = f.submit;
+        if (kind === 'contribute') { finish(f.fallback(d)); return; } // contribute has a real alternative: a prefilled GitHub issue
+        keep(d); setErr(ERR_TEXT);
+      };
+      if (!CFG.endpoint) { fail('no_endpoint'); return; }
+      busy = true; btn.disabled = true; btn.textContent = 'Sending…';
+      tracker.attempt(kind);
+      var ctl = typeof AbortController === 'function' ? new AbortController() : null, timer = ctl && setTimeout(function () { ctl.abort(); }, 15000);
+      fetch(CFG.endpoint, { method: 'POST', body: JSON.stringify(d), redirect: 'follow', signal: ctl ? ctl.signal : undefined })
+        .then(function (r) { if (!r.ok) throw { type: 'http_' + r.status }; return r.text().then(function (t) { var j = null; try { j = JSON.parse(t); } catch (e) {} if (!j || j.ok !== true) throw { type: 'bad_response' }; return j; }); })
+        .then(function () { clearTimeout(timer); tracker.success(kind); busy = false; finish(f.done); })
+        .catch(function (err) { clearTimeout(timer); fail(err && err.type ? err.type : (err && err.name === 'AbortError' ? 'timeout' : 'network')); });
     });
     // Autofocus only with a mouse or keyboard: on a phone it raises the keyboard and shifts the sheet before anything is read.
     var first = form.querySelector('input:not([type=hidden]), select, textarea'); if (first && !(window.matchMedia && matchMedia('(pointer: coarse)').matches)) first.focus();
@@ -124,7 +197,7 @@
     document.body.classList.remove('fm-open'); document.body.classList.remove('fm-lock'); document.body.style.top = '';
     if (locked) window.scrollTo(0, scrollY0);
   }
-  document.addEventListener('click', function (e) { var el = e.target.closest('[data-modal]'); if (!el) return; e.preventDefault(); open(el.getAttribute('data-modal')); });
+  document.addEventListener('click', function (e) { var el = e.target.closest('[data-modal]'); if (!el) return; e.preventDefault(); open(el.getAttribute('data-modal'), sourceOf(el)); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
-  window.FCForms = { open: open, close: close };
+  window.FCForms = { open: open, close: close, tracker: tracker, attribution: attribution, sourceOf: sourceOf, EVENT_FORM: EVENT_FORM };
 })();

@@ -103,6 +103,16 @@ def nav_html(active: str = "") -> str:
 JOIN_BAND = '''<section class="join-band" aria-label="Community"><div class="jb"><div><h2>Explore the frontier together.</h2><p>Meet the people building at the frontier. Get invites to IRL events, fellowships, and other opportunities. Free to join.</p></div><a class="btn" href="#" data-modal="join">Join the network</a></div></section>'''
 
 
+WAITLIST_CTA = ('<p class="wl-cta{cls}"><span class="k">Opportunities <span class="soon">soon</span></span>'
+                '<span>{text}</span> <a href="#" data-modal="waitlist" data-source="{source}">Join the waitlist →</a></p>')
+
+
+def waitlist_cta(source: str, text: str = "Jobs, paid challenges and model evals from the labs and companies at the frontier, matched to your field.", band: bool = True) -> str:
+    """The opportunities waitlist offer: one line with the kicker, a sentence for the page it sits on, and a link that opens the
+    waitlist pop-up (js/forms.js). data-source names the page for the analytics events. Separate from the network band."""
+    return WAITLIST_CTA.format(cls=" band" if band else "", text=text, source=source)
+
+
 def join_band() -> str:
     """The community call to action above the footer, the same on every page but the home."""
     return JOIN_BAND
